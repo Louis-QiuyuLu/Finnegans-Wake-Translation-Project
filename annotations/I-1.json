@@ -915,8 +915,8 @@
       "id": "i1-agentlike",
       "lemma": "agentlike",
       "kind": "allusion",
-      "certainty": "supported",
-      "text": "agentlike 兼暗中唆使之代理人（agent provocateur）、警探内线与历史动因；呼应都柏林凤凰公园双重暗杀公案中受暗手挑唆之阴影。正文译作“何方暗手”。",
+      "certainty": "proposal",
+      "text": "agentlike 让「什么促成」带上代理人或幕后操作者的声影。正文用「在背后作祟」，暂不指认具体警探或案件。",
       "source_ids": [
         "joyce-fp",
         "fw-page5"
@@ -926,8 +926,8 @@
       "id": "i1-tragoady",
       "lemma": "tragoady thundersday this municipal sin business",
       "kind": "wordplay",
-      "certainty": "supported",
-      "text": "tragoady 拆解希腊语悲剧词源 tragōidia（tragos 山羊 + ōidē 歌咏，即山羊祭献惨剧）并融 toad（癞蛤蟆）；thundersday 融北欧雷神索尔之日（Thursday / Thor's day）与天谴神雷；municipal sin business 紧扣 HCE 在都柏林凤凰公园引发满城风雨的市政性丑闻与原罪公案。正文译作“在雷鸣星期四招致那场山羊祭献惨祸，惹发这桩满城风雨的市政罪愆”。",
+      "certainty": "proposal",
+      "text": "tragoady 近 tragedy，也可试听 toad。「蛤羊悲剧」试合蛤蟆和悲剧词史中的山羊联想，未在叙事中另添祭献。thundersday 兼响雷声与星期四。",
       "source_ids": [
         "joyce-fp",
         "fw-page5"
@@ -1003,8 +1003,8 @@
       "id": "i1-missfiredbrick",
       "lemma": "missfired brick, as some say, or it mought have been due to a collupsus of his back promises",
       "kind": "wordplay",
-      "certainty": "supported",
-      "text": "芬尼根从脚手架跌落原因之双重视角：外因归咎于建筑失手飞砖（missfired brick / half been）；内因归咎于背信毁诺（breach of promise / back promises）引发道德崩塌、生理器官脱垂（collupsus < collapse + prolapsus）及脊梁骨受挫。正文译作“半因失手坠砖；亦有人看作，全系背弃前约引来脊骨崩塌”。",
+      "certainty": "proposal",
+      "text": "两说以 may、mought 互相照应。missfired brick 可能是飞偏的砖，collupsus 与 back promises 则可兼听身体垮塌和背约。正文保留两个猜测，不定事故原委。",
       "source_ids": [
         "joyce-fp",
         "fw-page5"
@@ -1014,8 +1014,8 @@
       "id": "i1-thousandandone",
       "lemma": "There extand by now one thousand and one stories, all told, of the same",
       "kind": "allusion",
-      "certainty": "supported",
-      "text": "互文《一千零一夜》（The Arabian Nights），兼点全书总纲：世间流传千千万万神话轶闻变体，说到底全在讲述同一遭事（all told, of the same）——即人类之坠落与重生。正文译作“关于这桩公案，迄今流传一千零一夜故事，说到底，全在讲同一遭事”。",
+      "certainty": "proposal",
+      "text": "one thousand and one stories 是一千零一则故事。数字可唤起《一千零一夜》，这层联想留在注内。all told 既像「算起来」，也接人人都在讲同一件事。",
       "source_ids": [
         "joyce-fp",
         "fw-page5"
@@ -1025,11 +1025,12 @@
       "id": "i1-abeite",
       "lemma": "so sore did abe ite ivvy's holired abbles",
       "kind": "allusion",
-      "certainty": "supported",
-      "text": "创世记第3章原罪堕落之变体拼写：abe 为亚当（Adam / Abraham）、ite 为咬食（ate）、ivvy 为夏娃（Eve / 常春藤 ivy）、holired 为神圣纯红（holy red / hollowed）、abbles 为苹果（apples）；兼有生理咬齿之创痛（sore）。正文译作“亚当咬食夏娃的圣红苹果，啃得那般创痛巨深”。",
+      "certainty": "proposal",
+      "text": "abe 可听见人名 Abe，吃果又令人想到亚当。ivvy 近 Eve、ivy，abbles 近 apples。《创世记》3:6、12 写交果和吃果，未指明哪种水果。译作「阿贝咬夏薇那圣红苹子」，保留变形人名及果实近音。",
       "source_ids": [
         "bible-ot",
-        "fw-page5"
+        "fw-page5",
+        "bible-genesis-3-usccb"
       ]
     },
     {
@@ -1059,18 +1060,19 @@
       "lemma": "wan warning Phill filt tippling full. His howd feeled heavy, his hoddit did shake",
       "kind": "allusion",
       "certainty": "supported",
-      "text": "直接化用爱尔兰民谣《芬尼根守灵夜》第一节：“One morning Tim was rather full, / His head felt heavy, which made him shake”；wan warning 兼某个清晨（One morning）与预警（One warning）；Phill 为爱尔兰芬尼根变体；howd 兼瓦泥灰斗（hod）与丹麦语头颅（hoved）；hoddit 兼挪威语头颅（hodet）。正文译作“某个清晨，菲尔喝得酩酊大醉。他手中灰斗发沉，他顶上脑袋直晃”。",
+      "text": "所核歌谣转录的第二节写蒂姆一早喝得满、头沉发晃、从梯子跌落。Joyce 写 wan warning、Phill、howd、hoddit，让清晨挨着预警，让头挨着灰斗。译文用「一早一警」补声，别处保留灰斗和脑袋。",
       "source_ids": [
         "ballad-finnegan",
-        "fw-page6"
+        "fw-page6",
+        "ballad-finnegan-wikisource"
       ]
     },
     {
       "id": "i1-dimbdamb",
       "lemma": "Dimb! He stottered from the latter. Damb! he was dud. Dumb!",
       "kind": "sound",
-      "certainty": "supported",
-      "text": "坠落、殒命与死寂之三联爆破拟声词（Dimb! Damb! Dumb!）：stottered 兼苏格兰语踉跄（stotter）与口吃（stutter）；latter 兼梯子（ladder）与后者；dud 兼死尸（dud）与未爆弹；Dumb 为哑然无声。正文译作“扑通！他从梯上踉跄跌落。咚！他成了死尸。一片死寂！”。",
+      "certainty": "proposal",
+      "text": "Dimb／Damb／Dumb 三击收声。latter 近 ladder，stottered 又让跌步带出口吃。dud 可听成哑弹，接尾声 Dumb。译文保坠落、哑弹与沉默，不把它写成验尸结论。",
       "source_ids": [
         "ballad-finnegan",
         "fw-page6"
@@ -1115,8 +1117,8 @@
       "id": "i1-plumbsgrumes",
       "lemma": "plumbs and grumes and cheriffs and citherers and raiders and cinemen too. And the all gianed in with the shout-most shoviality. Agog and magog and the round of them agrog",
       "kind": "wordplay",
-      "certainty": "supported",
-      "text": "守灵茶点与吊客杂烩：plumbs（李子/铅锤）、grumes（凝血块/酸葡萄）、cheriffs（樱桃/治安官 sheriffs）、citherers（齐特琴手/苹果酒商 ciderers）、raiders（劫掠者/骑士）、cinemen（肉桂/影人 cinema men）；all gianed in 融全部加入（all joined in）与巨人裂嘴（gianed / giant）；Agog and magog 融圣经末日审判双巨兽歌革与玛各（Gog and Magog，亦为伦敦巨人立像）与瞠目结舌（agog）；agrog 为大饮朗姆酒（grog）。正文全面生动对应译出。",
+      "certainty": "proposal",
+      "text": "这串词让食物、吊客与声音混在一起。plumbs 可听李子、铅锤，cheriffs 近樱桃、警长，citherers 可试读弹琴者。中文用「李子锤」「樱桃警长」补两处叠形，乐手与苹果酒的近音仍留在英文。歌革、玛各另接 agog、agrog 的惊呆与饮酒声。",
       "source_ids": [
         "joyce-fp",
         "fw-page6"
@@ -1148,8 +1150,8 @@
       "id": "i1-deepbrow",
       "lemma": "Sharpen his pillowscone, tap up his bier! E'erawhere in this whorl would ye hear sich a din again? With their deepbrow fundigs and the dusty fidelios",
       "kind": "allusion",
-      "certainty": "supported",
-      "text": "pillowscone 融枕头与司空石（Stone of Scone，历代苏格兰与英国君主加冕石）；tap up his bier 兼敲实灵柩板与敲开啤酒桶（beer tap）；in this whorl 融尘世（world）与涡旋（whorl）；sich a din again 谐芬尼根之名（Finn again）；deepbrow fundigs 兼深锁双眉之葬礼（fundus / digging）与寻欢作乐（fun-digs）；dusty fidelios 融蒙尘忠仆与贝多芬唯一歌剧《费黛里奥》（Fidelio，象征忠贞不渝）。正文全面对应译出。",
+      "certainty": "proposal",
+      "text": "pillowscone 可叠听枕头和斯昆石。tap up his bier 让敲灵柩与启酒桶同响，故作「敲敲他的灵柩酒桶」。whorl 可听出 world 和漩涡，fidelios 的忠实声义及歌剧联想仍待核。",
       "source_ids": [
         "ballad-finnegan",
         "fw-page6"
@@ -1160,11 +1162,12 @@
       "lemma": "They laid him brawdawn alanglast bed. With a bockalips of finisky fore his feet. And a barrowload of guenesis hoer his head",
       "kind": "allusion",
       "certainty": "supported",
-      "text": "民谣守灵夜停尸陈设之神圣升华：民谣原唱“脚前一加仑威士忌，头顶一桶波特酒”，在此演化为整部基督教圣经之首尾呼应：bockalips of finisky 融博克黑啤酒（bock）、新约终卷《启示录》（Apocalypse）与终结（finis）威士忌；barrowload of guenesis 融手推车/坟冢（barrow）、旧约首卷《创世记》（Genesis）与都柏林名酿健力士黑啤（Guinness）。脚前启示录，头顶创世记，死中孕生。正文译作“众人将他宽展平置于终末长榻。脚前供一瓶终极威士忌启示录，头顶安一车健力士创世啤酒”。",
+      "text": "所核歌谣转录把威士忌放脚边，把波特酒放头边。Joyce 保头脚位置，把酒写成 bockalips／finisky 和 guenesis，似让《启示录》与《创世记》相对。卷名声影可读，小说中酒的确切容量不沿用歌谣。",
       "source_ids": [
         "bible-ot",
         "ballad-finnegan",
-        "fw-page6"
+        "fw-page6",
+        "ballad-finnegan-wikisource"
       ]
     },
     {
@@ -1239,8 +1242,8 @@
       "id": "i1-grampupus",
       "lemma": "Grampupus is fallen down but grinny sprids the boord",
       "kind": "allusion",
-      "certainty": "supported",
-      "text": "Grampupus 融祖父（Grandpa）与巨兽虎鲸（Grampus），指老巨人芬尼根覆灭；grinny 融祖母（Granny）与咧嘴嬉笑（grin）；boord 为餐桌兼停尸板（board）。老朽倒下，老妇在停尸台上铺开暴食盛宴。正文译作“老祖父海怪跌落倒毙，老祖母在停尸板上摆开筵席”。",
+      "certainty": "proposal",
+      "text": "Grampupus 可兼听祖父与 grampus，grinny 近祖母和笑，boord 可读餐桌或停尸板。原句先写倒下，再写铺桌，生死未由这句裁定。",
       "source_ids": [
         "ballad-finnegan",
         "fw-page7"
@@ -1250,8 +1253,8 @@
       "id": "i1-finfoefom",
       "lemma": "Whase on the joint of a desh? Finfoefom the Fush. Whase be his baken head? A loaf of Singpantry's Kennedy bread. And whase hitched to the hop in his tayle? A glass of Danu U'Dunnell's foamous olde Dobbelin ayle",
       "kind": "allusion",
-      "certainty": "supported",
-      "text": "神圣食尸（Theophagy）与爱尔兰风物：盘中鱼肉化为凯尔特神话智慧鲑鱼与芬·麦库尔（Finfoefom the Fush 融 fee-fi-fo-fum 巨人之语与鱼）；烤头颅化为都柏林帕特里克街肯尼迪名牌烤面包（Kennedy's bread）；尾巴酒花化为爱尔兰政治领袖丹尼尔·欧康奈尔（Danu U'Dunnell）之都柏林名牌老黑啤（Dublin ale）。正文完整生动译出。",
+      "certainty": "proposal",
+      "text": "问答从盘中鱼转向烤面包，再转向尾边麦酒。Finfoefom 带巨人口吻，Kennedy 与 Danu U’Dunnell 保姓名歧音。具体街道、品牌及历史人物尚待实证。",
       "source_ids": [
         "ballad-finnegan",
         "fw-page7"
@@ -1320,7 +1323,7 @@
       "lemma": "Hic cubat edilis. Apud libertinam parvulam.",
       "kind": "structure",
       "certainty": "supported",
-      "text": "戏仿古罗马拉丁墓志铭：“邑宰寝卧于此。伴其娇小获释婢。”其中拉丁文各词首字母暗藏全书男女主角姓名缩写：H.C.E.（Hic Cubat Edilis）与 A.L.P.（Apud Libertinam Parvulam）。",
+      "text": "Hic Cubat Edilis 与 Apud Libertinam Parvulam 的首字母分别排成 HCE 与 ALP。libertinam 指获释女子，parvulam 写其小，原句不明说此刻仍为婢。译文保留墓志语势与两串字母。",
       "source_ids": [
         "joyce-fp",
         "fw-page7"
@@ -1341,8 +1344,8 @@
       "id": "i1-bennheather",
       "lemma": "Upon Benn Heather, in Seeple Isout too",
       "kind": "allusion",
-      "certainty": "supported",
-      "text": "勾勒巨人横卧都柏林的对角线地貌：头枕东北爱尔兰海畔之霍斯角（爱尔兰语 Binn Éadair，即 Ben Edar，石南丛生），脚抵西南利菲河畔之伊索尔德教堂村（Chapelizod，爱尔兰语 Séipéal Iosóid）。",
+      "certainty": "proposal",
+      "text": "Benn Heather 可联到霍斯旧称 Ben Edar，并听见石南。Seeple Isout 又近伊索尔德及教堂尖塔，或指 Chapelizod。正文保两处地名状词。原句只列两个方位，不把头、脚配给这两处。",
       "source_ids": [
         "joyce-fp",
         "fw-page7"
@@ -1352,8 +1355,8 @@
       "id": "i1-magazinewall",
       "lemma": "mund of the magazine wall, where our maggy seen all, with her sisterin shawl",
       "kind": "allusion",
-      "certainty": "supported",
-      "text": "泥足典出《但以理书》第二章尼布甲尼撒异梦金头泥足巨像；“军火库墙”指都柏林菲尼克斯公园军火库（斯威夫特曾作讽刺诗）；玛吉与姊妹同披披肩窥视，指代见证 HCE 公园猥亵丑闻的双女。",
+      "certainty": "proposal",
+      "text": "原文写泥足、草地与军火库墙旁的丘。泥足可与《但以理书》巨像并读。玛吉同姊妹的窥望可联到公园旧事，具体所见及人物身份仍待核。",
       "source_ids": [
         "joyce-fp",
         "fw-page7",
@@ -1364,8 +1367,8 @@
       "id": "i1-wallinstone",
       "lemma": "Wallinstone national museum... waterloose country... two quitewhite villagettes... prettilees",
       "kind": "allusion",
-      "certainty": "supported",
-      "text": "指菲尼克斯公园内威灵顿公爵纪念碑（Wallinstone < Wellington + wall/stone）；水漫利菲河谷与滑铁卢战场（Waterloo / water-loose）重叠；二村姑（villagettes）在林木间掩映吃吃娇笑，预示下文威灵顿博物馆滑铁卢战役全景展厅。",
+      "certainty": "proposal",
+      "text": "Wallinstone 近 Wellington，也保留墙与石的词形。waterloose 可试听 Waterloo。villagettes 把小村写得似小姑娘，译文明写村落而保其笑声。纪念碑、博物馆及战役展厅的对应仍待实物核对。",
       "source_ids": [
         "joyce-fp",
         "fw-page8"
