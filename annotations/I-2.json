@@ -119,52 +119,54 @@
   "fw-i2-033-14": [
     {
       "id": "i2-baser-meaning-mohorat",
-      "lemma": "A baser meaning has been read into these characters the literal sense of which decency can safely scarcely hint. It has been blurtingly bruited by certain wisecrackers (the stinks of Mohorat are in the nightplots of the morning), that he suffered from a vile disease. Athma, unmanner them!",
+      "lemma": "certain wisecrackers (the stinks of Mohorat are in the nightplots of the morning)",
       "kind": "wordplay",
       "certainty": "proposal",
-      "text": "谣言传述者称有人从 H.C.E. 字母中读出更卑劣的含义，指称他染有“恶疾”（vile disease）。Mohorat 词源未详（或联想伊斯兰历穆哈兰姆月 Muharram 或东方地名），Athma 兼涉梵语“我／灵”（Atman）与哮喘（asthma）。随后叙述者以维多利亚式道德训诫口吻宣称某些言论“根本不该容许人说出口”。以上词源与双关解释属本项目推测。",
+      "text": "恶疾出自传话者。叙述者接着把「本不该有」递进成「不该准人开口」。Mohorat、Athma 先留音形，相关语言和词源待考。",
       "source_ids": [
         "joyce-fp"
       ]
     },
     {
       "id": "i2-caterpillar-welsh-fusiliers",
-      "lemma": "a great white caterpillar capable of any and every enormity in the calendar recorded to the discredit of the Juke and Kellikek families, mended their case by insinuating that, alternately, he lay at one time under the ludicrous imputation of annoying Welsh fusiliers in the people's park. Hay, hay, hay! Hoq, hoq, hoq! Faun and Flora on the lea love that little old joq.",
+      "lemma": "a great white caterpillar capable of any and every enormity",
       "kind": "allusion",
       "certainty": "proposal",
-      "text": "诋毁者将 HCE 比作“白胖大毛虫”，并提及 Juke and Kellikek families——此名似借用十九至二十世纪初美国优生学调查虚构的“朱克家族”（The Jukes）与“凯利卡克家族”（The Kallikak Family）退化案例贬称。people's park（人民公园）在都柏林语境中常联想凤凰公园，Welsh fusiliers 指威尔士燧发枪兵；Faun and Flora 双关罗马农牧神与花神，以及动植物群（fauna and flora）。",
+      "text": "大白毛虫是诋毁者眼里的形象。两家恶名录与威尔士燧发枪兵的嫌疑同属这班人的说辞。Juke、Kellikek 所涉历史著作及公园所指仍待核。",
       "source_ids": [
         "joyce-fp"
       ]
     },
     {
       "id": "i2-abdullah-mallon",
-      "lemma": "if he did not exist it would be necessary quoniam to invent him) abhout that time stambuling haround Dumbaling in leaky sneakers with his tarrk record who has remained topantically anonymos but (let us hue him Abdullah Gamellaxarksky) was, it is stated, posted at Mallon's at the instance of watch warriors of the vigilance committee",
+      "lemma": "if he did not exist it would be necessary quoniam to invent him",
       "kind": "culture",
       "certainty": "proposal",
-      "text": "“if he did not exist it would be necessary quoniam to invent him”戏拟伏尔泰论上帝的名言（Si Dieu n'existait pas, il faudrait l'inventer）。叙述者把公园案归咎于一个穿漏水胶鞋游荡都柏林（Dumbaling，兼涉伊斯坦布尔 Stamboul）的无名替罪羊“阿卜杜拉·加梅拉夏尔克斯基”。Mallon's 或指十九世纪都柏林大都会警察局侦探督察 John Mallon，属本项目推测。",
+      "text": "伏尔泰《致〈三骗子之书〉作者》写道，若无上帝，就得造出一个。这里换成一名据说涉案的人，又插入 quoniam。名字由叙述者当场取；马伦处的张贴也只出于传闻，原句未说明张贴的是通缉令。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "voltaire-epitre-104"
       ]
     },
     {
       "id": "i2-rushy-hollow-maidservants",
-      "lemma": "some woodwards or regarders, who did not dare deny, the shomers, that they had, chin Ted, chin Tam, chinchin Taffyd, that day consumed their soul of the corn, of having behaved with ongentilmensky immodus opposite a pair of dainty maidservants in the swoolth of the rushy hollow",
+      "lemma": "who did not dare deny, the shomers, that they had, chin Ted, chin Tam, chinchin Taffyd, that day consumed their soul of the corn",
       "kind": "allusion",
       "certainty": "proposal",
-      "text": "原文叙述几名林苑巡守官（woodwards or regarders，希伯来语 shomer 亦意为守望者）泰德（Ted）、汤姆（Tam）、塔菲德（Taffyd，常见英、苏、威昵称）指控埃尔威克在芦苇洼地两名女仆面前举止有失绅士体统，同时指出这几名看守自己也不敢否认当天喝了谷物烈酒（soul of the corn）。本句仅陈述看守饮酒与提出指控，并未断言他们醉酒窥视或坐实案情。",
+      "text": "不敢抵赖喝过谷物酒的是那几名守望人。三个名字夹在反复祝酒声里。证词下文才转到两位女仆；她俩自称同一傍晚由天性遣来，合在一处发表的证词在细节上分岔。",
       "source_ids": [
         "joyce-fp"
       ]
     },
     {
       "id": "i2-vert-venison-swithin",
-      "lemma": "touching the intimate nature of this, a first offence in vert or venison which was admittedly an incautious but, at its wildest, a partial exposure with such attenuating circumstances (garthen gaddeth green hwere sokeman brideth girling) as an abnormal Saint Swithin's summer and, (Jesses Rosasharon!) a ripe occasion to provoke it.",
+      "lemma": "Jesses Rosasharon!",
       "kind": "wordplay",
       "certainty": "proposal",
-      "text": "vert or venison 为英国古代森林法术语（林木权与猎鹿权）。叙述者替埃尔威克辩护，称即使在最狂野的估计下，此事也只是在反常的圣斯威辛盛夏（Saint Swithin's Day 为7月15日）与《雅歌》“沙仑的玫瑰”（Rose of Sharon）式诱因下的“部分暴露”（partial exposure）。注释保留原句辩护语气，不将控方传闻坐实为定案。",
+      "text": "钦定本《雅歌》2:1 以沙仑的玫瑰与谷中百合相对。这一声惊叹插入从轻陈词，Rose of Sharon 的近形可直接对读。Jesses 的其他语音及扭合方式仍待考。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "bible-song-2-1-kjv"
       ]
     }
   ],
