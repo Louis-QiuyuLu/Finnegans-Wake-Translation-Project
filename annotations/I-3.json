@@ -227,7 +227,7 @@
       "lemma": "Thus the unfacts, did we possess them, are too imprecisely few to warrant our certitude",
       "kind": "syntax",
       "certainty": "proposal",
-      "text": "以自造词 unfacts（非事实）领起本段对传闻与证词可靠性的怀疑：即便掌握这些「非事实」，也太过模糊稀少，不足以保证确信；下句 adjugers（审判者，約合三个士兵）与 judicandees（受审者／少女，负数成双）亦以数字错位强化荒诞。",
+      "text": "unfacts 把否定前缀接到「事实」上，did we possess them 是倒装假设。证词靠不住，作证的人也无从寻访。怪三与负二分列判者、受审者；这两处数字暂不落实到具体人物。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -237,9 +237,10 @@
       "lemma": "Madam's Toshowus waxes largely more lifeliked (entrance, one kudos; exits, free)",
       "kind": "wordplay",
       "certainty": "proposal",
-      "text": "Madam's Toshowus waxes 戏仿伦敦杜莎夫人蜡像馆（Madame Tussaud's Waxworks），字面拆解为「夫人给咱展示（to show us）蜡像（waxes）」；notional gullery 将国家美术馆（National Gallery）改写为「虚妄受骗画廊」（notional + gullery），后接贺拉斯《颂歌》名句 exegi monumentum aere perennius（我已筑起比青铜更恒久的纪念碑）之变形。",
+      "text": "Toshowus 同时让人听见 to show us 与 Tussaud，waxes 既可听成蜡像，也可作「变得」。notional gullery 贴着 National Gallery 变声。接下来把贺拉斯《颂歌》III.30.1「我已筑起比青铜更长久的碑」改得似夸似嘲：exegious 回响 exegi，aerily 让青铜般的持久变得轻飘。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "horace-odes-3-30"
       ]
     },
     {
@@ -247,7 +248,7 @@
       "lemma": "Tap and pat and tapatagain, (fire firstshot, Missiers the Refuseleers! Peingpeong! For saxonlootie!)",
       "kind": "allusion",
       "certainty": "proposal",
-      "text": "戏仿 1745 年丰特努瓦战役（Battle of Fontenoy）中英法近卫军互让开火权的传世名言「Messieurs les gardes, tirez les premiers!」；Refuseleers 嵌合燧发枪步兵（Fusiliers）与拒绝者（refusers），引出下文走在都柏林红灯区蒙哥马利街（Montgomery Street）上的三名冷溪近卫军士兵（three tommix ... of the Coldstream. Guards）。",
+      "text": "Refuseleers 让人联想到 fusiliers（燧发枪兵）和 refuse（拒绝）；「请先开枪」、近卫军与法语插话可联想到丰特努瓦战役的先开火传说。此处仍按小说的断句，将枪声与蒙哥马利街的行走并列。战役轶事尚待另核。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -257,7 +258,7 @@
       "lemma": "A dustman nocknamed Sevenchurches in the employ of Messrs Achburn, Soulpetre and Ashreborn, prairmakers, Glintalook",
       "kind": "culture",
       "certainty": "proposal",
-      "text": "Sevenchurches（七教堂）与 Glintalook 均指向威克洛郡古修道院遗址格伦达洛（Glendalough，素以「七教堂」闻名）；雇主名 Achburn, Soulpetre and Ashreborn 暗藏火药与灰烬（ash-burn、saltpetre 硝石、ash-reborn 灰中重生），呼应清道夫（dustman）身份。",
+      "text": "「七教堂」和 Glintalook 或同指格伦达洛；三位雇主名又可听出灰、火与硝石。地名对应及词形拆法留待查证。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -267,7 +268,7 @@
       "lemma": "A more nor usually sober cardriver, who was jauntingly hosing his runabout, Ginger Jane, took a strong view. Lorry hosed her as he talked",
       "kind": "syntax",
       "certainty": "proposal",
-      "text": "Ginger Jane（红发简）是马车夫 Lorry（劳里，兼指货运马车 lorry）的轻便小马车（his runabout）之名，句尾 her 指代该车；本句末不加句号，直接跨段连入下一段首句「and this is what he told rewritemen:」。",
+      "text": "Ginger Jane 紧随 his runabout，可理解为车名，后句以 her 拟人。Lorry 既可作人名，也可听成运货车。底本把冲洗动作与下段 and this is what he told rewritemen 连成一句，译文在段尾留白，让下段接话。",
       "source_ids": [
         "joyce-fp"
       ]
