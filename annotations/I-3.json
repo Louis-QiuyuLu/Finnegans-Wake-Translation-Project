@@ -280,7 +280,7 @@
       "lemma": "and this is what he told rewritemen: Irewaker is just a plain pink joint reformee in private life but folks all have it by brehemons laws he has parliamentary honours.",
       "kind": "wordplay",
       "certainty": "proposal",
-      "text": "承接上段末尾冲洗马车的车夫劳里，此处向报馆改稿员（rewritemen）转述市井评价。Irewaker 拼合激起怒火者（ire-waker）与埃尔威克（Earwicker）；brehemons laws 变形自爱尔兰古法「布雷恩法」（Brehon laws），与下句议会荣衔（parliamentary honours）并置。",
+      "text": "Irewaker 可拆成 ire 与 waker，音近 Earwicker。brehemons laws 可听出 Brehon laws，布雷恩古法与议会荣衔出自车夫同一句传话。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -290,7 +290,7 @@
       "lemma": "Eiskaffier said (Louigi's, you know that man's, brillant Savourain): Mon foie, you wish to ave some homelette, yes, lady!",
       "kind": "allusion",
       "certainty": "proposal",
-      "text": "Eiskaffier 杂糅法国名厨埃斯科菲耶（Auguste Escoffier）与德语冰咖啡（Eiskaffee）；brillant Savourain 谐音美食家布里亚-萨瓦兰（Brillat-Savarin）。话语以法、德、英三语双关：Mon foie（我的肝／凭我的信仰 Ma foi）、mein leber（我的肝／亲爱的 mein Lieber），借打破鸡蛋做煎蛋卷（homelette）影射汉pty Dumpty 式的跌落。",
+      "text": "Eiskaffier 可听出 Escoffier 与德语 Eiskaffee，brillant Savourain 近似 Brillat-Savarin。Mon foie 与 mein leber 都让「肝」挤进客套话；又有把蛋叫作「他」的口吻。是否借鸡蛋写汉普蒂，暂留待考。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -300,7 +300,7 @@
       "lemma": "Missioner Ida Wombwell, the seventeenyearold revivalist",
       "kind": "culture",
       "certainty": "proposal",
-      "text": "十七岁的奋兴派传道女艾达·沃姆韦尔对公园骚扰风波发表感言，称「那个直立的家伙是个畜生！却是个了不起的畜生！」（That perpendicular person is a brut! But a magnificent brut!）。其姓 Wombwell 除字面「子宫／源泉之井」外，或亦呼应十九世纪英国巡回野兽展创办人 George Wombwell，与句末 brut（畜生／干型香槟）相映。",
+      "text": "女传道员先骂 brut，旋即赞为 magnificent brut。brut 可让人联想到法语的粗野义及干型酒；Wombwell 是否另指巡回兽展，尚待核。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -310,9 +310,10 @@
       "lemma": "Have you evew thought, wepowtew, that sheew gweatness was his twadgedy?",
       "kind": "sound",
       "certainty": "proposal",
-      "text": "说话者为少女侦探西尔维娅·赛伦斯（Sylvia Silence, the girl detective，源自二十世纪初英国少女连载故事侦探角色）。她将辅音 r 读作 w：wepowtew 即 reporter（记者），sheew gweatness 即 sheer greatness（纯粹的伟大），twadgedy 即 tragedy（悲剧）。她先反问是否「纯粹的伟大正是他的悲剧」，随即笔锋一转，主张依一八八五年《刑法修正案》（C. L. A. act 1885，即英国提高同意年龄并惩治风化犯罪之法案）第十一条第三十二款从严惩处。",
+      "text": "记者、伟大、悲剧等字在女侦探口中揉成 w 音，译稿用几处近音示意。她引用的第十一条第三十二款并无其款：1885 年法案第十一条只有一段，规定男子之间所谓「严重猥亵」的罪责。正文保留小说引错的条款号。侦探姓名是否借自连载故事，待核。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "criminal-law-amendment-act-1885"
       ]
     },
     {
@@ -320,7 +321,7 @@
       "lemma": "three drummers down Keysars Lane. (Trite!).",
       "kind": "culture",
       "certainty": "proposal",
-      "text": "海军水兵米格尔（Meagher）与两名未婚妻奎斯塔（Questa）、普埃拉（Puella）坐在新鱼市石座上乘凉交谈，既指责汉弗莱在霍尼曼山（Horniman's Hill）惹出两条天鹅绒大腿的风波，又怀疑裤子受围攻背后另有凯萨巷（Keysars Lane，都柏林中世纪街巷）那三名鼓手主使。",
+      "text": "说话者把山上、两条大腿与裤子后头另有其人扯到一处，接着提凯萨巷下的三个鼓手。鼓手所起作用、巷名指向及几处称呼的归属均留待查证。",
       "source_ids": [
         "joyce-fp"
       ]
