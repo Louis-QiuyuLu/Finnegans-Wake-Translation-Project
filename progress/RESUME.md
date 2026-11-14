@@ -62,6 +62,7 @@
 - 2026-11-15 定点修订 I.4 080.20–082.29 火炬喝令、搏斗和换钱及5条注释，见 reports/reviews/2026-11-15-i4-torchpriest-and-wrestlers.r0.md。
 - 2026-11-15 定点修订 I.4 082.30–084.27 垫钱、议和与验伤及4条注释，见 reports/reviews/2026-11-15-i4-advance-and-danegeld.r0.md。
 - 2026-11-15 定点修订 I.4 084.28–086.31 公座、两项指控、泥地集市及5条注释，见 reports/reviews/2026-11-15-i4-festy-king-and-the-fair.r0.md。
+- 2026-11-15 定点修订 I.4 086.32–088.34 感官证词、盘问及8条注释，补088.35首词接缝，见 reports/reviews/2026-11-15-i4-witness-and-eighteen-names.r0.md。
 - 外部史实、跨文本互文与多语词源尚有uncertain；未逐页核初版扫描，不声称全部典故已证。
 - 篇末停在628.16，不存在作为下一正文的628.17；cycle_original仅供首尾回环参照。
 - 后续据具名问题或新证据定点修订，保留初译、冻结交稿与历史裁定。

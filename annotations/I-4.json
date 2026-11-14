@@ -273,7 +273,7 @@
       "lemma": "Remarkable evidence was given, anon, by an eye, ear, nose and throat witness, whom Wesleyan chapelgoers suspected of being a plain clothes priest W.P., situate at Nullnull, Medical Square",
       "kind": "allusion",
       "certainty": "proposal",
-      "text": "眼耳鼻喉证人与医学广场。证人号称眼耳鼻喉专科证人，卫理公会信徒疑心其为便衣神父 W. P.，住址在医学广场（Medical Square，或影射都柏林梅里恩广场医生聚居区与王尔德之父威廉·王尔德），存作候选（proposal）。",
+      "text": "普通的目击证人扩成眼、耳、鼻、喉俱全，带出检视器械及盘问。卫斯理会信徒疑他是便衣神父 W.P.。医学广场是否映射梅里恩广场及威廉·王尔德，待核。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -283,9 +283,10 @@
       "lemma": "remember the filth of November, hatinaring, rowdy O",
       "kind": "allusion",
       "certainty": "proposal",
-      "text": "十一月五日与古战场名号。the filth of November 谐拟英国十一月五日火药阴谋歌谣（Remember, remember, the fifth of November），后接 декабрь（decemb／十二月）及 Tournay、Yetstoslay、Temorah（或涉图尔奈战役与奥西安史诗特摩拉），存作推测（proposal）。",
+      "text": "filth 把十一月五日的 fifth 染成「污」。decemb 又听得出十二月。中间说旁人不该问缘由，近丁尼生〈轻骑兵冲锋〉第二节的句子。战名与 Temorah 的具体指向仍待考。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "tennyson-light-brigade-rpo"
       ]
     },
     {
@@ -293,9 +294,10 @@
       "lemma": "how Hyacinth O'Donnell, B.A., described in the calendar as a mixer and wordpainter, with part of a sivispacem (Gaeltact for dungfork)",
       "kind": "wordplay",
       "certainty": "proposal",
-      "text": "海辛斯·奥唐奈与 sivispacem。叙述者括注戏称 sivispacem 为盖尔语『粪叉』，实则直引罗马军事家韦格蒂乌斯拉丁名言 Si vis pacem, para bellum（欲求和平，必先备战）前半句，存作词形解析（proposal）。",
+      "text": "小说把 sivispacem 标作「盖尔腔的粪叉」。字面接近 Si vis pacem，亦可同韦格蒂乌斯《军事概要》第三卷序言相比。该处用的是 qui desiderat pacem，措辞有别。正文照小说保留假词释。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "vegetius-epitoma-iii-prol"
       ]
     },
     {
@@ -303,7 +305,7 @@
       "lemma": "another two of the old kings, Gush Mac Gale and Roaring O'Crian, Jr., both changelings, unlucalised, of no address",
       "kind": "allusion",
       "certainty": "proposal",
-      "text": "两位旧王名号与掉包儿。Gush Mac Gale 与 Roaring O'Crian, Jr 称作两位掉包旧王（old kings, both changelings），音形上或叠合爱尔兰古王（如 Cormac Mac Art、Rory O'Connor、Brian Boru）与双子形象，存作候选（proposal）。",
+      "text": "两位旧王有掉包儿的称呼，又无地址、无通声息。现译保留造名中喷话、咆哮的声势；具体历史原型待考。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -313,7 +315,7 @@
       "lemma": "Deadman's Dark Scenery Court",
       "kind": "culture",
       "certainty": "proposal",
-      "text": "亡魂幽景法庭、Waterhose 与堕落树。Waterhose 戏拟都柏林达姆街著名钟表珠宝商行 Waterhouse 大钟；abfalltree 结合德语 Abfall（坠落／废料）与英语 tree，暗指伊甸园堕落之树与公园现场林木，存作推测（proposal）。",
+      "text": "月光少到连孩子的祭坛也暗不下去，是问案中漏出来的话。Waterhose 先照水喉读，是否借商号或钟名，待核。坠废树暂按 Abfall 与 tree 的字形分读。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -323,7 +325,7 @@
       "lemma": "audible-visible-gnosible-edible world existed",
       "kind": "allusion",
       "certainty": "proposal",
-      "text": "外在世界存在之问与铃声回应。法庭借鉴法国作家泰奥菲尔·戈蒂耶名言（『我是那种外在可见世界为其存在的人』）盘问四感世界是否存在；证人答以每有所感便敲响铃声（made a bell，音形亦兼谐 Abel／亚伯或 able），或亦引发条件反射联想，存作候选（proposal）。",
+      "text": "问话连列听、看、知、食四感，答话续以四响铃音。句中夹叠认知、意动与思索的近形。是否涉及戈蒂耶语句或条件反射，待核。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -333,7 +335,7 @@
       "lemma": "Helmingham Erchenwyne Rutter Egbert Crumwall Odin Maximus Esme Saxon Esa Vercingetorix Ethelwulf Rupprecht Ydwalla Bentley Osmund Dysart Yggdrasselmann",
       "kind": "wordplay",
       "certainty": "proposal",
-      "text": "十八词藏头格言 HERE COMES EVERYBODY。原文自 Helmingham 至 Yggdrasselmann 共十八个专名或族名，各词首字母依次拼出 H-E-R-E C-O-M-E-S E-V-E-R-Y-B-O-D-Y（共计十八个字母），存作藏头词形解析（proposal）。",
+      "text": "十八个名字逐项取首字母，得到 HERE COMES EVERYBODY，共十八个字母。译文按顺序保留名字，藏头由英文和本注呈现。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -343,7 +345,7 @@
       "lemma": "The two childspies waapreesing him auza de Vologue but the renting of his rock was from the three wicked Vuncouverers",
       "kind": "allusion",
       "certainty": "proposal",
-      "text": "两名窥探孩童、三名伏击者与黑池。two childspies 指两名窥探孩童；three vuncouverersries 叠合温哥华（Vancouver）、发现者（discoverers）与覆盖林木，后文 Blackpool 则对应都柏林爱尔兰语名 Dubh Linn（黑池）字面义，存作推测（proposal）。",
+      "text": "两小探子与三名恶客分列，岩石撕裂归后一组说法。Blackpool 在下一段开头，承接这里未尽的介词。黑池可能借都柏林旧称的字面义，地名定位待核。",
       "source_ids": [
         "joyce-fp"
       ]
