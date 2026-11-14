@@ -672,9 +672,10 @@
       "lemma": "Assembly men murmured. Reynard is slow!",
       "kind": "allusion",
       "certainty": "proposal",
-      "text": "雷纳德狐狸与富格尔快报。议员私语老狐狸雷纳德（Reynard）步履迟缓，后接十六世纪欧洲富格尔家族商业通讯《富格尔快报》（Fugger's Newsletter）关于其暴毙的传闻，存作推测（proposal）。",
+      "text": "会众先问身体各处的动静，再听《富格尔通讯》所报死讯。维也纳大学整理计划说明富格尔通讯为早期手写新闻，此处书名可对读该类历史材料；本段的消息属小说。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "univie-fugger-newsletters"
       ]
     },
     {
@@ -682,9 +683,10 @@
       "lemma": "He had fled again",
       "kind": "allusion",
       "certainty": "proposal",
-      "text": "芬兰号轮船、麦格拉斯与大亚细亚。传闻称他偷渡藏身芬兰号（S.S. Finlandia）底舱水箱，七世转生于大亚细亚（Asia Major，与小亚细亚 Asia Minor 相对）的十八世纪爱尔兰巨人科尼利厄斯·麦格拉斯（Cornelius Magrath）肉身之中，存作推测（proposal）。",
+      "text": "叙述又称他逃进阿尔萨的船底水舱，旁带芬兰迪亚汽船之名，再占麦格拉斯的身体。圣三一学院藏品清单列十八世纪的 Cornelius Magrath。小说地点照 Asia Major 写「大亚细亚」，寄身及船名所指仍从传闻读。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "tcd-magrath-collection"
       ]
     },
     {
@@ -692,7 +694,7 @@
       "lemma": "He had walked towards the middle of an ornamental lilypond",
       "kind": "culture",
       "certainty": "proposal",
-      "text": "睡莲池获救与惠特洛克赠木。传闻他微醺涉入观赏睡莲池（池水很可能有几尺深，原文为 very possibly several feel of demifrish water）获钓客搭救，后在雨伞街水泵处获工匠惠特洛克（Whitlock）赠予一截木块，叙述者连发三问探询其间所用密语与暗号，存作推测（proposal）。",
+      "text": "他醉到衣裤相接的夸张地步，走向莲池中央，钓鱼人伸手救他。水深以「说不准」引出。惠特洛克赠木另接一节，围绕木物的说法互异。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -702,7 +704,7 @@
       "lemma": "The war is in words and the wood is the world. Maply me, willowy we, hickory he and yew yourselves.",
       "kind": "structure",
       "certainty": "proposal",
-      "text": "言辞即争战与树木代词。The war is in words and the wood is the world 以头韵并置言辞与林莽世界，后句将枫木（Maply）、柳木（willowy）、山核桃（hickory）、紫杉（yew 谐音 you）分别配入人称代词 me、we、he、yourselves，存作修辞解析（proposal）。",
+      "text": "战、话、林、世界以近音相接。后面四种木名依我、咱、他、你排开，末项 yew 又贴着 you。中文用短四拍留次序。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -712,7 +714,7 @@
       "lemma": "A human pest cycling",
       "kind": "wordplay",
       "certainty": "proposal",
-      "text": "逍遥法外与还俗修女闹事。原文以 when 并列两桩传闻：他逍遥法外可能现身任何角落，而当时一位四十余岁、体格魁梧的乔装还俗修女 Carpulenta Gygasta 在公共马车上大闹惹人侧目；身份叠影存作候选，不径定为老汉易装（proposal）。",
+      "text": "骑车、再骑、再来各夹一声。when 又引出乔装还俗修女在公共马车上的举动。文本并置两则消息，身份是否重叠待考。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -722,7 +724,7 @@
       "lemma": "Move up. Mumpty! Mike room for Rumpty! By order, Nickekellous Plugg",
       "kind": "allusion",
       "certainty": "proposal",
-      "text": "后门揭帖与矮胖子谐音。后门揭帖 Move up, Mumpty! Mike room for Rumpty! 戏拟矮胖子（Humpty Dumpty）童谣与臀部（rump），署名 Nick Plugg 兼含老尼克（Old Nick／魔鬼）与塞子（plug），存作推测（proposal）。",
+      "text": "揭帖保留 Mumpty、Rumpty 两个变音，以及命令署名。可对听 Humpty Dumpty，纸上字迹与 piggotry 一起写，不能据此认定揭帖作者身份。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -732,7 +734,7 @@
       "lemma": "Myles the Slasher in his person",
       "kind": "allusion",
       "certainty": "proposal",
-      "text": "猛砍迈尔斯与阿尔斯特红手。传闻借爱尔兰十七世纪英雄『猛砍迈尔斯』（Myles the Slasher）与布雷夫尼（Breffni）古王室领地渲染麦克马洪（MacMahon）族人行凶，其断腕右掌直立如阿尔斯特纹章上的血红之手（red hand of Ulster），存作推测（proposal）。",
+      "text": "传闻点出麦克马洪一伙。随后另写躺倒与右手扭而直露的姿态，可能让人想到阿尔斯特红手；具体历史事件和战场待考。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -742,7 +744,7 @@
       "lemma": "Scatterbrains' Aftening Posht",
       "kind": "culture",
       "certainty": "proposal",
-      "text": "借报求死讯确证与海渊挽歌。原文写拥趸借阅或求购《糊涂虫晚报》（Scatterbrains' Aftening Posht）以求确认（make dead sure）同宗是否当真如甲虫般死透（beetly dead），并非报纸已证实其死讯，存作语义辨析（proposal）。",
+      "text": "众人借或求报，想证实他究竟死在陆上还是水里。「后一种」应答水里一项。其声属于传闻链，报纸并未在此坐实死讯。末句落在巴托罗曼深海。",
       "source_ids": [
         "joyce-fp"
       ]
