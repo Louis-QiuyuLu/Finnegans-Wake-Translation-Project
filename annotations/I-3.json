@@ -432,7 +432,7 @@
       "lemma": "our mutual friends the fender and the bottle at the gate seem to be implicitly in the same bateau",
       "kind": "structure",
       "certainty": "proposal",
-      "text": "叙述者将前两段出现的两桩传闻证物——062.36 的「壁炉围栏」（the fender）与 063.30 的「门口酒瓶」（the bottle at the gate）——并置在同一条船（bateau）上。紧接其后的 Federals' Uniteds' Transports' Unions' for Exultations' of Triumphants' Ecstasies 七词首字母连缀为拉丁语祈使式 FUTUETE。",
+      "text": "门口的酒瓶接前段开瓶辩词，炉栏接上上段关于桑顿的质问。叙述者说两件东西像搭上同一条船，承接前段梦船，同时把两桩传闻并来查问。后面那串会名略过 for、of，余下七词的首字母拼成 FUTUETE。中文保留社团名的声势，藏字留在本注，拉丁语释法待核。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -442,7 +442,7 @@
       "lemma": "a huge chain envelope, written in seven divers stages of ink, from blanchessance to lavandaiette, every pothook and pancrook bespaking the wisherwife, superscribed and subpencilled by yours A Laughable Party, with afterwite, S.A.G., to Hyde and Cheek, Edenberry, Dubblenn, WC?",
       "kind": "allusion",
       "certainty": "proposal",
-      "text": "连环信封（chain envelope）预告全书核心「信件」母题：A Laughable Party 嵌合 A.L.P. 首字母；S.A.G. 为天主教信封常见祈祷缩写「圣安东尼引路」（Saint Anthony Guide）；Hyde and Cheek 双关《化身博士》（Jekyll and Hyde）与捉迷藏（hide and seek）；底本词形作 Edenberry, Dubblenn, WC（融汇爱尔兰城镇 Edenderry、伊甸园 Eden 与都柏林 Dublin，前稿据错词指认伊甸码头之说已撤回）。",
+      "text": "A Laughable Party 的首字母是 A.L.P.。七层墨色之外，还有封上题字、下方铅笔字和事后补记。S.A.G. 是否指圣安东尼引路，待考。Hyde and Cheek 可听出 hide and seek，是否也指《化身博士》待考。底本作 Edenberry，前稿据误录指认伊甸码头的解释已经撤回。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -452,9 +452,10 @@
       "lemma": "The coffin, a triumph of the illusionist's art, at first blench naturally taken for a handharp",
       "kind": "wordplay",
       "certainty": "proposal",
-      "text": "从奥茨曼叔侄五金店（Oetzmann and Nephew，伦敦及都柏林著名家具五金商）运出的棺材，乍看之下让人错认作一架手竖琴（handharp）；括号内 jubabe、jabule、tubote 变形自《创世记》4:20–22 的雅巴尔（Jabal）、犹巴尔（Jubal，一切弹琴吹箫之人祖）与土巴该隐（Tubal-cain，铜铁匠之祖）。",
+      "text": "棺材乍看成了手琴。后三个造名可同《创世记》4:20–22 对读：雅巴尔关联帐居与畜牧，犹巴尔关联琴笛，土巴该隐关联铜铁器。乔伊斯让三个名字相混，译文也照造词音形写。商号原型待考。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "bible-genesis-4-usccb"
       ]
     },
     {
@@ -462,7 +463,7 @@
       "lemma": "And Phelps was flayful with his peeler. But his phizz fell.",
       "kind": "wordplay",
       "certainty": "proposal",
-      "text": "本段末记录特警长腿拉利·托布基茨（Long Lally Tobkids）控告送肉屠夫踢门，以及麦克帕特兰（MackPartland）向汤姆金斯夫人（Madam Tomkins）行礼反驳「您已深陷大错，没过膝盖了」（You are deepknee in error）。末句 peeler 指英国首相罗伯特·皮尔创立的巡警（亦双关削皮器），phizz fell 指面孔（physiognomy）或气泡（fizz）垮落。",
+      "text": "peeler 可指削皮器，也可指巡警。flayful 中可听见剥皮与玩闹，phizz fell 又把话收在脸垮一瞬。前面问话、答话突然换人，原文保留 sir 与 Madam Tomkins 相邻的称呼，译文照此处理。",
       "source_ids": [
         "joyce-fp"
       ]
