@@ -1720,10 +1720,10 @@
   "fw-i1-012-18": [
     {
       "id": "i1-twomounds",
-      "lemma": "two mounds... himples... Wharton's Folly... Nicholas Proud",
+      "lemma": "the two mounds to see nothing of the himples here as at elsewhere",
       "kind": "structure",
-      "certainty": "uncertain",
-      "text": "mounds、himples、heegills、collines 让丘陵、身体与人群叠合。两座冢、Wharton's Folly 和 Nicholas Proud 的具体地理、身份与告示尚待核，暂不列未证地名对应。",
+      "certainty": "proposal",
+      "text": "讲话人说要回看两座土冢，紧接着说「偏看不见」，后文却列出所见。himples、heegills、collines 把隆起的地形拉进围坐人群。Wharton 与 Nicholas Proud 所指待查。",
       "source_ids": [
         "joyce-fp",
         "fw-page12",
@@ -1732,10 +1732,10 @@
     },
     {
       "id": "i1-fivehills",
-      "lemma": "Corkhill... Arbourhill... Summerhill... Miseryhill... Constitutionhill",
+      "lemma": "the shortlegged bergins off Corkhill",
       "kind": "allusion",
       "certainty": "proposal",
-      "text": "原文逐列 Corkhill、Arbourhill、Summerhill、Miseryhill、Constitutionhill，并给各群体不同声形。可读作城市复调；“五大名山”不是本轮核得的地理分类。",
+      "text": "五组地名按 Corkhill、Arbourhill、Summerhill、Miseryhill、Constitutionhill 排列。前缀 berg- 连着各不相同的尾音，亦随地名反复。现译以「山」相串，部分尾音只能近拟。",
       "source_ids": [
         "joyce-fp",
         "fw-page12",
@@ -1818,8 +1818,8 @@
       "id": "i1-optophone",
       "lemma": "'Tis optophone which ontophanes. List! Wheatstone's magic lyer",
       "kind": "culture",
-      "certainty": "uncertain",
-      "text": "optophone、ontophanes、Wheatstone's magic lyer 让视觉、声音、显现与琴／谎言交织。仪器技术史、发明年份和具体装置须另核，本轮只采用原词可见的声形关系。",
+      "certainty": "proposal",
+      "text": "optophone 与前后听令呼应，ontophanes 暂取显现之意。lyer 接近 lyre，也可听作 liar，暂译「谎琴」。具体仪器沿革待查。",
       "source_ids": [
         "joyce-fp",
         "fw-page12",
@@ -1852,10 +1852,10 @@
     },
     {
       "id": "i1-fourthings",
-      "lemma": "Four things... bulbenboss... shoe on a puir old wobban... auburn mayde... penn no weightier nor a polepost",
+      "lemma": "A bulbenboss surmounted upon an alderman",
       "kind": "structure",
-      "certainty": "uncertain",
-      "text": "Unum、Duum、Triom、Quodlibus 构成四项；括号又列 Adar、Nizam、Tamuz、Marchessvan、Succoth。月份、四省与人物配属尚未逐项核实；尤其不把 Nizam 静默改成 Nisan。",
+      "certainty": "proposal",
+      "text": "按 surmounted upon 的方向，隆起物在市参事头上。四项依次写头上之物、一只鞋、将遭抛弃的少女及一件轻不过杆柱的笔状物。保留 Nizam 原音，与 Nisan 的关系待查。",
       "source_ids": [
         "joyce-fp",
         "fw-page12",
@@ -1878,10 +1878,10 @@
   "fw-i1-013-33": [
     {
       "id": "i1-whale1132",
-      "lemma": "1132 A.D. Men like to ants or emmets wondern upon a groot hwide Whallfisk... Blubby wares upat Ublanium",
+      "lemma": "Blubby wares upat Ublanium.",
       "kind": "allusion",
-      "certainty": "uncertain",
-      "text": "段内明列1132与566，后者恰为前者一半；鲸、商品与战争反复变形。原交稿所称1331年鲸鱼救荒、32郡与落体常数，未核对应史料和研究，暂撤定论。",
+      "certainty": "proposal",
+      "text": "四则编年末尾依次响起 Blubby wares、Blurry works、Bloody wars、Blotty words。译文以「脂汪汪／糊漉漉／血淋淋／墨斑斑」串起四句，保留货、活、仗、字逐句变换。",
       "source_ids": [
         "joyce-fp",
         "fw-page13",
@@ -1890,10 +1890,10 @@
     },
     {
       "id": "i1-crone566",
-      "lemma": "566 A.D. On Baalfire's night... a crone that hadde a wickered Kish... Blurry works at Hurdlesford",
+      "lemma": "so rich in sweat. Blurry works at Hurdlesford.",
       "kind": "culture",
       "certainty": "proposal",
-      "text": "老妪背筐、窥看、鞋履与汗水可从原句核到。sothisfeige 可供 Sothis 与 satisfy 的并读；确切词源、仪式和人物身份尚待考，不把候选神话写进动作事实。",
+      "text": "sweat 先按汗译，接富足之语气。Hurdlesford 按 hurdle 与 ford 暂译「柴栏渡」。地名对应及鞋名所涉语源待查。",
       "source_ids": [
         "joyce-fp",
         "fw-page13",
@@ -1902,10 +1902,10 @@
     },
     {
       "id": "i1-silent566",
-      "lemma": "(Silent.) 566 A.D. At this time it fell out that a brazenlockt damsel grieved (sobralasolas!)... Bloody wars in Ballyaughacleeaghbally",
+      "lemma": "Puppette her minion was ravisht of her by the ogre Puropeus Pious",
       "kind": "allusion",
       "certainty": "proposal",
-      "text": "(Silent.) 打断编年条目；sobralasolas 可联歌名 Sobre las olas，Puppette 与 Puropeus Pious 容许玩偶、教皇与怪物的读法。是否直接借歌、角色对应何人，仍未核。",
+      "text": "Puppette 是名字，minion 在这里写亲近或受宠的身份，不能只凭名字定为物件。现译保留人偶声影，按 ravisht of her 写食人魔从姑娘身边夺走普佩特。",
       "source_ids": [
         "joyce-fp",
         "fw-page13",
@@ -1952,8 +1952,8 @@
       "id": "i1-scribicide",
       "lemma": "scribicide then and there is led off under old's code with some fine covered by six marks or ninepins in metalmen",
       "kind": "culture",
-      "certainty": "uncertain",
-      "text": "scribicide、old's code、six marks、metalmen 使杀人、书写、法条与货币交叠。本轮未核布雷洪法具体条文、价额或铜人航标，撤去确定法制史说明。",
+      "certainty": "proposal",
+      "text": "照古法，当场以罚款了结，后句才转入同额窃款与上刑台。six marks 有钱币量词，ninepins 又引出九柱戏物，暂以「柱筹」存双关。",
       "source_ids": [
         "joyce-fp",
         "fw-page14"
@@ -2010,10 +2010,10 @@
     },
     {
       "id": "i1-perihelygangs",
-      "lemma": "chiliad of perihelygangs, the Formoreans have brittled the tooath of the Danes and the Oxman has been pestered by the Firebugs... Killallwho",
+      "lemma": "the Joynts have thrown up jerrybuilding to the Kevanses and Little on the Green is childsfather to the City",
       "kind": "allusion",
       "certainty": "proposal",
-      "text": "chiliad、perihelygangs 使千年与公转声影并置；Formoreans、Oxman、Firebugs 可作神话族群读法。Killallwho 保留杀戮与声音，不限定为滑铁卢前夕。",
+      "text": "两组变形姓氏与 Little on the Green 先保词形，不指派具体社群或法院。childsfather 暂作「童父」，留着孩童与父亲倒置。",
       "source_ids": [
         "joyce-fp",
         "fw-page14",
