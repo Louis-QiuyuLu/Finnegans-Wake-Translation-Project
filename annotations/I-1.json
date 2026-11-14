@@ -2583,10 +2583,10 @@
   "fw-i1-027-22": [
     {
       "id": "i1-corkthecure",
-      "lemma": "Aisy now, you decent man, with your knees and lie quiet and repose your honour's lordship! Hold him here, Ezekiel Irons... Dimitrius O'Flagonan, cork that cure for the Clancartys!",
+      "lemma": "Dimitrius O'Flagonan, cork that cure for the Clancartys!",
       "kind": "culture",
       "certainty": "proposal",
-      "text": "cork that cure、toddies 与浮起军舰的夸张语，把塞酒与压住躁动死者并置。人物可音译；原文没有在此明确补出教堂司事职衔或完整诈尸动作。",
+      "text": "先按住人，接说他嗅着热酒，再吩咐给药塞瓶。O’Flagonan 带 flagon 的瓶器音，spirit 兼酒与灵。波默罗伊浮起来是夸张话，具体船名待证。",
       "source_ids": [
         "joyce-fp",
         "fw-page27",
@@ -2595,10 +2595,10 @@
     },
     {
       "id": "i1-tailorsdaughter",
-      "lemma": "I seen your missus in the hall. Like the queenoveire... watching her sewing a dream together, the tailor's daughter, stitch to her last",
+      "lemma": "watching her sewing a dream together, the tailor's daughter, stitch to her last.",
       "kind": "wordplay",
       "certainty": "proposal",
-      "text": "queenoveire 可叠听 queen 与 Guinevere；the tailor's daughter、sewing a dream together 把织缝和梦相连。可联家庭与河流，不据此断定历史爱尔兰王后身份。",
+      "text": "蒂布在凳垫上看，裁缝女儿在缝。前面的 queenoveire 可兼听王后称号与 Guinevere；译文先留王后称呼，所指待考。",
       "source_ids": [
         "joyce-fp",
         "fw-page27",
@@ -2619,10 +2619,10 @@
     },
     {
       "id": "i1-finnnomore",
-      "lemma": "Her hair's as brown as ever it was. And wivvy and wavy. Repose you now! Finn no more!",
+      "lemma": "Repose you now! Finn no more!",
       "kind": "structure",
       "certainty": "proposal",
-      "text": "Finn no more 与 Finnagain 构成醒目的反向呼应；wivvy／wavy 又使安娜秀发似水。此处暂且劝睡，不等于旧巨人或其声音从全书永久消失。",
+      "text": "劝他且歇，紧接着说 Finn no more。先保芬恩之名，再让下一段的同名替身应答。此前说的卷发与波动合在 wivvy／wavy 两声里。",
       "source_ids": [
         "joyce-fp",
         "fw-page27",
@@ -2633,22 +2633,23 @@
   "fw-i1-028-35": [
     {
       "id": "i1-smollett-succession",
-      "lemma": "For, be that samesake sibsubstitute of a hooky salmon, there's already a big rody ram lad at random on the premises of his haunt of the hungred bordles... pocked wife in pickle that's a flyfire and three lice nittle clinkers",
+      "lemma": "a big rody ram lad at random",
       "kind": "allusion",
-      "certainty": "uncertain",
-      "text": "random、pickle、clinkers 可与斯摩莱特小说题名对读，但本轮未核具名研究与作者使用路径。sibsubstitute 暗示亲缘替代，不单凭此词断言确有一位胞弟。",
+      "certainty": "proposal",
+      "text": "罗迪与 random 可合听 Roderick Random；后面的 pickle、clinkers 可分别对照斯摩莱特的 Peregrine Pickle 与 Humphry Clinker。只据书名与本段词形提出互文，未证各书情节逐一对应。",
       "source_ids": [
         "joyce-fp",
         "fw-page28",
-        "fw-page29"
+        "fw-page29",
+        "gutenberg-smollett-titles"
       ]
     },
     {
       "id": "i1-shop-illicit",
-      "lemma": "Shop Illicit, flourishing like a lordmajor or a buaboabaybohm, litting flop a deadlop (aloose!) to lee but lifting a bennbranch a yardalong (Ivoeh!) the breezy side (for showm!), the height of Brewster's chimpney and as broad below as Phineas Barnum; humphing his share of the showthers is senken on him he's such a grandfallar",
+      "lemma": "the height of Brewster's chimpney and as broad below as Phineas Barnum",
       "kind": "culture",
       "certainty": "proposal",
-      "text": "Shop Illicit 可近听 Chapelizod；身躯与店铺、猴面包树、烟囱、戏班底盘并置。Brewster 与 Barnum 的具体人物、建筑史未核，先保夸张尺度与地景身体读法。",
+      "text": "原句先比高度，再比底下宽度，chimpney 写得近 chimney 又多一截猩猩音。前文枝条举高 a yardalong，按一码译。店面、树形和肩背互叠，具体人物身世待证。",
       "source_ids": [
         "joyce-fp",
         "fw-page28",
@@ -2681,10 +2682,10 @@
     },
     {
       "id": "i1-bey-for-dybbling-edenborough",
-      "lemma": "what sherif Toragh voucherfors and Mapqiq makes put out, that the man, Humme the Cheapner Esc... came at this timecoloured place... the twin turbane dhow, The Bey for Dybbling... wicklowpattern waxenwench... deadsea dugong updipdripping... humile, commune and ensectuous... even hamissim of himashim that he, sober serious, he is ee and no counter he who will be ultimendly respunchable for the hubbub caused in Edenborough.",
+      "lemma": "the twin turbane dhow, The Bey for Dybbling",
       "kind": "structure",
       "certainty": "proposal",
-      "text": "Humme the Cheapner、Humile Commune Ensectuous 等可读出HCE字头；Hu wa Hu 与身分判断相接，结末将责任留给Edenborough的喧嚣。船名、殖民史和外语极数之义未核，不替它们补完整历史。",
+      "text": "船先写艇身，后称双头巾 dhow 与来访纵帆船。保留贝伊称号和迪布林近音，未见轮机描写。末句指此人独自答责，第二章转问职业别号的来历。",
       "source_ids": [
         "joyce-fp",
         "fw-page28",
