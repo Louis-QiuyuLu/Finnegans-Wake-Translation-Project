@@ -475,7 +475,7 @@
       "lemma": "From velveteens to dimities",
       "kind": "culture",
       "certainty": "proposal",
-      "text": "粗平绒（velveteens）与细条棉纱（dimities）分属厚重外装与轻薄内衣织物，「相距不过五指一掌」（barely a fivefinger span）借衣料对比引出芦苇洼地两名女子（Lupita Lorette 与 Luperca Latouche）的传闻；两人名号首字母均为 L. L.，并嵌合母狼（拉丁语 lupa）与洛雷托（Loreto）等回声。前稿 `fw-i3-067-28-n02` 将 Lupita Lorette 坐实为罗拉·蒙特斯并断言服石炭酸自尽系十九世纪都柏林普遍轻生方式之说无文献依据，已予撤除。",
+      "text": "两种衣料只隔五指，引来对两位女子的猜测。Lupita Lorette、Luperca Latouche 同为 L.L.，两人的名字或可听见母狼一层。喝石炭酸属于小说正文；旧注所称罗拉·蒙特斯及所谓都柏林习俗，早已撤回，裁定见复核报告。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -485,9 +485,10 @@
       "lemma": "hot coney a la Zingara",
       "kind": "wordplay",
       "certainty": "proposal",
-      "text": "coney 字面指兔肉（英语俗语亦借指女性身体），a la Zingara 为吉普赛风味烹调名；后半句 our own little Graunya of the chilired cheeks dished up to the greatsire of Oscar, that son of a Coole 呼应爱尔兰芬尼亚传说中格兰尼亚（Gráinne）与库尔之子芬恩（Finn MacCool，即奥斯卡之祖父）及迪尔姆德（Diarmuid，下文 dearmud）的三角纠葛。",
+      "text": "coney 是兔，菜名里仍有性暗语的可能。小说让红脸颊的 Graunya 向奥斯卡祖父端这道菜。科克大学刊载的《追寻迪尔姆德与格劳妮娅》节选写芬恩求婚，格劳妮娅却求迪尔姆德带她出走。此处对读人物关系；兔肉一事及下文亲属称呼不能由该节选证明。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "ucc-pursuit-diarmaid-grainne"
       ]
     },
     {
@@ -495,7 +496,7 @@
       "lemma": "turn wheel again to the whole of the wall",
       "kind": "structure",
       "certainty": "proposal",
-      "text": "紧接前句反问「敲诈勒索（levy of black mail）难道不正是紧随那桩私下流传的隐秘罪行盛名而来的吗？」，叙述者将话头转回高墙与墙洞（whole of the wall 双关 the whole of the wall 与 the hole of the wall），重返汉弗莱围墙堡垒的视角。",
+      "text": "whole of the wall 暗带 hole，下一句果然有 wallhole。叙述先回到整墙，又转向墙孔；译文将两层并写。「从前」一起，变成讲古的声口。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -505,7 +506,7 @@
       "lemma": "triplepatlockt on him on purpose by his faithful poorters to keep him inside probably",
       "kind": "culture",
       "certainty": "proposal",
-      "text": "庄园装上苹果木大门（applegate）后，忠心的看门人兼搬运工（faithful poorters，双关 porters 与 poor）故意将铁栅门缺口加上三重挂锁（triplepatlockt），把主人关在屋内，以免他在百姓的「蛋日」（eggday，双关复活节与 Humpty Dumpty 坠墙之日）挺胸外出闲逛、招人投掷泥块（freely clodded）。",
+      "text": "忠心看门人故意上三道锁；关住他的用意由 probably、possibly 推测。译文把两层揣测留在句中。applegate、铁张口、蛋日与砸土块仍可相互照应；苹果门材质、复活节或童谣的联系暂留待考。",
       "source_ids": [
         "joyce-fp"
       ]
