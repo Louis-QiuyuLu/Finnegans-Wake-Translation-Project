@@ -66,10 +66,10 @@
   "fw-i2-031-33": [
     {
       "id": "i2-nominigentilisation-fata",
-      "lemma": "Comes the question are these the facts of his nominigentilisation as recorded and accolated in both or either of the collateral andrewpaulmurphyc narratives. Are those their fata which we read in sibylline between the fas and its nefas? No dung on the road? And shall Nohomiah be our place like? Yea, Mulachy our kingable khan?",
+      "lemma": "Comes the question are these the facts of his nominigentilisation",
       "kind": "wordplay",
       "certainty": "proposal",
-      "text": "nominigentilisation 拼合拉丁语 nomen（名字）与 gentilis（氏族），指得名入族；andrewpaulmurphyc 连缀常见教名与姓氏（Andrew, Paul, Murphy），戏拟民间旁系叙事。fas（神律允许）与 nefas（神律禁忌）为罗马宗教法律术语，与 fata（宿命）呼应。Nohomiah 与 Mulachy 在字面上似变形自《尼希米记》（Nehemiah，兼嵌 no home）与爱尔兰古王名马拉基（Malachi），属本项目推测。",
+      "text": "nominigentilisation 把得名与氏族身分缀在一起，接上段别号由来，又让叙述者追问有几种见证。fata、fas、nefas 在第二问近形相接。Nohomiah 先借 no home 拟作「无家米亚」，尼希米与穆拉基所涉人名待查。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -86,30 +86,31 @@
     },
     {
       "id": "i2-here-comes-everybody",
-      "lemma": "The great fact emerges that after that historic date all holographs so far exhumed initialled by Haromphrey bear the sigla H.C.E. and while he was only and long and always good Dook Umphrey for the hungerlean spalpeens of Lucalizod and Chimbers to his cronies it was equally certainly a pleasant turn of the populace which gave him as sense of those normative letters the nickname Here Comes Everybody.",
+      "lemma": "the nickname Here Comes Everybody.",
       "kind": "structure",
       "certainty": "proposal",
-      "text": "本句交代 H.C.E. 字母缩写的三种称呼：在卢卡利佐德（Lucalizod，拼合 Lucan 与 Chapelizod）饥瘦散工（spalpeens）眼中，他被唤作“好汉弗莱公爵”（good Dook Umphrey，英语俗语 to dine with Duke Humphrey 意为挨饿没饭吃，原文并无施粥动作）；在老友（cronies）口中，他被唤作“钦伯斯”（Chimbers，变形自 Chimpden）；而大众则按 H.C.E. 三个字母将他戏称为 Here Comes Everybody（人人皆来）。",
+      "text": "这里依次写三种人给他的称呼。卢卡利佐德散工说好公爵翁弗莱，熟人叫钦伯斯，民众取三字头，为他起外号 Here Comes Everybody。译作「瞧，大伙都来了」，下句便沿「大伙」夸他的气派。",
       "source_ids": [
         "joyce-fp"
       ]
     },
     {
       "id": "i2-theatre-royal-divorce",
-      "lemma": "A Royal Divorce, then near the approach towards the summit of its climax, with ambitious interval band selections from The Bo' Girl and The Lily on all horserie show command nights from his viceregal booth (his bossaloner is ceilinged there a cuckoospit less eminent than the redritualhoods of Maccabe and Cullen)",
+      "lemma": "A Royal Divorce, then near the approach towards the summit of its climax",
       "kind": "culture",
       "certainty": "proposal",
-      "text": "前文 Accept these few nutties、Take off that white hat、Stop his Grog 等均为剧场观众起哄口号。A Royal Divorce（《王室婚变》）为 W. G. Wills 编写的拿破仑与约瑟芬题材通俗剧；The Bo' Girl 与 The Lily 似指巴尔夫歌剧《波希米亚少女》（The Bohemian Girl）与本尼迪克特歌剧《基拉尼的百合花》（The Lily of Killarney）。Maccabe 与 Cullen 或指十九世纪都柏林天主教枢机主教 Edward McCabe 与 Paul Cullen。以上剧目与人物指涉属本项目推测。",
+      "text": "1891 年 9 月 19 日《笨拙》杂志以戏谑口气写同名剧，点出威尔斯、拿破仑和约瑟芬。可核剧名与题材；小说所称巡演、场次、马展和中场曲目仍依小说词形。The Bo’ Girl 和 The Lily 暂保短题。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "punch-1891-royal-divorce"
       ]
     },
     {
       "id": "i2-napoleon-swallowall",
-      "lemma": "in a wardrobe panelled tuxedo completely thrown back from a shirt well entitled a swallowall, on every point far outstarching the laundered clawhammers and marbletopped highboys of the pit stalls and early amphitheatre. The piece was this: look at the lamps. The cast was thus: see under the clock. Ladies circle: cloaks may be left. Pit, prommer and parterre, standing room only. Habituels conspicuously emergent.",
+      "lemma": "Habituels conspicuously emergent.",
       "kind": "wordplay",
       "certainty": "proposal",
-      "text": "swallowall（吞纳万物）戏改燕尾服（swallowtail），clawhammers 亦为燕尾服俚称。段末连用剧场布告与节目单短句（排灯、钟下演员表、女宾存衣处、池座与站席），最后一词 Habituels conspicuously emergent 首字母再次构成 H.C.E. 缩写。",
+      "text": "三词首字母又是 H.C.E.，译文取「熟客赫然现身」，保人物突然入场，字母机关由此注补足。排灯、钟下、寄衣和站席的短句收住前一大串剧场铺陈。下段马上又说有人从这些字母里读出别意。",
       "source_ids": [
         "joyce-fp"
       ]
