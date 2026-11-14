@@ -2346,27 +2346,28 @@
       "source_id": "joyce-fp",
       "original": "The babbelers with their thangas vain have been (confusium hold them!) they were and went; thigging thugs were and houhnhymn songtoms were and comely norgels were and pollyfool fiansees. Menn have thawed, clerks have surssurhummed, the blond has sought of the brune: Elsekiss thou may, mean Kerry piggy?: and the duncledames have countered with the hellish fellows: Who ails tongue coddeau, aspace of dumbillsilly? And they fell upong one another: and themselves they have fallen. And still nowanights and by nights of yore do all bold floras of the field to their shyfaun lovers say only: Cull me ere I wilt to thee!: and, but a little later: Pluck me whilst I blush! Well may they wilt, marry, and profusedly blush, be troth! For that saying is as old as the howitts. Lave a whale a while in a whillbarrow (isn't it the truath I'm tallin ye?) to have fins and flippers that shimmy and shake. Tim Timmycan timped hir, tampting Tam. Fleppety! Flippety! Fleapow! Hop!",
       "draft": "多舌妄言之徒怀揣虚妄之思，曾几何时（叫混乱紧缚彼等！），来而复往；行乞暴徒曾在此，慧骃唱诗汉曾在此，娇美北欧闺秀曾在此，痴心愚顽情侣亦曾在此。众人消融，文书低语沉吟，金发客向褐发女索爱：‘汝可吻吾，吾之凯里小娇娘？’；幽暗贵妇则反诘地狱恶汉：‘汝之聘礼何在，糊涂蠢才？’。彼等相互扑跌：自身亦随之堕落。无论今宵还是往昔长夜，原野上诸般泼辣花神，只向羞赧牧神情郎娇声催促：‘采吾于凋萎之前！’；稍顷又道：‘折吾当双颊绯红之际！’。彼等大可凋萎，委身成婚，纵情脸红，信然不假！皆因这般言语亘古如霍斯丘岗。且教巨鲸在独轮手推车里暂留片刻（吾所言岂非千真万确？），好教鳍足摆荡轻颤。提姆罐头诱惑彼女，试探汤姆。扑腾！飞跃！扑哧！跃！",
-      "translation": "多舌妄言之徒怀揣虚妄之思，曾几何时（叫混乱紧缚彼等！），来而复往；行乞暴徒曾在此，慧骃唱诗汉曾在此，娇美北欧闺秀曾在此，痴心愚顽情侣亦曾在此。众人消融，文书低语沉吟，金发客向褐发女索爱：‘汝可吻吾，吾之凯里小娇娘？’；幽暗贵妇则反诘地狱恶汉：‘汝之聘礼何在，糊涂蠢才？’。彼等相互扑跌：自身亦随之堕落。无论今宵还是往昔长夜，原野上诸般泼辣花神，只向羞赧牧神情郎娇声催促：‘采吾于凋萎之前！’；稍顷又道：‘折吾当双颊绯红之际！’。彼等大可凋萎，委身成婚，纵情脸红，信然不假！皆因这般言语亘古如霍斯丘岗。且教巨鲸在独轮手推车里暂留片刻（吾所言岂非千真万确？），好教鳍足摆荡轻颤。提姆罐头诱惑彼女，试探汤姆。扑腾！飞跃！扑哧！跃！",
+      "translation": "巴别饶舌客，舌头说尽空话（叫混乱缠住他们！），曾在这里，又走了。讨索的恶棍也在过，唱诗的慧骃也在过，俊俏的诺格尔也在过，还有傻呵呵、爱说嘴的未婚伴侣。人已解冻，文书早已嘁嘁咕咕。金发问褐发：「爱尔瑟吻得你么，刻薄的凯里小猪？」昏婶对那伙地狱汉回道：「舌头怎么啦，礼多舌？哑了一长阵，傻愣愣的？」大伙往彼此身上一扑，又各自栽倒。如今夜夜，往昔夜夜，野地里胆大的花儿只对羞怯的牧神情郎说：「趁我还没为你蔫下，采我吧！」刚过一会儿又说：「趁我还红着脸，折我吧！」她们尽可蔫下，可不是，脸也尽管红个透。信誓旦旦，嫁娶随心！这话古老得跟豪伊特一样。让一条鲸在独轮车里待会儿（我讲的可是真话呀，不是？），好叫鳍翅摆呀颤。蒂姆，蒂米罐撩她呀，惹得塔姆心痒痒。扑哩！翻哩！跳蚤炮！蹦！",
       "status": "revised",
       "reviewers": [],
       "notes": [
         {
           "id": "i1-babbelers",
-          "lemma": "babbelers with their thangas vain... confusium hold them... houhnhymn songtoms... comely norgels... pollyfool fiansees",
+          "lemma": "houhnhymn songtoms",
           "kind": "allusion",
-          "certainty": "uncertain",
-          "text": "babbelers、confusium、houhnhymn 让巴别、孔夫子或慧骃等声影相遇。后两项须逐项补出处；不把所有近音都列为同等确定的借用。",
+          "certainty": "proposal",
+          "text": "houhnhymn 与斯威夫特《格列佛游记》第四部慧骃国的马名 Houyhnhnm 近形，又嵌入 hymn 的声影。译作「唱诗的慧骃」，兼顾马名和歌声。引自斯威夫特之说仍作推测。",
           "source_ids": [
             "joyce-fp",
-            "fw-page15"
+            "fw-page15",
+            "swift-gulliver-houyhnhnms"
           ]
         },
         {
           "id": "i1-elsekiss",
-          "lemma": "blond has sought of the brune: Elsekiss thou may, mean Kerry piggy?... Who ails tongue coddeau, aspace of dumbillsilly?",
+          "lemma": "Elsekiss thou may, mean Kerry piggy?",
           "kind": "wordplay",
-          "certainty": "uncertain",
-          "text": "两段问答带求爱与索礼语气，可供丹麦语／法语近音读法。本轮未核旧注列出的整句原语，撤去“源自某句”的强断言；正文只保对话动作与未定人称。",
+          "certainty": "proposal",
+          "text": "问句可听出 kiss，也有 mean、piggy 的刺耳叫法，现译保留叫法和疑问口气。下一句舌头、礼物与沉默的词形交错；未证完整外语句，暂按局部声义处理。",
           "source_ids": [
             "joyce-fp",
             "fw-page15"
@@ -2374,10 +2375,10 @@
         },
         {
           "id": "i1-cullme",
-          "lemma": "bold floras of the field to their shyfaun lovers say only: Cull me ere I wilt to thee!: and, but a little later: Pluck me whilst I blush!",
+          "lemma": "Cull me ere I wilt to thee!",
           "kind": "allusion",
           "certainty": "proposal",
-          "text": "cull me／clip me、wilt／blush 把采花、凋萎、脸红与求爱并置，可联及时行乐传统。未核具体诗篇，不标成某首诗的直接引文。",
+          "text": "两句先说趁未凋萎时采摘，后说趁脸红时折取。接下来的 marry、be troth 兼有感叹和嫁娶、订亲的声义，译文把两层拆开，损失了单字间的重叠。",
           "source_ids": [
             "joyce-fp",
             "fw-page15"
@@ -2409,7 +2410,7 @@
       "source_id": "joyce-fp",
       "original": "In the name of Anem this carl on the kopje in pelted thongs a parth a lone who the joebiggar be he? Forshapen his pigmaid hoagshead, shroonk his plodsfoot. He hath locktoes, this shortshins, and, Obeold that's pectoral, his mammamuscles most mousterious. It is slaking nuncheon out of some thing's brain pan. Me seemeth a dragon man. He is almonthst on the kiep fief by here, is Comestipple Sacksoun, be it junipery or febrewery, marracks or alebrill or the ramping riots of pouriose and froriose. What a quhare soort of a mahan. It is evident the michindaddy. Lets we overstep his fire defences and these kraals of slitsucked marrogbones. (Cave!) He can prapsposterus the pillory way to Hirculos pillar. Come on, fool porterfull, hosiered women blown monk sewer? Scuse us, chorley guy! You tollerday donsk? N. You tolkatiff scowegian? Nn. You spigotty anglease? Nnn. You phonio saxo? Nnnn. Clear all so! 'Tis a Jute. Let us swop hats and excheck a few strong verbs weak oach eather yapyazzard abast the blooty creeks.",
       "draft": "凭万名之尊起誓，这名身披兽皮绑带、孤居小丘之粗汉，究竟是何方乞丐老乔？粗野畸形如侏儒大猪头，重足蜷缩。这短腿汉双趾紧扣，瞧那胸膛，胸肌如凶兽暴突。彼正捧着不知何物之头盖骨，畅饮正午羹汤。依吾看来真如龙人。彼终年在此据守封邑，正是萨克森巡警，任凭杜松一月、酒坊二月、兵营三月、麦酒四月，或是暴雨月与霜冻月之狂乱喧嚣。好一个稀奇古怪之汉子。显然正是土著老祖。且教吾辈跨过其防火藩篱与这圈劈开吸髓之骨殖堆。（当心洞穴！）彼大可颠三倒四，自耻辱柱一路直奔大力神石柱。上前去，斟满麦酒试言欢，先生可敢妄责吾辈？抱歉，查理老哥！汝讲丹麦话否？不。汝通挪威言语？否。汝通晓英语？非。汝可解盎格鲁撒克逊古调？绝不。昭然若揭！此乃朱特人。且教吾辈互换冠帽，在这血色溪流畔，胡乱以强动词同弱动词交锋几招。",
-      "translation": "凭万名之尊起誓，这名身披兽皮绑带、孤居小丘之粗汉，究竟是何方乞丐老乔？粗野畸形如侏儒大猪头，重足蜷缩。这短腿汉双趾紧扣，瞧那胸膛，胸肌如凶兽暴突。彼正捧着不知何物之头盖骨，畅饮正午羹汤。依吾看来真如龙人。彼终年在此据守封邑，正是萨克森巡警，任凭杜松一月、酒坊二月、兵营三月、麦酒四月，或是暴雨月与霜冻月之狂乱喧嚣。好一个稀奇古怪之汉子。显然正是土著老祖。且教吾辈跨过其防火藩篱与这圈劈开吸髓之骨殖堆。（当心洞穴！）彼大可颠三倒四，自耻辱柱一路直奔大力神石柱。上前去，斟满麦酒试言欢，先生可敢妄责吾辈？抱歉，查理老哥！汝讲丹麦话否？不。汝通挪威言语？否。汝通晓英语？非。汝可解盎格鲁撒克逊古调？绝不。昭然若揭！此乃朱特人。且教吾辈互换冠帽，在这血色溪流畔，胡乱以强动词同弱动词交锋几招。",
+      "translation": "奉阿内姆之名，这个山岗上裹皮条、一人孤零零的粗汉，究竟是哪门子乔大乞丐？猪模样，桶大一颗头，沉脚缩成一团。锁趾头，短胫骨，哦你瞧，这胸脯，双团乳肌又奇又怪。他正从不知什么东西的脑壳里喝午汤解渴。我看像个龙汉。康斯蒂珀·萨克孙，月月守着这一带的堡邑。杜松一月也罢，酿酒二月、营盘三月、麦酒四月也罢，泼雨月、花发月再闹也罢。多古怪的一条汉。准是那位米钦老爹。咱们迈过他的火防线，迈过这一圈劈开吸干骨髓的骨头。（当心！）他没准会倒颠着，从枷柱一路到赫丘勒斯柱。来呀，傻波特，酒倒满，穿袜的女人，吹气的修士，蒙须尔？借过，乔利伙计！你叨丹麦话？不。你谈挪威语？不不。你喷盎格里什？不不不。你发萨克孙音？不不不不。都清楚啦！是个朱特人。咱们换顶帽子，在血糊糊的溪沟旁，胡诌几句强动词、弱动词，你来我往。",
       "status": "revised",
       "reviewers": [],
       "notes": [
@@ -2427,10 +2428,10 @@
         },
         {
           "id": "i1-brainpan",
-          "lemma": "Forshapen his pigmaid hoagshead... slaking nuncheon out of some thing's brainpan. Me seemeth a dragon man... indaddy",
+          "lemma": "It is slaking nuncheon out of some thing's brain pan.",
           "kind": "culture",
           "certainty": "proposal",
-          "text": "原文 brain pan、nuncheon、dragon man、michindaddy 把头颅、食器、午食与祖先声影并置。中文保怪诞形体；michindaddy 不截成 indaddy 再据截词造词源。",
+          "text": "脑壳充作饮食器；some thing 只说不知什么东西。mammamuscles 与 mousterious 的夸张词形在前，dragon man 在后，三处共同写怪诞形貌，尚不足以给人物定名。",
           "source_ids": [
             "joyce-fp",
             "fw-page15",
@@ -2451,10 +2452,10 @@
         },
         {
           "id": "i1-multilingualjute",
-          "lemma": "kraals of slitsucked marrogbones... You tollerday donsk?... You tolkatiff scowegian?... 'Tis a Jute. Let us swop hats and excheck a few strong verbs",
+          "lemma": "You tollerday donsk? N. You tolkatiff scowegian? Nn. You spigotty anglease? Nnn. You phonio saxo? Nnnn.",
           "kind": "wordplay",
           "certainty": "proposal",
-          "text": "盘问由 Dansk、scowegian、anglease、saxo 推进，回答依次 N、Nn、Nnn、Nnnn。词形与否定长度可直接核到；中文保连续试探，不把每项都恢复成已核标准外语。",
+          "text": "四答逐次增一个 n，译文以「不／不不／不不不／不不不不」存其节拍。结尾换帽、交换强弱动词，下一段随即让朱特与穆特交谈。",
           "source_ids": [
             "joyce-fp",
             "fw-page15",
@@ -2476,7 +2477,7 @@
       "source_id": "joyce-fp",
       "original": "Jute.— Yutah!\n\nMutt.— Mukk's pleasurad.\n\nJute.— Are you jeff?\n\nMutt.— Somehards.\n\nJute.— But you are not jeffmute?\n\nMutt.— Noho. Only an utterer.\n\nJute.— Whoa? Whoat is the mutter with you?\n\nMutt.— I became a stun a stummer.\n\nJute.— What a hauhauhauhaudibble thing, to be cause! How, Mutt?\n\nMutt.— Aput the buttle, surd.\n\nJute.— Whose poddle? Wherein?\n\nMutt.— The Inns of Dungtarf where Used awe to be he.\n\nJute.— You that side your voise are almost inedible to me. Become a bitskin more wiseable, as if I were you.\n\nMutt.— Has? Has at? Hasatency? Urp, Boohooru! Booru Usurp! I trumple from rath in mine mines when I rimimirim!\n\nJute.— One eyegonblack. Bisons is bisons. Let me fore all your hasitancy cross your qualm with trink gilt. Here have sylvan coyne, a piece of oak. Ghinees hies good for you.\n\nMutt.— Louee, louee! How wooden I not know it, the intellible greytcloak of Cedric Silkyshag! Cead mealy faulty rices for one dabblin bar. Old grilsy growlsy! He was poached on in that eggtentical spot. Here where the liveries, Monomark. There where the missers moony, Minnikin passe.\n\nJute.— Simply because as Taciturn pretells, our wrongstoryshortener, he dumptied the wholeborrow of rubbages on to soil here.\n\nMutt.— Just how a puddinstone inat the brookcells by a riverpool.\n\nJute.— Load Allmarshy! Wid wad for a norse like?\n\nMutt.— Somular with a bull on a clompturf. Rooks roarum rex roome! I could snore to him of the spumy horn, with his woolseley side in, by the neck I am sutton on, did Brian d' of Linn.\n\nJute.— Boildoyle and rawhoney on me when I can beuraly forsstand a weird from sturk to finnic in such a patwhat as your rutterdamrotter. Onheard of and umscene! Gut aftermeal! See you doomed.\n\nMutt.— Quite agreem. Bussave a sec. Walk a dun blink roundward this albutisle and you skull see how olde ye plaine of my Elters, hunfree and ours, where wone to wail whimbrel to peewee o'er the saltings, where wilby citie by law of isthmon, where by a droit of signory, icefloe was from his Inn the Byggning to whose Finishthere Punct. Let erehim ruhmuhrmuhr. Mearmerge two races, swete and brack. Morthering rue. Hither, craching eastuards, they are in surgence: hence, cool at ebb, they requiesce. Countlessness of livestories have netherfallen by this plage, flick as flowflakes, litters from aloft, like a waast wizzard all of whirlworlds. Now are all tombed to the mound, isges to isges, erde from erde. Pride, O pride, thy prize!\n\nJute.— 'Stench!\n\nMutt.— Fiatfuit! Hereinunder lyethey. Llarge by the smal an' everynight life olso th'estrange, babylone the great-grandhotelled with tit tit tittlehouse, alp on earwig, drukn on ild, likeas equal to anequal in this sound seemetery which iz leebez luv.\n\nJute.— 'Zmorde!\n\nMutt.— Meldundleize! By the fearse wave behoughted. Despond's sung. And thanacestross mound have swollup them all. This ourth of years is not save brickdust and being humus the same returns. He who runes may rede it on all fours. O'c'stle, n'wc'stle, tr'c'stle, crumbling! Sell me sooth the fare for Humblin! Humblady Fair. But speak it allsosiftly, moulder! Be in your whisht!\n\nJute.— Whysht?\n\nMutt.— The gyant Forficules with Amni the fay.\n\nJute.— Howe?\n\nMutt.— Here is viceking's graab.\n\nJute.— Hwaad!\n\nMutt.— Ore you astoneaged, jute you?\n\nJute.— Oye am thonthorstrok, thing mud.",
       "draft": "朱特：——幸会！\n穆特：——泥巴深感荣幸。\n朱特：——汝耳聋否？\n穆特：——稍许背晦。\n朱特：——总不至成聋哑人？\n穆特：——非也。惟管吐词发声。\n朱特：——何故？汝究竟惹何麻烦？\n穆特：——吾化为顽石，口齿结巴。\n朱特：——何其哈哈可笑而可怖之怪事！何以至此，穆特？\n穆特：——皆因那场鏖战，大人。\n朱特：——何人鏖战？在何处？\n穆特：——克朗塔夫泥泞野店，昔年彼横行之地。\n朱特：——汝那般喉音，吾几乎难以下咽。何不稍显明智，犹如吾辈设身处地？\n穆特：——犹豫？犹疑？‘犹疑’错字？呃，布赖恩·博鲁！博鲁篡权！每逢追忆及彼，吾脑际怒火翻腾，浑身战栗！\n朱特：——黑了一只乌眼。公事自当公办。且教吾赶在汝满心犹疑之际，以闪亮赏金平伏汝之悸动。此间奉上林间木币，一块橡木。几枚金镑对汝自是大有裨益。\n穆特：——哎呀，哎呀！吾岂能不识此物，正是西特里克丝须海王那件洗不褪色之灰斗篷！奉上十万次欢迎劣米，换取一回都柏林盘剥。老迈暴躁之骨殖！正是在那军帐原处遭人暗算偷袭。此处正是制服标识，独门印记。彼处正是遗失月色，小碎步穿过。\n朱特：——全因恰如沉默史官预言，替吾辈洗冤省事者，在此处泥土倾倒整整一手推车生活垃圾。\n穆特：——正如溪涧水塘深处之卵石砾岩。\n朱特：——全能至尊！可似奔马？\n穆特：——颇似泥沼中一头公牛。角鸣震天，君临天下！吾大可向彼鼾声吹嘘翻穿羊毛之泡沫长角，依其颈项吾敢笃定，正是林恩之布赖恩。\n朱特：——滚油伴生蜜淋吾头脸，在汝这摊鹿特丹烂泥里，吾勉强难通一词，自始至终不知所云。闻所未闻，粗鄙下流！午餐安歇！休怪遭天谴。\n\n穆特：——甚为赞同。且慢行片刻。回眸打量此座几乎成岛之半岛，汝当看清吾辈先祖之原野，自由亦属吾辈，杓鹬偕同麦鸡在盐沼哀鸣，如何依凭地峡之法筑成城邑，复依领主特权，浮冰自客栈开辟之初漂至终局定点。任由彼等低沉私语。淡水与咸水交汇，两族大融合。悔恨噬心。向东汹涌撞击，巨浪翻腾；向西退潮冷却，诸灵安歇。万千鲜活生命故事坠落海滩，如雪花飘落，如天降落叶，似大荒原上旋转大千世界。如今皆归葬古冢，灰归于灰，土归于土。骄矜，噢骄矜，此乃汝之报应！\n朱特：——恶臭！\n穆特：——曾有之，今已逝！彼等尽卧其下。宏伟伴微末，日常伴奇诡，巴比伦巍峨大饭店伴山雀微舍，高山依伴丘峦，平等伴不平，尽皆安卧于这处静默墓园，此乃爱之爱。\n朱特：——上帝之死！\n穆特：——温和轻柔！汹涌狂涛亦渐平复。绝望之歌已唱罢。死亡巨冢吞噬万物。千百载尘世不过是砖灰瓦砾，化为泥土后周而复始。识符文者四足爬行自能辨读。老堡、新堡、都柏林，尽皆坍塌！直言告吾奔赴卑微都柏林之船资！哈！血染集市。且低声细语，入土亡魂！噤声切莫言！\n朱特：——为何噤声？\n穆特：——蠼螋巨怪偕同仙女安娜。\n朱特：——何处？\n穆特：——此地正是副王古冢。\n朱特：——何物！\n穆特：——汝可如坠石器时代惊骇莫名，顽石朱特？\n朱特：——吾遭雷霆击顶，同化泥土。",
-      "translation": "朱特：——哟嗒！\n\n穆特：——穆克深感荣幸。\n\n朱特：——你耳聋么？\n\n穆特：——有点背晦。\n\n朱特：——可你不是聋哑人？\n\n穆特：——不哟。只是个吐词人。\n\n朱特：——谁？什么？你咕哝什么？\n\n穆特：——我成了石，成了个结、结巴。\n\n朱特：——这可真哈哈哈可怕！怎么回事，穆特？\n\n穆特：——那场鏖战，大人。\n\n朱特：——谁家水坑？在哪儿？\n\n穆特：——邓塔夫泥粪客栈，昔年那位所在之地。\n\n朱特：——你那边的嗓音，我简直吞不下。换张薄皮，清楚些；换作我就这样。\n\n穆特：——犹？犹疑？犹误字？呃，布呼博鲁！博鲁篡权！一想起，我就怒得、怕得发抖！\n\n朱特：——一只乌黑眼。野牛归野牛，往事归往事。趁你犹疑，让我拿点金闪酒意安你的心。来，林间钱，一块橡木。金几尼对你好。\n\n穆特：——路易，路易！我怎会不认得，塞德里克·丝毛客那可辨又灰伟的斗篷！万欢迎、万劣米，换一根达布林酒吧棍。老灰毛，老咆哮！他就在那个一模一样的蛋帐地方遭了暗算。此处制服，独门标记。彼处月色小姐，碎步而过。\n\n朱特：——只因如沉默史家预言，我们的错史缩短者把整车废物都倾倒在这片土上。\n\n穆特：——恰似溪胞河潭里的布丁石。\n\n朱特：——全能沼泽啊！像匹北马么？\n\n穆特：——像泥沼上的公牛。群鸦吼，王室鸣！我能向他鼾讲那泡沫号角；羊毛面翻在里头，我正坐在那脖颈上，像林恩的布赖恩那般。\n\n朱特：——煮油生蜜泼我身吧！你这鹿特丹烂话，从头到芬尾，我几乎听不懂一个字。这叫什么混话！闻所未闻、未曾看见！午后好胃口！回头见你遭殃。\n\n穆特：——很赞同。再等一息。绕这近乎岛屿处眨眼看一回，你会看见先祖原野有多古老，自由而属于我们；往昔杓鹬和麦鸡在盐沼哀鸣，地峡之法将成一城，领主之权使冰流从他家建始漂到那终点。让他喃喃喃。两族混融，淡与咸。母般悔恨。此处向东涌撞；彼处退潮凉歇。无数生命故事落在这岸边，如流沫飞雪，如空中落叶，像旋风巫师卷着重重世界。如今尽埋丘冢，灰归灰，土归土。骄傲，噢骄傲，这就是你的奖赏！\n\n朱特：——臭啊！\n\n穆特：——要有，曾有！都卧在下面了。大与小，每夜生活与陌异，伟大巴比伦旅店与山雀小屋，高山覆着耳夹虫，老中醉着；相等也不相等，就在这声响墓园，爱之爱。\n\n朱特：——天死啦！\n\n穆特：——温和轻柔！凶浪思念着。绝望之歌。祖死之冢吞下了一切。多年尘世不过砖灰，化作腐土仍回转。读符文者可四足爬行辨它。老堡、新堡、第三堡，坍塌！老实告诉我，到卑微都柏林的路费！卑血集市。不过轻轻说，腐土人！嘘，小声！\n\n朱特：——小声为何？\n\n穆特：——蠼螋巨人与仙女阿姆尼。\n\n朱特：——如何？\n\n穆特：——这儿就是副王维京王的墓。\n\n朱特：——什么！\n\n穆特：——你石器惊呆了么，朱特？\n\n朱特：——我雷得发懵啦，泥家伙。",
+      "translation": "朱特：——哟嗒！\n\n穆特：——穆克深感荣幸。\n\n朱特：——你耳聋么？\n\n穆特：——有点耳背。\n\n朱特：——可你不是聋哑人？\n\n穆特：——不哟。只是个吐词人。\n\n朱特：——谁？什么？你咕哝什么？\n\n穆特：——我吓得成了石，成了个结、结巴。\n\n朱特：——这可真哈哈哈可怕！怎么回事，穆特？\n\n穆特：——就那一仗嘛，大人。\n\n朱特：——谁家水坑？在哪儿？\n\n穆特：——邓塔夫泥粪客栈，从前那位就在那儿。\n\n朱特：——你那边的嗓音，我简直吞不下。你再讲得明白一丁点，设想我是你。\n\n穆特：——犹？犹甚？犹豫甚？呃，布呼博鲁！博鲁篡权！一回回回想，我就气得在心里直哆嗦！\n\n朱特：——一眼黑。野牛归野牛，往事归往事。要让你别再犹疑，我拿点叮当金给你压压惊。来，林间钱，一块橡木。金几尼对你好。\n\n穆特：——路易，路易！我怎会不认得，塞德里克·丝毛客那可辨又灰伟的斗篷！千声欢迎，千粒劣米，就换一根达布林条。老灰毛，老咆哮！就是这个地儿，一模一蛋样，有人对他下了手。此处制服，独门标记。彼处月色小姐，碎步而过。\n\n朱特：——只因如沉默史家预言，他把一整独轮车的杂烂倒在这里的地上。那位给咱们截短错史的史家早说过。\n\n穆特：——就像河湾溪窝里一块布丁石。\n\n朱特：——全能沼泽啊！像匹北马么？\n\n穆特：——差不多，像一头公牛站在一块草土上。群鸦吼，王室鸣！我能向他鼾讲那泡沫号角；羊毛面翻在里头，我正坐在那脖颈上，像林恩的布赖恩那般。\n\n朱特：——煮油生蜜泼我身吧！你这鹿特丹烂话，从头到芬尾，我几乎听不懂一个字。这叫什么混话！闻所未闻，也不堪入眼！午后好胃口！回头见你遭殃。\n\n穆特：——很赞同。再等一息。绕这近乎岛屿处眨眼看一回，你会看见先祖原野有多古老，那是咱们自由的原野。昔日杓鹬朝麦鸡鸣叫，声越盐沼。依地峡之法，城将在这里起。依领主之权，浮冰自开建之邸漂到终止之所。句点。让他喃喃喃。两族混融，淡与咸。杀母般的悔。往这里，撞向东，涌起潮；离这里，潮退且凉，就安息。无数生命故事落在这岸边，如流沫飞雪，如空中落叶，像旋风巫师卷着重重世界。如今尽埋丘冢，灰归灰，土归土。骄傲，噢骄傲，这就是你的奖赏！\n\n朱特：——臭啊！\n\n穆特：——要有，曾有！都卧在下面了。大与小，每夜生活与陌异，伟大巴比伦旅店与山雀小屋，高山覆着耳夹虫，老中醉着；相等，仿佛又不等，都在这声响墓园。这里是爱的爱。\n\n朱特：——天死啦！\n\n穆特：——轻柔而悄然！凶浪吓得人心惊。绝望唱起了歌。祖死之冢吞下了一切。这历年累积的大地，只余砖灰，化了腐土又回来。会认符文的，四脚着地便能读出来。老堡、新堡、第三堡，坍塌！老实告诉我，到卑微都柏林的路费！卑血集市。可得轻轻地说，造土的人！嘘，小声！\n\n朱特：——小声为何？\n\n穆特：——蠼螋巨人与仙女阿姆尼。\n\n朱特：——如何？\n\n穆特：——这儿就是副王维京王的墓。\n\n朱特：——什么！\n\n穆特：——你石器惊呆了么，朱特？\n\n朱特：——我雷得发懵啦，泥家伙。",
       "status": "revised",
       "reviewers": [],
       "notes": [
@@ -2518,10 +2519,10 @@
         },
         {
           "id": "i1-wholeborrow",
-          "lemma": "Taciturn pretells... dumptied the wholeborrow of rubbages on to soil here... puddinstone... Brian d' of Linn... Boildoyle and rawhoney",
+          "lemma": "he dumptied the wholeborrow of rubbages on to soil here",
           "kind": "culture",
           "certainty": "proposal",
-          "text": "wholeborrow／rubbages 把手推车与废料叠合，puddinstone 又落到地质物。Boildoyle／rawhoney 容许地名与滚油生蜜双读；Gut aftermeal／See you doomed 把告别说成恶咒。",
+          "text": "wholeborrow 像把 whole 与 wheelbarrow 叠在一起，rubbages 带垃圾声形。手推车在 015.24 左右载过鲸，此处改装杂烂，紧接着落到布丁石与地层。",
           "source_ids": [
             "joyce-fp",
             "fw-page16",
@@ -2554,22 +2555,23 @@
         },
         {
           "id": "i1-meldundleize",
-          "lemma": "'Zmorde!... Meldundleize! By the fearse wave behoughted. Despond's sung. And thanacestross mound have swollup them all. This ourth of years is not save brickdust and being humus the same roturns",
+          "lemma": "Meldundleize!",
           "kind": "culture",
-          "certainty": "uncertain",
-          "text": "Meldundleize 可近听 Mild und leise，Despond's sung 又有绝望、泥淖与歌声。瓦格纳曲源仍须核曲文；本轮不把它写成已经查过的整段引用。",
+          "certainty": "proposal",
+          "text": "对读瓦格纳《特里斯坦与伊索尔德》第三幕末，伊索尔德以 Mild und leise 起唱，后段又唱及波浪与沉没。Meldundleize 与起句近音；后文的浪也使这一读法可通。其余句是否逐句借自瓦格纳，仍待比勘。",
           "source_ids": [
             "joyce-fp",
             "fw-page17",
-            "fw-page18"
+            "fw-page18",
+            "wagner-tristan-act3"
           ]
         },
         {
           "id": "i1-vicekingsgraab",
-          "lemma": "He who runes may rede it on all fours. O'c'stle, n'wc'stle, trublin, crumbling!... viceking's graab... Ore you astoneaged, jute you? / Oye am thonthorstrok, thing mud",
+          "lemma": "Here is viceking's graab.",
           "kind": "allusion",
           "certainty": "proposal",
-          "text": "viceking's graab 叠听副王、维京王与墓穴；astoneaged、thonthorstrok、thing mud 让惊骇、石器、雷击与泥土相接。末句是否指人物真的碎裂，原文未明说。",
+          "text": "viceking 与 Viking 近响，graab 可听出墓穴。后面接 astoneaged、thonthorstrok，叠出石器、惊呆与雷击。下一段又请读者俯身读泥书。",
           "source_ids": [
             "joyce-fp",
             "fw-page17",

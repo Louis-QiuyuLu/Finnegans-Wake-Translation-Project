@@ -2024,21 +2024,22 @@
   "fw-i1-015-12": [
     {
       "id": "i1-babbelers",
-      "lemma": "babbelers with their thangas vain... confusium hold them... houhnhymn songtoms... comely norgels... pollyfool fiansees",
+      "lemma": "houhnhymn songtoms",
       "kind": "allusion",
-      "certainty": "uncertain",
-      "text": "babbelers、confusium、houhnhymn 让巴别、孔夫子或慧骃等声影相遇。后两项须逐项补出处；不把所有近音都列为同等确定的借用。",
+      "certainty": "proposal",
+      "text": "houhnhymn 与斯威夫特《格列佛游记》第四部慧骃国的马名 Houyhnhnm 近形，又嵌入 hymn 的声影。译作「唱诗的慧骃」，兼顾马名和歌声。引自斯威夫特之说仍作推测。",
       "source_ids": [
         "joyce-fp",
-        "fw-page15"
+        "fw-page15",
+        "swift-gulliver-houyhnhnms"
       ]
     },
     {
       "id": "i1-elsekiss",
-      "lemma": "blond has sought of the brune: Elsekiss thou may, mean Kerry piggy?... Who ails tongue coddeau, aspace of dumbillsilly?",
+      "lemma": "Elsekiss thou may, mean Kerry piggy?",
       "kind": "wordplay",
-      "certainty": "uncertain",
-      "text": "两段问答带求爱与索礼语气，可供丹麦语／法语近音读法。本轮未核旧注列出的整句原语，撤去“源自某句”的强断言；正文只保对话动作与未定人称。",
+      "certainty": "proposal",
+      "text": "问句可听出 kiss，也有 mean、piggy 的刺耳叫法，现译保留叫法和疑问口气。下一句舌头、礼物与沉默的词形交错；未证完整外语句，暂按局部声义处理。",
       "source_ids": [
         "joyce-fp",
         "fw-page15"
@@ -2046,10 +2047,10 @@
     },
     {
       "id": "i1-cullme",
-      "lemma": "bold floras of the field to their shyfaun lovers say only: Cull me ere I wilt to thee!: and, but a little later: Pluck me whilst I blush!",
+      "lemma": "Cull me ere I wilt to thee!",
       "kind": "allusion",
       "certainty": "proposal",
-      "text": "cull me／clip me、wilt／blush 把采花、凋萎、脸红与求爱并置，可联及时行乐传统。未核具体诗篇，不标成某首诗的直接引文。",
+      "text": "两句先说趁未凋萎时采摘，后说趁脸红时折取。接下来的 marry、be troth 兼有感叹和嫁娶、订亲的声义，译文把两层拆开，损失了单字间的重叠。",
       "source_ids": [
         "joyce-fp",
         "fw-page15"
@@ -2082,10 +2083,10 @@
     },
     {
       "id": "i1-brainpan",
-      "lemma": "Forshapen his pigmaid hoagshead... slaking nuncheon out of some thing's brainpan. Me seemeth a dragon man... indaddy",
+      "lemma": "It is slaking nuncheon out of some thing's brain pan.",
       "kind": "culture",
       "certainty": "proposal",
-      "text": "原文 brain pan、nuncheon、dragon man、michindaddy 把头颅、食器、午食与祖先声影并置。中文保怪诞形体；michindaddy 不截成 indaddy 再据截词造词源。",
+      "text": "脑壳充作饮食器；some thing 只说不知什么东西。mammamuscles 与 mousterious 的夸张词形在前，dragon man 在后，三处共同写怪诞形貌，尚不足以给人物定名。",
       "source_ids": [
         "joyce-fp",
         "fw-page15",
@@ -2106,10 +2107,10 @@
     },
     {
       "id": "i1-multilingualjute",
-      "lemma": "kraals of slitsucked marrogbones... You tollerday donsk?... You tolkatiff scowegian?... 'Tis a Jute. Let us swop hats and excheck a few strong verbs",
+      "lemma": "You tollerday donsk? N. You tolkatiff scowegian? Nn. You spigotty anglease? Nnn. You phonio saxo? Nnnn.",
       "kind": "wordplay",
       "certainty": "proposal",
-      "text": "盘问由 Dansk、scowegian、anglease、saxo 推进，回答依次 N、Nn、Nnn、Nnnn。词形与否定长度可直接核到；中文保连续试探，不把每项都恢复成已核标准外语。",
+      "text": "四答逐次增一个 n，译文以「不／不不／不不不／不不不不」存其节拍。结尾换帽、交换强弱动词，下一段随即让朱特与穆特交谈。",
       "source_ids": [
         "joyce-fp",
         "fw-page15",
@@ -2156,10 +2157,10 @@
     },
     {
       "id": "i1-wholeborrow",
-      "lemma": "Taciturn pretells... dumptied the wholeborrow of rubbages on to soil here... puddinstone... Brian d' of Linn... Boildoyle and rawhoney",
+      "lemma": "he dumptied the wholeborrow of rubbages on to soil here",
       "kind": "culture",
       "certainty": "proposal",
-      "text": "wholeborrow／rubbages 把手推车与废料叠合，puddinstone 又落到地质物。Boildoyle／rawhoney 容许地名与滚油生蜜双读；Gut aftermeal／See you doomed 把告别说成恶咒。",
+      "text": "wholeborrow 像把 whole 与 wheelbarrow 叠在一起，rubbages 带垃圾声形。手推车在 015.24 左右载过鲸，此处改装杂烂，紧接着落到布丁石与地层。",
       "source_ids": [
         "joyce-fp",
         "fw-page16",
@@ -2192,22 +2193,23 @@
     },
     {
       "id": "i1-meldundleize",
-      "lemma": "'Zmorde!... Meldundleize! By the fearse wave behoughted. Despond's sung. And thanacestross mound have swollup them all. This ourth of years is not save brickdust and being humus the same roturns",
+      "lemma": "Meldundleize!",
       "kind": "culture",
-      "certainty": "uncertain",
-      "text": "Meldundleize 可近听 Mild und leise，Despond's sung 又有绝望、泥淖与歌声。瓦格纳曲源仍须核曲文；本轮不把它写成已经查过的整段引用。",
+      "certainty": "proposal",
+      "text": "对读瓦格纳《特里斯坦与伊索尔德》第三幕末，伊索尔德以 Mild und leise 起唱，后段又唱及波浪与沉没。Meldundleize 与起句近音；后文的浪也使这一读法可通。其余句是否逐句借自瓦格纳，仍待比勘。",
       "source_ids": [
         "joyce-fp",
         "fw-page17",
-        "fw-page18"
+        "fw-page18",
+        "wagner-tristan-act3"
       ]
     },
     {
       "id": "i1-vicekingsgraab",
-      "lemma": "He who runes may rede it on all fours. O'c'stle, n'wc'stle, trublin, crumbling!... viceking's graab... Ore you astoneaged, jute you? / Oye am thonthorstrok, thing mud",
+      "lemma": "Here is viceking's graab.",
       "kind": "allusion",
       "certainty": "proposal",
-      "text": "viceking's graab 叠听副王、维京王与墓穴；astoneaged、thonthorstrok、thing mud 让惊骇、石器、雷击与泥土相接。末句是否指人物真的碎裂，原文未明说。",
+      "text": "viceking 与 Viking 近响，graab 可听出墓穴。后面接 astoneaged、thonthorstrok，叠出石器、惊呆与雷击。下一段又请读者俯身读泥书。",
       "source_ids": [
         "joyce-fp",
         "fw-page17",
