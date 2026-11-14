@@ -2326,26 +2326,28 @@
   "fw-i1-021-05": [
     {
       "id": "i1-prankqueanintro",
-      "lemma": "It was of a night, late, lang time agone, in an auldstane eld, when Adam was delvin and his madameen spinning watersilts... Jarl van Hoother... prankquean",
+      "lemma": "the niece-of-his-in-law, the prankquean",
       "kind": "culture",
-      "certainty": "uncertain",
-      "text": "Jarl van Hoother 与 prankquean 的三次叫门、掳子和交换可直接从故事核到。格蕾丝·奥马利／霍斯城堡传说可供对读；未核历史原件，不能把传奇写成1576年史实或伪署Sidney回忆录。",
+      "certainty": "proposal",
+      "text": "叙述先把女王叫作领主的姻亲侄女。Danis Rose 在《A Chicken’s Guide》I.1 §2B 读作上门叫门的故事，把 dour 处的动作解作便溺和／或敲门。现译保留门与人的叠影；历史人物对应待证。",
       "source_ids": [
         "joyce-fp",
         "fw-page21",
-        "fw-page22"
+        "fw-page22",
+        "jjda-i1"
       ]
     },
     {
       "id": "i1-porterpease",
-      "lemma": "Mark the Wans, why do I am alook alike a poss of porterpease? And that was how the skirtmisshes began. But the dour handworded her grace in dootch nossow: Shut!",
+      "lemma": "Mark the Wans, why do I am alook alike a poss of porterpease?",
       "kind": "wordplay",
       "certainty": "proposal",
-      "text": "porterpease 让 porter、peas、please 与 peace 并听。女王问句既像索饮，也像荒诞谜语；skirtmisshes 叠听 skirt／skirmishes。中文留黑啤、豌豆与裙角交锋，不删成一句标准点酒话。",
+      "text": "a poss 到后文 two poss、three poss，构成一、二、三的问句。Rose 另试读为索水。此处以「黑啤豌豆，请」并留 porter、peas、please 的声义；peace 留待结尾兑现。",
       "source_ids": [
         "joyce-fp",
         "fw-page21",
-        "fw-page22"
+        "fw-page22",
+        "jjda-i1"
       ]
     },
     {
@@ -2362,14 +2364,15 @@
     },
     {
       "id": "i1-swapconversion",
-      "lemma": "she convorted him to the onesure allgood and he became a luderman... set down a jiminy and took up a jiminy... she provorted him to the onecertain allsecure and he became a tristian",
+      "lemma": "set down a jiminy and took up a jiminy",
       "kind": "structure",
       "certainty": "proposal",
-      "text": "两次掳子、归还与性情转化形成结构反复；luderman／tristian 可联路德宗、欢愉、基督徒或悲愁。具体宗派史与“维柯定律”未核，不把互相竞争的声影说成同一套定论。",
+      "text": "第一次明确掳走特里斯托弗；第二次先放下，再抱走，交换处只称两个「孪娃」。Rose 据前后辨为归还特里斯托弗、掳走希拉里。两次教养都写四十年、四位教师与变成另一个人；宗派双关仍作推测。",
       "source_ids": [
         "joyce-fp",
         "fw-page21",
-        "fw-page22"
+        "fw-page22",
+        "jjda-i1"
       ]
     },
     {
@@ -2386,14 +2389,15 @@
     },
     {
       "id": "i1-rainbowboanerges",
-      "lemma": "Jarl von Hoother Boanerges himself, the old terror of the dames, came hip hop handihap... like a rudd yellan gruebleen orangeman in his violet indigonation",
+      "lemma": "Jarl von Hoother Boanerges himself",
       "kind": "culture",
       "certainty": "proposal",
-      "text": "rudd、yellan、gruebleen、orangeman、violet、indigonation 把颜色嵌入盛怒描写；Boanerges 可联雷霆之子。彩虹与盟约可对读，不据颜色存在独证某项神学意图。",
+      "text": "《马可福音》3:17 将 Boanerges 释作「雷霆之子」，原称雅各和约翰。此处称领主，后接闪电、衣饰、颜色和关门雷鸣。译文采用经文释名；颜色与盟约之间尚待证。",
       "source_ids": [
         "joyce-fp",
         "fw-page22",
-        "fw-page23"
+        "fw-page23",
+        "bible-mark-3-17-usccb"
       ]
     },
     {
@@ -2410,10 +2414,10 @@
     },
     {
       "id": "i1-howthpeacetreaty",
-      "lemma": "first peace of illiterative porthery in all the flamend floody flatuous world... How kirssy the tiler made a sweet unclose to the Narwhealian captol... Thus the hearsomeness of the burger felicitates the whole of the polis",
+      "lemma": "The prankquean was to hold her dummyship and the jimminies was to keep the peacewave and van Hoother was to git the wind up.",
       "kind": "allusion",
       "certainty": "proposal",
-      "text": "结尾将打斗转为饮宴，dummy、twins、van Hoother 分得位置；porter／poetry／peace、burger／polis 容许政治与诗酒并读。与亚里士多德具体篇章的路径未核，不写成确定引据。",
+      "text": "末句并列女王留着假人、两个孪娃守和平浪、领主 git the wind up。译文保留风，并读出受惊，也可听作把风势提起来。前文 peace 与 piece 近音，porthery 亦把酒和诗牵在一起。",
       "source_ids": [
         "joyce-fp",
         "fw-page22",
@@ -2424,14 +2428,15 @@
   "fw-i1-023-16": [
     {
       "id": "i1-foenixculprit",
-      "lemma": "O foenix culprit! Ex nickylow malo comes mickelmassed bonum. Hill, rill, ones in company, billeted, less be proud of",
+      "lemma": "O foenix culprit! Ex nickylow malo comes mickelmassed bonum.",
       "kind": "allusion",
       "certainty": "proposal",
-      "text": "foenix culprit 可并听 phoenix／felix culpa，malo／bonum 又把恶与善对置。可联福之罪传统、地名与火鸟重生；这是局部读法，不直接宣布全书唯一神学基调。",
+      "text": "复活节宣报并唱亚当之罪与「幸福的过失」。这里的 foenix culprit 可听作 phoenix 与 felix culpa 交叠，malo／bonum 又对举恶与善。段末火鸟再现，使凤凰读法有了段内照应；祷文具体底本待考。",
       "source_ids": [
         "joyce-fp",
         "fw-page23",
-        "fw-page24"
+        "fw-page24",
+        "usccb-exsultet"
       ]
     },
     {
@@ -2448,10 +2453,10 @@
     },
     {
       "id": "i1-novonilbudbread",
-      "lemma": "the louthly one whose loab we are devorers of... the lipalip one whose libe we drink at... our breed and washer givers, there would not be a holey spier on the town... nor an eye to play cash cash in Novo Nilbud by swamplight",
+      "lemma": "there would not be a holey spier on the town nor a vestal flouting in the dock",
       "kind": "culture",
       "certainty": "proposal",
-      "text": "loab／libe 可联面包、生命与利维河；breed and washer givers 又将血缘和洗涤并置。Nilbud 近倒读 Dublin 的声形，字符并非严格逐字逆序，故撤去精确倒拼断言。",
+      "text": "上文对举取食面包、取饮活水，下文列尖塔、码头旁的贞女以及沼光下的金钱游戏。vestal 可作贞女并带船舶联想，正文先保前者；Novo Nilbud 暂拟音。",
       "source_ids": [
         "joyce-fp",
         "fw-page23",
@@ -2463,7 +2468,7 @@
       "lemma": "Have you whines for my wedding, did you bring bride and bedding, will you whoop for my deading is a? Wake? Usqueadbaugham!",
       "kind": "sound",
       "certainty": "proposal",
-      "text": "婚礼、死亡与 Wake 连问，使唤醒和守灵同声。Usqueadbaugham 可联威士忌的爱尔兰语名与饮酒声；确切词形须查词典，正文不把多义压成单一路径。",
+      "text": "whines 可同时听到抱怨、哭腔和 wines 的酒音。三问由婚事进到死亡，Wake 接前面的唤醒与守灵。末声与下段抱怨酒喝光相接；先留变形音，确切语源待查。",
       "source_ids": [
         "joyce-fp",
         "fw-page23",
