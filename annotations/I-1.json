@@ -2479,14 +2479,15 @@
   "fw-i1-024-15": [
     {
       "id": "i1-anammuckandhoul",
-      "lemma": "Anam muck an dhoul! Did ye drink me doornail? Now be aisy, good Mr Finnimore, sir. And take your laysure like a god on pension and don't be walking abroad",
+      "lemma": "Anam muck an dhoul! Did ye drink me doornail?",
       "kind": "culture",
       "certainty": "proposal",
-      "text": "Anam muck an dhoul 与喝酒、死如门钉相接，可联民谣死者惊起。中文保突发喊声及劝卧语气；旧注列出的完整盖尔语句未核，不当作标准原语引文。",
+      "text": "同名歌谣末节写威士忌洒到蒂姆身上，他起身骂一句，再反问自己是否已死。小说此处保骂声，却把喝酒和死透如门钉挤进同一问句。所核歌辞为一份匿名转录，盖尔语祝骂的历史拼法待查。",
       "source_ids": [
         "joyce-fp",
         "fw-page24",
-        "fw-page25"
+        "fw-page25",
+        "ballad-finnegan-wikisource"
       ]
     },
     {
@@ -2505,8 +2506,8 @@
       "id": "i1-pyrecompanionheroes",
       "lemma": "in the land of souls with Homin and Broin Baroke and pole ole Lonan and Nobucketnozzler and the Guinnghis Khan",
       "kind": "allusion",
-      "certainty": "uncertain",
-      "text": "land of souls 前后串起变形姓名。Homin、Broin Baroke、Lonan、Nobucketnozzler、Guinnghis Khan 可供名录对读；每项身份和跨文明英灵殿之说仍须独立证据。",
+      "certainty": "proposal",
+      "text": "魂乡的五个称名紧接火葬宝物。Guinnghis 可同时听到 Guinness 与 Genghis 的音形。现译先拟各名，避免把其中每一位硬归到史传人物。",
       "source_ids": [
         "joyce-fp",
         "fw-page24",
@@ -2527,23 +2528,24 @@
     },
     {
       "id": "i1-totumcalmumegypt",
-      "lemma": "The headboddylwatcher of the chempel of Isid, Totumcalmum, saith: I know thee, metherjar, I know thee, salvation boat. For we have performed upon thee... all the things which the company of the precentors... ordered concerning thee in the matter of the work of thy tombing",
+      "lemma": "I know thee, metherjar, I know thee, salvation boat.",
       "kind": "culture",
-      "certainty": "uncertain",
-      "text": "Totumcalmum、headboddylwatcher、Isis、I know thee 让宁静、守尸与埃及仪式相接。图坦卡蒙及《亡灵书》具体咒章未核，撤去“原文著名密咒”之说。",
+      "certainty": "proposal",
+      "text": "两次「我认得你」先认罐，再认船。伦敦大学学院刊《亡灵书》第99章有冥渡、船件作问及死者答名，可与此处互照。两边说话次序和对象有别；未证乔伊斯直接改写该章，也未核此处用到哪一种英译。",
       "source_ids": [
         "joyce-fp",
         "fw-page25",
         "fw-page26",
-        "fw-page27"
+        "fw-page27",
+        "ucl-book-of-dead-99"
       ]
     },
     {
       "id": "i1-dublinbrands",
-      "lemma": "Everything's going on the same... Jacob's lettercrackers and Dr Tipple's Vi-Cocoa and the Eswuards' desippated soup beside Mother Sea-gull's syrup. Meat took a drop... Coal's short but we've plenty of bog in the yard",
+      "lemma": "Jacob's lettercrackers and Dr Tipple's Vi-Cocoa and the Eswuards' desippated soup beside Mother Seagull's syrup.",
       "kind": "wordplay",
       "certainty": "proposal",
-      "text": "Jacob、Vi-Cocoa、Edwards、Seagull 等形似商标，食品、煤与泥炭并列，表现市面照常。商号拼法与药品历史未逐项核证，中文不把每个变词都校成真实商品标准名。",
+      "text": "橱窗依次摆字母饼干、可可、汤、糖浆，转而报肉跌价、煤短缺、泥炭够用、大麦又涨。四项中几项像商标，现译保变形名；商号原名与价格出处待查。",
       "source_ids": [
         "joyce-fp",
         "fw-page25",
@@ -2553,10 +2555,10 @@
     },
     {
       "id": "i1-kevinandjerry",
-      "lemma": "Kevin's just a doat with his cherub cheek, chalking oghres on walls... the devil does be in that knirps of a Jerry sometimes, the tarandtan plaidboy, making encostive inkum out of the last of his lavings and writing a blue streak over his bourseday shirt",
+      "lemma": "making encostive inkum out of the last of his lavings and writing a blue streak over his bourseday shirt.",
       "kind": "structure",
       "certainty": "proposal",
-      "text": "Kevin 的乖顺、Jerry 的涂污和墨水在叙事中相对。可联后文兄弟原型，但本句不足以证明二人各处始终等同Shaun／Shem，也不把污墨全当作者生平事实。",
+      "text": "杰瑞拿洗剩的东西调墨，再在衬衫上写出一道蓝痕；凯文在前面用粉笔往墙上写画。现译保两种书写动作，不从这两句推定兄弟在全书的固定身份。",
       "source_ids": [
         "joyce-fp",
         "fw-page25",
@@ -2566,10 +2568,10 @@
     },
     {
       "id": "i1-essieshanahan",
-      "lemma": "Essie Shanahan has let down her skirts... She's making her rep at Lanner's twicenightly. With the tabarine tamtammers of the whirligigmagees. Beats that cachucha flat",
+      "lemma": "She's making her rep at Lanner's twicenightly.",
       "kind": "allusion",
       "certainty": "proposal",
-      "text": "let down her skirts 与成年、舞台和观看相连。cachucha 处实际说 Beats that cachucha flat，不是明说她正在跳此舞；中文保胜过某舞的比较，人物身份另查。",
+      "text": "twicenightly 交代一夜两场。下句写伴奏，再说胜过卡楚恰；卡楚恰可能是参照物，不能仅凭这句断定台上舞种。",
       "source_ids": [
         "joyce-fp",
         "fw-page25",
