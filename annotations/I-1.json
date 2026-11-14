@@ -2220,34 +2220,36 @@
   "fw-i1-018-17": [
     {
       "id": "i1-claybook",
-      "lemma": "(Stoop) if you are abcedminded, to this claybook, what curios of signs (please stoop), in this allaphbed! Can you rede... its world? It is the same told of all. Many. Miscegenations on miscegenations. Tieckle. They lived und laughed ant loved end left. Forsin. Thy thingdome is given to the Meades and Porsons",
+      "lemma": "Forsin. Thy thingdome is given to the Meades and Porsons.",
       "kind": "culture",
       "certainty": "proposal",
-      "text": "abcedminded 让字母表与 absentminded 相叠，claybook 把泥土写成书。Many、Tieckle、Forsin、Meades and Porsons 可联《但以理书》墙上文字，具体引文与译名仍须逐词核对。",
+      "text": "《但以理书》5:25–28 的英王钦定本先列两次 Mene，再列 Tekel、Upharsin，释文说米底人与波斯人分得国土。这段戏改为 Many、Tieckle、Forsin，其间插入混血与生、笑、爱、离去。「物国」暂留 thingdome 的 thing 与 kingdom 双层。",
       "source_ids": [
         "joyce-fp",
         "fw-page18",
-        "fw-page19"
+        "fw-page19",
+        "bible-daniel-5-kjv"
       ]
     },
     {
       "id": "i1-twelvenidanas",
       "lemma": "In the ignorance that implies impression that knits knowledge that finds the nameform that whets the wits that convey contacts that sweeten sensation that drives desire that adheres to attachment that dogs death that bitches birth that entails the ensuance of existentiality",
       "kind": "structure",
-      "certainty": "uncertain",
-      "text": "ignorance 至 existentiality 的长链可联佛教缘起，但原文先写 death 再写 birth，末尾才到 existentiality；不宜称“精确照排十二支”。译文按眼前次序走，不借教理校顺原文。脐与 Ramasbatham 的神话指认另查。",
+      "certainty": "proposal",
+      "text": "《相应部》12.2 从无明起，经名色、触、受、爱、取、有、生而至老死。乔伊斯也从无知起，写到名形、接触、感觉、欲望与依恋，却随后写死亡、出生、存在延续。译文照原先后；这一对照可见结构呼应，直接取用哪一种经文仍待考。",
       "source_ids": [
         "joyce-fp",
         "fw-page18",
-        "fw-page19"
+        "fw-page19",
+        "sn12-2-thanissaro"
       ]
     },
     {
       "id": "i1-boustrophedon",
-      "lemma": "A hatch, a celt, an earshare the pourquose of which was to cassay the earthcrust at all of hours, furrowards, bagawards, like yoxen at the turnpaht... Futhorc",
+      "lemma": "furrowards, bagawards, like yoxen at the turnpaht.",
       "kind": "wordplay",
       "certainty": "proposal",
-      "text": "furrowards／bagawards 与 yoxen at the turnpaht 让耕牛往返和书写方向相叠；Futhorc 又指向卢恩字母。牛耕式书写可作对照，不能据相似便证明Joyce据某一刊本改写。",
+      "text": "犁沟与向后在两个造字里相接，原文接着写轭牛在地头回转。下两句也从「披挂、上马」倒成「上马、披挂」。译文留这一倒序；段内两枚转向的 F 图形见英文底本。",
       "source_ids": [
         "joyce-fp",
         "fw-page18",
@@ -2256,10 +2258,10 @@
     },
     {
       "id": "i1-middenhebrewsnakes",
-      "lemma": "A middenhide hoard of objects! Olives, beets, kimmells, dollies... Sss! See the snake wurrums everyside! Our durlbin is sworming in sneaks... Paddy Wippingham and the his garbagecans cotched the creeps",
+      "lemma": "A middenhide hoard of objects! Olives, beets, kimmells, dollies, alfrids, beatties, cormacks and daltons.",
       "kind": "allusion",
-      "certainty": "uncertain",
-      "text": "middenhide 中物名可与古字母名并听，蛇、禁果与 Paddy Wippingham 又可联驱蛇故事。字母逐项对应、丹麦语词源和圣帕特里克身份尚待证，不把近音清单写成考古事实。",
+      "certainty": "proposal",
+      "text": "前四项由橄榄、甜菜、变形名 kimmells 及娃娃组成，后四项近于姓名。此处保留列举；古字母名与这些词的逐项对应未证。后文蛇虫、禁果与帕迪仍可并读。",
       "source_ids": [
         "joyce-fp",
         "fw-page18",
@@ -2296,10 +2298,10 @@
     },
     {
       "id": "i1-doublendsjined",
-      "lemma": "every word will be bound over to carry three score and ten toptypsical readings throughout the book of Doublends Jined (may his forehead be darkened with mud who would sunder!) till Daleth, mahomahouma, who oped it closeth thereof the. Dor",
+      "lemma": "till Daleth, mahomahouma, who oped it closeth thereof the. Dor.",
       "kind": "structure",
       "certainty": "proposal",
-      "text": "Doublends Jined 可叠听 Dublin 与两端相接；three score and ten 明说七十，Daleth／Dor 容许字母与门的读法。托拉七十面传统与本句借用路径未核，不据数字独断典故。",
+      "text": "开书与关书由同一个 Daleth 担任。末尾硬把定冠词和 Dor 截开，译文以「其。门。」留断口。Doublends Jined 可并听两端拼接与 Dublin，逐字七十读法也仍在前句。",
       "source_ids": [
         "joyce-fp",
         "fw-page19",
@@ -2309,10 +2311,10 @@
     },
     {
       "id": "i1-surewashersnky",
-      "lemma": "Maye faye, she's la gaye this snaky woman!... Hohore! So it's sure it was her not we! But lay it easy, gentle mien, we are in rearing of a norewhig... Hark, the corne entreats! And the larpnotes prittle",
+      "lemma": "So it's sure it was her not we!",
       "kind": "allusion",
       "certainty": "proposal",
-      "text": "原文直说 sure it was her not we，推诿动作清楚。snky、norewhig、corne、larpnotes 让蛇、虫与乐声并现；人物身份及乐器对应仍属试读，不能把女方一概定为蛇蝎。",
+      "text": "一声断定把所做之事推给她。紧接着话音变小、变细，末了才听见 corne、larpnotes。norewhig 尚可有几种读法，暂留「诺尔维格」近音。",
       "source_ids": [
         "joyce-fp",
         "fw-page19",
