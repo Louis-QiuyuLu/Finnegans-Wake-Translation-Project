@@ -333,7 +333,7 @@
       "lemma": "Be these meer marchant taylor's fablings of a race referend with oddman rex? Is now all seenheard then forgotten?",
       "kind": "wordplay",
       "certainty": "proposal",
-      "text": "marchant taylor's 双关商贾裁缝行会（Merchant Taylors）与童话家编造（fablings）；oddman rex 结合公断人／替补工（odd man）与俄狄浦斯王（Oedipus Rex）。次句紧问「如今一切所见所闻，难道转眼便尽数遗忘？」（Is now all seenheard then forgotten?），质疑前文众说纷纭的市井证词。",
+      "text": "meer 可听成 mere，marchant taylor 可让人想到商贾裁缝。oddman rex 把英语怪人或公断人同拉丁语 rex（王）并排。俄狄浦斯一说暂留待考。seenheard 把所见与所闻挤成一字，随即问两者是否已忘。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -343,9 +343,10 @@
       "lemma": "first pharoah, Humpheres Cheops Exarchas, of their proper sins.",
       "kind": "allusion",
       "certainty": "proposal",
-      "text": "Humpheres Cheops Exarchas 嵌合 H.C.E. 首字母，将汉弗莱、埃及胡夫法老（Cheops）与拜占庭总督／主教（Exarch）叠合；前文叙述他流亡第七城 Urovivla、立下北欧杂语婚誓（For mine qvinne I thee giftake...），而翡翠岛（Emeraldilluim）万民却将自身罪责推到这位「初代法老」头上。",
+      "text": "Humpheres Cheops Exarchas 留下 H.C.E. 三个首字母。Cheops 是胡夫的希腊语名，Exarchas 可听出 exarch。控告的人要他认下他们各自的罪；their 就指这班控告者。前文把长寿系于一条带应许的诫命，可对读《以弗所书》6:2–3；该处称孝敬父母为第一条带应许的诫命，小说保留「第四」。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "ephesians-6-usccb"
       ]
     },
     {
@@ -353,9 +354,11 @@
       "lemma": "reading our Amenti in the sixth sealed chapter of the going forth by black.",
       "kind": "allusion",
       "certainty": "proposal",
-      "text": "Amenti 指古埃及冥界；going forth by black 戏仿埃及《亡灵书》原题《白昼出行之书》（Book of Going Forth by Day），并与《启示录》揭开第六印（sixth seal）之黑夜异象相拼合。",
+      "text": "巴奇译注把阿尼纸草书的有关章题译作「白昼出行」，第十七章又把 Amentet 与亡者出行并写。乔伊斯在这里把白昼拧成黑，又写第六封印。《启示录》6:12 的第六印一开，太阳变黑。两处文字可对读；确切借用版本待考。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "papyrus-ani-budge-1913-iii",
+        "revelation-6-usccb"
       ]
     },
     {
@@ -363,7 +366,7 @@
       "lemma": "Whenn the Waylayer (not a Lucalizod diocesan or even of the Glendalough see, but hailing fro' the prow of Little Britain)",
       "kind": "syntax",
       "certainty": "proposal",
-      "text": "括号以否定与转折（not ... or even ... but ...）交代拦路袭击者 Whenn the Waylayer 的来历：并非卢卡利佐德（Lucan + Chapelizod）教区或格伦达洛（Glendalough）主教辖区人氏，而是来自小不列颠街（Little Britain Street）。紧接着叙述者连用四个否定短句（No such parson. No such fender. No such lumber. No such race.）全盘推翻这段持枪拦路与壁炉围栏传闻。",
+      "text": "括号先排除 Lucalizod 教区及 Glendalough 教座，再说拦路者来自 Little Britain 的船头。下一轮叙述改口，先否认当事人个子高，再四次重复 No such。三处地名的确切对应留待核。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -373,7 +376,7 @@
       "lemma": "Haveyoucaught-emerod's temperance gateway",
       "kind": "wordplay",
       "certainty": "proposal",
-      "text": "Haveyoucaught-emerod's 谐音「你染上痔疮了吗」（Have you caught hemorrhoids / 钦定本圣经古词 emerods），同时嵌入爱尔兰翡翠岛（Emerald）与都柏林戒酒节制运动（temperance）纪念门。",
+      "text": "Haveyoucaught-emerod’s 听来像问「你长痔了吗」。temperance 让门带上禁酒的反讽，因为他身上偏有瓶酒。戒酒门是否映射都柏林实地，待另查。",
       "source_ids": [
         "joyce-fp"
       ]
