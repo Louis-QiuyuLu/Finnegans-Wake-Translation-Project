@@ -388,7 +388,7 @@
       "lemma": "Yet how lamely hobbles the hoy of his then pseudojocax axplanation",
       "kind": "wordplay",
       "certainty": "proposal",
-      "text": "段首 parasoliloquisingly 拼合阳伞（parasol）与独白（soliloquizing）；此处 pseudojocax axplanation 拼合假作戏谑的辩解（pseudo-jocular explanation）、哄骗（coax）与斧劈（axe）。涉案者辩称自己只是传票送达员（process server），拿大酒瓶（magnum bonum）磕门柱是为了开一瓶黑啤（a bottlop stoub），却遭客栈擦鞋侍役莫里斯·比恩（Maurice Behan）的证词驳斥。",
+      "text": "parasoliloquisingly 可同时听到阳伞和独白。前半供词说醉倒碰上门墩，后半才说送传票、开黑啤。pseudojocax axplanation 把假俏皮的开脱说得像斧砍。magnum bonum 在这里用来砸门，下一括号又提棍棒，器物所指仍可疑。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -398,9 +398,11 @@
       "lemma": "he dreamed that he'd wealthes in mormon halls",
       "kind": "allusion",
       "certainty": "proposal",
-      "text": "he'd wealthes in mormon halls 戏仿巴尔夫（Michael William Balfe）歌剧《波希米亚女郎》著名咏叹调〈我梦见自己住在大理石厅堂〉（I Dreamt I Dwelt in Marble Halls），将 marble 替换为摩门教／财神玛门（mormon / Mammon）。莫里斯·比恩继而作证，称门口巨响根本不像开酒瓶，倒像外国乐手（foreign musikants' instrumongs）演奏戒严《马赛曲》（martiallawsey marses）。",
+      "text": "《波希米亚女郎》第二幕，阿琳梦见大理石厅堂，唱到数不清的财富。比汉的梦把厅堂唱成 mormon halls，富贵一层还在。乔伊斯在《都柏林人》〈泥土〉又让玛丽亚唱同一节两遍。两处场景各有说唱变形；mormon 是否另借财神 Mammon，待核。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "bunn-bohemian-girl-act2",
+        "joyce-dubliners-clay"
       ]
     },
     {
@@ -408,7 +410,7 @@
       "lemma": "Filons, filoosh! Cherchons la flamme! Fammfamm! Fammfamm!",
       "kind": "allusion",
       "certainty": "proposal",
-      "text": "上文 Alphos, Burkos and Caramis 变形自《三个火枪手》的阿托斯、波尔托斯、阿拉米斯；Cherchons la flamme! 改写法国俗谚「找女人」（Cherchez la femme!），将火焰（flamme）、女人（femme）与饥饿（faim）叠合。",
+      "text": "Alphos、Burkos、Caramis 让人想到三个火枪手的名字。法语 chercher 一语从寻女人的套话拐向寻火焰。Fammfamm 把近音又叠两回，译文以「芳芳」留其声音，女人、火焰两层由注补足。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -418,7 +420,7 @@
       "lemma": "Take an old geeser who calls on his skirt.",
       "kind": "structure",
       "certainty": "proposal",
-      "text": "自此句至段末 Finny. 为嵌入正文的通俗歌舞唱段：老汉（old geeser / old grumpapar）向年轻姑娘求欢许愿，姑娘只想要彼得·罗宾逊百货店（Peter Robinson）的嫁妆现钞并嫌他太老（too dada for me to dance）；老汉暗地里却另有一位「二号姑娘」（gel number two），幻想与两女同乘梦幻救生艇兼独木舟亲热（canoodle 双关划独木舟 canoe 与搂抱温存）。末尾 Finny 兼涉 Finn、Finnegan、finny（多鱼／鱼翅）与拉丁语 finis（终结）。",
+      "text": "此处由吆喝转成说唱口吻。姑娘想置办嫁妆，老汉另藏一位，末尾又把三人放进梦船。canoodle 可听出搂抱亲热，也可借前文船景听出 canoe。Finny 一词照音收口，或兼有芬恩之名与结束语的回声，暂留待考。",
       "source_ids": [
         "joyce-fp"
       ]
