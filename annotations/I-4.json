@@ -587,7 +587,7 @@
       "lemma": "the fourbottle men, the analists",
       "kind": "wordplay",
       "certainty": "proposal",
-      "text": "四瓶客、编年分析家与 anschluss。fourbottle men 指海量饮客，analists 双关编年史家（annalists）与精神分析家（analysts），anschluss 借德语『合并／联结』描述四人串讲男女过往，存作推测（proposal）。",
+      "text": "四瓶客沿上一段四人接讲。analists 可同时听成编年与分析，anschluss 让他们把两人的先后事合并来说。窸窣至乌库库的声音与两次短喝照顺序留下。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -597,7 +597,7 @@
       "lemma": "Mrs Niall of the Nine Corsages and the old markiss",
       "kind": "allusion",
       "certainty": "proposal",
-      "text": "九袭胸花之尼尔夫人与老宅。Mrs Niall of the Nine Corsages 戏仿爱尔兰古王『九质之尼尔』（Niall of the Nine Hostages）；后文提及小教堂伊索德旁的老宅（或涉勒法努《教堂墓地旁的老宅》），存作候选（proposal）。",
+      "text": "九朵襟花近「九人质尼尔」的称号，小说里换成尼尔夫人。教堂旁老屋是否指勒法努书名，待考。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -607,7 +607,7 @@
       "lemma": "Milton's Park under lovely Father Whisperer",
       "kind": "culture",
       "certainty": "proposal",
-      "text": "耳语神父、俏姐妹与添酒言和。四人追忆学生时代在米尔敦公园（Milltown Park，都柏林耶稣会学院所在地）随耳语神父（Father Whisperer）静修、与一对俏姐妹（saucicissters）调情，随后由拉利劝和并喊出德语谐音 schenkusmore（schenk uns mehr，再给我们斟酒），存作推测（proposal）。",
+      "text": "四人往米尔敦公园静修，后又吵起来。Lully、Lolly、Lelly 各自留音。schenkusmore 可听成德英混说的添酒令；静修处具体所指待考。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -617,9 +617,10 @@
       "lemma": "securus iudicat orbis terrarum",
       "kind": "allusion",
       "certainty": "proposal",
-      "text": "拉丁断语与装死保尾。securus iudicat orbis terrarum（普世全地之审判确凿无疑）引自奥古斯丁神学名句；hagious curious encestor 嵌出 H.C.E. 首字母，写其借负鼠装死之计（playing possum）保全狐尾（brush），存作推测（proposal）。",
+      "text": "奥古斯丁《驳帕尔梅尼安书》第三卷第24节有同一句拉丁语。原处论主张脱离普世教会的人，本段夹在证据、学者断言和装死保尾之间。译文让天下作判，不另把学者之说写成史实。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "augustine-parmenian-iii-24"
       ]
     },
     {
@@ -627,7 +628,7 @@
       "lemma": "Gundogs of all breeds were beagling with renounced urbiandorbic bugles",
       "kind": "allusion",
       "certainty": "proposal",
-      "text": "汉弗莱猎场与围猎路线。猎犬伴随教廷通谕式号角（urbiandorbicioty 谐拟 Urbi et Orbi）在汉弗莱猎场（Humfries Chase）追逐老狐狸，沿途串联 Mullinahob、Peacockstown、Tankardstown、Rath、Hollockstown、Chiverstown、Loughlinstown、Nutstown 等地名，存作推测（proposal）。",
+      "text": "猎路从穆利纳霍布、孔雀镇右转大桶镇，经 Raystown、Horlockstown 又回大桶镇，继而折过 Cheeverstown、Loughlinstown、Nutstown，到 Boolies 近旁搜嗅。末后丢踪另提 Rut 丘。路线按小说次序；实地一一对应待核。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -637,9 +638,10 @@
       "lemma": "a deaf fuchser's volponism hid him close in covert",
       "kind": "wordplay",
       "certainty": "proposal",
-      "text": "猎狐遁术、乌鸦哺喂与反刍四胃。fuchser 源自德语 Fuchs（狐狸），volponism 源自意大利语 volpone（老狐狸／本·琼森剧名）；老汉如先知以利亚般获乌鸦哺喂（ravenfed），并在瘤胃、网胃、瓣胃、皱胃（反刍动物四胃）中以香料甜酒续命，存作推测（proposal）。",
+      "text": "书中猎物藏身后得乌鸦喂养。《列王纪上》17:6 里乌鸦衔食给以利亚，此处又把酒浆送进四室胃囊。译文保留狐术与胃囊的混搭，具体戏剧名称所指待考。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "bible-1kings-17-usccb"
       ]
     },
     {
@@ -647,7 +649,7 @@
       "lemma": "Vainly violence, virulence and vituperation sought wellnigh utterly to attax and abridge",
       "kind": "wordplay",
       "certainty": "proposal",
-      "text": "三 V 头韵与航运巨擘兼内衣领主。句首以 violence, virulence and vituperation 连用 v 头韵，后接四个 un- 动词，刻画反对派企图扳倒这位航运巨擘与内衣领主却徒劳无功，存作修辞解析（proposal）。",
+      "text": "Vainly、violence、virulence、vituperation 连缀头韵，随后四对动词齐下。译文用三次「暴」及成对动作补节拍。几处新造动词仍有歧义。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -657,9 +659,10 @@
       "lemma": "But the spoil of hesitants, the spell of hesitency. His atake is it ashe, tittery taw tatterytail, hasitense humponadimply",
       "kind": "allusion",
       "certainty": "proposal",
-      "text": "迟疑之猎物与 hesitency 魔咒。段末以 hesitants 与皮戈特错拼词 hesitency 呼应，收束整场围猎与审判传闻，存作推测（proposal）。",
+      "text": "hesitency 复现082.30那处错拼；1910年下院记录曾以同一拼形引述伪信。末段亦有猎获、灰、破尾与声音，译文保留问口和连响，末句细读待考。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "hansard-pigott-hesitency-1910"
       ]
     }
   ],
