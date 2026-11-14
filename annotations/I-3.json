@@ -5,7 +5,7 @@
       "lemma": "Chest Cee! 'Sdense! Corpo di barragio!",
       "kind": "sound",
       "certainty": "proposal",
-      "text": "男高音胸腔高音 C（Chest C），前接第二章末尾《皮尔斯·奥莱利歌谣》曲终余响；首字母 C.C. 呼应 H.C.E.；'Sdense 兼涉浓雾（it's dense）与旧式诅咒缩略（'Sdeath 等）；Corpo di barragio 叠合意大利语感叹词（Corpo di bacco 等）与火炮弹幕（barrage）。",
+      "text": "第二章以合唱收尾，第三章陡接胸音 C、浓雾与弹幕。是否仍是歌者发声，原句没有交代。Corpo di 的意大利语声影与 barrage 同在。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -25,9 +25,10 @@
       "lemma": "Vergobretas himself and the crowd of Caraculacticors",
       "kind": "allusion",
       "certainty": "proposal",
-      "text": "Vergobretas 见于凯撒《高卢战记》，为高卢埃杜伊人最高执政官称号；Caraculacticors 变形自不列颠抗罗首领卡拉塔库斯（Caractacus / Caratacus）；后文 zouave players of Inkermann 则呼应克里米亚战争因克尔曼战役与军中剧团演出。",
+      "text": "凯撒《高卢战记》1.16.5 在叙利斯库斯任职时写出埃杜伊人所称 Vergobretum。这里作 Vergobretas，并列吟游人家与卡拉库拉克提科客。暂留近音，具体戏仿对象待考。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "caesar-gallic-war-1-16-dcc"
       ]
     },
     {
@@ -55,7 +56,7 @@
       "lemma": "jovesday and were they? Fuitfuit.",
       "kind": "sound",
       "certainty": "proposal",
-      "text": "jovesday 指朱庇特之日（星期四，对应拉丁语 dies Iovis 与雷神之日 Thursday）；Fuitfuit 重复拉丁语 fuit（曾存在／已成过去，前应上文各人物段尾的意大利语 Ei fù、丹麦语 Han var、爱尔兰语音转 Bhi she），同时拟声轻哨。",
+      "text": "末尾先问，再落下重复的 Fuitfuit。这个拉丁语形可读作「曾在」。它又应和同段 Ei fù、Han var、Bhi she 等短尾句；译文保留反复，具体语音关系仍待详考。",
       "source_ids": [
         "joyce-fp"
       ]
