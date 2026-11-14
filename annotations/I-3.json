@@ -518,7 +518,7 @@
       "lemma": "Herr Betreffender, out for his zimmer holedigs",
       "kind": "wordplay",
       "certainty": "proposal",
-      "text": "德语 Betreffender 意为「当事人／有关人员」，zimmer holedigs 拼合德语房间（Zimmer）与英语假日／租屋（holidays / digs）。这位来自奥地利（Osterich）的商务记者下榻莱克斯利普（Laxlip，双关爱尔兰语「三文鱼跃」Leixlip 与松弛嘴唇），用夹杂破碎德语的爱尔兰土腔（broguen eeriesh myth brockendootsch），为《法兰克福支线报》（Frankofurto Siding，变形自 Frankfurter Zeitung）采写《亚当堕落案》（Der Fall Adams）。",
+      "text": "Herr Betreffender 与 Zimmer 引入德语，holedigs 又像假日与租处挤成一团。来客在三十二号住下，随后混着爱尔兰乡音与破德语写《亚当案》。Fall 同时容得下案件和堕落。付良心钱一句沿用行商作主语；末尾衣料、苏黎世回寄及金额的合读仍待核。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -528,9 +528,10 @@
       "lemma": "Humphrey's unsolicited visitor, Davy or Titus",
       "kind": "allusion",
       "certainty": "proposal",
-      "text": "汉弗莱的不速之客名为戴维或泰特斯（Davy or Titus），下文 blew some quaker's (for you! Oates!) in through the houseking's keyhole 将英国十七世纪「教皇阴谋案」伪证告密者泰特斯·奥茨（Titus Oates）与贵格会燕麦片（Quaker Oats）叠合；此人继而从上午十一点半至下午两点在门外连珠炮般叫骂。",
+      "text": "Titus 与稍后的 Oates 可拼出泰特斯·奥茨。1685 年审判记录载有奥茨就所谓教皇阴谋所作陈述。quaker’s 与 Oates 连读，又让人听见贵格燕麦。正文保留钥匙孔里的吹动，东西的形状仍不坐实。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "oates-perjury-trial-1685"
       ]
     },
     {
@@ -538,9 +539,10 @@
       "lemma": "Earwicker, that patternmind, that paradigmatic ear, receptoretentive as his of Dionysius",
       "kind": "allusion",
       "certainty": "proposal",
-      "text": "his of Dionysius 指西西里叙拉古采石场著名的「狄奥尼修斯之耳」（Ear of Dionysius）回音石窟。紧接其后的括号插叙（we have been compelled for the rejoicement of foinne loidies ... by Josephine Brewster in the collision known as Contrastations with Inkermann ...）戏仿出版编纂声明，随后引出整串辱骂诨号清单。",
+      "text": "狄奥尼修斯之耳是叙拉古一处人工石窟，当地官方介绍提到它放大回声，并将暴君偷听列为传说。此处用能接能留的耳朵引出埃尔威克抄存辱骂。括号夹入戏仿编纂说明。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "italia-ear-dionysius"
       ]
     },
     {
@@ -548,7 +550,7 @@
       "lemma": "Firstnighter, Informer, Old Fruit, Yellow Whigger",
       "kind": "structure",
       "certainty": "proposal",
-      "text": "自 Firstnighter 至段末 Deposed 的辱骂名录，若按逗号切分共 112 个短语片段；若将带有内部逗号的「You're Welcome to Waterfood, signed the Ribbonmen」计作同一条具名诨号，则共 111 项（名录内亦嵌有 And at Number Wan Wan Wan 一项）。本段句尾在 Deposed 后接连词 but，径直跨入下一段首词 anarchistically，句法并未在 Deposed 处终结。",
+      "text": "从 Firstnighter 到 Deposed，以逗号机械切分有 113 个片段。若把 signed the Ribbonmen 接在前一项作署名，则为 112 项，照此与中文逐项对看。末尾 but 把话送入下段，译文停在「可」。一一一号仍列在清单中。",
       "source_ids": [
         "joyce-fp"
       ]
