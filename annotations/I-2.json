@@ -511,20 +511,20 @@
   "fw-i2-046-01": [
     {
       "id": "i2-cheat-eerawan-clancy",
-      "lemma": "Small wonder He'll Cheat E'erawan our local lads nicknamed him When Chimpden first took the floor (Chorus) With his bucketshop store Down Bargainweg, Lower.",
+      "lemma": "He'll Cheat E'erawan",
       "kind": "wordplay",
       "certainty": "proposal",
-      "text": "He'll Cheat E'erawan 首字母构成 H.C.E.，音同“He'll cheat everyone”（人人他都骗），字形或兼涉塞缪尔·巴特勒小说《埃瑞璜》（Erewhon）。Bargainweg, Lower 似戏改都柏林下巴戈特街（Lower Baggot Street）。下文 sheriff Clancy 或指乔伊斯在《斯蒂芬英雄》与书信中提及的都柏林副治安官 John Clancy。",
+      "text": "三个词首字母仍是 H.C.E.，与前文民众所喊 Here Comes Everybody 相反相成。按声音可听出「他会骗每个人」，正文另造名号，留这层意思在注里。后两节说清算将要发生，沿歌谣口吻。",
       "source_ids": [
         "joyce-fp"
       ]
     },
     {
       "id": "i2-viking-hooker-copenhagen",
-      "lemma": "Sweet bad luck on the waves washed to our island The hooker of that hammerfast viking And Gall's curse on the day when Eblana bay Saw his black and tan man-o'-war.",
+      "lemma": "Where from? roars Poolbeg. Cookingha'pence, he bawls Donnez- [moi scampitle, wick an wipin'fampiny",
       "kind": "allusion",
       "certainty": "proposal",
-      "text": "hammerfast 兼指挪威北部港城哈默菲斯特（Hammerfest）与紧握雷神之锤；Gall 在爱尔兰语中指异族外邦人；Eblana 为托勒密地图所载都柏林古称；black and tan 兼指黑棕双色与爱尔兰独立战争时期的英军“黑棕部队”（Black and Tans）。下文 Cookingha'pence 戏改哥本哈根（Copenhagen），并夹杂英法丹挪混杂乞讨黑话。",
+      "text": "问从哪儿来，答话却将变形地名、零钱和法语式讨钱话揉在一起。第46页在 Donnez- 后折行，下一行带左方括号；现译在「施」后照样折开。各地名所指及多语原形仍待核。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -551,10 +551,10 @@
     },
     {
       "id": "i2-wellington-fusiliers-six-years",
-      "lemma": "He was joulting by Wellinton's monument Our rotorious hippopopotamuns When some bugger let down the backtrap of the omnibus And he caught his death of fusiliers, (Chorus) With his rent in his rears. Give him six years.",
+      "lemma": "With his rent in his rears. Give him six years.",
       "kind": "wordplay",
       "certainty": "proposal",
-      "text": "he caught his death of fusiliers 将英语熟语“caught his death [of cold]”（染上要命风寒）中的 cold 替换为 fusiliers（燧发枪兵）；With his rent in his rears 双关裤子后臀撕裂（rent in his rear）与拖欠房租（rent in arrears）。末句“Give him six years”是副歌众人起哄叫喊“给他判上六年！”，并非法庭陪审团的正式判决记录。",
+      "text": "rent 可指裂口或租金，rears 可兼听后身与 arrears。译文并写欠租和裤后破裂。六年是合唱喊出的刑罚，并无叙述者另报宣判。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -591,12 +591,13 @@
     },
     {
       "id": "i2-resurrect-connacht-cain",
-      "lemma": "And not all the king's men nor his horses Will resurrect his corpus For there's no true spell in Connacht or hell (bis) That's able to raise a Cain.",
+      "lemma": "And not all the king's men nor his horses Will resurrect his corpus",
       "kind": "allusion",
       "certainty": "proposal",
-      "text": "“not all the king's men nor his horses Will resurrect his corpus”化用《矮胖子》童谣末句（All the king's horses and all the king's men...）；Connacht or hell 呼应克伦威尔时期驱逐爱尔兰人的俗语“To Hell or to Connaught”；raise a Cain 兼指复活该隐（Cain）、大吵大闹（raise Cain）与举杖／阳具暗示（raise a cane）。",
+      "text": "Grover 编《鹅妈妈》页79的亨普蒂童谣写国王的马与人无法把他拼回去。此曲一开头便唱亨普蒂，章末反转人、马的次序，又从拼合改成复活尸身。末行 raise a Cain 还可听出闹事，也可近听 cane，译名先留该隐。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "grover-mother-goose-humpty"
       ]
     }
   ]
