@@ -78,7 +78,7 @@
       "lemma": "the Haberdasher, the two Curchies and the three Enkelchums in their Bearskin ghoats!",
       "kind": "wordplay",
       "certainty": "proposal",
-      "text": "将公园奇遇化作鬼故事（ghoatstory，兼含山羊 goat 与幽灵 ghost）：Haberdasher（针线杂货商）指 HCE，two Curchies（两个行屈膝礼 curtsy／教堂 church 的姑娘）指两名少女，three Enkelchums in their Bearskin ghoats（三个戴熊皮帽／穿熊皮山羊大衣的脚踝伙伴／外孙）指三名士兵。",
+      "text": "人数依次为一位杂货商、两个 Curchies、三个 Enkelchums。Curchies 可近听 curtsy 或 church，正文先留声音；一、二、三可与公园故事的人数互读，具体身份仍待证。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -108,7 +108,7 @@
       "lemma": "The first Humphrey's latitudinous baver with puggaree behind",
       "kind": "culture",
       "certainty": "proposal",
-      "text": "初代汉弗莱的服饰清单以宽边海狸礼帽（latitudinous baver，即 beaver hat，后挂印度式防晒帽巾 puggaree）领起，依次列出四马挽具式领结（fourinhand bow）、宽大礼服大衣（elbaroom surtout）、姜黄色裤子（unmansionables）、石板灰雨伞、粗呢大衣（woolselywellesly，叠合 Wolseley 与 Wellesley 两位名将）与决斗长手套。",
+      "text": "宽帽后垂帽巾，接领结、外套、姜黄裤、伞、粗毛衣和钮扣，再到套在手上的长手套。芬德林钮扣依 finndrinn knopfs 留音，和上一章所见芬德里尼称名是否相关尚待核。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -118,9 +118,10 @@
       "lemma": "the gauntlet upon the hand which in an hour not for him solely evil had struck down the might he mighthavebeen d'Esterre",
       "kind": "allusion",
       "certainty": "proposal",
-      "text": "指 1815 年丹尼尔·奥康奈尔（Daniel O'Connell）在决斗中击毙都柏林市政官诺科特·德埃斯特（Norcot d'Esterre）一事（奥康奈尔事后曾戴黑手套忏悔）；此处将汉弗莱的长手套置于击倒德埃斯特的那只手上。段末 tingmount 指都柏林维京议事丘（Thingmount），Prigged 双关偷窃／剽窃与抓获。",
+      "text": "爱尔兰国家图书馆藏约1815年版画著录，记丹尼尔·奥康奈尔与约翰·德埃斯特决斗，后者伤重。它可供此处姓氏与击倒动作对读。正文借手与手套串起故事，黑手套忏悔惯例尚未证。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "nli-oconnell-desterre-duel-print"
       ]
     }
   ],
