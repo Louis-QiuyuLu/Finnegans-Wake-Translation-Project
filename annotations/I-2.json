@@ -386,12 +386,13 @@
   "fw-i2-042-17": [
     {
       "id": "i2-lubeen-eleutheriodendron",
-      "lemma": "This, more krectly lubeen or fellow—me—lieder was first poured forth where Riau Liviau riots and col de Houdo humps, under the shadow of the monument of the shouldhavebeen legislator (Eleutheriodendron! Spare, woodmann, spare!)",
+      "lemma": "(Eleutheriodendron! Spare, woodmann, spare!)",
       "kind": "allusion",
       "certainty": "proposal",
-      "text": "lubeen 源自爱尔兰语 luibín（叠句对唱歌谣），fellow—me—lieder 双关英语 Follow my leader 与德语艺术歌曲（Lieder）。Riau Liviau 与 col de Houdo 为利菲河与霍斯角（Howth）变形。Eleutheriodendron 由希腊语 eleutheria（自由）与 dendron（树）合成，“Spare, woodmann, spare!”戏拟乔治·波普·莫里斯（George Pope Morris）诗作《樵夫，手下留情》（Woodman, Spare That Tree!）。",
+      "text": "莫里斯诗首行请樵夫饶那棵树。乔伊斯在相近呼告前加 Eleutheriodendron，可拆听自由与树。中文沿「樵夫，手下留情」保呼告；歌类与地名的具体对应待核。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "morris-woodman-rpo"
       ]
     },
     {
@@ -436,20 +437,20 @@
     },
     {
       "id": "i2-rann-catalog-persse-oreilly",
-      "lemma": "Some vote him Vike, some mote him Mike, some dub him Llyn and Phin while others hail him Lug Bug Dan Lop, Lex, Lax, Gunne or Guinn. Some apt him Arth, some bapt him Barth, Coll, Noll, Soll, Will, Weel, Wall but I parse him Persse O'Reilly else he's called no name at all.",
+      "lemma": "Some vote him Vike, some mote him Mike, some dub him Llyn and Phin",
       "kind": "structure",
       "certainty": "proposal",
-      "text": "rann 为爱尔兰语“诗节／四行诗”；the treeth we tale of live in stoney 并置树（tree）与石（stone）。紧接着通过单音节押韵名录罗列主人公各色化名，最终定名为 Persse O'Reilly（音同法语 perce-oreille“蠼螋／耳夹子虫”，呼应前文 Earwicker）。",
+      "text": "列名由 Vike／Mike 起，以 Persse O’Reilly 定音。现译留这些短名的声形及名称逐个冒出的节拍。结名可近听法语 perce-oreille，呼应前文蠼螋；具体语音借合仍待核。",
       "source_ids": [
         "joyce-fp"
       ]
     },
     {
       "id": "i2-thunderword-two",
-      "lemma": "The (klikkaklakkaklaskaklopatzklatschabattacreppycrottygraddaghsemmihsammihnouithappluddyappladdypkonpkot!). { | Ardite, arditi! Music cue. \"The Ballad of Persse O'Reilly.\"",
+      "lemma": "Music cue. \"The Ballad of Persse O'Reilly.\"",
       "kind": "sound",
       "certainty": "proposal",
-      "text": "括号内为全书第二记百字母雷鸣词，以密集的爆破音与拍击拟声词模拟玻璃碎裂与全场鼓掌轰鸣（末尾 appluddyappladdypkonpkot 嵌 applaud）。雷鸣词之后，1939年版与 Faded Page 底本在第44页底部印有四小节五线谱及舞台音乐提示“{ | Ardite, arditi! Music cue. \"The Ballad of Persse O'Reilly.\"”（Ardite, arditi 为意大利语“敢死队员们，拿出胆色来”；Faded Page 底本以图像 persseoreilly.jpg 呈现乐谱，本项目文本仅收录文字提示与曲名，不渲染乐谱图像）。",
+      "text": "第44页先写破玻璃声和雷鸣词，再列演奏提示、曲名及谱图。线上此谱收在本章「全章英文」区，第45页歌词随其后。中文分段留文字提示和曲名。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -458,30 +459,30 @@
   "fw-i2-045-01": [
     {
       "id": "i2-humpty-dumpty-crumple",
-      "lemma": "Have you heard of one Humpty Dumpty How he fell with a roll and a rumble And curled up like Lord Olofa Crumple By the butt of the Magazine Wall",
+      "lemma": "And curled up like Lord Olofa Crumple",
       "kind": "allusion",
       "certainty": "proposal",
-      "text": "歌谣首节将童谣人物矮胖子（Humpty Dumpty）从墙头跌落与凤凰公园弹药库高墙（Magazine Wall）并置；Lord Olofa Crumple 似拼合都柏林维京国王奥拉夫（Olaf）与奥利弗·克伦威尔（Oliver Cromwell，戏作 Crumple“蜷缩／起皱”）。",
+      "text": "现译并置童谣人名与爵爷的变形名。Crumple 与蜷缩呼应，也可近听 Cromwell；Olofa 所指待考。高墙在词中是坠下之后挨着的地方，原句没说他从哪儿跌落。",
       "source_ids": [
         "joyce-fp"
       ]
     },
     {
       "id": "i2-king-castle-green-mountjoy",
-      "lemma": "He was one time our King of the Castle Now he's kicked about like a rotten old parsnip. And from Green street he'll be sent by order of His Worship To the penal jail of Mountjoy",
+      "lemma": "And from Green street he'll be sent by order of His Worship",
       "kind": "allusion",
       "certainty": "proposal",
-      "text": "King of the Castle 指儿童占高地游戏“我是城堡王”，亦双关都柏林城堡。歌谣以将来时（he'll be sent）预言或咒骂他将奉法官大人（His Worship）之命，从都柏林绿街法庭（Green Street）被押往芒特乔伊监狱（Mountjoy Prison）；此系歌谣中的戏谑诅咒，并非已发生的司法记录。",
+      "text": "这是歌中的将来时。先出法官命令，再从绿街押送，合唱回环芒特乔伊的牢与 joy。译文用「牢／陶陶」拾回听觉连带。",
       "source_ids": [
         "joyce-fp"
       ]
     },
     {
       "id": "i2-fafafather-schemes",
-      "lemma": "He was fafafather of all schemes for to bother us Slow coaches and immaculate contraceptives for the populace, Mare's milk for the sick, seven dry Sundays a week, Openair love and religion's reform",
+      "lemma": "He was fafafather of all schemes for to bother us",
       "kind": "wordplay",
       "certainty": "proposal",
-      "text": "fafafather 以口吃模拟“百般烦人花招的始作之父”（改写《创世记》4:20-21“一切……之人的祖师”句式）。immaculate contraceptives 将天主教“圣母无染原罪”（Immaculate Conception）与避孕用具（contraceptives）拼合；seven dry Sundays a week 戏指周日禁酒规定。",
+      "text": "「爹、爹、爹」对应首字反复，后接车、避孕具、马奶、禁酒主日、露天恋爱与宗教改革。immaculate 可兼听无玷受孕，译作「无玷避孕具」。",
       "source_ids": [
         "joyce-fp"
       ]
