@@ -279,52 +279,54 @@
   "fw-i2-038-09": [
     {
       "id": "i2-cad-wife-bareniece",
-      "lemma": "Our cad's bit of strife (knee Bareniece Maxwelton) with a quick ear for spittoons (as the aftertale hath it) glaned up as usual with dumbestic husbandry (no persicks and armelians for thee, Pomeranzia!) but, slipping the clav in her claw, broke of the matter among a hundred and eleven others in her usual curtsey",
+      "lemma": "knee Bareniece Maxwelton",
       "kind": "wordplay",
       "certainty": "proposal",
-      "text": "bit of strife 为伦敦考克尼押韵俚语“妻子”（trouble and strife = wife）；knee Bareniece Maxwelton 戏改婚前本姓（née），拼合苏格兰民歌《安妮·劳里》（Annie Laurie）中的地名 Maxwelton 与古埃及王后名 Berenice。persicks and armelians 指桃（persica）与杏（armeniaca）。她在一百一十一桩闲事中将丈夫夜里所说传给神父。",
+      "text": "knee 近似表示婚前姓名的 née。Maxwelton 也见于《安妮·劳里》歌谱首句，本段稍后又提及歌名。保留姓氏与歌名照应；最初的歌谱及乔伊斯所据版本仍待考。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "msstate-annie-laurie-score"
       ]
     },
     {
       "id": "i2-browne-nolan-baldoyle",
-      "lemma": "it was this overspoiled priest Mr Browne, disguised as a vincentian, who, when seized of the facts, was overheard, in his secondary personality as a Nolan",
+      "lemma": "was overheard, in his secondary personality as a Nolan",
       "kind": "allusion",
       "certainty": "proposal",
-      "text": "Browne 与 Nolan 借都柏林书商兼印书局“布朗与诺兰”（Browne and Nolan）之名，同时呼应诺拉的乔尔达诺·布鲁诺（Giordano Bruno of Nola）。神父在鲍尔多伊尔（Baldoyle，都柏林北郊赛马场）向俗家教师 Philly Thurnston 低声转述传闻（Crookedribs confidentials 借亚当肋骨造夏娃之典指妇人私房密话）。",
+      "text": "此处同一位布朗神父又挂诺兰之名。实际接话者是俗家教员菲利。叙述者先说偶然听见，旋即质疑「偶然」。诺兰的其他暗引待证。",
       "source_ids": [
         "joyce-fp"
       ]
     },
     {
       "id": "i2-winny-widger-baldoyle",
-      "lemma": "when the classic Encourage Hackney Plate was captured by two noses in a stablecloth finish, ek and nek, some and none, evelo nevelo, from the cream colt Bold Boy Cromwell after a clever getaway by Captain Chaplain Blount's roe hinny Saint Dalough, Drummer Coxon, nondepict third, at breakneck odds, thanks to you great little, bonny little, portey little, Winny Widger!",
+      "lemma": "was captured by two noses in a stablecloth finish",
       "kind": "culture",
       "certainty": "proposal",
-      "text": "此句以赛马报道腔调虚构鲍尔多伊尔赛场冲刺：骑师 Winny Widger 策骑“圣达洛”（Saint Dalough，都柏林北郊圣杜拉赫教堂 St Doulagh's 变形）以两鼻之微击败“勇敢男孩克伦威尔”（Bold Boy Cromwell），鼓手考克森（Drummer Coxon）位列面目模糊的第三。此为小说戏拟赛况，不作真实历史赛史记录。",
+      "text": "叙述写两鼻之差，接着明列考克森第三。暂按圣达洛胜过奶油色小公马理解。stablecloth 与后面的挨颈连写，译作挤在一张马毯下；此处只核小说里的赛况。",
       "source_ids": [
         "joyce-fp"
       ]
     },
     {
       "id": "i2-treacle-tom-frisky-shorty",
-      "lemma": "of the name of Treacle Tom as was just out of pop following the theft of a leg of Kehoe, Donnelly and Packenham's Finnish pork and his own blood and milk brother Frisky Shorty, (he was, to be exquisitely punctilious about them, both shorty and frisky) a tipster, come off the hulks, both of them awful poor, what was out on the bumaround for an oofbird game",
+      "lemma": "following the theft of a leg of Kehoe, Donnelly and Packenham's Finnish pork",
       "kind": "culture",
       "certainty": "proposal",
-      "text": "两名底层流民 Treacle Tom（糖蜜汤姆）与 Frisky Shorty（欢蹦矮子）登场。Kehoe, Donnelly and Packenham 为都柏林腌肉商行名号；out of pop 指当铺或班房出狱，hulks 指旧时充当水上监狱的废船，oofbird 俚语指有钱可诈的肥羊。",
+      "text": "两人履历分开：偷猪腿后出来的是糖蜜汤姆，刚从旧囚船下来的报马料人是欢蹦矮子。两人都穷，正找机会弄钱。商号和钱币面值待查。",
       "source_ids": [
         "joyce-fp"
       ]
     },
     {
       "id": "i2-mr-adams-case",
-      "lemma": "while the Seaforths was making the colleenbawl, to ear the passon in the motor clobber make use of his law language (Edzo, Edzo on), touchin the case of Mr Adams what was in all the sundays about it which he was rubbing noses with and having a gurgle off his own along of the butty bloke in the specs.",
+      "lemma": "while the Seaforths was making the colleenbawl",
       "kind": "allusion",
       "certainty": "proposal",
-      "text": "the colleenbawl 戏改迪翁·布西科（Dion Boucicault）名剧与歌曲《科琳·鲍恩》（The Colleen Bawn）。两名游民听见穿摩托服饰的牧师与戴眼镜的矮胖同伴边喝边用法律腔调谈论星期日报纸上的“亚当斯先生案”（the case of Mr Adams，或兼涉人类始祖亚当），流言遂传入市井游民之耳。",
+      "text": "colleenbawl 近布西科剧名 The Colleen Bawn，又像姑娘大叫。现译「科琳叫」留这层声响。南佛罗里达大学藏提示本可核剧名；赛场实际吹奏何曲待考。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "usf-colleen-bawn-promptbook"
       ]
     }
   ],
