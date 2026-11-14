@@ -184,7 +184,7 @@
       "lemma": "The house of Atreox is fallen indeedust (Ilyam, Ilyum! Maeromor Mournomates!)",
       "kind": "allusion",
       "certainty": "proposal",
-      "text": "Atreox 叠合古希腊悲剧阿特柔斯家族（House of Atreus）与公牛（ox / 拉丁语 atrox 残酷）；indeedust 将 indeed 与 into dust（化为尘土）嵌合；Ilyam, Ilyum 呼应特洛伊古称伊利昂（Ilium）；Maeromor Mournomates 叠合拉丁语哀伤（maeror）、爱尔兰语大哀（mór）与同悲的伙伴（mourn-mates）。",
+      "text": "Atreox 中可听阿特柔斯，也看得见 ox，正文暂合成「阿特柔牛」。倒塌，成尘，随后又起，把上一段末的问话接到本段。伊利亚姆与同哀客的具体借词待考。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -204,9 +204,10 @@
       "lemma": "Inn the days of the Bygning would our Traveller remote, unfriended, from van Demon's Land",
       "kind": "allusion",
       "certainty": "proposal",
-      "text": "Inn the days of the Bygning 戏仿《创世记》开篇（In the beginning），嵌客栈（Inn）与丹麦语／挪威语「建造、大厦」（bygning）；remote, unfriended 化用奥利弗·戈德史密斯长诗《漫游者》（The Traveller）首行「Remote, unfriended, melancholy, slow」（后文 Mr Melancholy Slow 再度呼应）；van Demon's Land 指塔斯马尼亚旧称范迪门之地（Van Diemen's Land，昔日流放地）。",
+      "text": "戈德史密斯〈漫游者〉首行逐个写遥远、无友、忧郁、迟慢。乔伊斯先把前两项给 Traveller，后两项挪到 Mr Melancholy Slow。正文对应译出两处。Bygning 先作草创读，地名与作者用本仍待考。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "goldsmith-traveller-ecpa"
       ]
     },
     {
@@ -214,7 +215,7 @@
       "lemma": "Kiwasti, kisker, kither, kitnabudja?",
       "kind": "wordplay",
       "certainty": "proposal",
-      "text": "紧接亚里士多德「形式因」（formal cause）追问之后的一串跨语种疑问词，拟印地语／乌尔都语及斯拉夫语系疑问句式（为何、何人、何处、多少）；段末四方回应（Armagh、Clonakilty、Deansgrange、Barna）分别代表爱尔兰北、南、东、西四省，收束于 porktroop（叠合 park troop 公园巡兵与 pork 猪群）。",
+      "text": "追问形式因之后，还有连串地点和身份问题。几句混成问语暂留近音。段末按阿马、克洛纳基尔蒂、迪恩斯格兰奇、巴尔纳的次序应答。porktroop 可兼听猪群、巡队与先前的公园故事。",
       "source_ids": [
         "joyce-fp"
       ]
