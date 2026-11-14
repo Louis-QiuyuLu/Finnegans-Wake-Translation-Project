@@ -5,7 +5,7 @@
       "lemma": "lililiths undeveiled",
       "kind": "allusion",
       "certainty": "proposal",
-      "text": "泪园困狮与尼罗河睡莲。字面写泪园（teargarten）困狮追忆尼罗河睡莲；teargarten 谐音德语 Tiergarten（动物园，或指柏林蒂尔加滕，或指都柏林凤凰公园动物园），睡莲与尼罗河亦引发伊西斯或莉莉丝之联想，存作候选推测（proposal）。",
+      "text": "开头借园中狮回忆尼罗河的睡莲，转到受围人仍梦揭纱的 lililiths，却不知有人守着。teargarten 里仍听得见动物园 Tiergarten，也多出泪声。哪座园、何种神话联系，暂留待考。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -15,7 +15,7 @@
       "lemma": "The teak coffin, Pughglasspanelfitted, feets to the east",
       "kind": "culture",
       "certainty": "proposal",
-      "text": "柚木棺椁与玻璃嵌板。字面写镶有 Pugh 玻璃嵌板的柚木棺椁足朝东方安放，并提及莫耶尔塔（Moyelta）与内伊湖（Lough Neagh）；或借都柏林玻璃商名号与基督教面东候复活葬俗构拟葬礼场景，存作推测（proposal）。",
+      "text": "柚木棺嵌 Pugh 玻璃板，足朝东，稍后才入场；委员会先给的是暂墓。两件物事在叙述中先后有别。Pugh 是否影射玻璃商，面东方位是否指向某项葬俗，仍待核。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -25,7 +25,7 @@
       "lemma": "like the erst curst Hun in the bed of his treubleu Donawhu.",
       "kind": "allusion",
       "certainty": "proposal",
-      "text": "匈奴单于与多瑙河床。字面以受咒匈奴人（Hun）卧于深蓝多瑙河（treubleu Donawhu，兼谐法语 true blue 与爱尔兰姓氏 Donoghue）河床设喻；传统传说常联想到阿提拉河葬故事，存作候选推测（proposal）。",
+      "text": "Hun 睡在 Donawhu 的床里，与眼前人横卧作比。Donawhu 里可听出多瑙和姓氏 Donoghue，treubleu 则近 true blue。阿提拉与河葬只是待查读法。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -35,7 +35,7 @@
       "lemma": "underground heaven, or mole's paradise which was probably also an inversion of a phallopharos",
       "kind": "allusion",
       "certainty": "proposal",
-      "text": "倒置阳具灯塔与拉雪兹神父。phallopharos 拼合阳具（phallus）与灯塔（Pharos）；Mgr Peurelachasse 戏拟巴黎拉雪兹神父公墓（Père Lachaise）之名，存作词形双关推测（proposal）。",
+      "text": "地下天、鼹鼠乐园、倒灯塔叠在一起，phallopharos 又把阳具接到灯塔上。Peurelachasse 可让人想到 Père Lachaise，所指仍留推测。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -45,9 +45,22 @@
       "lemma": "stone slab with the usual Mac Pelah address of velediction",
       "kind": "allusion",
       "certainty": "proposal",
-      "text": "麦比拉洞辞别铭文与 skidoo。Mac Pelah 谐音《创世记》族长墓穴麦比拉洞（Machpelah）；adamelegy 拼合亚当与哀歌（elegy）；句末以俚语 skidoo（快滚）收束碑文，存作推测（proposal）。",
+      "text": "《创世记》23:17–20 写亚伯拉罕购得麦比拉田与洞，安葬撒拉。小说把 Mac Pelah 写得像姓氏，又以逐客声收碑文。adamelegy 可听出亚当和哀歌。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "bible-genesis-23-usccb"
+      ]
+    },
+    {
+      "id": "i4-seven-towerettes",
+      "lemma": "the beauchamp, byward, bull and lion, the white, the wardrobe and bloodied",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "连同 heptarchy 一词，译文把牛与狮分列，合成七名。伦敦塔管理计划的图上可核博尚、拜沃德、白及血塔，Historic England 登记还列衣橱塔、狮塔。此处照小说词形留「牛」，它是否兼带别塔的变音仍待考。",
+      "source_ids": [
+        "joyce-fp",
+        "hrp-tower-london-plan",
+        "historic-england-tower-london"
       ]
     }
   ],
