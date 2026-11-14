@@ -431,9 +431,10 @@
       "lemma": "Meirdreach an Oincuish! But a new complexion was put upon the matter",
       "kind": "wordplay",
       "certainty": "proposal",
-      "text": "爱尔兰语詈词与钉鞋费斯蒂。Meirdreach 为爱尔兰语『娼妓』，Oincuish 音近爱尔兰语 óinseach（傻女）或金币／苦痛词形；后文 Pegger Festy（钉鞋匠费斯蒂）借布立吞语译员当庭起誓，存作推测（proposal）。",
+      "text": "Ó Dónaill 词典释 meirdreach 为娼妓。Oincuish 仍留原音，是否近 óinseach 待核。费斯蒂随后经布立吞语通译起誓，正文保留起誓前的混语声音。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "odonaill-meirdreach"
       ]
     },
     {
@@ -441,7 +442,7 @@
       "lemma": "relics of the bones of the story bouchal that was ate be Cliopatrick (the sow) princess of parked porkers",
       "kind": "allusion",
       "certainty": "proposal",
-      "text": "母猪克娄帕特里克与童子遗骨。Cliopatrick 拼合克娄巴特拉（Cleopatra）与圣帕特里克（Patrick），bouchal 源自爱尔兰语 buachaill（男孩），Dundalgan 指爱尔兰古地名敦达尔甘（Dundalk），存作词形解析（proposal）。",
+      "text": "故事小子先让母猪吃掉，此处再援引遗骨来起誓。Cliopatrick 可听出 Cleopatra 与 Patrick；Tierney 也在句中反复，译文保留人名音形。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -451,9 +452,10 @@
       "lemma": "wassailhorn tot of iskybaush",
       "kind": "culture",
       "certainty": "proposal",
-      "text": "甘露杯、常青之地与生命之水。amreeta 对应梵语甘露（Amrita），Tyre-nan-Og 对应爱尔兰神话常青乐土（Tír na nÓg），iskybaush 拟音爱尔兰语威士忌『生命之水』（uisce beatha），存作推测（proposal）。",
+      "text": "爱尔兰语 uisce beatha 即威士忌，可同 iskybaush 对读。前文将 amreeta 放进杯里，Tyre-nan-Og 又落在诸世界的誓词中。各语回声并列，确切组合待考。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "odonaill-uisce"
       ]
     },
     {
@@ -461,7 +463,7 @@
       "lemma": "The hilariohoot of Pegger's Windup cumjustled as neatly with the tristitone of the Wet Pinter's as were they isce et ille equals of opposites",
       "kind": "allusion",
       "certainty": "proposal",
-      "text": "欢笑与悲调的对立重合。hilariohoot（狂喜欢呼）与 tristitone（凄凉悲调）对举，后文『由同一自然或精神力量演化为相反相等之两极，借相克之结合再度聚首』化用布鲁诺与库萨的尼古拉之对立面重合哲思，存作推测（proposal）。",
+      "text": "一声笑、一调悲彼此挤合。叙述说两极同源，借相斥再聚，接下来仍说两位命途不同。具体哲学文本出处待核。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -471,7 +473,7 @@
       "lemma": "Gentia Gemma of the Makegiddyculling Reeks",
       "kind": "wordplay",
       "certainty": "proposal",
-      "text": "月相计数闺秀与麦克吉利库迪山岭。a pairless trentene, a lunarised score 以三十减一双（二十八）及月相周期指代前排闺秀；stincking thyacinths 兼含插入（sticking）与恶臭（stinking）风信子之反讽；后文 Gentia Gemma of the Makegiddyculling Reeks 戏拟爱尔兰最高山脉麦克吉利库迪山岭（MacGillycuddy's Reeks），存作推测（proposal）。",
+      "text": "pairless trentene 与下文 twofromthirty 可以相参，后者明写三十减二。开头另有 lunarised score，译文保留月数的怪语。臭风信子兼带插花与气味；山名照变形留音。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -481,7 +483,7 @@
       "lemma": "the four justicers laid their wigs together, Untius, Muncius, Punchus and Pylax but could do no worse than promulgate their standing verdict of Nolans Brumans",
       "kind": "allusion",
       "certainty": "proposal",
-      "text": "四位大法官与 Nolans Brumans 裁决。Untius、Muntius、Punchus、Pylax 四名法官暗合爱尔兰四省与本丢·彼拉多（Pontius Pilate）；Nolans Brumans 双关都柏林书商名号（Browne and Nolan）、布鲁诺（Nolan）与法律术语撤诉（nolle prosequi），存作推测（proposal）。",
+      "text": "四法官按底本写作 Untius、Muncius、Punchus、Pylax。Nolans Brumans 像一声裁词，译文留音，接写金不受罚出庭。书商、哲人和法律拉丁语的联系仍待核。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -491,7 +493,7 @@
       "lemma": "Shun the Punman!: safely and soundly soccered that fenemine Parish Poser",
       "kind": "wordplay",
       "certainty": "proposal",
-      "text": "避开双关犯与醉战暗宅。Shun the Punman! 谐拟『避开执笔人谢姆』（Shem the Penman），群女将被告踢出法庭轰入 Drinkbattle's Dingy Dwelling（戏拟谢姆的墨瓶居 Inkottle House）；其后 he shat in 保留排泄字面，也可听作 he sat in。正文暂取排泄一层，zoo／dun 原词并存，其他音形关系待考。",
+      "text": "Shun the Punman! 可同别处 Shem the Penman 唱名对听。女辩士像踢球般把人赶回醉战暗宅。he shat in 留排泄一层，也可听近 sat in。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -501,7 +503,7 @@
       "lemma": "Hon! Verg! Nau! Putor! Skam! Schams! Shames!",
       "kind": "wordplay",
       "certainty": "uncertain",
-      "text": "七重羞耻呼喝。段末并列七个近音感叹词，其中 Skam、Schams、Shames 明显对应斯堪的纳维亚语、德语及英语『羞耻』，Hon、Putor 或涉法语 honte（羞耻）与拉丁语 putor（恶臭），其余词源尚存多解（uncertain）。",
+      "text": "原文依次七声。译文前六声暂取音，最后以「羞」落地。Skam、Schams 可联想到北欧语和德语的羞耻义，其余拆解待考。",
       "source_ids": [
         "joyce-fp"
       ]
