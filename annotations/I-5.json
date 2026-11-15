@@ -178,9 +178,10 @@
       "lemma": "Habes aures et num videbis? Habes oculos ac mannepalpabuat? Tip!",
       "kind": "allusion",
       "certainty": "proposal",
-      "text": "原文在此提议抛开把戏（drop this jiggerypokery）、开门见山（talk straight turkey），并对比双耳与双目之不可尽信。两句拉丁文变形问句“Habes aures et num videbis? Habes oculos ac mannepalpabuat?”化用《圣经》（如《马可福音》8:18“Having eyes, see ye not? and having ears, hear ye not?”），将耳、目、鬼魂摸索（mannepalpabuat = manes + palpabunt）错位交织。研究者或联系爱德华·沙利文爵士（Sir Edward Sullivan）《凯尔经》导论的古文字学考辨体裁。",
+      "text": "《马可福音》8:18 并举有眼不见、有耳不听。此处先问有耳能看么，又问有眼能摸么，把耳、目与触觉换了位置。mannepalpabuat 余音难定，中文暂落在「摸」。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "bible-mark-8-usccb"
       ]
     },
     {
@@ -188,7 +189,7 @@
       "lemma": "I am a worker, a tombstone mason, anxious to pleace averyburies and jully glad when Christmas comes his once ayear. You are a poorjoist, unctuous to polise nopebobbies and tunnibelly soully when 'tis thime took o'er home, gin.",
       "kind": "wordplay",
       "certainty": "proposal",
-      "text": "“我”与“你”的对立：我是劳工、墓碑石匠（tombstone mason），巴望讨好所有葬者／众人（pleace averyburies = please everybody + buries），盼一年一度的圣诞节；你是寒酸乔伊斯／资产者（poorjoist = poor Joyce + bourgeois），油滑讨好警察（polise nopebobbies），打烊喝杜松子酒时挺着大肚皮（tunnibelly）。随后转入对信纸字行走向的描写：字行纵横交错，先用灯烟墨与黑刺李木棒（shillelagh）画格，再头尾相接来回书写，兼具古代耕地式往复书写（boustrophedon）与近代省纸纵横交叠书写（cross-writing）的特征。",
+      "text": "墓碑石匠的 averyburies 挤进葬者与人人，poorjoist 可听出贫穷、Joyce 和 bourgeois，暂用「穷乔士」。下一段先写南北、西东两组交叉行，再写折返的笔路；省纸与测地均由叙述者提出。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -198,7 +199,7 @@
       "lemma": "So why, pray, sign anything as long as every word, letter, penstroke, paperspace is a perfect signature of its own?",
       "kind": "structure",
       "certainty": "proposal",
-      "text": "前文区分造纸与吸墨原料（沙子、乌贼骨粉 pounce powder、吸水纸、软布）及埋入地下后粘附的泥土杂质（accretions of terricious matter），继而讨论信末下午茶渍（teatimestained terminal）。针对博因河战役前后不常在信末签名的习惯，叙述者提出核心书学论断：只要每一个词、每一个字母、每一道笔划、每一寸纸面留白本身就是完美签名，便无需另署姓名；正如认出真朋友靠其私人笔触与举止习惯，远胜于看他的鞋履。",
+      "text": "纸面先有沙、扑粉等，后来又沾泥。茶渍可读作指印、刻意记号或拙笔；叙述者援引博因河战役前后的署名习惯，转而把词、字、笔画和纸空逐一读作签名。这项历史习惯仍待独立核证。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -208,7 +209,7 @@
       "lemma": "we grisly old Sykos who have done our unsmiling bit on 'alices, when they were yung and easily freudened, in the penumbra of the procuring room",
       "kind": "allusion",
       "certainty": "proposal",
-      "text": "精神分析话语戏拟：“grisly old Sykos”（阴森的老精神分析客，psychos）在暗室半影中诊治“yung and easily freudened”（年轻且易受弗洛伊德式惊吓，嵌 Jung 与 Freud 姓氏）的爱丽丝们，指出在此类语境中“父亲”未必总是（is not always）那位替我们结清账单的木讷亲属。紧接其后，原文又给出另一套马克思主义与俄国革命式的政治解读（引《我曾是一名将军》：迈克尔神父等于旧政权，玛格丽特代表社会革命，蛋糕即党费，谢谢你即全民感恩，并提斯巴达克斯）。",
+      "text": "yung 与 freudened 将年轻、受惊缠进 Jung 和 Freud 的音形。先假演精神分析，随后又推销一套革命寓意。书中读法各依说话者，尚无外部证据确定《我当过总将军》的出处。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -218,9 +219,10 @@
       "lemma": "were the Pythagorean sesquipedalia of the panepistemion, however apically Volapucky, grunted and gromwelled, ichabod, habakuk, opanoff, uggamyg, hapaxle, gomenon, ppppfff",
       "kind": "wordplay",
       "certainty": "proposal",
-      "text": "段末以长反问句将两种极端语域对调：若床单间喘息吐出的肉欲俚语竟由教区执事、形而上学家与律师宣讲，而全学术殿堂（panepistemion）里毕达哥拉斯式的尺半长词（sesquipedalia，出自贺拉斯《诗艺》）、沃拉普克人造语（Volapucky）与罕用孤词（hapaxle, gomenon = 希腊语 hapax legomenon）反倒在乡间木栅、民居后、死巷或破麻袋下咕哝咆哮，人类行当与繁衍将置于何地。",
+      "text": "贺拉斯《诗艺》第97行用 sesquipedalia verba 指尺半长词。这里让学堂长词钻进死巷、麻袋，同时让床间俚语上讲台。hapaxle、gomenon 分着念又近 hapax legomenon，译文留两截音节。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "horace-ars-poetica-97"
       ]
     }
   ],
