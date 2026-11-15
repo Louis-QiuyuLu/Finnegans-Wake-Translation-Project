@@ -5,7 +5,7 @@
       "lemma": "Shaun Mac Irewick, briefdragger, for the concern of Messrs Jhon Jhamieson and Song, rated one hundrick and thin per storehundred on this nightly quisquiquock of the twelve apostrophes, set by Jockit Mic Ereweak.",
       "kind": "structure",
       "certainty": "proposal",
-      "text": "第六章序言：原文以括号提示「Shaun Mac Irewick」作为「Messrs Jhon Jhamieson and Song」（叠合都柏林威士忌酒商 John Jameson & Son 与歌谣 song）的提包信使（briefdragger），解答由「Jockit Mic Ereweak」设立的十二道呼格夜半问答（quisquiquock 叠合 quiz 与拉丁语 quisquiliae／quis）。研究界常将出题者与答题者分别读作谢姆与肖恩两兄弟，开启本章十二问结构。",
+      "text": "开场括注报出肖恩受哪家商号差遣、谁出十二问、他的评分及第三题与另外四题的表现。Jhamieson and Song 让酒商名和歌声靠近。出题者的家族身份留待全章照看。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -15,7 +15,7 @@
       "lemma": "1. What secondtonone myther rector and maximost bridgesmaker was the first to rise taller through his beanstale than the bluegum buaboababbaun or the giganteous Wellingtonia Sequoia",
       "kind": "wordplay",
       "certainty": "proposal",
-      "text": "第一问谜面开端：「myther rector」叠合神话编造者（myth-maker）与教区长（rector）；「maximost bridgesmaker」直译「最伟大的造桥者」，对应拉丁语大祭司头衔 Pontifex Maximus。下文「beanstale」双关童话豆茎（beanstalk）与陈旧故事（stale tale），并与蓝桉、猴面包树（baobab）及威灵顿巨杉并列，勾勒巨人拔地而起的身形。",
+      "text": "第一问从神话教区长、最会造桥者起问。造桥字面可另听成大祭司头衔；beanstale 兼有豆茎与老故事。问句跨数段，至 139.14 才答 Finn MacCool。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -25,7 +25,7 @@
       "lemma": "some dub him Rotshield and more limn him Rockyfellow; shows he's fly to both demisfairs but thries to cover up his tracers",
       "kind": "allusion",
       "certainty": "proposal",
-      "text": "姓氏双关：「Rotshield」谐音金融家族罗斯柴尔德（Rothschild，字面拆为腐烂之盾 rot-shield），「Rockyfellow」谐音洛克菲勒（Rockefeller，字面拆为顽石家伙 rocky fellow）；「demisfairs」叠合东西两半球（hemispheres）与集市（fairs），刻画巨人兼具现代商业大亨的面相。",
+      "text": "Rotshield 和 Rockyfellow 可听作罗斯柴尔德、洛克菲勒，也各有腐盾与石头伙计。demisfairs 可把半球与集市一起听，tracers 仍有痕迹和挽索的声影。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -34,10 +34,11 @@
       "id": "i6-seven-dovecotes-homer-dublin",
       "lemma": "seven dovecotes cooclaim to have been pigeonheim to this homer, Smerrnion, Rhoebok, Kolonsreagh, Seapoint, Quayhowth, Ashtown, Ratheny",
       "kind": "allusion",
-      "certainty": "uncertain",
-      "text": "「homer」双关古希腊诗人荷马（Homer）与归巢信鸽（homing pigeon）；七座鸽舍（dovecotes）争认其故里，戏拟古希腊「七城争认荷马故乡」的传说。文中七处地名依次变形自都柏林周边郊区：Merrion（叠合 Smyrna）、Roebuck（叠合 Rhodes）、Clonskeagh（叠合 Colophon）、Seapoint（叠合 Salamis）、Howth（叠合 Chios）、Ashtown（叠合 Argos）、Raheny（叠合 Athens）；具体古典七城与都柏林地名的逐一对应仍待手稿及地方史料进一步核实。",
+      "certainty": "proposal",
+      "text": "homer 既可归巢，也可指荷马。西塞罗《为阿尔基亚斯辩护》19节列科洛丰、希俄斯、萨拉米斯、士麦那等城争认荷马。小说写七座，保留七个混成地名的顺序；各名尚未逐一落实。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "cicero-pro-archia-19"
       ]
     }
   ],
