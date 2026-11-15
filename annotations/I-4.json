@@ -756,7 +756,7 @@
       "lemma": "Achdung! Pozor! Attenshune! Vikeroy Besights Smucky Yung Pigeschoolies",
       "kind": "wordplay",
       "certainty": "proposal",
-      "text": "多语种警示词与报章头条。段首并列德语 Achdung（Achtung 兼谐粪便 dung）、斯拉夫语 Pozor 与英语 Attenshune（Attention）三声『注意』，模仿报章大字标题播报总督视察学童，存作词形解析（proposal）。",
+      "text": "段首先用三种声口连喊警示，再切入大字新闻标题。Achdung 听似德语 Achtung，词尾露出英语 dung。下文 a quarter of nine 暂译「九点差一刻」；thirsty p.m. 保留「渴」，不替它指定具体分钟。Quintus Centimachus 暂依音译。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -766,7 +766,7 @@
       "lemma": "the canonicity of his existence as a tesseract. Be still, O quick! Speak him dumb! Hush ye fronds of Ulma!",
       "kind": "allusion",
       "certainty": "proposal",
-      "text": "四维超立方体与榆叶肃静。原文借库尔特·伊尔德·范戴克（Kurt Iuld van Dijke）之名讨论囚徒作为四维超立方体（tesseract）存在的正统性，并以祈使句呼唤生者静默、榆树（Ulma）枝叶肃静，存作推测（proposal）。",
+      "text": "囚徒的存在借四维立方体、引力与彗星转述。括号只说若干迹象提示他或有几分实在，前句又用几乎无人肯怀疑的曲折否定；译文保留两层。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -775,8 +775,8 @@
       "id": "i4-dispersal-women-swift-loves",
       "lemma": "Dispersal women wondered. Was she fast?",
       "kind": "culture",
-      "certainty": "proposal",
-      "text": "四位女性名字候选。妇人追问女主角究竟是 Unity Moore、Estella Swifte（谐拟斯威夫特笔下 Stella／Esther Johnson）、Varina Fay（谐拟斯威夫特早年致信求婚之 Jane 'Varina' Waryng，不同于『Vanessa』Esther Vanhomrigh）还是『某位第四佳人』（拉丁语 Quarta Quaedam），存作互文候选（proposal）。",
+      "certainty": "uncertain",
+      "text": "fast 可关乎快慢，也可指生活作风。译文留问句，不给女子定性。后文并列四个名字，Varina 和 Vanessa 拼形不同；本条先保留原名单，各名指向待核。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -786,7 +786,7 @@
       "lemma": "who struck Buckley though nowadays",
       "kind": "allusion",
       "certainty": "proposal",
-      "text": "巴克利枪击俄国将军主客辨正。叙述者重申连年满一百四十个朔望月（sevenscore moons，约十一岁多）的女学童皆知是巴克利开枪射杀了俄国将军，而非巴克利遭将军射杀，存作母题对照（proposal）。",
+      "text": "先问谁打巴克利，再让 Buckleyself 领出开枪动作，后接 and the Russian generals，末尾又换成巴克利挨打的说法。暂保留句子折返及 when be herselves 的人称裂缝。sevenscore moons 为七个二十月。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -796,17 +796,18 @@
       "lemma": "first warming creature of his early morn, bondwoman of the man of the house",
       "kind": "allusion",
       "certainty": "proposal",
-      "text": "妻子守灵护夫与击碎谗言蛇头。本段铺陈女主人公在丈夫坠落后掩窗守灵、盛装出征，以手袋中的棋子替冠军骑士击碎诽谤毒蛇之头（crush the slander's head，化用《创世记》3:15 踩碎蛇头意象），存作推测（proposal）。",
+      "text": "连用 she who 追述妻子照料、寻找和申辩；his eye 与 her bed 分属两个人。袋中小卒、主教与普卡妖把棋局混进出场。末尾碾碎谗言的头，可与《创世记》3:15 的击蛇头互读；原句未写明蛇。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "bible-genesis-3-usccb"
       ]
     },
     {
       "id": "i4-seven-rainbow-girls-crippled-children",
       "lemma": "Poppy Narancy, Giallia, Chlora, Marinka, Anileen, Parme",
       "kind": "wordplay",
-      "certainty": "proposal",
-      "text": "彩虹七色与夫妻绰号。Poppy（罂粟红）、Narancy（波斯／斯拉夫语系橙色）、Giallia（意语黄）、Chlora（希腊语浅绿）、Marinka（海蓝）、Anileen（苯胺靛青）、Parme（帕尔马紫罗兰）构成彩虹七色；末句以『儿女满堂妇』（Allalivial, allalluvial）与『大汗淋漓汉』收束，存作词形解析（proposal）。",
+      "certainty": "uncertain",
+      "text": "色彩化的人名接在金发／继嗣的声音游戏后，又引出 rainbow。名单保留底本六个逗号单位及开头双词；其中数名可能借色词，逐名语源待核。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -815,8 +816,8 @@
       "id": "i4-lease-of-ninenineninetee-island-bridge",
       "lemma": "Sold him her lease of ninenineninetee",
       "kind": "culture",
-      "certainty": "proposal",
-      "text": "九百九十九年租约歌谣与岛桥。歌谣首句提及售出九百九十九年租约（或联想吉尼斯酒厂长期租约及长期婚约），后节写她在利菲河潮水交汇处岛桥（Island Bridge）迎击浪潮，存作推测（proposal）。",
+      "certainty": "uncertain",
+      "text": "ninenineninetee 连叠三个 nine 音，未写标准数词。暂用「九九九十」摹叠音，不以某份确切年期的契约替代。次节保留潮、乘浪和两次鼓点。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -826,9 +827,11 @@
       "lemma": "For we, we have taken our sheet upon her stones where we have hanged our hearts in her trees; and we list, as she bibs us, by the waters of babalong.",
       "kind": "allusion",
       "certainty": "proposal",
-      "text": "河石展单、柳枝悬心与巴比伦之水。章末句化用《诗篇》137篇（『我们在巴比伦的河边坐下……我们把琴挂在那里的柳树上』），将利菲河洗衣妇展单与摇篮曲（babalong 拼合 Babylon 与儿语 babble／along）融为一体，存作互文解析（proposal）。",
+      "text": "《诗篇》137:1–2 写人在巴比伦水边坐泣、把琴挂在树上；章末改为石上铺单、树上悬心。前句乃缦与约旦河可参《列王纪下》5:10–14，那段写乃缦下河浸浴。babalong 留「巴巴隆」，兼顾儿语和巴比伦的近音。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "bible-psalm-137-usccb",
+        "bible-2kings-5-usccb"
       ]
     }
   ]
