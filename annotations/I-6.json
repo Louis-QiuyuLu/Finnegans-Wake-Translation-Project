@@ -135,7 +135,7 @@
       "lemma": "he has founded a house, Uru, a house he has founded to which he has assigned its fate",
       "kind": "allusion",
       "certainty": "uncertain",
-      "text": "句式仿照古代近东建城铭文，「Uru」音近苏美尔古城乌尔（Ur）或阿卡德语「城邦」（uru）；具体所据楔形文字英译本或研究著述尚待定位核实。",
+      "text": "先立一所屋，又倒回一所屋他立起，进而替它指定命数。Uru 保音，古城及铭文联系待核。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -145,9 +145,10 @@
       "lemma": "is Timb to the pearly morn and Tomb to the mourning night; and an he had the best bunbaked bricks in bould Babylon for his pitching plays he'd be lost for the want of his wan wubblin wall?",
       "kind": "wordplay",
       "certainty": "proposal",
-      "text": "第一问收束句：「Timb」与「Tomb」构成清晨与哀夜、蒂姆·芬尼根（Tim）与坟墓（Tomb）的元音交替；「wan wubblin wall」叠合苍白摇晃之墙（one wobbling wall）与都柏林城墙（Dublin wall），同上文巴比伦烧砖对照。",
+      "text": "Timb、Tomb 留蒂姆与坟墓近音，晨夜相对。巴比伦砖可与《创世记》11:3–4 烧砖建城塔对读，小说用 bunbaked 让烧砖也像烤包。wan wubblin wall 可听出苍白、摇晃以及都柏林，地名联想留注中。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "bible-genesis-11-usccb"
       ]
     },
     {
@@ -155,7 +156,7 @@
       "lemma": "Answer: Finn MacCool!",
       "kind": "structure",
       "certainty": "proposal",
-      "text": "第一问（126.10–139.14）谜底：爱尔兰芬尼亚传奇英雄兼巨人芬·麦克库尔（Finn MacCool / Fionn mac Cumhaill）。全题通过数百个分号分句，将芬·麦克库尔、蒂姆·芬尼根与HCE叠合为横卧都柏林地景的始祖形象。",
+      "text": "第一问至139.14明答 Finn MacCool。四段长列举把造桥、家屋、职名、山水与昼夜归到这一答；谜底虽明，逐条仍可有别读。下一问从139.15转向 mutter 和 mike。",
       "source_ids": [
         "joyce-fp"
       ]
