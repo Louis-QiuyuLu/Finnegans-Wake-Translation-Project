@@ -232,9 +232,10 @@
       "lemma": "such is manowife's lot of lose and win again, like he's gruen quhiskers on who's chin again, she plucketed them out but they grown in again.",
       "kind": "wordplay",
       "certainty": "proposal",
-      "text": "原文以“manowife”（夫妻一体，兼谐 man-o'-war 战舰）概括男女婚嫁守灵、得失交替的循环宿命，并用日常比喻作结：好比男人在下巴上又长出绿胡茬（gruen quhiskers = green whiskers），女人拔了又拔，胡茬却照旧长出。",
+      "text": "婚事、守灵、输赢、拔毛再生，末尾三个 again 接连回到「又」。manowife 把丈夫和妻揉成一个词，或有战舰词声。随后 juness she saved 和 yulone he pouved 扭转法语老话。法兰西学院词典在 pouvoir 条收录此谚，意思是但愿年轻时懂、年老时还有力。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "academie-pouvoir-jeunesse"
       ]
     },
     {
@@ -242,9 +243,10 @@
       "lemma": "From quiqui quinet to michemiche chelet and a jambebatiste to a brulobrulo! It is told in sounds in utter that, in signs so adds to, in universal, in polygluttural, in each auxiliary neutral idiom",
       "kind": "allusion",
       "certainty": "proposal",
-      "text": "将四位思想家与史学家的名字作叠音变形：埃德加·基内（Edgar Quinet）、儒勒·米什莱（Jules Michelet）、詹巴蒂斯塔·维柯（Giambattista Vico）与焦尔达诺·布鲁诺（Giordano Bruno）。紧接着列出一长串传述这桩古老故事的语言与媒介：声音、手势符号、普世通语、多语喉音、辅助中立语、聋哑手语（sordomutics）、花语（florilingua）、爱尔兰游民谢尔塔黑话（sheltafocal）、古巴腔、妓女黑话、街道阿拉伯语、古波斯／爱尔兰语（ereperse）乃至一切舌音。随后叙述娜内特（Nanette）与哈里（Harry）历经风雨、婚丧与自然选择的书信如陈年热茶般传下。",
+      "text": "基内、米什莱、维柯与布鲁诺露在叠声里。博洛尼亚大学维柯展页在117.11–12引这一句，讨论维柯名字与诸人并现。译文保留姓名叠响；紧随其后的各类口舌暂不逐个落实语源。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "unibo-vico-wake-names"
       ]
     },
     {
@@ -252,7 +254,7 @@
       "lemma": "Now, kapnimancy and infusionism may both fit as tight as two trivets",
       "kind": "structure",
       "certainty": "proposal",
-      "text": "原文由烟占术（kapnimancy）与灵魂注入说（infusionism）转入关于作者身份的递进论证：第一步先肯定书信必有真实作者与权威——无论在书洪（bookflood）涨落前后，总有个名字列在电话簿里的人（科科拉尼乌斯或加洛陶鲁斯）某时某地把它全部写完（wrote it, wrote it all）；第二步随即指出，深思者会明白这种“一劳永逸写完放在那儿”的静态看法只是眼底幻象。",
+      "text": "烟占、浸泡两说紧接烫茶、烫屋的嗬哈口吻，infusionism 暂译「茶浸说」，也可另听到灌注之说。叙述者先声称权威不容怀疑，连说三次写完，接着又说这副完结相全在眼里。两个电话簿名暂按音写。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -262,9 +264,10 @@
       "lemma": "every person, place and thing in the chaosmos of Alle anyway connected with the gobblydumped turkery was moving and changing every part of the time",
       "kind": "allusion",
       "certainty": "proposal",
-      "text": "紧接“Soferim Bebel”（拼合希伯来文士 Soferim 与巴别塔 Babel）与墙上字迹（writing on the wall，见《但以理书》第5章），原文点明静态作者观何以不足：在混沌宇宙（chaosmos = chaos + cosmos）里，凡与这堆火鸡胡话相关的人、地、物无时无刻不在移动变化——游走的墨水匣、龟兔般的笔与纸、反协作者（anticollaborators）彼此不断误解的心智，以及随时间流逝而改变屈折、读音、拼写与词义的书写符号。段末呼吁像溺水者般紧抓这片干墨残纸，借哲学之光期盼事态在一刻钟内稍趋明朗。",
+      "text": "《但以理书》5:5–8 写手指在宫墙上落字，众人难辨。此处拿墙面所写与屋顶嚷出的闲话较量，继而列举写手、工具与字音、字形、字义的变化。chaosmos 把乱与宇宙绞在一处；段末 quarrel of an hour 兼有口角和一刻钟的声影，暂写「一吵刻」。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "bible-daniel-5-usccb"
       ]
     }
   ],
