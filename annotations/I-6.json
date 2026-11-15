@@ -256,7 +256,7 @@
       "lemma": "I was always meant for an engindear from the French college, to be musband, nomme d'engien",
       "kind": "wordplay",
       "certainty": "proposal",
-      "text": "「engindear」叠合工程师（engineer）与心上人（dear）；「musband」叠合必须（must）与丈夫（husband）；「nomme d'engien」谐音法语惊叹语与昂吉安公爵（duc d'Enghien），表现少女对体面夫婿的憧憬。",
+      "text": "engindear 让工程师和亲爱在一声里，musband 近 must 和 husband。译文用「工程亲哥」「必夫」。nomme d’engien 与 encho tencho solver 保留近音，法语名号、契约说法待核。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -266,9 +266,10 @@
       "lemma": "With my whiteness I thee woo and bind my silk breasths I thee bound! Always, Amory, amor andmore! Till always, thou lovest!",
       "kind": "allusion",
       "certainty": "proposal",
-      "text": "戏拟英语传统婚礼誓词「With this ring I thee wed, with my body I thee worship」，改写为以洁白身躯求爱、以绸缎酥胸缚紧情郎；「Amory, amor andmore」叠合人名阿莫里、拉丁语爱情（amor）与英语「and more」。",
+      "text": "英国国教《公祷书》婚式中，新郎手持戒指说凭此戒指娶你，又说以身体敬你。小说保留宣誓式句法，改由说话人凭白、凭丝胸邀爱缚人；阿莫里及 amor 在誓后变奏。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "bcp-1662-matrimony"
       ]
     },
     {
@@ -276,7 +277,17 @@
       "lemma": "Shshshsh! So long as the lucksmith. Laughs!",
       "kind": "sound",
       "certainty": "proposal",
-      "text": "第十问收束句：「lucksmith」由锁匠（locksmith）与幸运（luck）拼合，改写英语谚语「Love laughs at locksmiths」（爱情嘲笑锁匠），在「Shshshsh!」的嘘声与欢笑中收束独白。",
+      "text": "lucksmith 把幸运与锁匠拧在一起，可遥应爱情笑锁匠的说法。原文在 lucksmith 后落句点，随后另喊 Laughs，译文留停顿。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "i6-question10-twenty-classbirds",
+      "lemma": "And my waiting twenty classbirds, sitting on their stiles!",
+      "kind": "structure",
+      "certainty": "proposal",
+      "text": "前句说二十只班鸟，点名从 Ada 到 Thelma 共二十八个，随后说 And Mee。译文同时保留二十、名单和末尾的我，照录声音里的数目错位。",
       "source_ids": [
         "joyce-fp"
       ]
