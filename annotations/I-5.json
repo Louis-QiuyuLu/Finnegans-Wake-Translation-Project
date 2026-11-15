@@ -5,9 +5,11 @@
       "lemma": "In the name of Annah the Allmaziful, the Everliving, the Bringer of Plurabilities, haloed be her eve, her singtime sung, her rill be run, unhemmed as it is uneven!",
       "kind": "allusion",
       "certainty": "proposal",
-      "text": "原文以“In the name of Annah the Allmaziful, the Everliving, the Bringer of Plurabilities”领起，并接“haloed be her eve, her singtime sung, her rill be run”。据字面词形与句法结构，此处可能叠合伊斯兰诵辞（Basmala：“奉至仁至慈安拉之名”）与基督教《主祷文》（“Hallowed be thy name, thy kingdom come, thy will be done”）：Annah 谐音 Allah 与 Anna，Allmaziful 拼合 All-merciful 与 mazeful（迷宫般繁复），rill（溪流）替换 will（旨意）；若跨词提取 Annah、Everliving（或 Allmaziful）、Plurabilities 等字首音节，亦与安娜·利维亚·普卢拉贝尔（ALP）呼应。",
+      "text": "奉名句可与《古兰经》1:1 对读。Annah 近 Anna 和 Allah，Allmaziful 的慈悯声里夹进 maze。后半连用三个祈愿句，可与《马太福音》6:9–10 对读；rill 和 will 音近，译文用奔溪接回上一章水声。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "quran-fatihah-1",
+        "bible-matthew-6-usccb"
       ]
     },
     {
@@ -15,7 +17,7 @@
       "lemma": "Her untitled mamafesta memorialising the Mosthighest has gone by many names at disjointed times.",
       "kind": "structure",
       "certainty": "proposal",
-      "text": "原文称该文献为“untitled mamafesta memorialising the Mosthighest”，在错乱失序的年代里曾冠以众多名号。mamafesta 拼合 manifesto（宣言）、mama（母亲）与 festa（节庆）；Mosthighest 呼应至高者及 HCE 的各类尊号。随后展开百余个滑稽标题，将家书、辩护词、民间歌谣、戏剧与小报体裁熔于一炉。",
+      "text": "mamafesta 同时让人听见 mama 和 manifesto，也近 festa。译作「妈妈宣言」，保留母亲、宣告两层。文书明称无题，却随即带出一长串题名；题名横跨申辩、歌谣、戏剧与小报。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -24,8 +26,8 @@
       "id": "i5-tristram-siseule-swift-hesterdays",
       "lemma": "Which of your Hesterdays Mean Ye to Morra?",
       "kind": "wordplay",
-      "certainty": "proposal",
-      "text": "前文“Amoury Treestam and Icy Siseule”变形自崔斯坦与伊索尔德（Tristram and Iseult）及霍斯家族始祖 Amory Tristram；本句“Hesterdays”在 yesterdays（昨日）中嵌入女性教名 Hester（或 Esther），或可联想斯威夫特（Jonathan Swift）与 Hester Johnson（Stella）、Esther Vanhomrigh（Vanessa）的往事，同时保字面“昨日与明日（to Morra）”的时间对举。",
+      "certainty": "uncertain",
+      "text": "Hesterdays 将女性名 Hester 与 yesterday 挤在一处，to Morra 照应明日。前文 Amoury Treestam 与 Icy Siseule 可令人想到崔斯坦和伊索尔德，仍保留变形姓名。斯威夫特姓名联想待核。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -35,7 +37,7 @@
       "lemma": "Cleopater's Nedlework Ficturing Aldborougham on the Sahara with the Coombing of the Cammmels and the Parlourmaids of Aegypt",
       "kind": "culture",
       "certainty": "proposal",
-      "text": "字面拼合 Cleopater（克利奥帕特拉 Cleopatra + pater 父亲）、Nedlework（针线活 needlework，亦谐音方尖碑 Cleopatra's Needle）、Aldborougham（或指都柏林 Aldborough House 与亚伯拉罕 Abraham）及 Coombing（梳理 combing 与都柏林地名 the Coombe）、Cammmels（骆驼）与 Aegypt（埃及），将北非沙漠异域意象与都柏林地方名号交织。",
+      "text": "Nedlework 近 needlework，和 Cleopater 连读又近 Cleopatra’s Needle。Coombing、Cammmels 保留梳理与骆驼声；具体地名所指待核。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -45,9 +47,10 @@
       "lemma": "I have not Stopped Water Where It Should Flow and I Know the Twentynine Names of Attraente",
       "kind": "allusion",
       "certainty": "proposal",
-      "text": "前半句“流水当过之处我未曾阻拦”在句式上呼应古埃及《死者之书》中亡灵在冥界法庭所作的“无罪告白”（Negative Confession），亦贴合利菲河（ALP）奔流不息的自然属性；后半句“Twentynine Names of Attraente”（迷人者的二十九种芳名）对应书中代表闰年二月二十九日的二十九名少女群体。",
+      "text": "Budge 英译转录所见《亡灵书》审判章有不阻水流的自陈，后列向 Ari-em-ab-f 作的否认也说不曾拦水。首半可据此对读；二十九名是否另指本书其他人物或闰日，留待核查。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "book-dead-budge-water-transcript"
       ]
     },
     {
@@ -55,7 +58,7 @@
       "lemma": "First and Last Only True Account all about the Honorary Mirsu Earwicker, L.S.D., and the Snake (Nuggets!) by a Woman of the World",
       "kind": "wordplay",
       "certainty": "proposal",
-      "text": "目录末尾压轴长题仿街头申冤传单与小报实录体裁。“L.S.D.”既为旧制英币“镑、先令、便士”（librae, solidi, denarii）缩写，亦拟作头衔勋称；末尾提及“Privates Earwicker”（双关列兵与下体阴私）、一对邋遢泼妇以及围绕“Raincoats”（雨衣，研究者或联想防水胶衣 Mackintosh 及其避孕套俚语旁义）的妄加指控，以流言与辩诬收束整串题名。",
+      "text": "长题以独家实录口气招徕听众，末尾转出谣言和雨衣指控。L.S.D. 可读作旧钱币单位，也像挂在姓名后的头衔。Privates 可作列兵或私处，译文将两层挤在一起。Lucalizod 是此处唯一明列的地名。",
       "source_ids": [
         "joyce-fp"
       ]
