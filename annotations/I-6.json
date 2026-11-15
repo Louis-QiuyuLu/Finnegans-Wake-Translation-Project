@@ -48,7 +48,7 @@
       "lemma": "reeks like Illbelpaese and looks like Iceland's ear; lodged at quot places, lived through tot reigns",
       "kind": "wordplay",
       "certainty": "uncertain",
-      "text": "词形双关：「Illbelpaese」将英语 ill（病态、恶臭）嵌入意大利语「美丽之国」（Il Bel Paese，亦为意大利奶酪品牌名）；「Iceland's ear」由冰岛（Iceland）与耳朵（ear）拼出爱尔兰（Ireland）的近音与岛屿轮廓。关于但丁或彼特拉克诗句及奶酪品牌的具体取材路径，尚待文献核实。",
+      "text": "Illbelpaese 让 ill 混入意大利语美丽之邦，Iceland’s ear 让冰岛、耳朵与 Ireland 近音并闻。保留臭味与形貌相对，品牌、诗句出处仍待核。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -58,9 +58,10 @@
       "lemma": "what Nevermore missed and Colombo found; believes in everyman his own goaldkeeper",
       "kind": "allusion",
       "certainty": "proposal",
-      "text": "「Nevermore」呼应爱伦·坡《乌鸦》叠句，「Colombo」指哥伦布（兼涉爱尔兰圣人圣哥伦巴 Columba）；「everyman his own goaldkeeper」将谚语「人人皆为自家看门人」与足球守门员（goalkeeper）、黄金守财奴（gold-keeper）叠合。",
+      "text": "坡《乌鸦》的反复句确有 Nevermore。此处用它与 Colombo 并列，写一失一得；译文保留语法空位，科隆博可让人听见哥伦布或科伦巴。goaldkeeper 兼带守门与守金。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "poe-raven-whittaker"
       ]
     },
     {
@@ -68,9 +69,10 @@
       "lemma": "quary was he invincibled and cur was he burked; partitioned Irskaholm, united Irishmen",
       "kind": "allusion",
       "certainty": "uncertain",
-      "text": "爱尔兰政治史语汇并列：「invincibled」指向「爱尔兰民族无敌会」（Irish National Invincibles），「burked」双关凤凰公园遇刺的政务次官伯克（Thomas Henry Burke）与窒息谋杀（burke）；「partitioned Irskaholm, united Irishmen」将分治的爱尔兰岛（Irsk + 斯德哥尔摩 holm）与「联合爱尔兰人会」（United Irishmen）并置。各历史事件的定点史料仍待进一步核查。",
+      "text": "1882年英国下院会议录在凤凰公园案中并列伯克与卡文迪什。原句 invincibled、burked 却都写成动词，可令人联想到案件和人名，也仍像说无敌、给人扼死。保留岛分、人合的对举；各动词指涉仍存疑。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "hansard-phoenix-park-1882"
       ]
     },
     {
@@ -78,7 +80,7 @@
       "lemma": "as for the salmon he was coming up in him all life long; comm, eilerdich, hecklebury and sawyer thee, warden;",
       "kind": "allusion",
       "certainty": "proposal",
-      "text": "「salmon」呼应芬·麦克库尔品尝「智慧大马哈鱼」的爱尔兰传说，同时双关都柏林三一学院教务长乔治·萨尔蒙（George Salmon）；末句「hecklebury and sawyer」嵌入马克·吐温笔下的哈克贝利·费恩（Huckleberry Finn）与汤姆·索亚（Tom Sawyer），并与德语「komm, eile dich」（来吧，赶快）叠合。",
+      "text": "鲑鱼一路在体内上游，可联想到芬的鲑鱼传说。末尾夹进口令和两个变形名字，赫克尔贝里、索亚可作吐温人物的声影，不把他们改成明确入场的人物。",
       "source_ids": [
         "joyce-fp"
       ]
