@@ -550,7 +550,7 @@
       "lemma": "Gnaccus Gnoccovitch",
       "kind": "wordplay",
       "certainty": "proposal",
-      "text": "琼斯教授对那位「半块未洗面包」挚友的戏称，词形叠合意大利语面疙瘩／蠢汉（gnocco）与斯拉夫父称后缀（-vitch），与下文流放特里斯坦—达库尼亚岛的段落相连。",
+      "text": "名字可听出意大利语 gnocco（面疙瘩，亦可戏称笨人）与近斯拉夫父称的尾音。前句又以半块面包称友，食物开始侵入人名。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -560,7 +560,7 @@
       "lemma": "Burrus, let us like to imagine, is a genuine prime",
       "kind": "wordplay",
       "certainty": "proposal",
-      "text": "「Burrus」叠合拉丁语黄油（butyrum / 晚期拉丁语 burra）、罗马刺凯撒者布鲁图斯（Brutus）与古罗马禁卫军长官布尔鲁斯（Afranius Burrus）；文中以纯正乳脂（milkstoffs）与弑君者／灭笑者（risicide = regicide + risus）双重语汇加以刻画。",
+      "text": "上文 dairy、此处 milkstoffs、后文 butter 和拟拉丁句中的 burro，使伯鲁斯染上黄油意。紧接着又有凯撒和弑君，名字也可牵出布鲁图斯。risicide 把灭笑与弑君挤到同一词形，译文将两层并列。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -570,7 +570,7 @@
       "lemma": "Caseous, the brutherscutch or puir tyron",
       "kind": "wordplay",
       "certainty": "proposal",
-      "text": "「Caseous」意为「干酪质的」（源自拉丁语 caseus 奶酪），同时双关布鲁图斯的同谋卡西乌斯（Cassius）；「brutherscutch」叠合兄弟（brother）与苏格兰奶油硬糖（butterscotch），「tyron」双关生手新兵（tyro）、爱尔兰蒂龙郡（Tyrone）与希腊语奶酪（tyros）。",
+      "text": "Caseous 有干酪质之意。前后有黄油、干酪孔与凯撒，名字也可能擦出刺凯撒者卡西乌斯。brutherscutch 把兄弟腔蹭进奶油硬糖；tyron 可听出新手与干酪语根，正文先留这两层。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -579,28 +579,43 @@
       "id": "i6-butyrum-et-mel",
       "lemma": "Butyrum et mel comedet ut sciat reprobare malum et eligere bonum.",
       "kind": "allusion",
-      "certainty": "uncertain",
-      "text": "拉丁文引句「他必吃奶油与蜂蜜，直到他晓得弃恶择善」，字面与《以赛亚书》7:15 拉丁通俗本（Vulgate）一致；文中借「Butyrum」（黄油）紧扣伯鲁斯（Burrus）的乳品论辩。拉丁圣经原页未纳入当前来源库，故标存疑。",
+      "certainty": "supported",
+      "text": "拉丁句可和《克莱孟通俗本·以赛亚书》7:15对读，词序相合，标点有别。诗篇腔由讲者带出；引句仍属《以赛亚书》。butyrum 译「黄油」，接伯鲁斯与下文黄油面包。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "clementine-vulgate-isa7"
       ]
     },
     {
       "id": "i6-cusanus-philosophism",
       "lemma": "the learned ignorants of the Cusanus philosophism in which old Nicholas pegs it down that the smarter the spin of the top the sounder the span of the buttom",
       "kind": "allusion",
-      "certainty": "uncertain",
-      "text": "「Cusanus」指十五世纪思想家库萨的尼古拉（Nicholas of Cusa），「learned ignorants」对应其名作《论有学识的无知》（De docta ignorantia），下文陀螺旋转比喻则涉及《论陀螺》（De possest）中以陀螺极速旋转呈现静止来阐释永恒与对立面重合的论述；原著页码尚待直接核对。",
+      "certainty": "supported",
+      "text": "learned ignorants 可照库萨的《论有学识的无知》读。《Trialogus de possest》§18–20 另有陀螺譬喻：转得越快，越像静止；随后借动圈、定圈谈永恒和时间。跨度与底座是乔伊斯讲者的改说，译文分留前说与括号补说。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "cusanus-docta-ignorantia",
+        "cusanus-possest-latin"
       ]
     },
     {
       "id": "i6-nolanus-theory",
       "lemma": "the Nolanus theory",
       "kind": "allusion",
-      "certainty": "uncertain",
-      "text": "「Nolanus」指意大利诺拉城哲学家焦尔达诺·布鲁诺（Giordano Bruno），前文「heroicised furibouts」戏拟其对话录《论英雄狂热》（De gli eroici furori），下文「Theophil」对应其对话录中的代言人德奥菲洛（Teofilo）；具体原典段落尚待核实。",
+      "certainty": "supported",
+      "text": "布鲁诺《英雄狂热》卷首以「诺拉人」自称，heroicised furibouts 戏改其题。德奥菲洛是另一部《论原因、本原与太一》的发言人，第一对话介绍其角色，第二对话让他与狄克索诺谈原因和本原。这里把两处线索叠在一起，至于身价和鸡蛋等话，仍按小说讲者的说辞读。",
+      "source_ids": [
+        "joyce-fp",
+        "bruno-eroici-furori",
+        "bruno-causa-teofilo"
+      ]
+    },
+    {
+      "id": "i6-cashdime-time",
+      "lemma": "at the same time and with the same manners",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "dime 是角币，也与 time 押尾音。现钱、兜袋与脸皮相逐，紧扣同一时间的有和没有。这里保留重复否定；正文明说角币即钱，未另添「时间就是空间」一句。",
       "source_ids": [
         "joyce-fp"
       ]
