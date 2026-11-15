@@ -91,8 +91,8 @@
       "id": "i6-dan-oconnell-emigrants",
       "lemma": "Costello, Kinsella, Mahony, Moran, though you rope Amrique your home ruler is Dan",
       "kind": "culture",
-      "certainty": "proposal",
-      "text": "列举四个常见爱尔兰姓氏（科斯特洛、金塞拉、马奥尼、莫兰）；「Amrique」指美洲（Amérique），「home ruler is Dan」指向爱尔兰自治运动先驱「解放者」丹尼尔·奥康奈尔（Daniel O'Connell）或议会领袖约翰·雷德蒙。",
+      "certainty": "uncertain",
+      "text": "四姓之后接渡向美洲、家乡奉丹掌事。home ruler 兼有家乡领袖和自治口号的声影，丹可联想丹尼尔·奥康奈尔，译文先保名字，不添全名。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -102,7 +102,7 @@
       "lemma": "figure right, he is hoisted by the scurve of his shaggy neck, figure left, he is rationed in isobaric patties among the crew",
       "kind": "allusion",
       "certainty": "proposal",
-      "text": "仿照图解说明句式（figure right / figure left），将巨人受吊刑与化作等压小肉饼（isobaric patties）分给船员果腹并置；研究界常将其解读为古代神王肢解分食或圣餐仪式的戏拟。",
+      "text": "右图吊人，左图把人做成等压肉饼、按份分给船伙。保留图说姿态及航船语气。此处写的是假想图解，古仪式的对应待旁证。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -112,7 +112,7 @@
       "lemma": "as far as wind dries and rain eats and sun turns and water bounds he is exalted and depressed, assembled and asundered; go away, we are deluded, come back, we are disghosted",
       "kind": "structure",
       "certainty": "proposal",
-      "text": "以风干、雨蚀、日转、水界四重自然运动，对应巨人的升沉与聚散（exalted and depressed, assembled and asundered）；「deluded / disghosted」双关受惑与失魂（disgusted + ghost），呈现众人对巨人既驱逐又呼唤的矛盾心态。",
+      "text": "风干、雨蚀、日转、水界之后，巨人升沉又聚散。叙述者接着连叫「去」「来」，deluded 与 disghosted 让迷惑与鬼魂叠出两个回应。续段在下一页接进第四道水行。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -121,10 +121,11 @@
       "id": "i6-ostrov-inferus-mabbul",
       "lemma": "bored the Ostrov, leapt the Inferus, swam the Mabbul",
       "kind": "allusion",
-      "certainty": "uncertain",
-      "text": "跨语种地景动词三连：「Ostrov」形似斯拉夫语「岛屿」（остров），「Inferus」源自拉丁语「下界、阴间」，「Mabbul」形似希伯来语「大洪水」（מַבּוּל，Mabbul）。各外语词源的具体字书依据尚待核对。",
+      "certainty": "proposal",
+      "text": "先钻、再跃、再泅，最后续下段的 Moyle。Mabbul 可与《创世记》6:17 的希伯来文 הַמַּבּוּל 对读，中文并留洪水义与音。奥斯特洛夫、因费鲁斯暂按音，地望待核。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "sefaria-genesis-6-17-mabbul"
       ]
     }
   ],
