@@ -364,7 +364,7 @@
       "lemma": "Yet on holding the verso against a lit rush this new book of Morses responded most remarkably to the silent query of our world's oldest light",
       "kind": "allusion",
       "certainty": "proposal",
-      "text": "原文写原初文献以“Hanno O'Nonhanno”（暗指迦太基航海家 Hanno）的无标点连绵字体写就；当把纸背迎向点燃的灯芯草（lit rush），这部“new book of Morses”（双关摩尔斯电码 Morse code 与摩西五经 Book of Moses）便在火光下显出正面被带齿器物戳出的无数穿孔与叶状豁口。",
+      "text": "先说原件没标点，再举纸背向燃着的灯芯草，从纸面辨出刺孔和叶裂。Morses 让摩尔斯与摩西两声挨近，暂用「摩尔西斯」。Hanno 所指待核。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -374,7 +374,7 @@
       "lemma": "These paper wounds, four in type, were gradually and correctly understood to mean stop, please stop, do please stop, and O do please stop respectively",
       "kind": "wordplay",
       "certainty": "proposal",
-      "text": "四类纸面孔洞被破译为电报句点（stop）兼求饶呼喊（“停、请停、千万请停、噢千万请停”）。紧接着原文运用大量怪异音符、箭头与重音符号排印，称苏格兰场查出这些孔洞系一位严肃教授（后文称 Brotfressor Prenderguest）在早餐桌上用一把餐叉（fork）戳出，意在借着在“iSpace”（自我空间）中穿孔，向“〔一个平面（？）表‘’面‘’上〕”（[ùpon à plane (?) sù ' ' fàç'e']）引入时间观念；后又揭示四叶草孔洞密集处恰是母鸡帕特莱特（Dame Partlet）在粪堆上啄食之处。",
+      "text": "四种孔伤渐次读成四声「停」，兼电报止句与求饶。餐叉调查用断字、异形重音、箭头与乱点写成；后文才拿四瓣痕同母鸡所挑的纸面位置并看。叙述先报调查，再起疑心，未给孔痕认定单一来源。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -383,8 +383,8 @@
       "id": "i5-four-old-men-jeromesolem-riddle",
       "lemma": "Small need after that, old Jeromesolem, old Huffsnuff, old Andycox, old Olecasandrum, for quizzing your weekenders come to the R.Q. with: shoots off in a hiss, muddles up in a mussmass and his whole's a dismantled noondrunkard's son.",
       "kind": "culture",
-      "certainty": "proposal",
-      "text": "前文写峡湾卡姆赫尔松（Fjorgn Camhelsson）在女人国（Kvinnes country，挪威／丹麦语 kvinde 女人）同索尔德鲁（Soldru）部众制信、水手尚未饮那一口、亚当老爹客栈（L'Auberge du Père Adam）四周狐狸与鹅群和平相处之后，原文点出四老汉的四个变形名号：Jeromesolem（哲罗姆＋耶路撒冷）、Huffsnuff（嗅鼻烟者／休贡）、Andycox（安德鲁／公鸡）与 Olecasandrum（亚历山大／卡斯托耳），以及他们向周末游客出的字谜（谜底或指向威士忌／芬尼根之子）。",
+      "certainty": "uncertain",
+      "text": "四个老名在亚当客栈段之后连呼，下一句向周末客抛出押声谜。译文拟声保留四名与 R.Q.。四人与 126.01 起新一轮问答可前后连看；谜底和各名的确切影射尚待核。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -394,9 +394,10 @@
       "lemma": "his room taken up by that odious and still today insufficiently malestimated notesnatcher (kak, pfooi, bosh and fiety, much earny, Gus, poteen? Sez you!) Shem the Penman.",
       "kind": "structure",
       "certainty": "proposal",
-      "text": "在依次提及图尔科·麦克胡利（Tulko MacHooley）、圣咏集书写者迪尔穆德（Diremood / Diarmaid）、托尔巴手下白颈佳人（Torba's nicelookers）、托蒂·阿斯金斯一家悬赏征募千禧女帽劳役（Wanted for millinary servance）、信差汉斯（Hans the Curier）与约瑟夫／挪亚（Gopheph / Noe）之后，本章末句以讥讽口吻抛弃碎嘴猿猴假说，将位置交予“可憎且至今仍远未受足够唾骂的笔记扒手（notesnatcher）”——“执笔人谢姆”（Shem the Penman，戏仿十九世纪英国伪造犯 James Townsend Saward 绰号及以此为题的维多利亚通俗剧《Jim the Penman》）。此处虽点出谢姆之名，仍属叙事中的讥刺指认，并不消除全章围绕书信多重共同作者与流动文本所展开的复杂悬念。",
+      "text": "章末撤下一半猜想，换执笔人谢姆入场。伯明翰大学藏 Charles L. Young 的《Jim the Penman》演出节目单，档号 MS108/1/118，可核1886年伦敦演出及标题。两种称号可作近音对读；乔伊斯所据及戏剧人物对应待核。章尾的讥称也未替这封信坐实唯一作者。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "birmingham-jim-the-penman-programme"
       ]
     }
   ]
