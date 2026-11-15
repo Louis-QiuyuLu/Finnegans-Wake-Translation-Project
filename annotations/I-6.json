@@ -299,7 +299,7 @@
       "lemma": "Answer: No, blank ye! So you think I have impulsivism?",
       "kind": "structure",
       "certainty": "proposal",
-      "text": "第十一问（148.33–168.12）为全章最长问答：题干询问琼斯（Jones，肖恩的学者化身），若在宿醉街头遇到来自「Ailing」（双关爱尔兰 Erin 与病痛 ailing）、患有眼疾（acheseyeld = aching eyes + exiled）的落魄弟兄，是否肯出手相助；琼斯以「No, blank ye!」断然拒绝，并展开长篇空间主义讲演。",
+      "text": "题干先设途中遇人，再以四叠 if 反复描他的抖、哭、求和，末了突然请琼斯答。Ailing 兼病苦与地名语气，fortysixths 的分类暂不坐实。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -309,7 +309,7 @@
       "lemma": "attempt at my disposale of the same dime-cash problem elsewhere naturalistically of course, from the blinkpoint of so eminent a spatialist.",
       "kind": "allusion",
       "certainty": "proposal",
-      "text": "琼斯自称杰出的「空间主义者」（spatialist），将「时间与空间」（time-space）戏称为「一角硬币与现钞问题」（dime-cash problem），并在下文将柏格森（Henri Bergson）、爱因斯坦（Albert Einstein）与列维-布吕尔（Lévy-Bruhl）分别变形为「Bitchson」「Winestain」与「Professor Loewy-Brueller / Levi-Brullo」。研究界常将琼斯教授联系于英国作家温德姆·刘易斯（Wyndham Lewis）在《时间与西方人》中对「时间哲学」的批判。",
+      "text": "角币／现钱和时间／空间交错，dime、cash 保留钱声。Bitchson、Winestain 及两处变化的教授姓氏可听见柏格森、爱因斯坦和列维—布吕尔；译文留各别变名。与温德姆·刘易斯论战的确切对应仍待核。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -319,9 +319,10 @@
       "lemma": "As none of you knows javanese I will give all my easyfree translation of the old fabulist's parable.",
       "kind": "wordplay",
       "certainty": "proposal",
-      "text": "琼斯教授向学生宣布用通俗白话翻译古老寓言家的比喻故事《穆克思与格莱普斯》（The Mookse and The Gripes，变形自伊索寓言《狐狸与葡萄》The Fox and the Grapes）；「javanese」双关爪哇语（Javanese）与詹姆士语（Jamesese）。",
+      "text": "讲者改向一班学生，由伪学术示例转到寓言，并自己许诺自由译话。可比较国会图书馆所载《狐狸与葡萄》译文的角色与情境。这里先独列变形标题，下段才讲故事。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "loc-aesop-fox-and-grapes"
       ]
     }
   ],
