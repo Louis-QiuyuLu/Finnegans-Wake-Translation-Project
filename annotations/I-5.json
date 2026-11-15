@@ -124,9 +124,10 @@
       "lemma": "About that original hen.",
       "kind": "allusion",
       "certainty": "proposal",
-      "text": "原文由“original hen”（原初母鸡）切入：冰霜中瑟缩的幼童（后文称小凯文 Kevin，并比附海滩寻获阿达圣杯 Ardagh chalice 的逸事及掘取生土豆的喧嚷）目睹多兰家的母鸡贝琳达（Belinda of the Dorans，即 Biddy Doran）在后来翻出橘皮而改称橘园（orangery）的垃圾堆（midden / dump）上刨出一张信纸。",
+      "text": "先写冬初小孩看见冷鸟，隔着垃圾场后来变橘园的插叙，再问小凯文并转到多兰家的贝琳达。爱尔兰国家博物馆记阿达出土物由掘马铃薯的人发现；小说把圣杯、掘薯与小凯文绞在一问，叙述中的地点和人物关系仍依本句。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "nmi-ardagh-chalice"
       ]
     },
     {
@@ -134,7 +135,7 @@
       "lemma": "if a negative of a horse happens to melt enough while drying, well, what you do get is, well, a positively grotesquely distorted macromass of all sorts of horsehappy values and masses of meltwhile horse. Tip.",
       "kind": "wordplay",
       "certainty": "proposal",
-      "text": "摄影底片比喻：若一匹马的底片（negative of a horse）在晾干时融化，所得仍是怪诞扭曲的庞大块体与大团融化变形的马（masses of meltwhile horse）。原文借此说明信笺在橘味泥墩中心受热久埋后字迹消融变形：离鸟喙／鼻尖（pecker）近处的特征极度肿胀，越往后退便越需借透镜方能看清母鸡所见。句末“Tip”兼含指点秘诀、垃圾倾倒场与鸟喙轻啄之声。",
+      "text": "先问照相师，马的负片晾干时若熔化会怎样，再借答语说泥堆中心受热，近处肿胀，往后需借镜片。负片只消去一部分。Tip 既可指窍门或尖端，也可指垃圾场；译作「啄个窍」保留反复。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -144,17 +145,18 @@
       "lemma": "Lead, kindly fowl! They always did: ask the ages. What bird has done yesterday man may do next year, be it fly, be it moult, be it hatch, be it agreement in the nest.",
       "kind": "allusion",
       "certainty": "proposal",
-      "text": "“Lead, kindly fowl!”戏仿约翰·亨利·纽曼（John Henry Newman）圣诗《引领吧，仁慈之光》（Lead, Kindly Light），将光（Light）替换为家禽（fowl）。下文由鸟类飞翔、换羽、孵卵、筑巢推及人类黄金时代重临，进而写毕迪·多兰在一月某日凝视文学（looked at literature）。",
+      "text": "Lead, kindly fowl! 与纽曼《云柱》首行相对，只把慈光换成慈禽；下文仍写鸟先做，人日后或能照做，依次列飞、换羽、孵化和巢中协定。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "newman-pillar-of-the-cloud"
       ]
     },
     {
       "id": "i5-letter-boston-text-dirtdump",
       "lemma": "like a goodishsized sheet of letterpaper originating by transhipt from Boston (Mass.) of the last of the first to Dear whom it proceded to mention Maggy well & allathome's health well",
       "kind": "structure",
-      "certainty": "proposal",
-      "text": "母鸡在正午十二点刨出的波士顿转运信纸全文骨架：以连缀不绝的书信口吻依次提及玛姬安好、合家健康、酷热（hate/heat）酸败了范豪滕（van Houtens，亦含荷兰可可商名）的牛奶（mild/milk）、大选、天生绅士的俊脸、送克里斯蒂的精美婚礼蛋糕、可怜迈克尔神父的盛大葬礼（funferall = funeral + fun for all）、向双胞胎（twoinns）问好、四个十字吻，以及附言（pee ess = P.S.）旁那块蝗虫亦不能吞噬的大茶渍。",
+      "certainty": "uncertain",
+      "text": "波士顿家信保留连写，依次写问安、范豪滕、选举、婚礼糕、神父丧事、再问安、告辞、十字吻和附言。the last of the first 日期悬空，hate／heat、mild／milk 可互听，不把其中一读当作唯一释义。茶渍在下一句获明确辨认。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -164,7 +166,7 @@
       "lemma": "Yet is it but an old story, the tale of a Treestone with one Ysold, of a Mons held by tentpegs and his pal whatholoosed on the run, what Cadman could but Badman wouldn't, any Genoaman against any Venis, and why Kate takes charge of the waxworks.",
       "kind": "wordplay",
       "certainty": "proposal",
-      "text": "紧接前文夹杂“（schwrites）”的自我辩白（男人生有三重人格、贪恋跳舞与苹果荡妇等），段末将整封信归结为古老故事的诸多变体：一块特里斯顿石碑配一位伊索尔德（a Treestone with one Ysold，注意原文为 one Ysold）、帐篷木桩固定的山岳（Mons）与滑铁卢（whatholoosed / Waterloo）在逃同伙、卡德曼（Cadman）与坏人（Badman）、热那亚人对阵威尼斯／维纳斯，以及凯特（Kate）掌管蜡像馆（waxworks，呼应第一卷第一章博物馆导览员 Kate）。",
+      "text": "反复的 schwrites 夹在发言之间，末句又并列多则老故事。Treestone／Ysold 可听出特里斯坦／伊索尔德，也留树石；凯特掌蜡像可回读 I.1 的导览。Mons、whatholoosed 与 Venis 的历史特指尚待核。",
       "source_ids": [
         "joyce-fp"
       ]
