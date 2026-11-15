@@ -627,9 +627,10 @@
       "lemma": "we come down home gently on our own turnedabout asses to meet Margareen.",
       "kind": "wordplay",
       "certainty": "proposal",
-      "text": "在「黄油」（Burrus）与「奶酪」（Caseous）两极雄性之间，琼斯教授引入女性焦点「Margareen」（双关人造黄油 margarine 与女子名玛格丽特 Margaret），并在下文演化为「Margareena」「Marge」及「A cleopatrician in her own right」（克娄巴特拉式女贵族）。",
+      "text": "Margareen 在两个乳品名之间，又近 margarine（人造黄油）和女子名。她从贝钱姑娘 M 变出 Margareena、Marge，文末还带出克娄巴特拉的名字。前面基士子与驴可比《撒母耳记上》9:3；小说偏换出父辈灰烬与掉头的驴，译文照留。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "kjv-samuel9"
       ]
     },
     {
@@ -637,29 +638,32 @@
       "lemma": "This Antonius-Burrus-Caseous grouptriad may be said to equate",
       "kind": "allusion",
       "certainty": "proposal",
-      "text": "将古罗马历史与莎士比亚《裘力斯·恺撒》中的马克·安东尼（Antonius）、布鲁图斯（Burrus）与卡西乌斯（Caseous）组合成「ABC」三人团（grouptriad），与前文的「qualis」及「talis on talis」哲学范畴相对应。",
+      "text": "三名首字母组成 ABC，接下文球童的 abe boob caddy。莎士比亚《裘力斯·凯撒》3.1 同场列出安东尼、布鲁图斯与卡西乌斯，可作姓名对照；小说又把三名搅入乳品和定量类比。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "folger-julius-caesar"
       ]
     },
     {
       "id": "i6-tarpeia-rock",
       "lemma": "Topsman to your Tarpeia!",
       "kind": "allusion",
-      "certainty": "uncertain",
-      "text": "「Topsman」指刽子手，「Tarpeia」指古罗马卡皮托尔山南侧的塔尔佩亚岩（Tarpeian Rock，罗马法中处决重犯的峭壁）；具体罗马史料尚待进一步核实。",
+      "certainty": "supported",
+      "text": "普鲁塔克《罗慕路斯传》18.1 说卡皮托尔一处悬崖仍名塔尔佩亚岩，也提及从岩上抛下罪犯。小说将刽子手与该名并呼；译文不另指受刑人。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "plutarch-romulus18"
       ]
     },
     {
       "id": "i6-ubi-lingua-nuncupassit",
       "lemma": "Ubi lingua nuncupassit, ibi fas!",
       "kind": "allusion",
-      "certainty": "uncertain",
-      "text": "拉丁语「舌头宣之于口，该处即是天法」，改写自古罗马《十二铜表法》第六表名句「uti lingua nuncupassit, ita ius esto」（将原句的世俗法权 ius 替换为神圣天法 fas）；古罗马法原典版本尚待核对。",
+      "certainty": "supported",
+      "text": "Bruns 所辑《十二铜表法》残文第六表第1条，以口头宣定作为法律依据。乔伊斯改 uti、ita 为 ubi、ibi，又换 ius（法律、权利）为 fas（神所允之法）。紧接的 Adversus hostem semper sac! 可对照同一辑本第三表第7条；小说末字停在 sac，译文用破折号留断口。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "bruns-twelve-tables"
       ]
     },
     {
@@ -667,7 +671,7 @@
       "lemma": "would meself and Mac Jeffet, four-in-hand, foot him out?—ay!—were he my own breastbrother",
       "kind": "structure",
       "certainty": "proposal",
-      "text": "第十一问结尾回应开篇148.33之提问：面对在暴雨中来到「喧嚣险境号」（Noisdanger，挪亚方舟变形）前乞食的落魄同胞兄弟，琼斯先高呼自己与「Mac Jeffet」（雅弗之子）定会四手联结一脚将他踹出（foot him out?—ay!），但末句「though it broke my heart to pray it, still I'd fear I'd hate to say!」又在否定套否定中流露出手足难断的犹疑。",
+      "text": "暴雨中有人求一口吃的，照应 148.33 开始的假设连问。Noisdanger 的船与 Mac Jeffet 可引出挪亚、雅弗之联想。讲者以 ay 断然应声，继而列同炉、同盐、同师、同柜、同床与同蚤，末句的 fear 与 hate 又使斥退口气打结。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -676,10 +680,11 @@
       "id": "i6-sacer-esto",
       "lemma": "12. Sacer esto?",
       "kind": "allusion",
-      "certainty": "proposal",
-      "text": "第十二问仅由两个拉丁词构成：「Sacer esto?」（出自古罗马《十二铜表法》断案套语，意为「当判为受诅咒／献祭之人否？」），承接第十一问末尾对兄弟的放逐判决。",
+      "certainty": "supported",
+      "text": "Bruns 辑本第八表第21条由塞尔维乌斯注引出，保留 sacer esto 罚式。小说改为独立问句。sacer 可连着归属神明与受咒两面；「当归诸神么」保留归神，不套用后世逐出教会之刑。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "bruns-twelve-tables"
       ]
     },
     {
@@ -687,7 +692,7 @@
       "lemma": "Answer: Semus sumus!",
       "kind": "wordplay",
       "certainty": "proposal",
-      "text": "第十二问暨全章终极谜底：「Semus sumus!」在拉丁语「我们是」（sumus）前冠以双关词「Semus」（叠合谢姆 Shem / Seumas、英语相同 same 与拉丁语半边 semi-），在拒绝与诅咒之后道出两兄弟实为同一整体的反讽结局。",
+      "text": "sumus 即「咱是」。Semus 可连读人名 Shem／Shemus，也会擦着英语 same。译作「咱都是谢姆」，留一人名而不预先讲定兄弟是否同一。Faded Page 到此结束第六章，下一页另起并用 Shem、Shemus 比 Jem、Jacob。",
       "source_ids": [
         "joyce-fp"
       ]
