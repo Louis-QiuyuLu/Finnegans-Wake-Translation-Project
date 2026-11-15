@@ -395,10 +395,11 @@
       "id": "i6-canis-et-coluber",
       "lemma": "And they viterberated each other, canis et coluber with the wildest ever wielded",
       "kind": "allusion",
-      "certainty": "uncertain",
-      "text": "拉丁语 canis et coluber 意为「犬与蛇」。viterberated 让辱骂与反响交叠，也可能擦出 Viterbo（维泰博）一名。末句把 bullfolly 与 volleyball 对掷，像回嘴声撞来撞去。",
+      "certainty": "proposal",
+      "text": "拉丁语意为「犬与蛇」。威翁1595年刊本第311页中栏作 Canis & coluber，紧跟后段用作居所名的「攫鹰」；这两条没有配教皇姓名。viterberated 叠出骂声和反响，亦可能擦出维泰博一名。末句把 bullfolly 与 volleyball 对掷，像回嘴声撞来撞去。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "wion-lignum-vitae-1595-p311"
       ]
     },
     {
@@ -451,7 +452,7 @@
       "lemma": "Nuvoletta in her lightdress, spunn of sisteen shimmers",
       "kind": "allusion",
       "certainty": "proposal",
-      "text": "意大利语「Nuvoletta」意为「小云朵」，在寓言中作为斜倚星辰栏杆（bannistars = banisters + stars）俯瞰穆克思与格莱普斯争执的少女形象出场，「sisteen shimmers」双关十六道微光与少女年华。",
+      "text": "Nuvoletta 可拆作意大利语 nuvola（云）的指小形式，译作「小云女」。lightdress 既轻且亮；sisteen 可听作 sixteen（十六），还贴近 sister 的声形。bannistars 把栏杆与星星叠在一起，后文翻栏沿用「星栏」。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -461,9 +462,10 @@
       "lemma": "Mrs Cornwallis-West",
       "kind": "culture",
       "certainty": "uncertain",
-      "text": "指康沃利斯—韦斯特夫人（Mrs Cornwallis-West，常指温斯顿·丘吉尔之母珍妮·杰罗姆再婚后的称谓，或帕特里克·坎贝尔夫人之母家姓氏）；其具体肖像姿态的取材来源尚待文献核实。",
+      "text": "英国国家肖像馆 NPG D45689 所藏《名利场》1912年11月20日版画以 Mrs George Cornwallis West 称珍妮·杰罗姆，可核称谓。原文所写圆臂动作究竟取自何人、何幅图，仍待核。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "npg-cornwallis-west-d45689"
       ]
     },
     {
@@ -471,7 +473,7 @@
       "lemma": "Tristis Tristior Tristissimus",
       "kind": "wordplay",
       "certainty": "proposal",
-      "text": "拉丁语形容词「悲伤」（tristis）的原级、比较级与最高级三连（「悲伤、更悲伤、最悲伤」），同时借词根唤起传奇骑士崔斯坦（Tristan / Tristram）之名。",
+      "text": "拉丁语从「悲」逐级加重到「更悲」「最悲」。把这一串当作待嫁对象，或会牵出崔斯坦之名；正文保留级变。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -480,20 +482,23 @@
       "id": "i6-aquila-rapax",
       "lemma": "thats hights, Aquila Rapax",
       "kind": "allusion",
-      "certainty": "uncertain",
-      "text": "拉丁语「强夺之鹰」；与下文「De Rore Coeli」同属《圣马拉基教皇预言》中的教皇格言名号（通行注释分别对应庇护七世与乌尔班七世），预言原典尚待直接核对。",
+      "certainty": "supported",
+      "text": "拉丁语可译「攫鹰」。威翁1595年刊本第311页中栏将它与「犬与蛇」相邻列出，两行均无教皇配名。此处拿它作彼岸妇人居所名。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "wion-lignum-vitae-1595-p311"
       ]
     },
     {
       "id": "i6-de-rore-coeli",
       "lemma": "De Rore Coeli",
       "kind": "allusion",
-      "certainty": "uncertain",
-      "text": "拉丁语「天之甘露」（出自《创世记》27:28 拉丁通俗本「de rore caeli」，亦见于《圣马拉基教皇预言》），文中用作此岸妇人抱走格莱普斯后所归隐秘茅屋之名。",
+      "certainty": "supported",
+      "text": "「天露」。威翁1595年刊本第311页把 De rore cœli 配给乌尔班七世。《创世记》27:28 在《新拉丁通俗本》中写 de rore caeli，是以撒给雅各祝福所用的词。此处作此岸妇人茅屋名。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "wion-lignum-vitae-1595-p311",
+        "vatican-nova-vulgata-gen27"
       ]
     },
     {
@@ -501,9 +506,10 @@
       "lemma": "she gave a childy cloudy cry: Nuée! Nuée!",
       "kind": "sound",
       "certainty": "proposal",
-      "text": "小云女翻越星辰栏杆跃入长河时的呼声，借法语「云、雨云」（nuée）双关孩童哭声，完成由云化泪、坠入河水的变形。",
+      "text": "法语 nuée 在法语词典收有大片雨云和小云两义。「孩子气、云气」保留 childy 与 cloudy 的近音。原文先写翻栏、叫喊、衣闪与人不见，继而写一滴泪落河；两组动作相接，译文留出这道接缝。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "tlfi-nuee"
       ]
     },
     {
@@ -511,9 +517,30 @@
       "lemma": "her muddied name was Missisliffi",
       "kind": "wordplay",
       "certainty": "proposal",
-      "text": "将密西西比河（Mississippi）、利菲河（Liffey）与太太（Missis）熔铸为一词，呼应小溪汇聚成母亲河的过程。",
+      "text": "Missisliffi 可同时听出 Missis（太太）、Mississippi（密西西比）与 Liffey（利菲）。这里先说往日是溪，如今成河，又给河一个带泥的人名；「密西利菲太太」分留地名与人称。",
       "source_ids": [
         "joyce-fp"
+      ]
+    },
+    {
+      "id": "i6-leaptear",
+      "lemma": "it was a leaptear.",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "leaptear 叠合跳跃与泪，近 leap year（闰年）。前面计数泪滴，后面水流踏步。译文在落水动作旁留「闰跳泪」。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "i6-romescot",
+      "lemma": "The romescot nattleshaker",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "romescot 与中古文献所称彼得便士同形，那是缴给罗马教廷的款项。译文用「罗马捐」留此义，nattleshaker 暂译为会响的东西；circulation 也可牵出钱币流通。",
+      "source_ids": [
+        "joyce-fp",
+        "and-romescot"
       ]
     }
   ],
