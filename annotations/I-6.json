@@ -222,7 +222,7 @@
       "lemma": "Answer: A collideorscape!",
       "kind": "wordplay",
       "certainty": "proposal",
-      "text": "第九问在长句末尾嵌入彩虹七色词链（roserude 红、oragious 橙、gelb 德语黄、greem 绿、blue 蓝、ind 靛、Violet 紫），谜底「A collideorscape!」将万花筒（kaleidoscope）、碰撞（collide）与逃逸／风景（escape / landscape）熔铸为一词。中译作「一具碰撞万花筒！」，并在注中说明逃逸与风景的语义叠合。",
+      "text": "长问末尾依次把玫红、橙、黄、绿、蓝、靛、紫变成动词、异语和变形词。答语 collideorscape 把碰撞、万花筒和景观凑在一起，另有 escape 声影。中译暂用撞景。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -232,9 +232,11 @@
       "lemma": "Answer: I know, pepette, of course, dear, but listen, precious!",
       "kind": "structure",
       "certainty": "proposal",
-      "text": "第十问为少女伊西（Issy）的长篇独白。开头以法语昵称「pepette」「pette」「pitounette」称呼倾听者（常解读为镜中倒影或情郎），语调在撒娇、梳妆秘诀、嫉妒咒骂与情欲挑逗之间急速跳跃。",
+      "text": "以 pepette、pette、pitounette 交替称人，独语在梳妆、嫉妒、耳语和读书间跳转。读者可从书名对照 1913 年《The New Freewoman》期刊档案、斯托克《德古拉》。口中的人及影子是否同一位，尚可别读。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "mjp-new-freewoman-1913",
+        "stoker-dracula-gutenberg"
       ]
     },
     {
@@ -242,7 +244,7 @@
       "lemma": "How vain's that hope in cleric's heart Who still pursues th'adult' rous art, Cocksure that rusty gown of his Will make fair Sue forget his phiz!",
       "kind": "allusion",
       "certainty": "uncertain",
-      "text": "独白中嵌入四行八音节偶句诗，嘲讽身穿破旧黑袍的老教士自以为能凭道袍迷住俏丽苏珊而使其忘却丑陋面容（phiz）。该四行诗是否化用特定十八世纪讽刺诗句，尚待原诗文献核实。",
+      "text": "原文将四个押韵分句嵌在独白内，嘲讽教士想凭旧袍叫俏苏忘掉他的脸。译文按四句另排，诗句具体来历待核。",
       "source_ids": [
         "joyce-fp"
       ]
