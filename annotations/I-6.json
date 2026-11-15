@@ -168,7 +168,7 @@
       "lemma": "2. Does your mutter know your mike? Answer: When I turn meoptics, from suchurban prospects, 'tis my filial's bosom, doth behold with pride, that pontificator, and circumvallator, with his dam night garrulous, slipt by his side.",
       "kind": "wordplay",
       "certainty": "proposal",
-      "text": "第二问围绕母亲形象（ALP）展开：题干「Does your mutter know your mike?」改写自英語俗语「Does your mother know you're out?」，其中「mutter」双关德语母亲（Mutter）与低语（mutter）；答词以密集逗号切分短语，描绘终宵絮语的母河依偎在筑城造桥者身畔。",
+      "text": "mutter 能听成母亲和嘀咕声，mike 暂保麦克，也可联想到麦克风。答语把造桥筑墙者和身畔夜谈的娘坝并写，水、发、舵与梦都随声音摇摆。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -178,7 +178,7 @@
       "lemma": "Answer: a) Delfas.",
       "kind": "culture",
       "certainty": "proposal",
-      "text": "第四问以「两音节、六字母、D开头N结尾的爱尔兰首府」（Dublin）发问，答词却由爱尔兰四省名城按 a、b、c、d 顺序分述：a) Delfas（Belfast 贝尔法斯特，代表阿尔斯特省，融入造船铆钉与橙色花环语汇），b) Dorhqk（Cork 科克，代表芒斯特省，融入沙安东钟声与巧言石语汇），c) Nublid（Dublin 都柏林，代表伦斯特省，融入乔治亚宅邸与圣詹姆斯门酒厂语汇），d) Dalway（Galway 高尔韦，代表康诺特省，融入西班牙广场与捕鱼语汇），最后以 abcd) 四城合声收束。",
+      "text": "第四问先以两音节、六字母与一首府发问。Delfas、Dorhqk、Nublid、Dalway 四答名字均作变形，常可联想到贝尔法斯特、科克、都柏林和高尔韦。译文沿 a、b、c、d 分答与 abcd 合答，保留混成名。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -188,9 +188,10 @@
       "lemma": "abcd) A bell a bell on Shalldoll Steepbell, ond be'll go massplon pristmoss speople, Shand praise gon ness our fayst moan neople, our prame Shandeepen, pay name muy feepence, moy nay non Aequallllllll!",
       "kind": "culture",
       "certainty": "proposal",
-      "text": "第四问末尾四城合声（abcd）：依序呼应前文 a) Delfas（贝尔法斯特）、b) Dorhqk（科克）、c) Nublid（都柏林）、d) Dalway（高尔韦）四段独白，并将科克沙安东钟楼（Shandon Steeple）民谣、香农河（Shannon）与前文高尔韦渔娘的「not your aequal」叠合成拖长的尾音。",
+      "text": "科克市议会资料确认尚登圣安妮教堂及钟。Shalldoll Steepbell 可听出尚登尖塔钟声，译文保留变形和末尾拉长的 Aequallllllll。整段唱词及其他地名指向仍待核。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "cork-shandon-bells"
       ]
     },
     {
@@ -198,9 +199,10 @@
       "lemma": "Answer: Pore ole Joe! 6. What means the saloon slogan Summon In The Housesweep Dinah? Answer: Tok.",
       "kind": "culture",
       "certainty": "proposal",
-      "text": "第五问以长串征聘杂役广告式短语描述客栈男仆的繁杂差事，谜底为「Pore ole Joe!」（化用斯蒂芬·福斯特歌曲《Old Black Joe》，对应客栈老仆）；第六问询问酒馆口号「Summon In The Housesweep Dinah」，答词以钟摆般的「Tok ... Tik ... Tuk ... Tek ... Tak」五段拟声切分扫屋女佣的连珠抱怨。",
+      "text": "第五问仿征工启事，要求与待遇屡混。Pore ole Joe 可与福斯特歌曲《Old Black Joe》的题名和副歌对读，小说保留 Pore 的穷苦声。第六问的 Tok、Tik、Tuk、Tek、Tak 五次辅音顿点留在屋内数落声里。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "loc-foster-old-black-joe-score"
       ]
     },
     {
@@ -208,7 +210,7 @@
       "lemma": "Answer: The Morphios! 8. And how war yore maggies? Answer: They war loving, they love laughing, they laugh weeping",
       "kind": "allusion",
       "certainty": "proposal",
-      "text": "第七问列举十二种身份、都柏林近郊田野地名及十二个名字（Matey 至 Jakes Mac Carty），谜底为「The Morphios!」（叠合睡神摩耳甫斯 Morpheus 与都柏林常见姓氏 Murphy，指十二酒客／陪审员）；第八问询问「maggies」（少女群像），答词采用顶真回环链式动词（war loving → love laughing → laugh weeping → weep smelling → smell smiling → smile hating 等），首尾相扣直至闰年择婿。",
+      "text": "The Morphios 可连听 Morpheus 和 Murphy，并未指明是哪一群实际陪审员。第八问的动作一项接一项，爱生笑、笑生哭，直到道谢、寻找。译文照这一递接走，再以私奔闰年和再选一名男子收束。",
       "source_ids": [
         "joyce-fp"
       ]
