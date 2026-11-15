@@ -332,19 +332,21 @@
       "lemma": "Eins within a space and a wearywide space it wast ere wohned a Mookse.",
       "kind": "allusion",
       "certainty": "proposal",
-      "text": "寓言开篇将童话套语「Once upon a time」（从前有座……）改写为德英混杂的「Eins within a space」（从前在一处空间里），呼应琼斯教授崇尚空间、贬抑时间的立场，同时戏仿《尤利西斯》与《青年艺术家肖像》开篇。",
+      "text": "童话开场惯说「从前」（once upon a time）。这里用 space 换掉 time，又杂入德语 Eins，先铺一片空间，再问几点钟。下文「两个钟头的空间」把两者挤进同一句。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "loc-aesop-fox-and-grapes"
       ]
     },
     {
       "id": "i6-mookse-derure-albo",
       "lemma": "De Rure Albo",
       "kind": "allusion",
-      "certainty": "uncertain",
-      "text": "拉丁语「来自白乡」；通行注释指出此系《圣马拉基教皇预言》赋予英格兰籍教皇阿德里安四世（Adrian IV）的格言，文中又以「chalkfull of masterplasters」（塞满白垩石膏名作）作字面戏解。预言原典文献尚待核查。",
+      "certainty": "supported",
+      "text": "威翁1595年刊本《Lignum vitae》第二书第307页在传为马拉基的教皇预言中，将「来自白乡」配给阿德里安四世。乔伊斯借它当作穆克思居所名，又用白垩与灰泥说笑。刊本所载可核，马拉基署名沿用传称。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "wion-lignum-vitae-1595-p307"
       ]
     },
     {
@@ -352,9 +354,10 @@
       "lemma": "our once in only Bragspear",
       "kind": "wordplay",
       "certainty": "proposal",
-      "text": "「Bragspear」双关阿德里安四世的俗名尼古拉斯·布雷克斯皮尔（Nicholas Breakspear，历史上唯一的英格兰籍教皇）与莎士比亚（Shakespeare）；下文「with my intentions laudibiliter to settle with you」亦呼应相传由阿德里安四世颁布的《可敬者敕令》（Laudabiliter）。",
+      "text": "阿德里安四世俗名尼古拉斯·布雷克斯皮尔。Joyce 把 Break 换成近音的 Brag（吹嘘），留下 spear（矛），接前句断矛。下文 laudibiliter 或借相传与该教皇有关的文书题名；这里未核文书传本。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "westminster-adrian-iv"
       ]
     },
     {
@@ -362,7 +365,7 @@
       "lemma": "parched on a limb of the olum, bolt downright, but the Gripes?",
       "kind": "structure",
       "certainty": "proposal",
-      "text": "格莱普斯（Gripes，叠合葡萄 grapes 与腹痛抱怨 gripes）干瘪倒挂在河对岸的榆树（olum = elm + 拉丁语 ulmus）枝杈上，与下文稳坐磐石（stone）的穆克思形成「树与石」的对峙构图。",
+      "text": "Gripes 与 grapes（葡萄）近音，也可听作抱怨或绞痛。种籽、果肉与干瘪承接葡萄意象。olum 或杂合 elm（榆）与拉丁语 ulmus；bolt downright 给出陡直方向，句中未写明如何挂住。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -372,7 +375,7 @@
       "lemma": "on hoc stone Seter satt huc sate which it filled quite poposterously",
       "kind": "allusion",
       "certainty": "proposal",
-      "text": "杂糅拉丁语指示代词（hic / hoc / huc）与《马太福音》16:18 彼得磐石典故；「Seter」叠合彼得（Peter）与就座者（sitter），「poposterously」叠合教皇（pope）、荒谬（preposterously）与臀部（posterior）。",
+      "text": "此处夹用拉丁语指示词。Seter satt huc sate 反复叠响座与坐，也可照《马太福音》16:18 看彼得与磐石。poposterously 把教皇腔挤进「荒唐」，或兼有坐满一席的屁股笑话。",
       "source_ids": [
         "joyce-fp",
         "bible-matt16"
@@ -383,7 +386,7 @@
       "lemma": "his babskissed nepogreasymost got the hoof from his philioquus.",
       "kind": "allusion",
       "certainty": "proposal",
-      "text": "「philioquus」将基督教神学争议中的拉丁语「和子句」（Filioque，关于圣灵由圣父「并由圣子」发出之教义争端）与拉丁语「马」（equus）及希腊语「爱马」（phil-hippos）拼合，故前文配以「got the hoof」（挨了一记马蹄）。",
+      "text": "Filioque 意为「并由子」，关乎西方信经中圣灵如何发出；philioquus 的尾部又近于拉丁语 equus（马），正接前面的 hoof（蹄）。译文用「并由子马」保留蹄声。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -393,9 +396,52 @@
       "lemma": "And they viterberated each other, canis et coluber with the wildest ever wielded",
       "kind": "allusion",
       "certainty": "uncertain",
-      "text": "「viterberated」叠合辱骂（vituperated）、回响（reverberated）与教皇驻地维泰博（Viterbo）；拉丁语「canis et coluber」意为「犬与蛇」，形容双方恶毒互骂。该拉丁短语的具体古典或中世纪文献出处尚待核实。",
+      "text": "拉丁语 canis et coluber 意为「犬与蛇」。viterberated 让辱骂与反响交叠，也可能擦出 Viterbo（维泰博）一名。末句把 bullfolly 与 volleyball 对掷，像回嘴声撞来撞去。",
       "source_ids": [
         "joyce-fp"
+      ]
+    },
+    {
+      "id": "i6-amnis-limina",
+      "lemma": "Amnis Limina Permanent",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "字面可读作「河界长存」。三词首字母为 ALP，正合安娜·利维娅·普露拉贝尔。前面的 one one oneth 既能连读出 111，又像数数数岔；译文保留三个一的磕绊。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "i6-little-brown-jug",
+      "lemma": "My, my, my! Me and me! Little down dream don't I love thee!",
+      "kind": "allusion",
+      "certainty": "supported",
+      "text": "Eastburn《小棕壶》副歌也先连喊三声，接你与我，末句向小棕壶示爱。溪水把你与我缩成我与我，又把棕壶唱成低处的梦；译文留住节拍与自问。",
+      "source_ids": [
+        "joyce-fp",
+        "duke-eastburn-little-brown-jug"
+      ]
+    },
+    {
+      "id": "i6-sus-in-cribro",
+      "lemma": "sus in cribro",
+      "kind": "allusion",
+      "certainty": "supported",
+      "text": "威翁1595年刊本第307页把「筛中猪」配给乌尔班三世，旁文提到家徽有猪。穆克思把同页两条预言分别拿作居所名与骂词。",
+      "source_ids": [
+        "joyce-fp",
+        "wion-lignum-vitae-1595-p307"
+      ]
+    },
+    {
+      "id": "i6-quas-primas",
+      "lemma": "Quas primas",
+      "kind": "allusion",
+      "certainty": "supported",
+      "text": "这两词也是庇护十一世1925年通谕题名。通谕规定举行基督君王节。穆克思借通谕腔夹进赌书和熬果子的骂战；译文留拉丁题名。",
+      "source_ids": [
+        "joyce-fp",
+        "vatican-quas-primas"
       ]
     }
   ],
