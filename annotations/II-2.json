@@ -633,6 +633,102 @@
       "source_ids": [
         "joyce-fp"
       ]
+    },
+    {
+      "id": "ii2-266-store-and-charter",
+      "lemma": "The store and charter, Treetown Castle under Lynne. Rivapool?",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "Treetown Castle under Lynne 的节奏贴近 Newcastle-under-Lyme，Rivapool 同时可听出河池和 Liverpool。前者地方档案条目载 1173 年特许，后者市档案藏约翰王 1207 年特许状。原句没有叙述两地沿革，译文保留变形地名。",
+      "source_ids": [
+        "joyce-fp",
+        "historic-england-newcastle-borough",
+        "liverpool-king-john-patent"
+      ]
+    },
+    {
+      "id": "ii2-266-bridge-till",
+      "lemma": "its span spooky, its toll but a till, its parapets all peripateting.",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "span spooky 与前句 piers eerie 连排。toll 转 till，把过桥费拗进钱柜。parapets 和 peripateting 又让桥墙走动。中文留鬼气、收费、游走三层。Hod 与 brieck 连读还有砖工器具声音，未定是哪一座桥。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-266-bedevere",
+      "lemma": "bedevere butlered table round",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "蒙茅斯的杰弗里《不列颠诸王史》第十卷称 Bedevere 为侍酒官。小说将其名和职司化成声音近似的一串，把圆桌骑士拉到楼下酒桌。译成「贝德维尔侍酒的桌团团」，保留店中摆桌与亚瑟场景并现。",
+      "source_ids": [
+        "joyce-fp",
+        "geoffrey-monmouth-histories-x"
+      ]
+    },
+    {
+      "id": "ii2-266-harington",
+      "lemma": "past Morningtop's necessity and Harington's invention",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "Wellcome 目录 WT/D/1/20/1/115/92 登记 1596 年哈林顿便器说明的摄影副本。发明与前置的急需相接，使登楼途中也有如厕读法。Morningtop 可另唤起人名，未核定特指。中文仍留「急需」及「发明」。",
+      "source_ids": [
+        "joyce-fp",
+        "wellcome-harington-ajax"
+      ]
+    },
+    {
+      "id": "ii2-266-stage-and-faculties",
+      "lemma": "After sound, light and heat, memory, will and understanding.",
+      "kind": "structure",
+      "certainty": "proposal",
+      "text": "合唱队、主角先把场面当作戏，随后三种可感之物接上记忆、意志、理解。保留两组三项和顺序。旧译「恢复倾向」失去 rifocillation 一节提神、回劲的戏谑。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-266-paired-f",
+      "lemma": "[FIGURE:F] [FIGURE:F mirrored]",
+      "kind": "structure",
+      "certainty": "uncertain",
+      "text": "所录两张底图首为正写 F，次为左右镜写 F。均在扭斗者准备就绪之后、括号插话之前。中文在原位用文字标明，英文原页保留原图。两个图记的角色指派仍待考。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-266-catalaunian-gambit",
+      "lemma": "commencement catalaunic when Aetius check chokewill Attil's gambit",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "约尔达内斯《哥特史》第 191—198 节写埃提乌斯与阿提拉两方在卡塔劳努姆平原交锋。小说把交锋写成棋局开场。check 兼遏止与将军，gambit 兼计谋与先手。这里译出棋声，也保留重叠开场。",
+      "source_ids": [
+        "joyce-fp",
+        "jordanes-getica-attila"
+      ]
+    },
+    {
+      "id": "ii2-266-dove-deelish",
+      "lemma": "Ravens may rive so can dove deelish.",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "ravens 与 rive 同头，dove 与 deelish 也同头。爱尔兰语 dílis 可指亲爱、忠贞，给后半句添亲昵称呼的读法。译作「亲亲鸽儿」，仍让它与渡鸦同样会撕裂。",
+      "source_ids": [
+        "joyce-fp",
+        "teanglann-dilis"
+      ]
+    },
+    {
+      "id": "ii2-266-pull-and-page-turn",
+      "lemma": "A question of pull.",
+      "kind": "syntax",
+      "certainty": "proposal",
+      "text": "第四条脚注紧随追随者出现。pull 兼拉力、吸引，也可能带门路之意。正文把扑翅动作放在 266 页末，药未服足者到 267 页开头才出现。页缝保留悬接，未把 under- 改成尚未用药。",
+      "source_ids": [
+        "joyce-fp"
+      ]
     }
   ],
   "fw-ii2-268-01": [
