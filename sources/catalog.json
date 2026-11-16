@@ -2466,5 +2466,45 @@
     "type": "primary",
     "accessed": "2026-11-16",
     "use": "核 Athrotaxis 属名及该种的原生地。"
+  },
+  {
+    "id": "arbeau-orchesographie-loc",
+    "title": "Thoinot Arbeau，Orchesographie，美国国会图书馆藏",
+    "url": "https://www.loc.gov/item/55003658/",
+    "type": "archive",
+    "accessed": "2026-11-16",
+    "use": "据题录与馆藏舞蹈说明核 pavane 旧舞谱。"
+  },
+  {
+    "id": "isaac-rigadoon-royal-loc",
+    "title": "Mr Isaac，The Rigadoon Royal，美国国会图书馆藏",
+    "url": "https://www.loc.gov/resource/music.musdi-126/?sp=2&st=text",
+    "type": "archive",
+    "accessed": "2026-11-16",
+    "use": "核约1711年舞谱题名及 Rigadoon 写法。"
+  },
+  {
+    "id": "loc-mccloud-reel",
+    "title": "美国国会图书馆，Hop Light Lady 乐谱抄录",
+    "url": "https://www.loc.gov/item/afcreed000026/",
+    "type": "archive",
+    "accessed": "2026-11-16",
+    "use": "据题录核 McLeod’s Reel 和 Miss McCloud’s Reel 异名。"
+  },
+  {
+    "id": "ellmann-joyce-dublin-election",
+    "title": "Richard Ellmann，James Joyce，页16–18",
+    "url": "https://www.rodoni.ch/A7/ellmann-joyce.pdf",
+    "type": "commentary",
+    "accessed": "2026-11-16",
+    "use": "核页17对 1880 年选举及小说第236页双关的解读。"
+  },
+  {
+    "id": "hansard-dublin-borough",
+    "title": "Historic Hansard，都柏林选区议员名册",
+    "url": "https://api.parliament.uk/historic-hansard/constituencies/dublin-borough",
+    "type": "archive",
+    "accessed": "2026-11-16",
+    "use": "核 Brooks、Lyons 与 Arthur Guinness 的都柏林议员任期。"
   }
 ]

@@ -548,6 +548,71 @@
         "joyce-fp",
         "halliwell-nursery-rhyme-138"
       ]
+    },
+    {
+      "id": "ii1-pavanos-rigadoons",
+      "lemma": "the pavanos have been strident",
+      "kind": "culture",
+      "certainty": "proposal",
+      "text": "pavanos 近 pavane，Arbeau 旧舞谱有帕凡舞；国会图书馆藏谱题名另见 Rigadoon。小说把旧舞步安进都柏林街景。译文用「帕凡」和「里戈东」保住舞名，后者踩着拉格拍子，时代错接照留。",
+      "source_ids": [
+        "joyce-fp",
+        "arbeau-orchesographie-loc",
+        "isaac-rigadoon-royal-loc"
+      ]
+    },
+    {
+      "id": "ii1-mismy-cloudy-reel",
+      "lemma": "many a mismy cloudy has tripped taintily along that hercourt strayed reelway",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "国会图书馆曲谱目录收 McLeod’s Reel，别名 Miss McCloud’s Reel。mismy cloudy 与 reelway 连看可听出曲名，铁轨里又踩进里尔舞。译「米斯麦克劳迪」「里尔铁轨」；此处究竟按哪种演奏谱本待核。",
+      "source_ids": [
+        "joyce-fp",
+        "loc-mccloud-reel"
+      ]
+    },
+    {
+      "id": "ii1-stirlings-guinness-brooks-lyons",
+      "lemma": "sterlings and guineas have been replaced by brooks and lions",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "Ellmann《James Joyce》页17将这句连到1880年都柏林选举，Brooks 与 Lyons 当选，Guinness 与 Stirling 落选。Hansard 都柏林议员名单可核 Guinness 卸任、Brooks 留任及 Lyons 入席；Stirling 与票数见传记。正文让姓氏和钱币、溪水、狮子重叠。",
+      "source_ids": [
+        "joyce-fp",
+        "ellmann-joyce-dublin-election",
+        "hansard-dublin-borough"
+      ]
+    },
+    {
+      "id": "ii1-thyme-seasoners",
+      "lemma": "Thyme, that chef of seasoners",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Thyme 同音搭 Time，season 在调味旁还让时间流转。astute 变成 astewte，可看见炖煮 stew。译「百里香老时光」「精乖」「来炖」。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii1-calyzettes-parryshoots",
+      "lemma": "catchcup in their calyzettes",
+      "kind": "wordplay",
+      "certainty": "uncertain",
+      "text": "花茎、蕊、花萼层层接衣束、腰身与朝拜。parryshoots 又近 shoots 和 parachutes，译「伞芽」。文本把能发射者称 pistil，译文保留女性生殖器官的术语「雌蕊」及反置。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii1-puerity-threefold",
+      "lemma": "You are pure. You are pure. You are in your puerity.",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "前两句同词同拍，第三句延长并换出 puerity。译「你纯。你纯。你纯得正童年」，把童年听感留在第三句。",
+      "source_ids": [
+        "joyce-fp"
+      ]
     }
   ],
   "fw-ii1-239-01": [
