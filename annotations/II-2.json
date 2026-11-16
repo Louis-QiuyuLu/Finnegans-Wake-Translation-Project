@@ -3002,6 +3002,134 @@
       "source_ids": [
         "joyce-fp"
       ]
+    },
+    {
+      "id": "ii2-284-median-proof",
+      "lemma": "the parilegs of a given obtuse one biscuts both the arcs",
+      "kind": "structure",
+      "certainty": "proposal",
+      "text": "上一页用 Show that the 起题，此处依次列中线、钝角两边、两弧与劈半。JJDA 第十五稿同样以此相接；正文保几何词同并腿、歪直角的冲突，不补题设来求证。",
+      "source_ids": [
+        "jjda-ii2-lgd15-282",
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-284-tullagrove",
+      "lemma": "A Tullagrove pole",
+      "kind": "wordplay",
+      "certainty": "uncertain",
+      "text": "Mink 把 Tullagrove 标作未定，并提示 telegraph 的读路。译留图拉格罗夫杆；杆可能像电线杆，也可能只在丈量题里站着，未定地点。",
+      "source_ids": [
+        "sandulescu-mink-gazetteer-9-11-257"
+      ]
+    },
+    {
+      "id": "ii2-284-counties",
+      "lemma": "Lower County Monachan",
+      "kind": "culture",
+      "certainty": "proposal",
+      "text": "Mink 将 Monachan、Fearmanagh 分别联系 Monaghan、Fermanagh；爱尔兰地名表列 Fear Manach／Fermanagh。正文保上下地势与郡名，不把图拉格罗夫杆标成可测地物。",
+      "source_ids": [
+        "sandulescu-mink-gazetteer-9-11-257",
+        "logainm-gazetteer-284"
+      ]
+    },
+    {
+      "id": "ii2-284-zeroic",
+      "lemma": "the zeroic couplet, palls pell inhis heventh glike",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "zeroic 近 heroic；couplet 兼双项与双行诗。heventh 可听 heaven、seventh，下接 noughty 与 ∞。译「零雄对句」「第七天界」存这组叠声；未把算式写成已定义的极限。",
+      "source_ids": [
+        "jjda-ii2-lgd15-282",
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-284-surd",
+      "lemma": "surd! pthwndxrclzp!, hids cubid rute being extructed",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "surd 在数学里可指不能化作有理数的根式，在声音上又可唤起聋、无声。照录十二字符串（首尾 p），并在正文保立方根与每次取九个字母；原句没有规定取样规则。",
+      "source_ids": [
+        "jjda-ii2-lgd15-282",
+        "sandulescu-long-words-284",
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-284-solation",
+      "lemma": "From solation to solution.",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "solation 到 solution 差一个近音，词意可从独处、孤立走到解答。译保两头，无从在汉语复现那一个元音的翻动。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-284-dumbbawls",
+      "lemma": "twelve deaferended dumbbawls of the whowl abovebeugled",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "dumbbawls 近哑铃，也由哑与喊碰撞；whowl 可同时听 whole 和 howl。译文留十二、聋哑、嚎声与吹号的整体，舍去哑铃的器具形。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-284-cycles",
+      "lemma": "the two antesedents be bissyclitties and the three comeseekwenchers trundletrikes",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "antesedents 近 antecedents，后组词近 consequences，也像追求姑娘。正文以前件配双轮，后件配三轮；不把这串车改成五个数学样本。",
+      "source_ids": [
+        "jjda-ii2-lgd15-282",
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-284-ncr",
+      "lemma": "the nCr",
+      "kind": "structure",
+      "certainty": "supported",
+      "text": "按通常组合记号，从 n 件不同物件不计顺序取 r 件，可写 nCr。正文照录记号，与后页 mPm 相望；玩笑中的组数及变数未指定，不代作者求值。",
+      "source_ids": [
+        "openstax-counting-284",
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-284-dudeney",
+      "lemma": "Dideney, Dadeney, Dudeney",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "Dudeney 著有《数学游戏》，其中分列算术代数、几何等问题。脚注三次换元音，中文保狄、达、杜三称；未在著作中确认这道畸形几何题有同一原题。",
+      "source_ids": [
+        "dudeney-amusements-284",
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-284-bride",
+      "lemma": "who adapted his daughter to Braham the Bear.",
+      "kind": "syntax",
+      "certainty": "uncertain",
+      "text": "连续三小句先写两次嫁娶，后句改用 adapted，又可听 adopted。译「改配」，保关系链，不坐实女儿成了养女，谁的寡妇、女儿也沿原文就近读。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-284-gee",
+      "lemma": "A gee is just a jay on the jaunts cowsway.",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "gee、jay 是 G、J 的字母读法，又都像口语名物。jaunts cowsway 兼唤起 Giant’s Causeway 和牛行路。译保吉、杰两声和「游车牛堤」，地名变形留注。",
+      "source_ids": [
+        "joyce-fp"
+      ]
     }
   ],
   "fw-ii2-288-01": [
