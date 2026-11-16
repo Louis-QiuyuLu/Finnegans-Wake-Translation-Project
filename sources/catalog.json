@@ -1937,7 +1937,7 @@
     "url": "https://www.folger.edu/explore/shakespeares-works/hamlet/read/3/1/",
     "type": "primary",
     "accessed": "2026-11-16",
-    "use": "核第1762行独白起句，供 I.7 拟独白比较。"
+    "use": "核第1762行独白起句，供 I.7 拟独白比较。 II.2第269页核 To me or not to me 的拟台词。"
   },
   {
     "id": "duden-nix",
@@ -3738,5 +3738,37 @@
     "type": "commentary",
     "accessed": "2026-11-16",
     "use": "核肯特田产分承习惯。"
+  },
+  {
+    "id": "claes-semiotiek-citaat",
+    "title": "Paul Claes，Semiotiek van het citaat",
+    "url": "https://www.dbnl.org/tekst/_han005198601_01/_han005198601_01.pdf",
+    "type": "commentary",
+    "accessed": "2026-11-16",
+    "use": "核印刷页223及224页所叙希腊旁注、法语谐听与学堂笑话异式。"
+  },
+  {
+    "id": "lindley-murray-english-grammar-scan",
+    "title": "Lindley Murray，English Grammar 扫描本",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/California_Digital_Library_%28IA_murraylindley00murrrich%29.pdf",
+    "type": "primary",
+    "accessed": "2026-11-16",
+    "use": "核题署及分词一节印刷页61—62的语态说明。"
+  },
+  {
+    "id": "dcc-latin-deponent",
+    "title": "Allen and Greenough 拉丁文法，Deponent Verbs",
+    "url": "https://dcc.dickinson.edu/grammar/latin/deponent-verbs",
+    "type": "commentary",
+    "accessed": "2026-11-16",
+    "use": "核第190节异相动词及分词。"
+  },
+  {
+    "id": "dcc-latin-core-hortor",
+    "title": "Dickinson College Commentaries，Latin Core List 异相动词",
+    "url": "https://dcc.dickinson.edu/latin-core-list1?field_part_of_speech_value=Verb%3A+Deponent&field_semantic_group_value=All&order=field_display_headwords&sort=asc",
+    "type": "commentary",
+    "accessed": "2026-11-16",
+    "use": "核 hortor 原形、异相分类与劝告义。"
   }
 ]
