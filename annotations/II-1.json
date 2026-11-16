@@ -1503,6 +1503,71 @@
       "source_ids": [
         "joyce-fp"
       ]
+    },
+    {
+      "id": "ii1-fourfold-kinship",
+      "lemma": "his grandson's grandson's grandson's grandson",
+      "kind": "structure",
+      "certainty": "proposal",
+      "text": "四次孙子向后递推，稍后四次祖母向前回推。秘鲁、俄语和两组时间等式跟在两个方向上。正文各保留四次，语言等式归小说说话声。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii1-ants-sauterelles",
+      "lemma": "wise ants hoarded and sauterelles were spendthrifts",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "拉封丹《蝉与蚂蚁》写蝉入冬求借粮，蚂蚁不贷。这里以 sauterelles 写挥霍者，词形指蚱蜢。正文保留蚱蜢称呼和积蓄对照。",
+      "source_ids": [
+        "joyce-fp",
+        "lafontaine-cigale-fourmi"
+      ]
+    },
+    {
+      "id": "ii1-healthytobedder-latewiser",
+      "lemma": "healthytobedder and latewiser",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "Franklin《致富之道》引 Poor Richard 格言，将早睡早起与健康、富裕、明智并列。小说先拆 wealth 写进相邻拟词，再接健康上床、迟来聪明。译文保留错接。",
+      "source_ids": [
+        "joyce-fp",
+        "franklin-way-to-wealth"
+      ]
+    },
+    {
+      "id": "ii1-four-saints-oath",
+      "lemma": "So help me symethew, sammarc, selluc and singin",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "Halliwell 辑录的床边祷词按 Matthew、Mark、Luke、John 列四名。小说用四个拟名起誓，继而粘住、咬、戴手套，译文保留名字歪声与誓词语气。",
+      "source_ids": [
+        "joyce-fp",
+        "halliwell-bed-charm"
+      ]
+    },
+    {
+      "id": "ii1-garner-mauve-iodines",
+      "lemma": "come into the garner mauve",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "可同 Tennyson 的 Come into the garden, Maud 起句对读。国会图书馆还列 Balfe 谱曲本。这里换作 garner、mauve，末尾又有一束 iodines。译「紫仓园」「碘紫花」，曲调和猜色次序待核。",
+      "source_ids": [
+        "joyce-fp",
+        "tennyson-maud-garden-excerpt",
+        "loc-balfe-garden-maud"
+      ]
+    },
+    {
+      "id": "ii1-tiercely-deuce-three",
+      "lemma": "he has failed as tiercely as the deuce before for she is wearing none of the three",
+      "kind": "structure",
+      "certainty": "proposal",
+      "text": "tiercely、deuce、three 相继冒出三、二、三的声音。正文暂留三般、二鬼和三样。原句只说一样没穿，具体三色或三件衣服仍待核。",
+      "source_ids": [
+        "joyce-fp"
+      ]
     }
   ],
   "fw-ii1-255-01": [
