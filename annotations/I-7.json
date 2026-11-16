@@ -5,7 +5,7 @@
       "lemma": "Shem is as short for Shemus as Jem is joky for Jacob.",
       "kind": "wordplay",
       "certainty": "proposal",
-      "text": "谢姆（Shem）对应爱尔兰语谢默斯（Séamas，即英语 James），杰姆（Jem）则是雅各布（Jacob，与 James 同源）的戏谑昵称。开篇借名号训诂将叙述焦点转向谢姆，学者常结合乔伊斯本人名字（James Joyce）解读此段自嘲色彩。",
+      "text": "两小名靠声接上两长名。前章结句 Semus sumus 已叫出相近之声，这里用 short 与 joky 把缩名和谐称并排。Shemus 可联想到爱尔兰语 Séamas（James）；小说句中并未说 Jem 是 Jacob 的通行小名。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -15,7 +15,7 @@
       "lemma": "Shem's bodily getup, it seems, included an adze of a skull",
       "kind": "structure",
       "certainty": "proposal",
-      "text": "叙述者将「真话与假话」拼凑，罗列谢姆从头骨、眼睛、鼻子、毛发到内脏、四肢的怪诞生理清单（如 fortytwo hairs、eighteen to his mock lip、a trio of barbels 等），以夸张解剖漫画手法丑化谢姆的外貌与体质。",
+      "text": "叙述者刚说要把真假拼接，这里就拼起五官与内脏。四十二、十八、三、五分之二一路装成精确量。a handful of thumbs 让拇指占去满手，也可听出笨手笨脚。gleetsteen 尚无定解，译文暂留下拟衡量名。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -25,7 +25,7 @@
       "lemma": "the first riddle of the universe: asking, when is a man not a man?",
       "kind": "structure",
       "certainty": "proposal",
-      "text": "谢姆在育幼园向众兄弟姐妹提出「宇宙第一道谜题：何时人不是人？」，引出下文十二个孩童荒诞各异的错误猜答（从天震、接吻、不可知论、死神踢桶到猪飞上天），最终由谢姆自行揭晓谜底。",
+      "text": "从 One said 到最后 and one when… 可辨十三次猜答。下文把话头打断、改口、模仿诗剧和俚语都掺在一起，再由发题人拿回头彩。译文在第一声猜答前另起一段，区分题面和抢答。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -35,9 +35,10 @@
       "lemma": "when he is a—yours till the rending of the rocks,—Sham. Shem was a sham and a low sham",
       "kind": "wordplay",
       "certainty": "proposal",
-      "text": "谜底以破折号插入书信套语 yours till the rending of the rocks（还暗涉基督受难时盘石崩裂），最后落脚于双关词 Sham（冒牌货／伪君子），与名字 Shem（谢姆）谐音相扣，确立全章指控谢姆虚伪造假的基调。",
+      "text": "谢姆名 Shem 与 sham（假货）几乎同声。「假姆」先让名字出声，再补「冒牌货」。插在断句里的署信套语说到磐石裂开，可与《马太福音》27:51 受难场景对读。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "kjv-matthew27-51"
       ]
     },
     {
@@ -45,7 +46,7 @@
       "lemma": "he preferred Gibsen's teatime salmon tinned, as inexpensive as pleasing, to the plumpest roeheavy lax",
       "kind": "culture",
       "certainty": "proposal",
-      "text": "叙述者借饮食偏好斥责谢姆「下贱」：他放着利克斯利普与岛桥之间鲜肥的利菲河大鲑鱼（lax）与幼鳟不吃，偏爱廉价的「吉布森牌」（谐音剧作家易卜生 Ibsen）罐头三文鱼及进口罐头菠萝，又拒食牛排、羊肉、猪肉、鹅胸与烤牛肉，宁选欧洲扁豆杂烩而弃爱尔兰劈豌豆。",
+      "text": "lax、parr、smolt 连列鲑及不同生长期幼鲑。叙述者把本地鲜鱼与便宜罐头对举，又从罐头转到肉菜、扁豆与裂豌豆。Gibsen 的声形可联想到 Ibsen；此处暂只在注内提这一可能。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -55,7 +56,7 @@
       "lemma": "the winevat, of the most serene magyansty az archdiochesse",
       "kind": "wordplay",
       "certainty": "proposal",
-      "text": "谢姆拒饮威士忌、杜松子酒与啤酒，偏喝酸西柚榨出的劣质苹果白兰地（applejack），并在醉话中戏称此酒直接源自「马扎尔大公夫人」的「白色大酒桶」（noble white fat ... the winevat），末尾点出 Fanny Urinia，将饮酒与排泄、女体戏谑混融。",
+      "text": "苹果烧偏说由葡萄柚汁来。醉话又接上葡萄酒槽、尊号和范妮·尿里妮娅，越讲越难分饮酒、身体与排泄。译文存三次 jo、jo jo、jo jo jo 的节拍。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -65,9 +66,53 @@
       "lemma": "COMMUNICATED.]",
       "kind": "structure",
       "certainty": "proposal",
-      "text": "段落末尾方括号内插入一则「约翰斯肉铺」（Johns is a different butcher's）的商业广告，兜售催肥宰杀的春肉、羊羔（sheap 双关 cheap 与 sheep）与肝脏（spatiality 双关 speciality 与空间性），并以报刊常见的免责或付费软文标识 COMMUNICATED.（本报特讯／来稿照登）收尾，与前文谢姆的饮食及生理清单形成黑色幽默呼应。",
+      "text": "方括号插入另一家肉铺的叫卖。sheap 兼 cheap 与 sheep，此处合成「便羊货」；spatiality 用空间怪话冒充店铺特色。末尾 COMMUNICATED 译「来稿照登」，保住声口一变。",
       "source_ids": [
         "joyce-fp"
+      ]
+    },
+    {
+      "id": "i7-lovely-wooman",
+      "lemma": "when lovely wooman stoops to conk him",
+      "kind": "allusion",
+      "certainty": "supported",
+      "text": "戈德史密斯《威克菲尔德牧师》第二十四章插歌首句也写美人俯身。这里把犯傻换作敲他脑瓜，改成一条猜答。",
+      "source_ids": [
+        "joyce-fp",
+        "goldsmith-vicar-gutenberg"
+      ]
+    },
+    {
+      "id": "i7-yeats-old",
+      "lemma": "when you are old I'm grey fall full wi sleep",
+      "kind": "allusion",
+      "certainty": "supported",
+      "text": "叶芝《当你老了》开头把年老、白发与睡意连予 you。谢姆这条猜答却塞进 I’m，把白头拉向说话人，还让后半行磕绊。",
+      "source_ids": [
+        "joyce-fp",
+        "yeats-poems-gutenberg"
+      ]
+    },
+    {
+      "id": "i7-ibsen-dead-walkner",
+      "lemma": "when wee deader walkner",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "可对读易卜生《当我们死者醒来》阿彻英译题名及第二幕伊雷娜同句台词。wee 与 walkner 又像把小个子和走动掺进死者苏醒。",
+      "source_ids": [
+        "joyce-fp",
+        "ibsen-dead-awaken-archer"
+      ]
+    },
+    {
+      "id": "i7-cedar-lebanon",
+      "lemma": "of the founts, on mountains, with limon on, of Lebanon.",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "「繁茂」「黎巴嫩雪松」可对读《诗篇》92:12。醉话又在其间嗝出香橼、汲沦溪与柠檬，译文照留逐段接话。",
+      "source_ids": [
+        "joyce-fp",
+        "kjv-psalm92-12"
       ]
     }
   ],
