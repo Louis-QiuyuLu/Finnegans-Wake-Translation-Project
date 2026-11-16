@@ -1075,6 +1075,118 @@
       "source_ids": [
         "joyce-fp"
       ]
+    },
+    {
+      "id": "ii2-270-lump-and-quantity",
+      "lemma": "Lumpsome is who lumpsum pays. Quantity counts though accents falter.",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Lumpsome／lumpsum 把相貌和整笔付款轧成同响。quantity 既指钱量，也接韵律音节长短，accents 则关重音。拉丁诗节看音节长短，故正文前句留整笔，后句转长短。",
+      "source_ids": [
+        "joyce-fp",
+        "dcc-latin-origins-quantity"
+      ]
+    },
+    {
+      "id": "ii2-270-polly-lebbensquatsch",
+      "lemma": "I'll go for that small polly if you'll suck to your lebbensquatsch.",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "波莉可回听上页希腊旁注的法语 Pauline。Bonheim 在 lebbensquatsch 下列 Leben（人生）及 Quatsch（胡话）。suck 又让 stick to 的「守住」换成吮吸，译作「吮牢」。若波莉另指人或鸟，原句未明。",
+      "source_ids": [
+        "joyce-fp",
+        "bonheim-fw-german-270",
+        "claes-semiotiek-citaat"
+      ]
+    },
+    {
+      "id": "ii2-270-alanna",
+      "lemma": "a brat, alanna, can choose from so many",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "爱尔兰语 leanbh 指孩子。词典例句 a leanbh bheag 以呼语称亲爱小孩，为此处 alanna 提供读路。正文把 brat 的粗口和称孩子的亲声相接，选「乖孩子」。",
+      "source_ids": [
+        "joyce-fp",
+        "teanglann-leanbh"
+      ]
+    },
+    {
+      "id": "ii2-270-frothblowers",
+      "lemma": "the Merry Mustard Frothblowers of Humphreystown Associations.",
+      "kind": "culture",
+      "certainty": "proposal",
+      "text": "BYU 档案目录有 1928 年 Ancient Order of Froth Blowers 题名记录，可佐证吹沫会这组名称在当时已有用例。原页另添 Merry Mustard 与拟地名；两会仍按小说自造名称译。",
+      "source_ids": [
+        "joyce-fp",
+        "byu-froth-blowers-1928"
+      ]
+    },
+    {
+      "id": "ii2-270-snake-and-slur",
+      "lemma": "hist subtaile of schlangder",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "hist 近 history，也可听一声嘘；subtaile 连着 subtle、tale 与 tail。Bonheim 从 schlangder 听出德语 Schlange，英语 slander 又牵出诽谤。中文让细蛇尾、历史、诽谤同句出现，随后照留连音逗耳。",
+      "source_ids": [
+        "joyce-fp",
+        "bonheim-fw-german-270"
+      ]
+    },
+    {
+      "id": "ii2-270-alice-glass",
+      "lemma": "Alis, alas, she broke the glass! Liddell lokker through the leafery",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "卡罗尔《镜中奇遇》第一章写爱丽丝穿过玻璃，小说却令她打破玻璃。Wonderlawn 变自 Wonderland，又留 lawn 一层。英国图书馆 Add MS 46700 条目可核 Alice Liddell 与早期手稿旅行故事。译文让「阿丽丝、唉丽丝」保 Alis、alas 的变声，也留利德尔窥看。",
+      "source_ids": [
+        "joyce-fp",
+        "carroll-through-looking-glass",
+        "bl-alice-under-ground"
+      ]
+    },
+    {
+      "id": "ii2-270-bike-and-bars",
+      "lemma": "your Mike and Nike with your kickshoes on the algebrars",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "代数、杠杆和车杠同时贴着前一句 bike，multiplease 又使 multiply 和 please 相接。正文用「代数车杠」「欢喜加倍」，两名留作迈克、奈克。未断定人名层。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-270-virgil-muters",
+      "lemma": "the O of woman is long when burly those two muters",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "拉丁诗律有依位置计长的规则，短元音后接两个辅音可使音节计长，但元音仍照本来时值读，且有例外。此处假借维吉尔，将女人的 O 和两名哑伴并说。Bonheim 又从 muters 听到 Mut（勇气）和 Mutter（母亲）。旁注「勇气相伴」可对读，不能据此定两人是谁。",
+      "source_ids": [
+        "joyce-fp",
+        "dcc-latin-position-quantity",
+        "bonheim-fw-german-270"
+      ]
+    },
+    {
+      "id": "ii2-270-disappear",
+      "lemma": "Verschwindibus.",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Bonheim 270.27 栏同时释作消失与魔术语。旁注在两名人物及「紧跟」之间骤然插进。中文保咒语调；下正文 nimm、nehm 则用两个「拿去」回响，原注四仍跟在 Nebob 后。",
+      "source_ids": [
+        "joyce-fp",
+        "bonheim-fw-german-270"
+      ]
+    },
+    {
+      "id": "ii2-270-hireling",
+      "lemma": "their memoiries of Hireling's puny Ulstria, wars",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Daniel Quentin Miller 论文第28页由 puny wars 读到 Punic Wars，也从 Hireling 听到 Ireland。译文留雇佣汉、小与布匿，memoiries 译中带上命数一层。Ulstria 属左旁注，跨第271页续列。地理层可想到 Ulster 和 Austria，仍留拟名。",
+      "source_ids": [
+        "joyce-fp",
+        "miller-night-lessons-narrative"
+      ]
     }
   ],
   "fw-ii2-272-01": [
