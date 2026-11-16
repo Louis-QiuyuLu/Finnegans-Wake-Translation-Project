@@ -188,7 +188,7 @@
       "lemma": "Lefty takes the cherubcake while Rights cloves his hoof.",
       "kind": "wordplay",
       "certainty": "proposal",
-      "text": "以左撇子（Lefty）夺走小天使蛋糕（cherubcake）与右撇子（Rights）显露裂蹄（cloves his hoof，西洋民俗中魔鬼的特征）对举，反讽两兄弟表面正邪与内里虚实的颠倒。",
+      "text": "Lefty 与 Rights 一左一右。天使糕落到左手，右手名中带「正」，却伸出裂蹄。用「右正手」保留 right 的方位和正当两层。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -198,9 +198,11 @@
       "lemma": "games like Thom Thom the Thonderman, Put the Wind up the Peeler, Hat in the Ring",
       "kind": "culture",
       "certainty": "proposal",
-      "text": "叙述者一口气罗列四十余种孩童街头游戏名目（从 Thom Thom the Thonderman 直至 When his Steam was like a Raimbrandt round Mac Garvey），声称谢姆从不肯出门同伙伴玩这些「无排泄、反性欲、厌异族」的纯洁游戏，借此反衬谢姆的孤僻与怯懦。",
+      "text": "清单从 Thom Thom 到 Mac Garvey，按逗号辨四十四项。既像童戏口令，也夹刊名、人物和图画。戈姆第一卷所录追逐游戏有狐狸与洞，第二卷另收以邮差叩门起兴的童谣，可作比较。小说各项是否真有同名玩法，仍待核。开头的族裔蔑称出自叙述者。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "gomme-games-v1",
+        "gomme-games-v2"
       ]
     },
     {
@@ -208,9 +210,11 @@
       "lemma": "the scut in a bad fit of pyjamas fled like a leveret for his bare lives, to Talviland",
       "kind": "allusion",
       "certainty": "proposal",
-      "text": "描述在「团结星期日」（Unity Sunday）德法大战与爱尔兰棕衫军冲突爆发之际，谢姆丝毫不受绝对命令与马克沁机枪（categorically unimperatived by the maxims）感召，穿着睡衣逃往「冬日之地」（Talviland，芬兰语 talvi 意为冬天），把自己塞进「墨战屋」（inkbattle house）钻入施维策床垫底下发抖。",
+      "text": "德高卢、威尔廷顿、马赛雷与两组颜色像比赛又像战况，正文留其叠影。categorically unimperatived by the maxims 可和康德《道德形而上学奠基》第二节绝对命令、行为准则对读；maxims 又可听作马克沁。同句塔尔维地可能牵出芬兰语 talvi（冬）。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "kant-groundwork-abbott",
+        "kotus-talvi"
       ]
     },
     {
@@ -218,7 +222,7 @@
       "lemma": "he would wipe alley english spooker, multaphoniaksically spuking, off the face of the erse.",
       "kind": "wordplay",
       "certainty": "proposal",
-      "text": "谢姆在吉卜赛酒吧向孪生兄弟兼秘书戴维·布朗-诺兰（自号 Bethgelert）吹嘘自己的镜像反写诗作《幻想叙事曲》（Ballade Imaginaire），狂言只要白纸尚存、寿命尚在，便要以多音复调笔法将每一个讲英语的人（english spooker，双关 speaker 与幽灵 spook）从大地／爱尔兰语（erse，双关 earth、Erse 与 arse）表面抹去。",
+      "text": "说到幻想歌，又夸能把英话鬼抹掉。spooker 把说话人拖近 spook（鬼）；spuking 对着 speaking 走音。erse 可听作爱尔兰语旧称 Erse，也带 earth 或 arse 的尾声。Bethgelert 名紧跟孪生同伴的介绍，句中假名所指暂留游移。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -228,7 +232,7 @@
       "lemma": "the sevenspan ponte dei colori set up over the slop after the war-to-end war",
       "kind": "allusion",
       "certainty": "proposal",
-      "text": "意大利语 ponte dei colori（彩色之桥）：在血腥的圣斯威辛日（Swithun's day），众人高唱吉卢利合唱曲，女子们踏过大战后架起的「七跨彩虹桥」，唯独谢姆躲在屋内用三节小望远镜从钥匙孔偷窥，结果迎面撞见一把斗牛犬式左轮手枪枪口。",
+      "text": "意大利语是「彩色之桥」。原句给七跨，写战后架在泥水上。七色与七跨可叠读为虹。镜筒另有三节和十八鹰力，左舷才亮，随后叙述突然倒向迎面的枪口。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -238,9 +242,11 @@
       "lemma": "making believe to read his usylessly unreadable Blue Book of Eccles, édition de ténèbres",
       "kind": "allusion",
       "certainty": "proposal",
-      "text": "谢姆在污秽兽穴中假装阅读那本「毫无用处、根本读不下去的《埃克尔斯街蓝皮书》黑暗版」（usylessly unreadable Blue Book of Eccles）：usylessly 嵌入《尤利西斯》（Ulysses），埃克尔斯街（Eccles Street）即该书主人公布卢姆的住址，而首版《尤利西斯》封面恰为蓝色；谢姆将羊皮纸上的墨迹幻想为海边小屋、贵族妇人脱衣喝彩、赢得四位红衣主教牧杖等荒诞白日梦（aisling vision），段末则以一连串押头韵的生理病痛与环境噪音收束。",
+      "text": "《尤利西斯》伊萨卡章写布卢姆到达埃克尔斯街7号门前摸钥匙。爱尔兰文学博物馆载1922年首版第1号藏本的蓝封。两线都可与这里的书名互照；usylessly 还揉进 uselessly，译作「尤利西没用」。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "ulysses-gutenberg-4300",
+        "moli-ulysses-copy1"
       ]
     }
   ],
