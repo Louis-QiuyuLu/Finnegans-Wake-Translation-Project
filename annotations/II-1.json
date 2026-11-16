@@ -1717,6 +1717,81 @@
       "source_ids": [
         "joyce-fp"
       ]
+    },
+    {
+      "id": "ii1-jehosophat-doom",
+      "lemma": "Jehosophat, what doom is here!",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "《约珥书》4:2、12 把诸国聚到约沙法谷应审。这里的 Jehosophat 改换元音，紧跟判词和求怜悯的呼声。正文留「约索法」，让变形人名同审判一并入耳。",
+      "source_ids": [
+        "joyce-fp",
+        "usccb-joel-4"
+      ]
+    },
+    {
+      "id": "ii1-hector-protector",
+      "lemma": "Hector Protector",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "Halliwell 所编第 XXI 首童谣用这两个押韵词称一名绿衣人。他送到王后面前，国王、王后都不喜欢，又把他送回。原段拿同一称呼求庇护，译「赫克托尔护托儿」复叠托音。前接那位象牙骨刺手，身份未定。",
+      "source_ids": [
+        "joyce-fp",
+        "halliwell-hector-protector"
+      ]
+    },
+    {
+      "id": "ii1-pliny-address",
+      "lemma": "Pliny the Younger writes to Pliny the Elder",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "小普林尼第6.16信写给塔西佗，述叔父老普林尼遇难。此处小普林尼却向老普林尼写，后又接盖利乌斯和维特鲁威。译文照存收信人、名字变形与动作，未认定第6.16信就是此句所指。",
+      "source_ids": [
+        "joyce-fp",
+        "dcc-pliny-letters-6-16"
+      ]
+    },
+    {
+      "id": "ii1-punch-judy",
+      "lemma": "Punch may be pottleproud but his Judy's a wife's wit better.",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "Judd 的木偶剧本第30页写潘趣当面叫朱迪妻子。此段前面喊出酒精，后面报出排戏人；pottleproud 可听成酒罐在手便得意。译「他家朱迪」留住夫妻关系与木偶口吻。",
+      "source_ids": [
+        "joyce-fp",
+        "judd-punch-and-judy"
+      ]
+    },
+    {
+      "id": "ii1-stage-measurements",
+      "lemma": "ten pebble ten",
+      "kind": "translation",
+      "certainty": "proposal",
+      "text": "秤和尺接连报数，pebble 和 footsy 都把量名说歪。随后由 inchettes 跳到 ditties、alsos，身体各处也用绰辞。正文保留七个周长及每处称呼，不替原文填明具体身体部位。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii1-advokaat",
+      "lemma": "advokaat withouten pleaders",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "荷兰语 ANW 将 advokaat 列为 advocaat 的非正式拼法，两义分别为律师与蛋酒。前面连报酒名，后面却说无人出庭辩护。译「无人代辩的律师蛋酒」，两义并列。",
+      "source_ids": [
+        "joyce-fp",
+        "anw-advocaat"
+      ]
+    },
+    {
+      "id": "ii1-teartoretorning",
+      "lemma": "teartoretorning",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "tearing 先响，拟词又可听见 tear to、returning，词首还可切出 tea。上文招呼回家，下文转入食物和课业。暂译「撕奔茶归」，保存急奔、撕裂、茶和回返的几道回声。",
+      "source_ids": [
+        "joyce-fp"
+      ]
     }
   ]
 }
