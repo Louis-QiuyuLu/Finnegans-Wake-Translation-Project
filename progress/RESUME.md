@@ -109,6 +109,7 @@
 - 2026-11-16 定点修订 II.1 223.01–226.36，核寻色、三次猜否与字母轮舞，修订或新增6条注释。续核227.01 of Eirae doeslike，见 reports/reviews/2026-11-16-ii1-colour-and-dance.r0.md。
 - 2026-11-16 定点修订 II.1 227.01–229.16，核女伴动作、归羊童谣、放逐与拟书名，修订或新增5条注释。续核229.17 Maleesh!，见 reports/reviews/2026-11-16-ii1-wiles-and-flight.r0.md。
 - 2026-11-16 定点修订 II.1 229.17–230.36，核皮肉骨笔、九帖稿和拟亲属词，修订或新增6条注释。续核231.01 me there title，见 reports/reviews/2026-11-16-ii1-flesh-and-kin.r0.md。
+- 2026-11-16 定点修订 II.1 231.01–232.26，核童年祷唱、复原三问、电波与解码，修订或新增5条注释。续核232.27 Now a run for his money!，见 reports/reviews/2026-11-16-ii1-home-and-wire.r0.md。
 - 外部史实、跨文本互文与多语词源尚有uncertain；未逐页核初版扫描，不声称全部典故已证。
 - 篇末停在628.16，不存在作为下一正文的628.17；cycle_original仅供首尾回环参照。
 - 后续据具名问题或新证据定点修订，保留初译、冻结交稿与历史裁定。

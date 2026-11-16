@@ -332,7 +332,7 @@
       "lemma": "the first rattle of his juniverse",
       "kind": "wordplay",
       "certainty": "uncertain",
-      "text": "可听 juvenile 与 universe，rattle 又带摇铃声。童年意识的读法来自本文声形，未确定人物即谢姆。",
+      "text": "juniverse 既近 juvenile，又贴 universe。rattle 连着下文的叮铃和反复报数，亦可听作幼儿摇铃。译成「幼宇宙头一声摇铃」。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -341,10 +341,12 @@
       "id": "ii1-joshua-croesus",
       "lemma": "Joshua Croesus, son of Nunn",
       "kind": "allusion",
-      "certainty": "uncertain",
-      "text": "原文把 Joshua、Croesus、son of Nunn 连成惊叹。约书亚族谱、克罗索斯生平及 nun 的语言层待外核，不以人名并列证明神谱。",
+      "certainty": "proposal",
+      "text": "《约书亚记》1:1 称约书亚为 Nun 之子；希罗多德《历史》1.6 则称克罗索斯为阿吕阿泰斯之子。这里把两名和一个父名接成呼语。正文保持叠名，Nunn 的额外谐音仍存疑。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "usccb-joshua-nun",
+        "herodotus-croesus-1-6"
       ]
     },
     {
@@ -361,10 +363,11 @@
       "id": "ii1-contrite-attrition",
       "lemma": "contrite attrition",
       "kind": "allusion",
-      "certainty": "uncertain",
-      "text": "原文问是否凭 contrite attrition 复原，随即答 Nay。两种悔罪神学定义尚未另核，不只凭原著释为教义论辩。",
+      "certainty": "proposal",
+      "text": "《天主教教理》1452–1453 分述完美痛悔与不完美痛悔，后者也称 attrition。小说让 contrite 和 attrition 挤在同一问，随即否认，转向 esercizism。正文用「真痛悔的半悔」留住挤压；不把操练和驱祟定为某项实仪。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "catechism-1452-1453"
       ]
     },
     {
@@ -383,6 +386,26 @@
       "kind": "sound",
       "certainty": "uncertain",
       "text": "swinginging 与 goholden 反复增音，形成摇摆和金光的听感。hopops 兼听希望或戴胜鸟，仍属候选，不排尽其他读法。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii1-well-then-inquisitions",
+      "lemma": "By a prayer? No, that comes later. By contrite attrition? Nay, that we passed. Mid esercizism? So is richt.",
+      "kind": "structure",
+      "certainty": "proposal",
+      "text": "排列三问三答，先说以后、再说已过、最后肯定。第三问装进混合语，译文保留步步向前的答话，不合并成一句交代。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii1-wire-handbag-dove",
+      "lemma": "on herzian waves, (call her venicey names! call her a stell!) a butterfly from her zipclasped handbag, a wounded dove",
+      "kind": "structure",
+      "certainty": "proposal",
+      "text": "电波句夹入两声呼喊，继而把断讯比作袋中蝴蝶、前厢伤鸽。随后信未落笔便已寄，末了才说解码；声音与纸信的先后故意错排。",
       "source_ids": [
         "joyce-fp"
       ]
