@@ -1473,6 +1473,116 @@
         "joyce-fp",
         "glasheen-census-politics-272"
       ]
+    },
+    {
+      "id": "ii2-273-curragh",
+      "lemma": "Curragh machree, me bosthoon fiend.",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Wall 释首两词时提出爱尔兰语 a chara（朋友）、mo chroidhe（我心），并将 bosthoon 连到 bastún（笨人）。中文留库拉声形；fiend 和 friend 只差一字母，故让「魔」挤进「傻友」。",
+      "source_ids": [
+        "wall-irish-curragh-273"
+      ]
+    },
+    {
+      "id": "ii2-273-opprimor",
+      "lemma": "Opprimor's down, up up Opima!",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "拉丁语 opprimo 有压下、压倒义；opprimor 是「我受压」的形态。句里两词近似姓名，一落两升。若读作「压迫者」，便把受压的一方译反。",
+      "source_ids": [
+        "lewis-short-opprimo-273"
+      ]
+    },
+    {
+      "id": "ii2-273-bank",
+      "lemma": "Femilies hug bank!",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "bank 可指银行，也可指岸；它穿进租税与收支排句。Femilies 在 families 一词上叠女性声形，故译「妇家紧抱银行岸」。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-273-heptarched",
+      "lemma": "Heil, heptarched span of peace!",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "span 与 arched 可合读为桥及拱；heptarch 又可唤起七邦并治。译文取七拱桥形；此句未指明桥名。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-273-lex",
+      "lemma": "lex, nex and the mores",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "lex 是法，mores 指习俗；nex 可指暴死或杀戮。中文用「法、死、俗」保持三项短呼，把强押韵留给原文。",
+      "source_ids": [
+        "lewis-short-nex-273"
+      ]
+    },
+    {
+      "id": "ii2-273-gettysburg",
+      "lemma": "Impovernment of the booble by the bauble for the bubble.",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "对照葛底斯堡演说 Hay 本末句，乔伊斯沿用 of、by、for 三折，把反复的 people 改成 booble、bauble、bubble，并把贫困词声塞进 government。中文保三折与「穷政」；「傻民」只取 booble 邻近 booby 的一层可能。",
+      "source_ids": [
+        "lincoln-gettysburg-hay-273"
+      ]
+    },
+    {
+      "id": "ii2-273-shoplift",
+      "lemma": "and nievre anore skidoos with her spoileds",
+      "kind": "translation",
+      "certainty": "uncertain",
+      "text": "偷铺词形之后，skidoos 与 spoileds 接上溜走和赃物。nievre anore 暂留其声，断词和归属未定。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-273-poke",
+      "lemma": "A peak in a poke and a pig in a pew.",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "英语惯语 pig in a poke 常指未验货便接手的东西。这里拆开袋中猪，塞入一峰，再把猪移到礼拜长凳；中文保两处错位，失去 peak 与 pig 间的声应。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-273-hectoendecate",
+      "lemma": "hectoendecate",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "读作 hecto（百）与 endeca（十一）拼合，试译一百一十一。原句模仿点数，计量单位未明。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-273-mutt-jeff",
+      "lemma": "tak mutts and jeffs",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "Bud Fisher 连环画原稿有高个穆特、矮个杰夫。这里只见两名复数化；喊价究竟交付何物，仍不明。",
+      "source_ids": [
+        "fisher-mutt-jeff-train-273"
+      ]
+    },
+    {
+      "id": "ii2-273-horse",
+      "lemma": "muckwits of willesly and nith is the nod for the umproar napollyon",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "willesly 与 napollyon 可唤起威灵顿与拿破仑对阵。1815 年《伦敦公报》刊威灵顿所写滑铁卢战报。中文留威勒斯利、拿波利昂的变调；不据这层影射认定马匹或徽记。",
+      "source_ids": [
+        "gazette-waterloo-dispatch-273"
+      ]
     }
   ],
   "fw-ii2-276-01": [
