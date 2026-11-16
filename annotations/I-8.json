@@ -453,7 +453,7 @@
       "lemma": "Look, look, the dusk is growing! My branches lofty are taking root.",
       "kind": "structure",
       "certainty": "proposal",
-      "text": "暮色降临，岸边一位洗衣妇感到枝条生根、双腿化为梣木灰（ashley），预示终曲化树（榆树）与化石的平行变形。",
+      "text": "天色长暗，同时说我枝条在生根，下一句又有 ashley。译文保留枝条、梣与灰的影子；两岸后面分别说老如榆、沉如石。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -462,8 +462,8 @@
       "id": "i8-we-are-umbas-all",
       "lemma": "Ussa, Ulla, we're umbas all!",
       "kind": "wordplay",
-      "certainty": "proposal",
-      "text": "Ussa 与 Ulla 嵌入俄罗斯乌萨河与白俄罗斯乌拉河，umbas 兼拟拉丁语 umbrae（幽影、亡魂）与翁布里亚水系声影。",
+      "certainty": "uncertain",
+      "text": "Ussa、Ulla 像水名串声，umbas 可让人想起拉丁语 umbra「阴影、亡魂」。正文保留拟音，再借前句 Animas 引来幽影；具体指哪两条河、是否另含其他地名仍存疑。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -473,7 +473,7 @@
       "lemma": "Anna was, Livia is, Plurabelle's to be.",
       "kind": "structure",
       "certainty": "proposal",
-      "text": "将 Anna Livia Plurabelle 三名拆配过去（was）、现在（is）、未来（to be）三时态，紧承前句维柯循环（Ordovico or viricordo）。",
+      "text": "把同一全名分给过去、现在、未来，三个名字随三个时态轮转。前句可读出维柯姓名及 recordo 的记忆联想。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -483,7 +483,7 @@
       "lemma": "My foos won't moos. I feel as old as yonder elm.",
       "kind": "structure",
       "certainty": "proposal",
-      "text": "foos/moos 混融德语 Fuß（脚）、英语 foot/move 与青苔（moss）；此妇双脚生根化为岸边老榆树，与下文对岸妇人化为磐石遥相呼应。",
+      "text": "foos 与 moos 把脚和挪动扭成相近的口形，正文用「脚脚不挪挪」摹其顿音。句面仍是自比榆树，和扎根的先兆相照。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -493,7 +493,7 @@
       "lemma": "I feel as heavy as yonder stone.",
       "kind": "structure",
       "certainty": "proposal",
-      "text": "另一位洗衣妇头颅低垂、身体沉重如对岸磐石，与前文「老得像对岸那棵榆树」构成树（stem/elm）与石（stone）的终局对峙。",
+      "text": "上一声说老如榆，这一声说沉如石。身体感受与岸边物景越贴越紧；正文保留「像」和未辨出的说话声。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -503,9 +503,42 @@
       "lemma": "Beside the rivering waters of, hitherandthithering waters of. Night!",
       "kind": "sound",
       "certainty": "proposal",
-      "text": "hitherandthithering 以叠音模拟河水往复拍岸之声；介词 of 后宾语隐没于水声与夜色，收束第一卷。",
+      "text": "waters of 从前几次的话尾拖到末句，两次 of 悬着。译文以「……的」留空，不填水名或所有者。前面蝠声、田鼠声穿进人声，末句留下往返的水声和一个「夜」。",
       "source_ids": [
         "joyce-fp"
+      ]
+    },
+    {
+      "id": "i8-waterhouse-clock",
+      "lemma": "last saw Waterhouse's clogh.",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "乔伊斯《都柏林人·两个浪荡汉》提到科利在达姆街的沃特豪斯钟下遇见一名女子。此处把 clock 扭成 clogh，又问拆开的钟几时拼回；出处支持同名钟的并读。",
+      "source_ids": [
+        "joyce-fp",
+        "joyce-dubliners-waterhouse"
+      ]
+    },
+    {
+      "id": "i8-prayer-split",
+      "lemma": "In kingdome gone or power to come or gloria be to them farther?",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "《公祷书》晚祷中的主祷文将国度、权柄、荣耀并列。这里将三项拆作去、来与再远处的问话，追问孩子散哪去了。",
+      "source_ids": [
+        "joyce-fp",
+        "cofe-bcp-evening-prayer"
+      ]
+    },
+    {
+      "id": "i8-poolbeg-flasher",
+      "lemma": "the Poolbeg flasher beyant, pharphar",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "都柏林港沿革记普尔贝格灯塔。本句把远闪的灯、行船、篱内光与亲人归来一气问出，译文保留未识清的视线。",
+      "source_ids": [
+        "joyce-fp",
+        "dublin-port-poolbeg"
       ]
     }
   ]
