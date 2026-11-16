@@ -1662,30 +1662,35 @@
       "id": "ii1-thunderword-seven-lukkedoeren",
       "lemma": "Lukkedoerendunandurraskewdylooshoofermoyportertooryzooysphalnabortansporthaokansakroidverjkapakkapuk",
       "kind": "sound",
-      "certainty": "uncertain",
-      "text": "词目实有100个ASCII字母，终场紧接关幕、逃散与门禁。全书排序与丹麦语 lukkede døre 的释义未在本轮外核，不称已证词源。",
+      "certainty": "proposal",
+      "text": "该词在本底本连写 100 个英文字母，接在法利未说尽的一句后，紧随倒下、扬声、落幕。丹麦语词典有 lukke døren「关门」，lukke 的过去式为 lukkede。起音可对读 lukkede døren，连写以 oe 写 ø，并撤去词间空格。中文连成一响，用「门」点出关门线索，余音未逐缀释定。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "ddo-lukke-door",
+        "jjda-ii1-mime-proof-feb1934"
       ]
     },
     {
       "id": "ii1-come-indoor-scoffynosey",
       "lemma": "Come indoor, Scoffynosey, and shed your swank!",
       "kind": "culture",
-      "certainty": "uncertain",
-      "text": "本句直接喝令进屋、收起派头，周围另有保姆威胁。可据文本说明归家训斥，不把它认定为现成市井俗谚。",
+      "certainty": "proposal",
+      "text": "括号里喝令进屋、收派头。1934 年 2 月校样转录中，三一学院一行直承迪肯爹，暂未见四则括号训话。底本用训话截断一串人名、从句和韵脚。中文保留四组括号，未替话音指派说话人。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "jjda-ii1-mime-proof-feb1934"
       ]
     },
     {
       "id": "ii1-play-schouwburgst-curtain",
       "lemma": "The play thou schouwburgst, Game, here endeth. The curtain drops by deep request.",
       "kind": "structure",
-      "certainty": "uncertain",
-      "text": "原文说戏终与落幕，故正文保留终场。莎剧某篇致辞及荷兰语剧院义待外证，不指定唯一出处。",
+      "certainty": "proposal",
+      "text": "荷兰语 ANW 收 schouwburg「剧院」为名词，此处把它塞进 thou 后面，尾音像古体第二人称动词；Game 插在呼格位置。中文用「搬上剧场」保留动作和场所，留「游戏啊」作呼语。落幕缘由只是深切请求，未说明谁请。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "anw-schouwburg",
+        "jjda-ii1-mime-proof-feb1934"
       ]
     },
     {
@@ -1871,6 +1876,63 @@
       "source_ids": [
         "joyce-fp",
         "sandulescu-mink-gazetteer-9-11-257"
+      ]
+    },
+    {
+      "id": "ii1-durian-marian",
+      "lemma": "durian gay and marian maidcap",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "王尔德第一章确有 Dorian Gray，Ritson 歌谣第 XXIV 首列 Maid Marian。小说这里把 Dorian Gray 的声音挪成 durian gay，又叫 marian 带一顶 maidcap，像两个人名和一对滑稽称号。中文作「杜里安盖、玛丽安俏帽」，保留改名，未给后面的达里乌与马蒂耶托指定身份。",
+      "source_ids": [
+        "joyce-fp",
+        "wilde-dorian-gray-gutenberg",
+        "ritson-robin-maid-marian"
+      ]
+    },
+    {
+      "id": "ii1-boorman-clock",
+      "lemma": "Boorman's clock, a winny on the tinny side, ninned nin nin nin nin",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "钟先四叮，后五叮，ninned 连着动词和回声，随后接大麦爹的韵文。底本让孩子喊、钟敲和歌声相叠，1934 年校样转录直接从笑跑接大麦爹。薄锡声可听；winny 还可能蹭到马嘶，钟与人各是谁仍待查。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii1-mime-proof-feb1934"
+      ]
+    },
+    {
+      "id": "ii1-beacon-kerosene",
+      "lemma": "place of beacon but he never could hold his kerosene's candle to",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "place of beacon 变形可回听 piece of bacon，后文确又说 pease of bakin；灯标接煤油烛。英语 hold a candle to 在否定句里说比不上，比较对象是下一组括号后的农夫。中文并存「熏肉灯标」与举烛比不过的意思。",
+      "source_ids": [
+        "joyce-fp",
+        "cambridge-cant-hold-candle"
+      ]
+    },
+    {
+      "id": "ii1-farley-round-sound",
+      "lemma": "was found of the round of the sound of the lound of the.",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "found、round、sound、lound 接续押韵；of the. 留了一个无词可接的口子。1934 年校样转录也把链断在 the，下一段才引雷。译为「回隆隆」「声隆隆」「响隆隆」收束，并留句口。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii1-mime-proof-feb1934"
+      ]
+    },
+    {
+      "id": "ii1-gttrdmmrng",
+      "lemma": "Gwds with gurs are gttrdmmrng.",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "瓦格纳脚本名 Götterdämmerung，去掉元音后即 gttrdmmrng。把剧名压作一团辅音，再接在 are 后；上页刚落幕。译「格特尔暮鸣」留暮色与响声。JJDA 勘误层转录作 gnrs，工程底本作 gurs，正文保留底本声形，未断定为某族或某人。",
+      "source_ids": [
+        "joyce-fp",
+        "wagner-gotterdammerung-libretto",
+        "jjda-ii1-mime-corrections"
       ]
     }
   ]
