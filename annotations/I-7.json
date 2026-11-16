@@ -428,9 +428,9 @@
     {
       "id": "i7-justius-himother",
       "lemma": "JUSTIUS (to himother): Brawn is my name and broad is my nature",
-      "kind": "allusion",
-      "certainty": "proposal",
-      "text": "尤斯蒂乌斯（Justius，拉丁语「公正者」）开始直接以第二人称当面训斥谢姆；himother 叠合他者（him-other）、母亲（mother）与兄弟（brother），Brawn（强肌）与 Shaun（肖恩）谐音。",
+      "kind": "sound",
+      "certainty": "uncertain",
+      "text": "括注 himother 可拆读 him、mother 或 other，正文用「他母他」留下多重指向。开场 Brawn、broad、breit、brow 与随后配上的 Brown、bruise、braise 同走 br- 声；「布朗、宽广、额宽、焦褐」保留部分声形。Brawn 原还指肌肉或膂力。紧接着说话人宣告从第三人称转用第二人称。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -438,9 +438,9 @@
     {
       "id": "i7-anarch-egoarch-hiresiarch",
       "lemma": "anarch, egoarch, hiresiarch, you have reared your disunited kingdom on the vacuum of your own most intensely doubtful soul.",
-      "kind": "allusion",
+      "kind": "wordplay",
       "certainty": "proposal",
-      "text": "尤斯蒂乌斯痛斥谢姆为无政府首脑（anarch）、自我狂首脑（egoarch）与异端首脑（hiresiarch，双关受雇 hire 与异端首领 heresiarch），指责他在极度怀疑的灵魂真空上建立「分裂王国」（disunited kingdom，反用联合王国 United Kingdom）。",
+      "text": "三个词以 -arch 收尾，从 anarch 到 egoarch，再到近 heresiarch「异端首领」的 hiresiarch。末词也容许听出 hire。下文分裂王国或反照国名 United Kingdom，仍属语境推测。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -450,7 +450,7 @@
       "lemma": "the merrier fumes your new Irish stew.",
       "kind": "culture",
       "certainty": "proposal",
-      "text": "尤斯蒂乌斯嘲讽谢姆只顾盯视自身疮疤预言灾祸，却不明白切碎的胡萝卜、芜菁、马铃薯（murphies）、洋葱与牛羊肉越多，炉火越旺，熬出的「新爱尔兰炖菜」香气越浓，暗喻纷乱食材熔为一炉的文学与历史乱炖。",
+      "text": "一锅炖菜列七样：胡萝卜、芜菁、马铃薯、洋葱、牛肉、羊肉、入锅香草。连续七个 the more 从切、剖、削、熏哭到宰、斫、捣，再加火候、汤勺、熬糊和肘油。它和前一串爆炸、焚烧预言相连，也可读作杂糅文体的自嘲。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -460,9 +460,53 @@
       "lemma": "He points the deathbone and the quick are still. Insomnia, somnia somniorum. Awmawm.",
       "kind": "wordplay",
       "certainty": "proposal",
-      "text": "尤斯蒂乌斯在镜前流言接力与三条毒誓后断喝「谢姆，你疯了！」，并指向澳洲土著巫术般的「死亡骨」（deathbone）令生者（the quick）静止；somnia somniorum（梦中之梦）仿《传道书》vanitas vanitatum，Awmawm 兼拟 Amen、呵欠声与咒音。",
+      "text": "三次誓词与两次嘘声之后，见证本另起一段，叙述者写死骨一指，活人沉静。下段与 lifewand 一举、哑者开口对照。somnia somniorum「梦中之梦」的格形与《传道书》1:2 的 vanitas vanitatum 相似，可读作戏拟。句尾 Awmawm 保留祷词 Amen 与闭口鼻音之间的暧昧。",
+      "source_ids": [
+        "joyce-fp",
+        "vulgate-ecclesiastes-1-2"
+      ]
+    },
+    {
+      "id": "i7-confession-seven",
+      "lemma": "Cur, quicquid, ubi, quando, quomodo, quoties, quibus auxiliis?",
+      "kind": "syntax",
+      "certainty": "proposal",
+      "text": "七项连问依次追原因、何事、地点、时间、方式、次数和相助者。前有夜谈告解，后转入连番指控。正文保留原次序。",
       "source_ids": [
         "joyce-fp"
+      ]
+    },
+    {
+      "id": "i7-didst-dudst",
+      "lemma": "gunpowdered didst unto dudst",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "英国国教《公祷书》埋葬礼在下土时宣告 dust to dust。本段把 dust 扭成 didst、dudst，又添火药和送葬括号；译作「火药尘，尘归哑尘」，尽量保住尘声与哑火。",
+      "source_ids": [
+        "joyce-fp",
+        "cofe-bcp-burial"
+      ]
+    },
+    {
+      "id": "i7-cock-danmark",
+      "lemma": "the cockcock crows for Danmark",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "《哈姆雷特》第一幕第一场在丹麦守夜，公鸡啼后鬼魂退去。本段重复 cock，又以 Danmark 点国名，可并读；本句还紧接预备日，未排除受难叙事等联想。",
+      "source_ids": [
+        "joyce-fp",
+        "folger-hamlet-1-1"
+      ]
+    },
+    {
+      "id": "i7-potapheu-wife",
+      "lemma": "And Gay Socks jot it from Potapheu's wife.",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "《创世记》39:7–20 写波提乏之妻扣住约瑟外衣，转向家人和丈夫控告。此处扭写其夫姓名，把妻子插进镜前耳语。前一组毛拉和后一组花袜子、乱蒂波尔之间没有明写同一消息逐级交接。",
+      "source_ids": [
+        "joyce-fp",
+        "bible-genesis-39-usccb"
       ]
     }
   ],
