@@ -1697,18 +1697,19 @@
       "id": "ii1-loud-hear-us-litany",
       "lemma": "Loud, hear us! Loud, graciously hear us!",
       "kind": "allusion",
-      "certainty": "uncertain",
-      "text": "Loud 与 Lord 近音，原文两呼都为 Loud，不能把第二句静默换成 Christ。正文兼留主与高声的试读；正式连祷文版本待核。",
+      "certainty": "proposal",
+      "text": "梵蒂冈公布的英译《罗莱托连祷文》开头接连两呼基督，第二呼加 graciously。小说两呼均作 Loud，又承接前面反复扬声。译「响主」兼取呼主及声响，保留两呼；尚不足据句式指定唯一礼文。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "vatican-litany-loreto-en"
       ]
     },
     {
       "id": "ii1-tree-stone-vico-formula",
       "lemma": "Till tree from tree, tree among trees, tree over tree become stone to stone, stone between stones, stone under stone for ever.",
       "kind": "allusion",
-      "certainty": "uncertain",
-      "text": "三组树的介词关系转为三组石的介词关系；正文保留重复与层叠。ALP／HCE、维柯终局与永恒死寂的确定解释未证，不设名句排行。",
+      "certainty": "proposal",
+      "text": "前后各三组介词关系里，from、among、over 朝树展开，to、between、under 收向石。此章末保留前后六个位置，连读 I.8 末段榆树与石头，可见本书再写树与石；此处对应哪位人物未定。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -1717,8 +1718,8 @@
       "id": "ii1-ha-he-hi-ho-hu-mummum",
       "lemma": "Ha he hi ho hu. Mummum.",
       "kind": "sound",
-      "certainty": "uncertain",
-      "text": "Ha he hi ho hu 依次呈 a—e—i—o—u，末尾 Mummum 合唇。可听低笑、母亲或哑剧的回声，皆属试读，不裁唯一含义。",
+      "certainty": "proposal",
+      "text": "Ha he hi ho hu 按 a、e、i、o、u 五个元音字母排开，紧接以唇音合住。译文用五声开口接「姆唔姆」。I.8 亦写夜幕收声，II.2 起首反问「何来、何在」，这里的闭口不连作下章句子。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -1933,6 +1934,83 @@
         "joyce-fp",
         "wagner-gotterdammerung-libretto",
         "jjda-ii1-mime-corrections"
+      ]
+    },
+    {
+      "id": "ii1-mezouzalem-dephilim",
+      "lemma": "To Mezouzalem with the Dephilim",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "上一句刚有 jambses「门柱」的回声。《申命记》6:9 写经文于门柱，Mezouzalem 可兼听 mezuzah 与 Jerusalem；Dephilim 近《创世记》6:4 的 Nephilim。正文作「梅祖撒冷」「德菲利姆」，留下两处变形。",
+      "source_ids": [
+        "joyce-fp",
+        "chabad-text-of-mezuzah",
+        "usccb-genesis-6-nephilim"
+      ]
+    },
+    {
+      "id": "ii1-babel-lebab",
+      "lemma": "And shall not Babel be with Lebab? And he war.",
+      "kind": "structure",
+      "certainty": "proposal",
+      "text": "Babel 字母倒排成 Lebab，《创世记》KJV 11:3、4、7 又反覆以「来呀，咱来……」发端。本段把招呼分给阿兹拉尔与马卡尔。译作「巴别／别巴」，邻句 war 兼听战与德语过去式，暂作「战在」。",
+      "source_ids": [
+        "joyce-fp",
+        "kjv-genesis-babel-11",
+        "duden-war-sein"
+      ]
+    },
+    {
+      "id": "ii1-laud-loud-ismael",
+      "lemma": "I hear, O Ismael, how they laud is only as my loud is one.",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "laud「颂扬」和 loud「响亮」仅一元音字母之别，hear 又先领出听觉。译「那边颂一声，我这边响一声」，结在同声，后文再唤「响主」。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii1-lien-posspots",
+      "lemma": "Though you have lien amung your posspots",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "KJV《诗篇》68:13 起首以 lien among the pots 写卧在盆罐之间。小说把 among 改成 amung，pots 改成 posspots，仍保留卧和盆罐；「便盆」取其可听出的夜壶一层，不把诗篇后半的鸽翼补进来。",
+      "source_ids": [
+        "joyce-fp",
+        "kjv-psalm-68-13"
+      ]
+    },
+    {
+      "id": "ii1-tumbuldum-tombaldoom",
+      "lemma": "tumbuldum tambaldam to his tembledim tombaldoom worrild",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "连续四团声音反覆 t、m、b、l、d、m，元音逐换；后有大地自穹顶抖到地根，再把响声收细。中文前三个层次分别用鼓响、庙墓与拟声降落保存回波，词源仍待核。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii1-garda-didymus-domas",
+      "lemma": "Garda Didymus and Garda Domas",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "《约翰福音》20:24 中 Didymus 是 Thomas 的别称；20:26 又写门关着。小说把近似同一人的两名拆给两位守门人，冠上爱尔兰警察称谓。正文仍留「迪迪穆斯」「多马斯」两名，不替 Domas 正名。",
+      "source_ids": [
+        "joyce-fp",
+        "usccb-john-20-didymus",
+        "garda-official-history"
+      ]
+    },
+    {
+      "id": "ii1-prayers-bunk-timothy-tom",
+      "lemma": "Pray-your-Prayers Timothy and Back-to-Bunk Tom.",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "两个人名各带一串命令，先祷告，再回铺位，其节奏和前面警卫列名呼应。正文直接把命令嵌入名号；与两名警员究竟如何相认，仍未定。",
+      "source_ids": [
+        "joyce-fp"
       ]
     }
   ]
