@@ -3244,6 +3244,131 @@
       "source_ids": [
         "joyce-fp"
       ]
+    },
+    {
+      "id": "ii2-286-brown",
+      "lemma": "For his neuralgiabrown.",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "neuralgia 与 brown 连成病痛色名，也可听作 brow。JJDA 第十五稿此处以复数眉形收尾；通行底本作 brown，中文留棕色，不换入稿本。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii2-lgd15-282"
+      ]
+    },
+    {
+      "id": "ii2-286-aosch",
+      "lemma": "Equal to=aosch.",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "aosch 正好重排 chaos 五个字母，等号也写在句中，延续上页排列表述。正文照录异形。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-286-holy-name",
+      "lemma": "P.t.l.o.a.t.o.",
+      "kind": "structure",
+      "certainty": "proposal",
+      "text": "点隔七个字母，与右旁注 heptagrammaton 相邻，亦可从中辨出 Plato 字母次序。字串保持原样，不扩写成固定释名。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-286-initials",
+      "lemma": "after those initials falls and that primary taincture",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "initials 让初始之跌也带上首字母义；taincture 同时带染色与污迹。译作「初字几跌、原初一染」，承上页色名及本页字母。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-286-casey",
+      "lemma": "Casey's frost book of",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "约翰·凯西编注《几何原本》前六卷，第一卷命题一正是作等边三角形。此处 frost 可听成 first，书名在 of 后断住，译保中断；未确认所指册本及希基摊档。",
+      "source_ids": [
+        "joyce-fp",
+        "casey-euclid-286"
+      ]
+    },
+    {
+      "id": "ii2-286-bridge",
+      "lemma": "Wellington's Iron Bridge",
+      "kind": "culture",
+      "certainty": "supported",
+      "text": "都柏林市议会记载，利菲河上半便士桥于 1816 年启用，正式名称纪念第一代威灵顿公爵。正文沿用「威灵顿铁桥」；该资料不证希基摊档位置。",
+      "source_ids": [
+        "joyce-fp",
+        "dublin-city-halfpenny-286"
+      ]
+    },
+    {
+      "id": "ii2-286-cards",
+      "lemma": "trump adieu atout atous",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "法语 atout 可指将牌，atous 又像 à tous，意为向所有人。洗牌、发牌和错失良机连成一串。suitclover 接梅花花色，blagpikes 还留枪尖，译文不强配标准四门花色。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-286-revoke",
+      "lemma": "would he revoke them, forewheel to packnumbers",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "revoke 可读为撤回，也可带牌戏中未按规定跟花色之义。forewheel 与 packnumbers 续接轮转和成副计数，保其并列，未断定具体牌规。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-286-triangle",
+      "lemma": "construct ann aquilittoral dryankle",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "像仿《几何原本》第一卷命题一作等边三角形，littoral 与 ankle 又添岸边与脚踝。后句等角三字形把同一题牵向字母，译留两个形状。",
+      "source_ids": [
+        "joyce-fp",
+        "casey-euclid-286",
+        "jjda-ii2-lgd15-282"
+      ]
+    },
+    {
+      "id": "ii2-286-rome",
+      "lemma": "As Rhombulus and Rhebus went building rhomes one day.",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "仿罗慕路斯、雷穆斯与建罗马的故事；rhomb- 与 rebus 分别可听作菱形与图谜，rhomes 又近 Rome 和 homes。「菱穆卢斯」「谜穆斯」「菱屋」各取一层。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-286-answer",
+      "lemma": "suspecting the answer know",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "know 与 no 同音，下文又用 ken、guess、noer、vicewise 交错知、不知、猜及机智。旧译只保否定，今并留两读。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-286-mud",
+      "lemma": "First mull a mugfull of mud, son.",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "mull、mugfull、mud 头韵紧扣制泥动作，儿子的称呼落在句尾。泥浆与烹调脚注并读，至第287页又成几何题的材料。",
+      "source_ids": [
+        "joyce-fp"
+      ]
     }
   ],
   "fw-ii2-288-01": [
