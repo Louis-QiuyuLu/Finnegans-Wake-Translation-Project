@@ -516,9 +516,11 @@
       "lemma": "MERCIUS (of hisself): Domine vopiscus! My fault, his fault, a kingship through a fault!",
       "kind": "allusion",
       "certainty": "proposal",
-      "text": "墨丘利乌斯（Mercius，叠合仁慈 Mercy 与信使神墨丘利 Mercury）与前段尤斯蒂乌斯（Justius，公义）相对；vopiscus 指双胞胎中独存者；a kingship through a fault 既戏拟天主教忏悔经 mea maxima culpa，又化用复活节赞歌「有福之过」（felix culpa）与因过失获王权之典。",
+      "text": "括注 of hisself 让发话转回自己，后文仍向 you 喊话。老普林尼《博物志》7.47 记 vopiscus 指双胎中另一胎早夭、自己留胎后活产者。复活节宣报称亚当之罪为「有福之过」；此处反复说过错，最后换来王权，可并读。Mercius 与 mercy 的近形保留为拟读，正文沿用「墨丘利乌斯」。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "pliny-nh-7-vopiscus",
+        "usccb-exsultet"
       ]
     },
     {
@@ -526,7 +528,7 @@
       "lemma": "that our turfbrown mummy is acoming",
       "kind": "allusion",
       "certainty": "proposal",
-      "text": "在墨丘利乌斯绵延整页的代词交错与自我痛悔长句之后，主句揭晓「我们泥炭褐色的妈咪正奔流而来」，携带着世间市井新闻与八卦，沿塔拉特、布莱辛顿、萨利诺金一路奔流，引出安娜·利维亚（Anna Livia）。",
+      "text": "长句先牵连你我，经过王者插话与三次 because，才带出正奔来的泥炭褐妈咪。她捎来家常、赛马、衣裙和守灵的小报消息，再以过桥、跳堰和绕弯写出水势。塔拉特、布莱辛顿、萨利诺金按原词次序译写；此处未核为现实河道路线。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -536,7 +538,7 @@
       "lemma": "He lifts the lifewand and the dumb speak.",
       "kind": "structure",
       "certainty": "proposal",
-      "text": "与前段末尾尤斯蒂乌斯「指向死亡骨，活人尽皆静止」（He points the deathbone and the quick are still）严格对称，墨丘利乌斯「举起生命杖，哑者开口说话」，以复苏之杖开启下一章流水对谈。",
+      "text": "见证本在长独白后另起一段。前段死骨一指，活人沉静；此处生命杖一举，哑者开口。两处均留下第三人称 He，正文照译「他」。下一章首字 O 单占一行，随后改由口语追问安娜·利维亚。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -546,7 +548,38 @@
       "lemma": "—Quoiquoiquoiquoiquoiquoiquoiq!",
       "kind": "sound",
       "certainty": "proposal",
-      "text": "哑者开口发出的连串呼声，兼拟法语代词 quoi（「什么？」）与河畔水禽鸣叫，收束第一卷第七章并直接过渡至第八章开篇。",
+      "text": "七个 quoi 后拖着孤立的 q。可听出法语 quoi「什么」，也近拟水禽声。译成一串「呱」加收紧的「咯」保住读声；法语问义在中文正文中退后。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "i7-cannibal-cain",
+      "lemma": "Pariah, cannibal Cain",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "《创世记》4:8 写该隐杀弟亚伯。此处该隐前又加食人称谓，先将罪名掷向对方，再以赌咒和清白绕回说话人自身。经文没有食人情节。",
+      "source_ids": [
+        "joyce-fp",
+        "bible-genesis-4-usccb"
+      ]
+    },
+    {
+      "id": "i7-youyouth-mimine",
+      "lemma": "the days of youyouth are evermixed mimine",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "youyouth 和 mimine 都把代词卷入词形。译成「你你青春」「我我的日子」，以复沓保留两道声音的交缠。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "i7-rillringlets-inuendation",
+      "lemma": "all her rillringlets shaking, rocks drops in her tachie, tramtokens in her hair, all waived to a point and then all inuendation",
+      "kind": "wordplay",
+      "certainty": "uncertain",
+      "text": "rill 与 ringlets 可同听，溪水卷发相叠；waived 牵出 wave，inuendation 近似 inundation 与 innuendo。岩石、糖滴、发间电车筹跟随流水动作，保留歧义。tachie 所指暂存疑。",
       "source_ids": [
         "joyce-fp"
       ]
