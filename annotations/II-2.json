@@ -116,6 +116,96 @@
         "joyce-fp",
         "teanglann-raimeis"
       ]
+    },
+    {
+      "id": "ii2-261-costume-seam",
+      "lemma": "in her rougey",
+      "kind": "structure",
+      "certainty": "proposal",
+      "text": "第260页末写胭脂红，261页续下改形称呼、绒手短裙与紫罗兰衫。JJDA 的缺稿重建另有 cheeks，现行底本不见该词。正文用破折号跨页，保留并列衣着，未替它补出脸颊。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii2-missing-draft-3"
+      ]
+    },
+    {
+      "id": "ii2-261-elv-fjaell",
+      "lemma": "En elv, et fjaell",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "《丹麦语词典》两词条分别释 elv 为北欧河流、fjeld 为山地，后者保存古诺尔斯语 fjall。正文一河一山，小说 fjaell 的写法仍存于原文；未以词形裁定哪条河、哪座山。",
+      "source_ids": [
+        "joyce-fp",
+        "dsl-ddo-elv",
+        "dsl-ddo-fjeld"
+      ]
+    },
+    {
+      "id": "ii2-261-seven-wonders",
+      "lemma": "conned the cones and meditated the mured and pondered the pensils",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "《希腊诗选》9.58 的七项名单兼收巴比伦城墙与空中花园。此处锥塔、墙垣、悬笔、奥林匹、黛安娜、巨像、陵墓，可依次对读金字塔、巴比伦城墙与悬园、奥林匹亚宙斯像、阿尔忒弥斯神庙、罗得岛巨像及摩索拉斯陵墓。正文仍留笔、透亮等别义，未定诗篇就是直接出处。",
+      "source_ids": [
+        "joyce-fp",
+        "greek-anthology-9-58-wonders"
+      ]
+    },
+    {
+      "id": "ii2-261-swiney-tod",
+      "lemma": "Swiney Tod, ye Daimon Barbar!",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "《珍珠串》第一章称理发师 Sweeney Todd。左旁注改成 Swiney，夹进 swine 的猪声，Barbar 又可听成 barber 与野蛮。译「猪威尼·托德，你这魔鬼剃头佬」，把左侧独立诘喊留下。",
+      "source_ids": [
+        "joyce-fp",
+        "string-of-pearls-gutenberg"
+      ]
+    },
+    {
+      "id": "ii2-261-tumulty",
+      "lemma": "Mr Tumulty in muftilife",
+      "kind": "culture",
+      "certainty": "proposal",
+      "text": "美国国会图书馆档案摘要确有 Joseph P. Tumulty，曾任威尔逊秘书。小说把同姓人物放在便装人生，tumulous 又紧贴坟丘。作者脚注的地址另写言论院、点心路等拟名，未当作真实住址。",
+      "source_ids": [
+        "joyce-fp",
+        "loc-tumulty-papers"
+      ]
+    },
+    {
+      "id": "ii2-261-ainsoph-zeroine",
+      "lemma": "this upright one, with that noughty besighed him zeroine",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "Chabad 释卡巴拉术语 Ein Sof 为无限。Mortson 第35页转述 Boldereff 将此处直立的一与零并读。正文留「艾因索夫」、直挺挺的一和零女郎，作者脚注却说葡萄汁的集体名，照存这股岔音。",
+      "source_ids": [
+        "joyce-fp",
+        "chabad-kabbala-ein-sof",
+        "mortson-boldereff-fw-part2"
+      ]
+    },
+    {
+      "id": "ii2-261-decans",
+      "lemma": "what the decans is there about him",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "马尼利乌斯《天文诗》第4卷列黄道十度分段。这里 decans 接在连串询问后，也像把 what the dickens 说偏。译留「究竟」与「十度星区」。问句跨入 262 页才接 decemt man 或异本的 decent man，续页仍待核。",
+      "source_ids": [
+        "joyce-fp",
+        "manilius-astronomica-4-decans"
+      ]
+    },
+    {
+      "id": "ii2-261-soto-poce",
+      "lemma": "Bhing, said her burglar's head, soto poce.",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "soto poce 改形近 sotto voce「压低嗓音」。Bhing 却先抢出一声。译留嘭咿和贼脑袋，没把它改成平淡的低语。",
+      "source_ids": [
+        "joyce-fp",
+        "cambridge-sotto-voce"
+      ]
     }
   ],
   "fw-ii2-264-01": [

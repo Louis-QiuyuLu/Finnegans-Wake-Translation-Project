@@ -3314,5 +3314,77 @@
     "type": "archive",
     "accessed": "2026-11-16",
     "use": "核梅佐凡蒂名称及多语身份。"
+  },
+  {
+    "id": "dsl-ddo-elv",
+    "title": "《丹麦语词典》，elv",
+    "url": "https://ordnet.dk/ddo/ordbog/elv",
+    "type": "commentary",
+    "accessed": "2026-11-16",
+    "use": "核北欧河流义。"
+  },
+  {
+    "id": "dsl-ddo-fjeld",
+    "title": "《丹麦语词典》，fjeld",
+    "url": "https://ordnet.dk/ddo/ordbog/fjeld",
+    "type": "commentary",
+    "accessed": "2026-11-16",
+    "use": "核山或山区义，并列古诺尔斯语 fjall。"
+  },
+  {
+    "id": "greek-anthology-9-58-wonders",
+    "title": "《希腊诗选》9.58，Anthologia Graeca 原文及英译",
+    "url": "https://anthologiagraeca.org/passages/urn%3Acts%3AGreekLit%3Atlg7000.tlg001.ag%3A9.58/",
+    "type": "primary",
+    "accessed": "2026-11-16",
+    "use": "核七项中有巴比伦城墙与空中花园两项。"
+  },
+  {
+    "id": "string-of-pearls-gutenberg",
+    "title": "《珍珠串》（The String of Pearls），古登堡电子本",
+    "url": "https://www.gutenberg.org/cache/epub/59828/pg59828-images.html",
+    "type": "primary",
+    "accessed": "2026-11-16",
+    "use": "核第一章理发师 Sweeney Todd。"
+  },
+  {
+    "id": "loc-tumulty-papers",
+    "title": "美国国会图书馆，Joseph P. Tumulty 档案目录",
+    "url": "https://findingaids.loc.gov/repositories/19/resources/4871",
+    "type": "archive",
+    "accessed": "2026-11-16",
+    "use": "据摘要核威尔逊秘书全名。"
+  },
+  {
+    "id": "chabad-kabbala-ein-sof",
+    "title": "Chabad，FAQ: Kabbala Basics – 2",
+    "url": "https://www.chabad.org/kabbalah/article_cdo/aid/1337498/jewish/FAQ-Kabbala-Basics-2.htm",
+    "type": "commentary",
+    "accessed": "2026-11-16",
+    "use": "核 Ein Sof 的无限义。"
+  },
+  {
+    "id": "mortson-boldereff-fw-part2",
+    "title": "Darrin Douglas Mortson，〈“O Fronces”: Frances Boldereff’s Readings of Joyce and Finnegans Wake (Part Two)〉",
+    "url": "https://mejiro.repo.nii.ac.jp/record/1852/files/MJH_18_31.pdf",
+    "type": "commentary",
+    "accessed": "2026-11-16",
+    "use": "核第35页所转述的 Boldereff 读法，明示未直接核原书。"
+  },
+  {
+    "id": "manilius-astronomica-4-decans",
+    "title": "马尼利乌斯《天文诗》第4卷，294–386行",
+    "url": "https://www.inusum.com/manilius/4/",
+    "type": "primary",
+    "accessed": "2026-11-16",
+    "use": "核十度分段的古代文本实例。"
+  },
+  {
+    "id": "cambridge-sotto-voce",
+    "title": "Cambridge Dictionary，sotto voce",
+    "url": "https://dictionary.cambridge.org/dictionary/english/sotto-voce",
+    "type": "commentary",
+    "accessed": "2026-11-16",
+    "use": "核低声说、唱或演奏义。"
   }
 ]
