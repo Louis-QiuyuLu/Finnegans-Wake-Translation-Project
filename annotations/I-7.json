@@ -122,7 +122,7 @@
       "lemma": "Around that time, moravar, one generally, for luvvomony hoped",
       "kind": "culture",
       "certainty": "proposal",
-      "text": "叙述者调侃谢姆负债累累时，债主与殡葬业者皆盼他早染遗传肺结核（pulmonary T.B.）或投河自尽；雨夜伊甸码头（Eden Quay）传来歌声与落水声，债主便以为他已溺毙。",
+      "text": "殡葬行猜他早败坏、染肺痨、自行了结。债主听见伊甸码头外的歌和水响，便当事情完结；叙述没有看见谁落水。猜测与债务一起入账。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -132,7 +132,7 @@
       "lemma": "He would not put fire to his cerebrum; he would not throw himself in Liffey",
       "kind": "structure",
       "certainty": "proposal",
-      "text": "以四个排比否定句罗列谢姆拒绝自杀的方式：不肯烧穿大脑、不肯投利菲河、不肯用充气把戏（pneumantics）自爆、不肯用草皮闷死自己（saffrocake，揉合 suffocate 与 saffron cake），呼应上句「反律法主义者」（antinomian）不按常理行事的评语。",
+      "text": "连出四次拒绝，点明 antinomian 连预期剧本也不肯守。explaud 可听出爆响与喝彩；saffrocake 把闷住和藏红花饼叠起来。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -142,9 +142,10 @@
       "lemma": "Here tokay, gone tomory, we're spluched, do something, Fireless. And had answer: Inconvenient, David.",
       "kind": "wordplay",
       "certainty": "proposal",
-      "text": "谢姆向亲如约拿单（jonathan）的兄弟发去求救电报，将俗谚 Here today, gone tomorrow 改作 Here tokay, gone tomory（嵌入匈牙利托卡伊甜酒 Tokay），诉苦破产求援；兄弟则署名「大卫」（David，与《撒母耳记》中大卫和约拿单的结义典故相对）冷淡回绝：「不便」。",
+      "text": "电报把 today 和 tomorrow 说歪，夹出托卡伊。称收电人为 jonathan，再在回电中叫「大卫」；按句读，大卫是受话称呼。《撒母耳记上》18:1–4 可核二人相爱、立约，供冷淡答复反读。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "kjv-samuel18-1-4"
       ]
     },
     {
@@ -152,19 +153,32 @@
       "lemma": "abusing his deceased ancestors wherever the sods were",
       "kind": "structure",
       "certainty": "proposal",
-      "text": "在星期一沙龙清谈会（Munda conversazione）上，好心人旁敲侧击以法语 canaille（下流胚）和 Low Swine（下流猪）讽刺谢姆，他却装傻充愣，当众大讲家族丑闻，一会儿吹嘘负债累累的大老爹 Poppamore, Mr Humhum，一会儿嘲骂排第七的小老爹 Peppybeg, Mr Himmyshimmy。",
+      "text": "法语 canaille 带辱骂口气，词典第七版先收蔑称低贱人群。谈客用它和 Low Swine 试探。谢姆绕去说家谱，先夸大爹哼哼，再嘘小爹，刻意漏开最初问的那个字。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "academie-canaille-7"
       ]
     },
     {
       "id": "i7-ballat-perce-oreille",
       "lemma": "chirps the Ballat of Perce-Oreille.",
       "kind": "allusion",
-      "certainty": "proposal",
-      "text": "段落末尾附十四行政治与神话讽刺诗（从 In Nowhere has yet the Whole World... 至段末），点出科西嘉皇帝（拿破仑）、亚瑟王、霍斯高地、破碎的蛋与咬过的苹果等母题，最后收束于《钻耳虫歌谣》（Ballat of Perce-Oreille，法语 perce-oreille 即蠼螋／钻耳虫），与第一卷第二章的《皮尔斯·奥雷耶歌谣》遥相呼应。",
+      "certainty": "supported",
+      "text": "底本十二条诗行，长句缩进续排，共二十二排印行。法兰西学术院词典列 perce-oreille 为蠼螋俗名，和 I.2 的 Persse O’Reilly 耳音相近。译作《蠼螋歌谣》，注内留标题互响。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "academie-perce-oreille"
+      ]
+    },
+    {
+      "id": "i7-auborne-deserted-village",
+      "lemma": "after their Auborne-to-Auborne",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "前句写荒村，此处又两呼 Auborne，可对读戈德史密斯《荒村》开篇呼告 Auburn。两个称名接成一趟球赛路程，中文照留重复。",
+      "source_ids": [
+        "joyce-fp",
+        "goldsmith-deserted-village"
       ]
     }
   ],
