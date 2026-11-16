@@ -827,7 +827,7 @@
       "lemma": "Telltale me all of annaryllies",
       "kind": "wordplay",
       "certainty": "uncertain",
-      "text": "Telltale me all of annaryllies把告密、全说与annaryllies连起，可提议听到Anna及花名回声；本轮未重核I.8，不把旧注所列句子当作已核原文引句。",
+      "text": "I.8 第196页开篇催人全讲安娜·利维娅。此旁注把同样的催问拗作 telltale，又把名字揉进近似花名 amaryllis 的 annaryllies。译文留「安娜丽莉」，花名与告密的声音留在注里。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -837,9 +837,10 @@
       "lemma": "their arms enlocked",
       "kind": "structure",
       "certainty": "uncertain",
-      "text": "字面是双臂交锁。彩虹少女、姐妹环舞与镜像依恋可列解释，却不能仅凭这三个词确证角色与动作场面。",
+      "text": "字面是双臂相挽。瓦格纳《漂泊的荷兰人》第三幕末，森塔与荷兰人相拥升起，可与本句的 sentas 及挽臂相参。原句无从确认两臂主人，中文不补姓名。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "wagner-hollaender-libretto"
       ]
     },
     {
@@ -878,6 +879,104 @@
       "kind": "allusion",
       "certainty": "uncertain",
       "text": "slippering、snake、charmeuse串起滑动、蛇与衣料。译文作滑蛇缎，保留触感；伊甸园互文仍是待核提议。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-268-opera-names",
+      "lemma": "as conchitas with sentas stray,",
+      "kind": "allusion",
+      "certainty": "uncertain",
+      "text": "sentas 可听成森塔的复数。瓦格纳剧本列她为挪威船长之女。马耳他大学藏里科尔迪乐谱目录可核《孔奇塔》为赞多奈歌剧。两处声形给出歌剧读路，台词未据此认定是两个固定人物。旧译「圣女」抹去森塔名音。",
+      "source_ids": [
+        "joyce-fp",
+        "wagner-hollaender-libretto",
+        "um-conchita-score"
+      ]
+    },
+    {
+      "id": "ii2-268-it-and-all",
+      "lemma": "the It with an itch in it, the All every inch of it",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "it/itch 与 inch/each 在 It、All 大写后的句链中回响。译文把「它」「全」拿出来当词，再从痒到寸、从梳妆到养下一辈。原注三又在 jungle 后多接音节，留「丛林儿」。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-268-divisional-tables",
+      "lemma": "Browne and Nolan's divisional tables",
+      "kind": "culture",
+      "certainty": "proposal",
+      "text": "爱尔兰国家图书馆书目号 vtls000258131 可核都柏林出版商 Browne and Nolan 的名称。未查到本句所指的除法表版本。rhythmatick 把节拍与算术叠在一起，译作「韵律算术」，也保留写到女孩途中插入的旁注。",
+      "source_ids": [
+        "joyce-fp",
+        "nli-browne-nolan-catalogue"
+      ]
+    },
+    {
+      "id": "ii2-268-carry-can",
+      "lemma": "Will you carry my can and fight the fairies?",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "字面问能否代提罐、斗仙灵。英式习语 carry the can 又指承担过失。原句加 my，译文先让罐留在场内，兼义放在此注。",
+      "source_ids": [
+        "joyce-fp",
+        "cambridge-carry-the-can"
+      ]
+    },
+    {
+      "id": "ii2-268-ant-grasshopper",
+      "lemma": "andt's avarice and grossopper's grandegaffe",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "1919 年《儿童伊索》所录寓言写蚂蚁斥责不储粮而奏乐的蚱蜢。小说却让蚂蚁显得贪，又叫蚱蜢闯下大错。中文照原句次序，怪拼暗示的别义尚待核。",
+      "source_ids": [
+        "joyce-fp",
+        "loc-aesop-ant-grasshopper"
+      ]
+    },
+    {
+      "id": "ii2-268-thimble",
+      "lemma": "And a bodikin a boss in the Thimble Theatre.",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "国会图书馆藏塞加尔连环画原件，题名 Thimble theatre。此处紧接织活与套头衫，顶针仍有手工器具义。bodikin 可同时听作小人和尖针，译文让针在戏院当头；未据此确定某格连环画。",
+      "source_ids": [
+        "joyce-fp",
+        "loc-segar-thimble-theatre"
+      ]
+    },
+    {
+      "id": "ii2-268-case-and-interest",
+      "lemma": "Take the dative with his oblative",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "拉丁文法通列与格 dative、离格 ablative，小说把后者改成近 oblation 的 oblative。译用「献格」留奉献，旁注补离格的词形。后接 of interest，仍可落在「有利息」上。外婆同时教句法与人际距离。",
+      "source_ids": [
+        "joyce-fp",
+        "dcc-latin-number-case"
+      ]
+    },
+    {
+      "id": "ii2-268-gavelkind",
+      "lemma": "Old Gavelkind the Gamper",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "Gavelkind 在肯特习惯法中涉及田产分给诸子。这里和 Gamper 连作人名，随原页插进反身句。右旁注早先也谈既得权与集体传统。中文留姓，分产读法列在注内。",
+      "source_ids": [
+        "joyce-fp",
+        "kent-gavelkind-on-ground"
+      ]
+    },
+    {
+      "id": "ii2-268-comfort-and-seam",
+      "lemma": "There is comfortism in the",
+      "kind": "structure",
+      "certainty": "proposal",
+      "text": "第268页在 the 停住，第269页首接 knowledge。译稿让「慰心在」悬到翻页，次页再说初听生厌反出于再见生爱。文法称谓仍连着外婆说亲缘；hedon 可能涉享乐者，也仍像亲昵称号。",
       "source_ids": [
         "joyce-fp"
       ]
