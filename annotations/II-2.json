@@ -4,8 +4,8 @@
       "id": "ii2-unde-et-ubi",
       "lemma": "unde et ubi",
       "kind": "syntax",
-      "certainty": "uncertain",
-      "text": "正文译作‘来自何处与身在何处’，保留起点与位置的分别；旧注‘何处去’误引目的地，现删。经院哲学范畴之说尚无本注列出的专门文献支持，不作定论。",
+      "certainty": "proposal",
+      "text": "右旁注分问来源与所在。「从哪儿来，在哪儿。」保留两问，目的地到后文 to where 才出现。它与正文连换三次「咱／那儿／在」位置相邻。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -14,10 +14,12 @@
       "id": "ii2-tomtittot-totalitarian",
       "lemma": "tomtittot to teetootomtotalitarian",
       "kind": "wordplay",
-      "certainty": "uncertain",
-      "text": "原词从tomtittot铺展到teetootomtotalitarian，末尾可辨totalitarian。译文保留由小向大、反复扩音的尺度；童话出处仍待另核，不能据此替原文补故事。",
+      "certainty": "proposal",
+      "text": "Jacobs 故事中的小妖一边纺线一边唱出 Tom Tit Tot。布朗大学藏的 teetotum 是旋骰，有字母或数字标面。这里短名音节胀成兼有旋骰、totalitarian 声形的长词，再缩回茶声。暂译「汤姆滴答／踢托陀姆全权极极权」，旋骰层留注。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "jacobs-tom-tit-tot",
+        "brown-liman-ivory-teetotum"
       ]
     },
     {
@@ -34,10 +36,11 @@
       "id": "ii2-mater-mary-nipples",
       "lemma": "Mater Mary Mercerycordial of the Dripping Nipples",
       "kind": "allusion",
-      "certainty": "uncertain",
-      "text": "原注把Mater、Mary与滴乳乳头、乳汁的奇异安排并列。可提议读为圣母祷词与肉身哺乳相混；说话者是否伊瑟、祷词准确出处，仍待专门证据。",
+      "certainty": "proposal",
+      "text": "第二条原注自称垂乳圣母。Salve Regina 起首称 Mater Misericordiae，小说把声音改作 Mercerycordial，近 cordial 的亲热和甜酒都可听。译文让慈心、甜酒与滴奶并存，未定说话人。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "vatican-salve-regina-mater"
       ]
     },
     {
@@ -68,6 +71,50 @@
       "text": "本句若干词倒拼或拆拼：Evol可倒读love，kool倒读look，ees倒读see。译文只保留镜子、观看与睡意，未复造全部镜像拼写。salg与末串仍待核，不据猜读添正文。",
       "source_ids": [
         "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-route-260",
+      "lemma": "Mezzofanti Mall, diagonising Lavatery Square, up Tycho Brache Crescent",
+      "kind": "culture",
+      "certainty": "proposal",
+      "text": "街名随行路排开。博洛尼亚图书馆记 Mezzofanti 为通多语者。JJDA 所作缺稿重建把第谷姓写作 Brahe，现用底本为 Brache。译名保存地形次序；Lavatery 另带 lavatory 的厕声，译作「拉瓦厕」。",
+      "source_ids": [
+        "joyce-fp",
+        "bologna-mezzofanti-room",
+        "jjda-ii2-missing-draft-3"
+      ]
+    },
+    {
+      "id": "ii2-while-whither",
+      "lemma": "where we whiled while we whithered",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "where、whiled、while、whithered 连四下 wh；停留和去向挤在一起，紧接维柯转盘。译「咱流连过也去过」，保留停与走；街线是否对应实地、是否直接影射哪部维柯著作，仍待核。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-montan-wetting",
+      "lemma": "Montan wetting his moll",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "金井嘉彦第78页并读 wetting「弄湿」与 wedding「娶亲」，并把 Montan 联系山与 HCE。译「蒙坦娶湿」，保存两义；蒙坦身份留作该研究的读法。原注三另说皇家离婚，给这桩婚事背后加了另一重戏。",
+      "source_ids": [
+        "joyce-fp",
+        "kanai-alp-wetting-260"
+      ]
+    },
+    {
+      "id": "ii2-rawmeash-nine-months",
+      "lemma": "Rawmeash, quoshe with her girlic teangue",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Ó Dónaill 词典收 raiméis（异形 ráiméis），指胡言。脚注开头把它写成 Rawmeash，girlic 又夹少女与盖尔两层。后面九个月可能是服刑，也可能是怀孕，所以译「挨满九个月」，未把两路定为一路。",
+      "source_ids": [
+        "joyce-fp",
+        "teanglann-raimeis"
       ]
     }
   ],
