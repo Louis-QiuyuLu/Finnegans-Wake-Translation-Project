@@ -392,7 +392,7 @@
       "lemma": "archaic zelotypia and the odium teleologicum",
       "kind": "syntax",
       "certainty": "uncertain",
-      "text": "原右旁注并列archaic zelotypia与odium teleologicum，嫉妒与仇恨并置。兄弟学派、经院宗派之说只属读路；本轮未核术语史，不据此定人物。",
+      "text": "开页右栏把古式妒忌与目的论宿怨并排，先于商贸正文出现。妒忌可指争风，也可指立场相嫉。栏内未指名，暂不分派给兄弟或学派。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -402,7 +402,7 @@
       "lemma": "odium teleologicum",
       "kind": "allusion",
       "certainty": "uncertain",
-      "text": "teleologicum与theologicum形近，正文暂以目的、宿怨相缠来译。神学术语的沿用史尚待词典或研究，不能只凭原作转为事实。",
+      "text": "词形使人想起 odium theologicum（神学论争中的仇恨），却转向 teleologicum（目的论）。译文并列「目的论」与「宿怨」。术语史和具体讽刺对象仍待核。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -443,6 +443,92 @@
       "kind": "wordplay",
       "certainty": "uncertain",
       "text": "fathering law把父亲、生育与law并放，亦近father-in-law。译文以岳父、法律父亲并列补偿，不据这串词新增家谱关系。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-264-ale-and-eclipses",
+      "lemma": "this ernst of Allsap's ale halliday of roaring month",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "ernst 贴近德语 Ernst，也让英语 earnest 回响。ale 与 Allsap 连读，译作「万汁麦酒」，留住节饮口气。halliday 近 holiday。两次月蚀、三次土星沉落照录，未定年月。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-264-stream-cries",
+      "lemma": "Brook of Life, backfrish! Amnios amnium, fluminiculum flaminulinorum!",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Life 置于溪名，近 Liffey。backfrish 夹着 back、fresh 的声音。后句近拉丁语，amnium 可带出群川，Amnios 又近羊膜。fluminiculum 与 flaminulinorum 相扣，译作「小流小焰」。全句尚无确切拉丁原句可指。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-264-petra-ulma",
+      "lemma": "Wherefore Petra sware unto Ulma:",
+      "kind": "structure",
+      "certainty": "proposal",
+      "text": "Petra 可唤起石，Ulma 近拉丁榆树名 ulmus。I.8 末页 216 上，榆与石错听对方话语。这里一开口便互誓，树脉也通人身。正文保留两名。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-264-phantom-city",
+      "lemma": "A phantom city, phaked of philim pholk, bowed and sould",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "ph 连声把鬼影、伪造、胶片和伙计串起。bowed and sould 兼近买卖、弓身与灵魂。笔记研究刊出 VI.B.34 第 039 页转录，上一条写 Film City。译文留「弓身买」「售魂卖」。",
+      "source_ids": [
+        "joyce-fp",
+        "braslasu-henkes-curran-2024"
+      ]
+    },
+    {
+      "id": "ii2-264-partition-price",
+      "lemma": "fylkers for a price partitional of twenty six and six.",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "据笔记转录，早稿写七百、三十二 fylkers、二十六又六。成稿改为四百、六十三，末数未改。挪威语 fylke 可指行政区，同形动词可指列阵。JJDA 所录街名簿给 Chapelizod 六十三英亩，又添地籍一读。分地价二十六与六也可能戏拟爱尔兰分治，价钱单位未明。",
+      "source_ids": [
+        "joyce-fp",
+        "braslasu-henkes-curran-2024",
+        "bokmalsordboka-fylke",
+        "jjda-sheet2-chapelizod"
+      ]
+    },
+    {
+      "id": "ii2-264-riverside-houses",
+      "lemma": "Gleannaulinn, Ardeevin: purty glint of plaising height.",
+      "kind": "culture",
+      "certainty": "proposal",
+      "text": "JJDA 所录约 1930 年 Thom 地址簿 Chapelizod 栏列 Glenaulin、Ardeevan，也列 Orchard-lodge、Glenmaroon、Boundary-ville 与 Norman’s Court。拟地名兼作河岸景物，正文留两个音译，再写秀谷与高地。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-sheet2-chapelizod"
+      ]
+    },
+    {
+      "id": "ii2-264-church-king-house",
+      "lemma": "with our king's house",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "勒法努小说开篇追忆 Chapelizod 蔓藤攀塔，第 XXIII 章写 King’s House 宴客。翻过 265 页又明写 Lefanunian。跨页接 of stone，译句到下一页才说「石屋」。",
+      "source_ids": [
+        "joyce-fp",
+        "le-fanu-house-by-church-yard"
+      ]
+    },
+    {
+      "id": "ii2-264-rose-marines",
+      "lemma": "we were always wholly rose marines on our side every time.",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "第三条原注把红袍斥语与「我方」自夸并置。rose marines 与 Royal Marines 近响，也让 rosemary 浮现。译作「玫瑰水兵」，迷迭香留在注里。",
       "source_ids": [
         "joyce-fp"
       ]
