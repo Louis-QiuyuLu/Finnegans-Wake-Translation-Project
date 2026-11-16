@@ -2810,6 +2810,136 @@
         "sandulescu-unenglish-282",
         "jjda-ii2-lgd15-282"
       ]
+    },
+    {
+      "id": "ii2-283-numbernames",
+      "lemma": "Foughty Unn, Enoch Thortig, endso one",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "上一页先出 Niall Dhu，再接本页两拟名。Sandulescu 格本给四十一、三十一的数词读法。译保四十与一的变音、以诺与三十的夹接；不据此断定以诺年龄或三数之和。",
+      "source_ids": [
+        "sandulescu-unenglish-282",
+        "jjda-ii2-lgd15-282"
+      ]
+    },
+    {
+      "id": "ii2-283-spillicans",
+      "lemma": "to pitch of your cap, pac, on to tin tall spillicans.",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "cap 和 pac 把字母倒过来，tin 与 ten 相近，也带锡铁声。中文写帽子且拟啪响，挑棒仍留十根；材质和是否真在玩挑棒存疑。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-283-ulstra",
+      "lemma": "Non plus ulstra, Elba, nec, cashellum tuum.",
+      "kind": "wordplay",
+      "certainty": "uncertain",
+      "text": "Non plus ulstra 近 non plus ultra，同时可连听 Ulster。Elba 以及 cashellum 接作混合拉丁语的地名或城堡词，译保零碎对举，不移入拿破仑剧情。",
+      "source_ids": [
+        "joyce-fp",
+        "sandulescu-mink-gazetteer-9-11-257"
+      ]
+    },
+    {
+      "id": "ii2-283-winds",
+      "lemma": "borus pew notus pew eurus pew zipher.",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "古典风名 Boreas、Notus、Eurus、Zephyrus 可对读北、南、东、西；古词在个别体系还分更多方位。pew 三次连风，中文保连续三声「噗」。",
+      "source_ids": [
+        "logeion-ventus-283",
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-283-higher",
+      "lemma": "Ace, deuce, tricks, quarts, quims.",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "幺与二已明，后三词可听三、四、五，又各扭入戏法、液量、身体。下文以性事等推至十，故两组数词连读。译文写出数字轮廓，也保后项字面。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-283-denominator",
+      "lemma": "traduced by their comedy nominator to the loaferst terms",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "comedy nominator 近 common denominator，loaferst terms 近 lowest terms，traduced 又带翻译变形与诋谤。中文将分母写作喜剧公分母，再把语言及分数同约至最低项。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-283-remainder",
+      "lemma": "with no reminder for an equality of relations",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "reminder 字面是提醒，又可能引 remainder（余数）。译作「分毫无余，也毋须提醒」，保计算与上课两层，不把关系对等改成一条可验算的公式。",
+      "source_ids": [
+        "jjda-ii2-lgd15-282",
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-283-chain",
+      "lemma": "links unto chains",
+      "kind": "culture",
+      "certainty": "supported",
+      "text": "科学博物馆馆藏一件冈特式测链，全长六十六英尺，百节组成。在本页旧衡制清单中，links 与 chains 可按测量单位读，故译「链节换算成测链」。原句未指定测链型号。",
+      "source_ids": [
+        "smg-gunter-chain-283",
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-283-wey",
+      "lemma": "weys in Nuffolk till tods of Yorek",
+      "kind": "culture",
+      "certainty": "proposal",
+      "text": "Chambers 讨论历史计量时列 wey 和 tod 为羊毛衡量单位，指出地方数值有异。正文留纳福克、约雷克地名和韦、托德的单位音。不为乔伊斯一句指派统一换算率。",
+      "source_ids": [
+        "chambers-medieval-measures-283",
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-283-weather",
+      "lemma": "Dondderwedder Kyboshicksal.",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Duden 可核 Schicksal（命运），Donnerwetter 又可作发作式感叹。原栏两个词还掺 kibosh 的截断声。译作「雷天」「了账命数」，不把它译作必然的致死情节。",
+      "source_ids": [
+        "duden-donnerwetter-283",
+        "duden-schicksal-283",
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-283-euclid",
+      "lemma": "caught allmeals dullmarks for his nucleuds and alegobrew.",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "前有读写算三捷，后却在几何、代数得呆分；nucleuds 还像核与 Euclid，alegobrew 则把 algebra 拿去酿。译用「核欧几」「代酿数」保错拼，并接下页仿证明题。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii2-lgd15-282"
+      ]
+    },
+    {
+      "id": "ii2-283-todhunter",
+      "lemma": "doddhunters and allanights, aabs and baas for agnomes, yees and zees for incognits",
+      "kind": "allusion",
+      "certainty": "uncertain",
+      "text": "Todhunter 1862年《几何原本》序言谈几何、算术及代数学习，doddhunters 可借姓氏听数学教本；后词又可拆猎手和整夜的余音。译保两拟称与 A、B 对 Y、Z 的已知未知回声，不指定所有人名。",
+      "source_ids": [
+        "mactutor-todhunter-preface-283",
+        "joyce-fp"
+      ]
     }
   ],
   "fw-ii2-284-01": [
