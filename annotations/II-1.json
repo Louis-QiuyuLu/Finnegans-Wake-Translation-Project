@@ -457,10 +457,12 @@
       "id": "ii1-salat-nabis",
       "lemma": "their salat, the madiens' prayer to the messiager of His Nabis",
       "kind": "culture",
-      "certainty": "uncertain",
-      "text": "原文写 salat、Nabis、Fateha，又写俯身、合手、低头。可确认祈祷姿态；具体伊斯兰礼仪名称及肖夫神明身分待外证。",
+      "certainty": "proposal",
+      "text": "Fateha 可与《古兰经》开端章章名对读，5:6 提及礼拜前净洗。文中另有合手、低头及 prostitating，末一词在伏身动作旁擦过献身、卖身义。译文保留两层；具体礼拜时辰及祈词所向仍待核。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "quran-fatihah-1",
+        "quran-ablution-5-6"
       ]
     },
     {
@@ -468,7 +470,7 @@
       "lemma": "holiodrops",
       "kind": "wordplay",
       "certainty": "uncertain",
-      "text": "可听 holy、drops、heliotrope 的近音。正文留圣滴与香气的试读，不把神秘汁液说成已有研究结论。",
+      "text": "holiodrops 接色彩和香气，可听 holy、drops，也近 heliotrope。译「日香圣滴」并收日光、香气与滴液，植物指认待核。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -477,10 +479,11 @@
       "id": "ii1-xanthos-thrice",
       "lemma": "Xanthos! Xanthos! Xanthos!",
       "kind": "allusion",
-      "certainty": "uncertain",
-      "text": "原文三呼 Xanthos，紧接感谢 mighty innocent。希腊语词义、阿喀琉斯神马及金发少年确指均待外核。",
+      "certainty": "proposal",
+      "text": "《伊利亚特》卷十九写战马 Xanthus 向阿喀琉斯开口，卷二十一又写这也是众神对斯卡曼德河的称呼。此处三呼 Xanthos，随即致谢；以拟音保留姓名，所指待核。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "homer-iliad-xanthus-butler"
       ]
     },
     {
@@ -508,9 +511,42 @@
       "lemma": "the wych elm of Manelagh is still flourishing",
       "kind": "culture",
       "certainty": "uncertain",
-      "text": "原文说 Manelagh 的 wych elm 仍在露天生长。地名是否 Ranelagh、树种及 ALP 化身各须外证，暂不据此改地名身分。",
+      "text": "测高仪在树木名录中患病濒绝。arthataxis 可兼听关节病及柏科 Athrotaxis，Kew 列该属包含塔斯马尼亚原生树种。译「关节杉病」保留两层。山榆仍在露天生长，Manelagh 对应地点待核。",
+      "source_ids": [
+        "joyce-fp",
+        "kew-athrotaxis-cupressoides"
+      ]
+    },
+    {
+      "id": "ii1-burke-mobility",
+      "lemma": "Burke's mobility",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "Burke 名下确有贵胄谱；mobility 与 nobility 形近，原文又说银行差事和搬进豪宅。正文用「挤进」让门第与阶层变动并存。",
+      "source_ids": [
+        "joyce-fp",
+        "burkes-peerage-1914"
+      ]
+    },
+    {
+      "id": "ii1-t-u-antries",
+      "lemma": "T will be waiting for uns as I sold U at the first antries.",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "以 T、U 截断口语，T 可听作 tea，U 与 you 同音。正文沿留字母、等待和售卖动词；茶点或叙事确指待核。",
       "source_ids": [
         "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii1-singlemonth-sixpence",
+      "lemma": "We'll sing a song of Singlemonth",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "Halliwell 所辑童谣第 CXXXVIII 首以 Sing a song of sixpence 起句。此处沿用起句框架，换入 Singlemonth，随即给谱、报调、数拍。译文保留「单月」及反复邀唱，曲调对应待核。",
+      "source_ids": [
+        "joyce-fp",
+        "halliwell-nursery-rhyme-138"
       ]
     }
   ],
