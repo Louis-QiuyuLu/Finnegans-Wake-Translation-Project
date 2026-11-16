@@ -1990,6 +1990,122 @@
       "source_ids": [
         "joyce-fp"
       ]
+    },
+    {
+      "id": "ii2-277-sunday",
+      "lemma": "King.",
+      "kind": "structure",
+      "certainty": "proposal",
+      "text": "《夜课》第五节第二稿载 Sunday 与下页 King 连读。作者脚注钉在 King 后，译文保留翻页才落下的「王」，不另定历史身份。",
+      "source_ids": [
+        "jjda-ii2-ldd2-277"
+      ]
+    },
+    {
+      "id": "ii2-277-ochone",
+      "lemma": "His sevencoloured's soot (Ochone! Ochonal!)",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "soot 字面有煤灰，又近 suit，故译「七彩灰衣」。Ó Dónaill 收爱尔兰语 ochón，表叹哀或哭号。两声由短至长；第二词的尾音不强释。",
+      "source_ids": [
+        "teanglann-ochon-277"
+      ]
+    },
+    {
+      "id": "ii2-277-imponence",
+      "lemma": "his imponence one heap lumpblock",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "imponence 可听出 imposing 的威势，也近 impotence 的无能。「赫赫无能」留两层，再结为大块，给后文泥照与块肉留形。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-277-fluminian",
+      "lemma": "Fluminian road",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "Mink 于 277 左栏并列 Via Flaminia 与利菲河。拉丁 flumen 为河，字形也贴近 Fluminian。译名保弗卢米尼亚，河和古道留注并列。",
+      "source_ids": [
+        "sandulescu-mink-gazetteer-9-11-257",
+        "lewis-short-flumen-277"
+      ]
+    },
+    {
+      "id": "ii2-277-fianna",
+      "lemma": "every feaster's a foster's other, fiannians all.",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "feaster 与 foster 互变，宴饮也成互相养育。传说《芬恩部众列举》记 Finn 的 Fianna，供 fiannians 对读；正文不锁定近代政治团体。",
+      "source_ids": [
+        "celt-enumeration-finn-277",
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-277-poll",
+      "lemma": "when he's head on poll and Peter's burgess",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "poll 可指投票和头部，前接 deputy member 的变音。译取「票头领了先」，把头与票放到一处；迈克、彼得能否对应实人暂不判。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-277-anna",
+      "lemma": "For as Anna was at the beginning lives yet",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "小荣唱依起初、现在、永远列次。这里将 Anna 填进起初句，再接仍活、归来。译文保祷词时序；安娜身份未定。",
+      "source_ids": [
+        "church-ireland-gloria-patri-277",
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-277-sleep",
+      "lemma": "great deap sleap rerising",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "deap 可叠 deep 与 dead，sleap 近 sleep，又带 leap 的跃起声。正文用「深沉死睡」「再升」，跃声留在原文。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-277-herbest",
+      "lemma": "the herbest country",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "herbest 可分听 herb、best，又近德语 Herbst（秋）。「草木正盛的秋国」把季候与草叶放在一起，国家身份未定。",
+      "source_ids": [
+        "duden-herbst-277",
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-277-blath",
+      "lemma": "the country around Blath",
+      "kind": "culture",
+      "certainty": "proposal",
+      "text": "爱尔兰地名库列 Baile Átha Cliath 为 Dublin 的爱尔兰语名；Mink 于 277.21 将 Blath 与该名相连。正文仍留「布拉特」。",
+      "source_ids": [
+        "logainm-dublin-277",
+        "sandulescu-mink-gazetteer-9-11-257"
+      ]
+    },
+    {
+      "id": "ii2-277-redbank",
+      "lemma": "redbanked profanian with his bakset of yosters",
+      "kind": "wordplay",
+      "certainty": "uncertain",
+      "text": "Mink 把本页原注七的 redbanked 连到 Red Bank。bakset 颠倒 basket 中央字母，yosters 也变 oysters。译保红岸与一篮蚝；店址、人物身份未定。",
+      "source_ids": [
+        "sandulescu-mink-gazetteer-9-11-257",
+        "joyce-fp"
+      ]
     }
   ],
   "fw-ii2-280-01": [
