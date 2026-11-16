@@ -343,9 +343,10 @@
       "lemma": "Robber and Mumsell, the pulpic dictators, on the nudgment of their legal advisers, Messrs Codex and Podex",
       "kind": "allusion",
       "certainty": "proposal",
-      "text": "Robber and Mumsell 谐拟都柏林出版社罗伯茨与芒塞尔（Roberts and Maunsel），影射《都柏林人》出版受阻风波；pulpic 双关纸浆（pulp）与讲坛（pulpit），Codex（法典／古抄本）与 Podex（拉丁语「屁眼」）并置，讽刺出版审查与法律顾问狼狈为奸。",
+      "text": "Robber 与 Mumsell 近 Roberts 和 Maunsel。乔伊斯塔馆所藏《炉头喷出的气》附记载，乔伊斯曾请 George Roberts 与 Maunsel 完成《都柏林人》出版，未果。这里可作旧事反讽；纸浆与讲坛又一并挤进 pulpic。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "joyce-tower-gas-burner"
       ]
     },
     {
@@ -353,7 +354,7 @@
       "lemma": "demum ex stercore turpi cum divi Orionis iucunditate mixto, cocto, frigorique exposito, encaustum sibi fecit indelibile",
       "kind": "allusion",
       "certainty": "proposal",
-      "text": "拉丁文庄严叙述谢姆将污秽粪便（ex stercore turpi）与神圣猎户座之尿液甘露混合熬煮冷却，制成永不磨灭的帝王紫墨水（encaustum indelibile）；段落中庄重教会拉丁文与三处括号内粗俗英语插嘴形成强烈文体反差。",
+      "text": "iucunditate 只写欢悦，接前句小溺也能引出液体联想；encaustum indelibile 说墨不褪，没有写颜色。三处英语插话依次拆掉庄重腔，最后还把 Orion 叫成 O’Ryan。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -363,7 +364,7 @@
       "lemma": "wrote over every square inch of the only foolscap available, his own body, till by its corrosive sublimation one continuous present tense integument",
       "kind": "structure",
       "certainty": "proposal",
-      "text": "谢姆将自身肉体当作唯一可用的大开本稿纸（foolscap），以腐蚀升华之墨在表皮（integument）上书写持续现在时的循环历史；括号内 transaccidentated 借经院哲学「偶性转化」反转圣餐「实体转化」（transubstantiation），将个体苦难炼入凡人共有的混沌。",
+      "text": "foolscap 是纸名，也能听出傻瓜帽。讲者以皮为纸，每一平方英寸写过，才展开连续现在时的历史。transaccidentated 或仿圣餐话语变造「偶性」，此处照留造词的哲学腔。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -373,9 +374,53 @@
       "lemma": "blond cop who thought it was ink was out of his depth",
       "kind": "allusion",
       "certainty": "proposal",
-      "text": "金发巡警西斯特森（Sistersen）误将谢姆身上的体液墨迹当作寻常墨水而不知深浅，下接巡警在街角撞见醉酒谢姆、盘问两加仑黑啤与谢姆插科打诨溜走的闹剧场景。",
+      "text": "金发巡警认作墨，out of his depth 可说不知深浅，接 in the main 又像在大海里。下文在街角撞见与传话相叠；酒量、王家份例与听来的事不宜并作正式盘问和案情。",
       "source_ids": [
         "joyce-fp"
+      ]
+    },
+    {
+      "id": "i7-poulard-egg",
+      "lemma": "à la Mère Puard",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "八种拟菜单名在同一括号内。Puard 可对照圣米歇尔山安内特·普拉尔旅馆的招牌蛋卷与旧称 Mère Poulard。小说写成 Puard，中文保留近音和吹爆的动作。",
+      "source_ids": [
+        "joyce-fp",
+        "auberge-mere-poulard"
+      ]
+    },
+    {
+      "id": "i7-altus-prosator",
+      "lemma": "Primum opifex, altus prosator",
+      "kind": "allusion",
+      "certainty": "supported",
+      "text": "Altus prosator 原是传归科伦巴的爱尔兰拉丁赞歌起语。此处排在「起初，那造物匠」后，借创世声口，却写出后面迥异的工序。",
+      "source_ids": [
+        "joyce-fp",
+        "altus-prosator-ah-216"
+      ]
+    },
+    {
+      "id": "i7-psalm-tongue-pen",
+      "lemma": "Lingua mea calamus scribae velociter scribentis",
+      "kind": "allusion",
+      "certainty": "supported",
+      "text": "这句见《克莱孟通俗本·诗篇》44:2，即「我舌是疾书文士的笔」。小说说诗篇由此起首；经文原来还有在前的话。译文照留讲者的改说。",
+      "source_ids": [
+        "joyce-fp",
+        "clementine-vulgate-psalm44"
+      ]
+    },
+    {
+      "id": "i7-doriangrayer",
+      "lemma": "waned chagreenold and doriangrayer in its dudhud",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "doriangrayer 可听出道林·格雷，也写更灰。《道林·格雷的画像》末章把青春肖像与衰朽肉身并列，可供反读这里只写字愈多、身体愈衰之势。",
+      "source_ids": [
+        "joyce-fp",
+        "wilde-dorian-gray-gutenberg"
       ]
     }
   ],
