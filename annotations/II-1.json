@@ -244,7 +244,7 @@
       "lemma": "Leimuncononnulstria",
       "kind": "culture",
       "certainty": "uncertain",
-      "text": "此长词可试辨 Leinster、Munster、Connacht、Ulster 的近形。四省缀名是试读，「天下苍生」并非词面已证之义。",
+      "text": "一个长词可拆听 Leinster、Munster、Connacht、Ulster。中文「伦芒康阿尔」合写四声，保留地方版图和假想听众。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -254,7 +254,7 @@
       "lemma": "sindbook for all the peoples",
       "kind": "allusion",
       "certainty": "uncertain",
-      "text": "sindbook 可听 sin-book，周围有书写、听审、悲叹。辛巴达、天主教祷书及「即本书全篇」的多重确定对应未证，暂撤。",
+      "text": "sindbook 近 sin-book。前写皮肉、骨笔、九帖纸，后说听审、出版和看戏。译作「罪册」，保留上文闹信与表演间的转折；其他书名或角色指认存疑。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -264,7 +264,7 @@
       "lemma": "Remember thee, castle throwen? Ones propsperups treed, now stohong baroque",
       "kind": "allusion",
       "certainty": "uncertain",
-      "text": "原文从 propsperups treed 转到 stohong baroque，树／石与繁盛／强固彼此叠声。哈姆雷特、霍斯、巴别塔、维柯四条外部连线尚待各自取证。",
+      "text": "前说城堡倒，后把曾经繁盛的树与眼下坚石并摆。词形同时近 thriving、treed、stone 与 baroque；后一句在 trace 后翻页，语义接往 231.01。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -289,6 +289,40 @@
       "source_ids": [
         "joyce-fp",
         "dublin-diocese-laurence"
+      ]
+    },
+    {
+      "id": "ii1-fleshskin-quires",
+      "lemma": "reading off his fleshskin and writing with his quillbone, fillfull ninequires with it for his auditers, Caxton and Pollock",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "以肉皮作底稿、骨作羽笔，写满九帖。大英图书馆目录记印刷人威廉·卡克斯顿，伦敦博物馆藏 B. Pollock 纸戏台。小说将二姓放在听审位置，可读作印书与纸戏一起入场；未坐实 Pollock 身份。",
+      "source_ids": [
+        "joyce-fp",
+        "bl-caxton-malory",
+        "londonmuseum-pollock-theatre"
+      ]
+    },
+    {
+      "id": "ii1-bread-on-waters",
+      "lemma": "bread cast out on waters, making goods at mutuurity",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "《传道书》11:1 写把饼撒向水面，多日后还会寻见。小说将回收改成货物到期，揉进 maturity 和互惠之音，译作成熟收利。",
+      "source_ids": [
+        "joyce-fp",
+        "kjv-ecclesiastes-bread"
+      ]
+    },
+    {
+      "id": "ii1-avus-nurus-kin",
+      "lemma": "genitricksling with Avus and Avia, that simple pair, and descendant down on veloutypads by a vuncular process to Nurus and Noverca",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Avus、Avia 是祖父母，nurus、noverca 属儿媳、继母一组。紧接处还有 socer、vitricus、patruus、levir 的词形，混入脸、玻璃与家务。《学说汇纂》38.10 可核亲属词区分；小说拼写混写，不据此认定一张家谱。",
+      "source_ids": [
+        "joyce-fp",
+        "justinian-digesta-38"
       ]
     }
   ],
