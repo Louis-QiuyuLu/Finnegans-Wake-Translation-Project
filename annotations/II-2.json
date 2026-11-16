@@ -532,6 +532,107 @@
       "source_ids": [
         "joyce-fp"
       ]
+    },
+    {
+      "id": "ii2-265-belgrove-and-elm",
+      "lemma": "of stone, belgroved of mulbrey",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "上页国王馆舍接「石屋」。JJDA 的 FW Sheet 2 第 32 页把 Belgrove 条连到 265.01，转录约 1930 年地址簿所列房名。belgroved 又可拆出美与树林。译文留「美林」和桑树。随后高叶榆直写 Lefanunian；勒法努小说开篇也曾写村中老榆。原文的 abovemansioned 同时牵动上文所述与宅邸，中文分留两层。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-sheet2-chapelizod",
+        "le-fanu-house-by-church-yard"
+      ]
+    },
+    {
+      "id": "ii2-265-toast",
+      "lemma": "Skole! Agus skole igen!",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "skole 近北欧敬酒语 skål，又有 school 的回声，照应夜课。丹麦语 igen 意为再次，Agus 缀在两次举杯之间。正文先保口令节奏；课堂词音留在此注。",
+      "source_ids": [
+        "joyce-fp",
+        "ddo-skaale",
+        "ddo-igen"
+      ]
+    },
+    {
+      "id": "ii2-265-auburn",
+      "lemma": "Sweetsome auburn, cometh up as a selfreizing flower",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "戈德史密斯《荒村》第 1 行开口呼唤奥本，第 10—12 行列农舍、溪流、磨坊和教堂。小说先让奥本如自发粉蓬成花，又在页末把诗中平原上最可爱的村子拗成最僻远的蜃景。正文恢复奥本作地名，赤褐色的英语余义留在注里。",
+      "source_ids": [
+        "joyce-fp",
+        "goldsmith-deserted-village"
+      ]
+    },
+    {
+      "id": "ii2-265-pratt",
+      "lemma": "trueprattight spirit",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "科克 1927 年夏展目录收有 Irish American Oil Co. 的 Pratt’s Spirit 汽油广告。正文把 Pratt 与 spirit 拆入凤凰焰火，有燃料和精气两层。这里只核到当年商标用语，广告原样未见于小说。译文留「普拉特油气」。",
+      "source_ids": [
+        "joyce-fp",
+        "munster-show-pratts-spirit-1927"
+      ]
+    },
+    {
+      "id": "ii2-265-garden",
+      "lemma": "an litlee plads af liefest pose",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "丹麦语 plads 可指一处地方。liefest 又近最可亲之意，pose 可落在姿态。这里还牵着花园与衣饰旁注。先保留混合话语，把它译成小块地方，不定为具体园名。",
+      "source_ids": [
+        "joyce-fp",
+        "ddo-plads"
+      ]
+    },
+    {
+      "id": "ii2-265-lineage",
+      "lemma": "Presepeprosapia, the parent bole.",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "拉丁语 praesaepe 可指栏圈、畜槽，prosapia 指家系。紧接的 bole 是树干，使不育双亲之后又长出槽边血脉与祖株。留「槽中血脉」，不从字形断定具体族谱。",
+      "source_ids": [
+        "joyce-fp",
+        "lewis-short-praesaepe",
+        "lewis-short-prosapia"
+      ]
+    },
+    {
+      "id": "ii2-265-distance",
+      "lemma": "and sixty radiolumin lines",
+      "kind": "structure",
+      "certainty": "proposal",
+      "text": "数字横跨左旁注：2,000,000 + 280,000 + 900 + 60 = 2,280,960。JJDA 在 FW Sheet 2 第 31 页转录同数，并释作三英里逐次换成英尺、英寸和线（每英寸十二线）。条目所引街名簿从都柏林邮政总局量起。译文让「九百」悬在旁注之前，并在下一正文块补六十。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-sheet2-chapelizod"
+      ]
+    },
+    {
+      "id": "ii2-265-catsup",
+      "lemma": "mushroom catsup in the mutton broth",
+      "kind": "culture",
+      "certainty": "proposal",
+      "text": "Beecher《家用食谱》的 Mushroom Catsup 条教人将蘑菇煮后滤汁装瓶。此处是给羊肉汤调味的蘑菇汁。食谱可证调味品形态，不能证明原注所称萨默希尔维京土话。",
+      "source_ids": [
+        "joyce-fp",
+        "beecher-domestic-receipt-book"
+      ]
+    },
+    {
+      "id": "ii2-265-butcher",
+      "lemma": "A butcher szewched him the bloughs and braches. I'm chory to see P. Shuter.",
+      "kind": "wordplay",
+      "certainty": "uncertain",
+      "text": "bloughs、braches 可唤起罩衫、短裤，也让树枝、枝杈插进衣料。屠夫缝衣本已错行。末尾的 P. Shuter 可近 pea-shooter，chory 也近 sorry。译文缀「衫枝」「裤杈」，保留署名式称呼。",
+      "source_ids": [
+        "joyce-fp"
+      ]
     }
   ],
   "fw-ii2-268-01": [
