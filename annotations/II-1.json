@@ -1382,10 +1382,11 @@
       "id": "ii1-attila-goths-scourge",
       "lemma": "Attilad! Attattilad! Get up, Goth's scourge on you!",
       "kind": "allusion",
-      "certainty": "uncertain",
-      "text": "原文写 Attilad、Goth’s scourge。可见阿提拉式名字与鞭的呼号；历史年代、称号与确指格拉格须另核。",
+      "certainty": "proposal",
+      "text": "Jordanes《哥特史》英译第257节的葬歌称 Attila 为匈人之首，前文亦写他与不同哥特势力。原文把 Attila 接 lad，随即喊哥特之鞭和两声 Hun。正文用「阿提拉哥／阿塔提拉哥」，不判此处影射哪场战事。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "jordanes-getica-attila"
       ]
     },
     {
@@ -1422,10 +1423,11 @@
       "id": "ii1-impluvium-visitation",
       "lemma": "There's a visitation in your impluvium",
       "kind": "culture",
-      "certainty": "uncertain",
-      "text": "visitation 可兼来访与灾厄；impluvium 译中庭承水池是词义试读。古罗马住宅形制尚待外部辞典或史料，不扩作搜检实景。",
+      "certainty": "proposal",
+      "text": "庞贝考古公园建筑说明将 impluvium 定为住宅中庭接屋顶雨水的池。visitation 在此兼来访与灾厄口吻，译「承雨池有来客临灾」，地点未定。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "pompeii-impluvium"
       ]
     },
     {
@@ -1434,6 +1436,70 @@
       "kind": "wordplay",
       "certainty": "uncertain",
       "text": "附近有 largely longsuffering laird、heavy Humph、Longabed、more than man。正文不锁肖夫；父亲、巨人与群芳关系保留为待核解释。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii1-galilleotto-reading",
+      "lemma": "Look at this passage about Galilleotto!",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "《地狱篇》第五歌137行称书与写书人都是 Galeotto。小说又把贴近 Galileo 的声形折入读书场景。正文译「伽利莱奥托」，保留两种听感和看书动作。",
+      "source_ids": [
+        "joyce-fp",
+        "dante-inferno-v-137"
+      ]
+    },
+    {
+      "id": "ii1-smacchiavelluti-spot",
+      "lemma": "Smacchiavelluti",
+      "kind": "wordplay",
+      "certainty": "uncertain",
+      "text": "词形可听 Machiavelli，并靠近意大利语 smacchiare（去渍）。前有 patch，后有 soot 和 spot，污点与阅读判断叠在一起。译「斯斑基雅绒利」，具体书篇待核。",
+      "source_ids": [
+        "joyce-fp",
+        "treccani-smacchiare"
+      ]
+    },
+    {
+      "id": "ii1-i-o-u-gender",
+      "lemma": "I is a femaline person. O, of provocative gender. U unisingular case.",
+      "kind": "structure",
+      "certainty": "proposal",
+      "text": "三句用 I、O、U 作起拍，分别牵人称、性与格。正文保留三个字母，随后仍争一份 thou。欠条读法留作可比声音。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii1-grassy-ass-ago",
+      "lemma": "Grassy ass ago.",
+      "kind": "sound",
+      "certainty": "uncertain",
+      "text": "夸张圣名祝词后接三音组，近 gracias。用「格拉西呀，谢咯」保留戏仿答腔，词源与其他语种叠合待核。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii1-darwing-assent",
+      "lemma": "Charley, you're my darwing!",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "前有 naturel rejection，后有 assent of man，可同 Darwin《The Descent of Man》书名对读。苏格兰歌 Charlie He’s My Darling 的副歌另供句型对照。译「达尔亲」「人之允升」，保留亲昵称呼、姓名和升向，作者具体取本待核。",
+      "source_ids": [
+        "joyce-fp",
+        "darwin-descent-1871",
+        "neilson-charlie-darling"
+      ]
+    },
+    {
+      "id": "ii1-step-keep-stop",
+      "lemma": "They keep. Step keep. Step. Stop.",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "keep、step、stop 交错，最后停住才转三问。译「守。步，守。步。停」，保留四拍收断。",
       "source_ids": [
         "joyce-fp"
       ]
