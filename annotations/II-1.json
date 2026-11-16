@@ -1203,6 +1203,103 @@
         "joyce-fp",
         "kjv-ezekiel-1-16"
       ]
+    },
+    {
+      "id": "ii1-boo-hoo-verdict",
+      "lemma": "Boo, you're through! Hoo, I'm true!",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "两短句以 Boo／Hoo、through／true 分别押韵，紧接茶罐与茶壶复唱。翻成「呜，你输／呼，我不虚」，保留两声对答和尾韵。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii1-tarara-boom-decay",
+      "lemma": "Tarara boom decay",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "摩根图书馆谱本题录可核 Ta-ra-ra boom-de-ay。小说换作 decay，在熟曲重音中插入衰败。译「塔拉拉砰衰嘿」，未定采用哪版曲谱。",
+      "source_ids": [
+        "joyce-fp",
+        "morgan-tarara-boom-de-ay"
+      ]
+    },
+    {
+      "id": "ii1-prettimaid-tints-alphabet",
+      "lemma": "apple, bacchante, custard, dove, eskimo, feldgrau, hematite",
+      "kind": "structure",
+      "certainty": "proposal",
+      "text": "本底本从 apple 到 zaza 有25项，按 A 至 Z 排，F 后直接到 H。继以 philomel、theerose，可比较 PH、TH，紧接 Shee。正文按原序译出，不补 G，字母结构留注。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii1-angus-dagdasson-piccions",
+      "lemma": "by Angus Dagdasson and all his piccions",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "Gregory 所述安格斯是达格达之子，随他的四只鸟由吻所变。小说在初会与刺目之间立誓，引名及鸟群可与此对读；正文保留近 pigeons 的「鸽子」，数目按小说留白。",
+      "source_ids": [
+        "joyce-fp",
+        "gregory-angus-birds"
+      ]
+    },
+    {
+      "id": "ii1-land-under-wave",
+      "lemma": "Arise, Land-under-Wave!",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "Thomas McLauchlan 所编《利斯莫尔院长之书》英译导注列 Tir fo Thuinn 并译作「波下之陆」。正文保留呼喊和地名，具体地域、故事版本待核。",
+      "source_ids": [
+        "joyce-fp",
+        "lismore-land-under-waves"
+      ]
+    },
+    {
+      "id": "ii1-allysloper-top-middle-bottom",
+      "lemma": "Have you got me, Allysloper?",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "Ally Sloper 是十九世纪漫画角色，可对读 Roger Sabin 的研究。后句以上、中、下与整物给出谜面，正文逐项保留，谜底未定。",
+      "source_ids": [
+        "joyce-fp",
+        "sabin-ally-sloper"
+      ]
+    },
+    {
+      "id": "ii1-oldeborre-flo",
+      "lemma": "an oldeborre",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "丹麦语词典 oldenborre 指金龟子类甲虫，正文既保留拟音，又让下一句 beetles 以「甲虫般」应回。Flo 其余听感待核。",
+      "source_ids": [
+        "joyce-fp",
+        "ddo-oldenborre"
+      ]
+    },
+    {
+      "id": "ii1-dunckle-dalton-wools",
+      "lemma": "Dunckle Dalton of matching wools",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "John Dalton 有题为 Extraordinary Facts Relating to the Vision of Colours 的论文；这里用 Dalton 连配羊毛，又承上文辨色。译文留邓克尔·达尔顿，具体借用轶事待核。",
+      "source_ids": [
+        "joyce-fp",
+        "dalton-vision-colours-bhl"
+      ]
+    },
+    {
+      "id": "ii1-glendalough-long-entry",
+      "lemma": "my lord of Glendalough benedixed the gape for me",
+      "kind": "culture",
+      "certainty": "uncertain",
+      "text": "爱尔兰文物机构将 Glendalough 与圣凯文所创修院相连。小说此处另写祝祷、入口和最深处，留地名与开口；不能单凭地点断定来者身分。",
+      "source_ids": [
+        "joyce-fp",
+        "heritage-ireland-glendalough"
+      ]
     }
   ],
   "fw-ii1-251-01": [
