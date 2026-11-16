@@ -56,7 +56,7 @@
       "lemma": "Chuffy was a nangel then and his soard fleshed light like likening",
       "kind": "wordplay",
       "certainty": "uncertain",
-      "text": "nangel、soard、light、likening 使天使与剑光的读法可见，后文以 Glugger 的硫磺相对。米迦勒和兄弟身分的确指仍待外证。",
+      "text": "nangel 挨近 angel，也把冠词尾音黏进去。fleshed 在剑、肉与闪光之间折转，likening 又近 lightning。紧接的断令和拟祷文与格拉格身上的都柏林硫磺相对。人物若对应米迦勒，仍是拟读。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -77,6 +77,37 @@
       "kind": "structure",
       "certainty": "proposal",
       "text": "节目单从格拉格一角挂到下一角，最后才落在凯特的「戏还得演」。中文逐角分行，句末留接话，让名单同时是一条长句。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii1-mockcomic-voice",
+      "lemma": "Joan MockComic, male soprano, and Jean Souslevin, bass noble",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "两位拟名各接反常声部。MockComic 可与爱尔兰男高音约翰·麦科马克并读，美国国会图书馆唱片目录记其声部为 tenor；这里偏写 male soprano。正文保留两个人名和高低声部的玩笑，Souslevin 所指暂存疑。",
+      "source_ids": [
+        "joyce-fp",
+        "loc-mccormack-tenor"
+      ]
+    },
+    {
+      "id": "ii1-wedding-transformation",
+      "lemma": "the Radium Wedding of Neid and Moorning",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Neid 可与德语嫉妒读法并看，Moorning 让 morning、mourning 相挤，接着便是和平破晓。译文先保留婚礼二名，再用妒、晨、哀留住交叠。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii1-sammy-page-turn",
+      "lemma": "Sammy, call",
+      "kind": "structure",
+      "certainty": "proposal",
+      "text": "第222页止于 call，第223页才有 on。相邻稿段照页处截开，译文「萨米，唤／起」跨段相接。",
       "source_ids": [
         "joyce-fp"
       ]
