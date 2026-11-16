@@ -319,9 +319,10 @@
       "lemma": "But O, gihon! I lovat a gabber.",
       "kind": "allusion",
       "certainty": "proposal",
-      "text": "gihon 指《创世记》2:13 伊甸四河中的基训河（Gihon），又拟爱尔兰感叹语 go on；lovat 嵌苏格兰洛瓦特河（River Lovat）并谐音 love it。",
+      "text": "《创世记》2:13 的第二条河叫 Gihon。此处 Gihon 穿入听闲话的催声，后面 lovat a gabber 可读作爱听人讲。个别水名与口语的叠法暂存疑。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "kjv-genesis-gihon"
       ]
     },
     {
@@ -408,6 +409,41 @@
       "source_ids": [
         "joyce-fp",
         "broads-waveney"
+      ]
+    },
+    {
+      "id": "i8-fatted-calves",
+      "lemma": "a prodigal heart and fatted calves",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "《路加福音》15:22–24 写父亲命人宰一头肥牛犊，庆祝浪子归来。这里送给巴克·琼斯的是浪子心和复数的 calves，可听作牛犊，也可读作一双胖小腿。",
+      "source_ids": [
+        "joyce-fp",
+        "kjv-luke-fatted-calf"
+      ]
+    },
+    {
+      "id": "i8-tale-tub-seal",
+      "lemma": "a tale of a tub!",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "这一声与斯威夫特《一桶故事》同题。此处刚念完分礼名单，接着就说裙撑信封与猪肉桶封口，书名响回眼前的桶。",
+      "source_ids": [
+        "joyce-fp",
+        "swift-tale-of-tub"
+      ]
+    },
+    {
+      "id": "i8-coachyard-floss",
+      "lemma": "Lefanu (Sheridan's) old House by the Coachyard and Mill (J.) On Woman with Ditto on the Floss.",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "勒法努的原题院子是 Church-Yard「教堂墓地」，小说把它改成 Coachyard「马车场」。随后 Mill 先近约翰·斯图尔特·密尔的妇女论著，再与乔治·艾略特的弗洛斯河磨坊撞在一起。译文保存错题和三者的接续。",
+      "source_ids": [
+        "joyce-fp",
+        "lefanu-house-churchyard",
+        "js-mill-subjection-women",
+        "eliot-mill-floss"
       ]
     }
   ],
