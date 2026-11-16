@@ -1701,6 +1701,122 @@
         "sandulescu-mink-gazetteer-9-11-257",
         "joyce-fp"
       ]
+    },
+    {
+      "id": "ii2-275-brian",
+      "lemma": "Erin's hircohaired culoteer.",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "《工作单二》第10(e)条把 Brian Aulin 称作首席裤匠，笔记写的是翻裤里外。成书用 culoteer，旁边又添山羊毛；中文取「裤匠」，仍接上一页伸脸动作。",
+      "source_ids": [
+        "jjda-sheet2-chapelizod",
+        "jjda-ii2-lc10-274"
+      ]
+    },
+    {
+      "id": "ii2-275-dynastic",
+      "lemma": "cenogenetic dichotomy through diagonistic conciliance to dynastic continuity",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "保留从分裂经调合通往王朝延续的三段。diagonistic 同时近 diagonal、diagnostic，也可听出 agonistic 的争竞声；中文试写「对角争诊」，未把整句指定为真实科学术语。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-275-auburn",
+      "lemma": "Pacata Auburnia",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "拉丁书名 Pacata Hibernia 见 Thomas Stafford 名下的爱尔兰战争纪述。Goldsmith《荒村》开篇唤 Auburn；Auburnia 可并听这两层，中文保拟古拉丁地名，未认定它是可标在地图上的村庄。",
+      "source_ids": [
+        "upenn-stafford-pacata-275",
+        "goldsmith-deserted-village"
+      ]
+    },
+    {
+      "id": "ii2-275-tellus",
+      "lemma": "the macroscope telluspeep",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "tellus 有土地、大地义，peep 为窥看。macroscope 造出与 microscope 相反的放大尺度。左栏的「二合一翼」留作观察动作，不擅添实验仪器构造。",
+      "source_ids": [
+        "lewis-short-tellus-275",
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-275-sagon",
+      "lemma": "our topiocal sagon hero",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "topiocal 邻近 topical，也可借下文 sagon 听出 tapioca 和 sago 两种淀粉词。sagon 又近 saga；「时鲜西米传奇」取时事、食物与叙事三头，不把词形固定成木薯。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii2-ldd5-275"
+      ]
+    },
+    {
+      "id": "ii2-275-silver",
+      "lemma": "and silvering to her jubilee",
+      "kind": "structure",
+      "certainty": "proposal",
+      "text": "Henkes 对读 1934 年初稿和 1938 年校样，指出银禧句前少了白补片、裹巾及 Flower 等语；JJDA 第五稿可核那行。今译保留所据见证本的接缝，不据早稿补写。",
+      "source_ids": [
+        "henkes-lost-found-274",
+        "jjda-ii2-ldd5-275"
+      ]
+    },
+    {
+      "id": "ii2-275-buffalo",
+      "lemma": "the Buffalo Times of bysone days",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "bysone 可兼听 by-gone 与 bison。Buffalo 又同时是报头地名与兽名。中文把「昔日」与「野牛」熔作「野牛往年」，仍留报头。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-275-compasses",
+      "lemma": "The Goat and Compasses",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "Mink 在 FW 275.16 将该名列入地名索引。小说里它既是王宫之名，又像旅店招牌；圆规也能回扣本章几何题。原页给出电话 17:69，本注不据号码确认特定店址。",
+      "source_ids": [
+        "sandulescu-mink-gazetteer-9-11-257",
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-275-pronouns",
+      "lemma": "why lui lied to lei and hun tried to kill ham",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "lui、lei、hun、ham 换了英语惯用代词的形状，既像外语代词，又像四个名字。中文用卢伊、莱伊、洪、哈姆留声，不直接规定每个代词属于谁。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-275-tolled",
+      "lemma": "Spell me the chimes. They are tales all tolled.",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "spell 让钟声也可拼写，tolled 既是敲钟，又把已讲的 told 藏在响里。译文拆成「敲响」「讲完」两拍，保声音与回谈收束。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-275-penny",
+      "lemma": "A pengeneepy for your warcheekeepy.",
+      "kind": "sound",
+      "certainty": "uncertain",
+      "text": "句式近用一便士换人说心事的习语。warcheekeepy 似含 war、cheek、keep，但整体仍像故意压韵的叠合词。译存「皮／基皮」的尾音；奉献的东西及受词均未定。",
+      "source_ids": [
+        "joyce-fp"
+      ]
     }
   ],
   "fw-ii2-276-01": [
