@@ -119,7 +119,7 @@
       "lemma": "Not Rose, Sevilla nor Citronelle; not Esmeralde, Pervinca nor Indra; not Viola even nor all of them four themes over",
       "kind": "wordplay",
       "certainty": "uncertain",
-      "text": "原文明列七组花名／色名状词，且反复说 not，不能把任何一项径当谜底。内衣与天芥菜紫的确定解谜须另有出处。",
+      "text": "七个词同时有花名、色名或人名的样子。原文以否定串起，连数四遍仍不对。正文保留名称和次序，颜色联想不代替谜底。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -159,9 +159,10 @@
       "lemma": "Or Van Diemen's coral pearl?",
       "kind": "allusion",
       "certainty": "uncertain",
-      "text": "这是第三猜，含 coral、pearl。范迪门地名史及粉红橙色对应待核；原文未把它们给作答案。",
+      "text": "第三猜仍答 No。澳大利亚国家图书馆档案目录可核 Van Diemen’s Land 旧称，未为珊瑚珍珠指定粉橙等颜色。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "nla-van-diemens-land"
       ]
     },
     {
@@ -169,7 +170,38 @@
       "lemma": "R is Rubretta and A is Arancia, Y is for Yilla and N for greeneriN",
       "kind": "structure",
       "certainty": "uncertain",
-      "text": "原文明确排 R—A—Y—N—B—O—W。Rubretta、Arancia、Yilla、greeneriN、Boyblue 可读作色彩变形；O 与 W 不直接等于靛、紫，正文保留字母，不添固定色号。",
+      "text": "七个字母排列成 RAYNBOW；N 落在 greeneriN 末尾，W 接动词 waters。拼法本来扭着，译文留字母和排列，不另外把 O 或 W 改成固定色值。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii1-cinderynelly-slipper",
+      "lemma": "Cinderynelly angled her slipper; it was cho chiny yet braught her a groom.",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "佩罗《灰姑娘》写她落下一只玻璃鞋，王子拾得，后来凭试鞋找到她。小说另说她斜挑鞋子，引来新郎；两处可对照，小说此处未写绣鞋。",
+      "source_ids": [
+        "joyce-fp",
+        "perrault-cinderilla-glass-slipper"
+      ]
+    },
+    {
+      "id": "ii1-item-vowels",
+      "lemma": "Atem. Towhere byhangs ourtales.",
+      "kind": "structure",
+      "certainty": "proposal",
+      "text": "Item、Utem、Otem、Etem、Atem 像条目变奏，首元音依次换。中文让「项」不变，前缀拟音，末项转回 story／tail 般的故事话口。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii1-eirae-page-turn",
+      "lemma": "And miss Endles of Eons efter Dies",
+      "kind": "structure",
+      "certainty": "proposal",
+      "text": "第226页收在 Dies，第227页才从 of Eirae 接入动作和复沓。中文保留无尽纪小姐的跨页引出，下一段接爱拉国与同一舞步。",
       "source_ids": [
         "joyce-fp"
       ]
