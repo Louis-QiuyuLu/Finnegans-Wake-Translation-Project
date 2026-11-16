@@ -375,7 +375,7 @@
       "lemma": "Adelphus",
       "kind": "wordplay",
       "certainty": "uncertain",
-      "text": "此词同 adolphted、girlycums 连写，又遥应开篇 Adelphi。兄弟与戏院是可比较的声形，希腊语／拉丁化语源待核。",
+      "text": "adolphted 可听作 adopted，句子说小姑娘收养阿德尔弗斯。相邻两词又互蹭音节，Adelphus 也遥应开篇 Adelphi。此处所指待核。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -406,6 +406,47 @@
       "kind": "structure",
       "certainty": "proposal",
       "text": "电波句夹入两声呼喊，继而把断讯比作袋中蝴蝶、前厢伤鸽。随后信未落笔便已寄，末了才说解码；声音与纸信的先后故意错排。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii1-nao-increments",
+      "lemma": "Naohaohao",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "三答从 Nao 到 Naohao，再到 Naohaohao，每次添一个 hao。译成「瑙、瑙嗬、瑙嗬嗬」。三个问项保留音形，是否复奏前段三种颜色，留待核查。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii1-sin-showpanza",
+      "lemma": "Sin Showpanza",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "名称可听作桑乔·潘萨。塞万提斯下卷第 LV 章里，他以堂吉诃德的侍从自称，同驴一起落坑。这里前文恰有骑士装和 donkey shot，译文保留「辛·肖潘萨」及驴、枪两层声音。具体借用哪一回仍待核。",
+      "source_ids": [
+        "joyce-fp",
+        "cervantes-quixote-ii-lv-ormsby"
+      ]
+    },
+    {
+      "id": "ii1-hymnumber-29",
+      "lemma": "Hymnumber twentynine",
+      "kind": "structure",
+      "certainty": "uncertain",
+      "text": "句式像报出会众接唱的曲号，紧接惊叹和齐唱。二十九照录；所指赞歌待核。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii1-licknames-litany",
+      "lemma": "licknames in the litany",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "licknames 贴着 nicknames，又让昵称带上舔吻动作。此处用「连祷」接下文亲吻，译「舔名」。",
       "source_ids": [
         "joyce-fp"
       ]
