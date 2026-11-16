@@ -5,7 +5,7 @@
       "lemma": "O tell me all about Anna Livia! I want to hear all about Anna Livia.",
       "kind": "structure",
       "certainty": "proposal",
-      "text": "第八章开篇由两位洗衣妇隔河对喊展开，一边搓洗HCE污损的衣物一边追问安娜·利维亚往事，以水流节奏与市井闲话交织推进全章对白。",
+      "text": "第196页把 O 单列一行，接着排 tell me all about，再引出安娜·利维亚。紧跟的水盆、搓洗、捶衣和抢话交代洗衣情境；正文保留重复问话与话口，未强分说话人。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -15,7 +15,7 @@
       "lemma": "Anna Livia",
       "kind": "allusion",
       "certainty": "proposal",
-      "text": "安娜·利维亚（Anna Livia）对应都柏林利菲河（River Liffey，爱尔兰语 An Life），在全书阐释中常视作女性始祖ALP与众多河流意象的化身。",
+      "text": "安娜·利维亚在前章末现身，沿地名与水势展开。本章以洗衣对话反复呼唤其名，又将水域近音织入话里。她与利菲河的联系可从两处连读，暂无须把开头每个动作换成固定地理指涉。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -25,7 +25,7 @@
       "lemma": "Huges Caput Earlyfouler.",
       "kind": "wordplay",
       "certainty": "proposal",
-      "text": "HCE名号变体，嵌合法兰西卡佩王朝始祖休·卡佩（Hugh Capet）、拉丁语 caput（头／首领）与“早早弄脏者／捕鸟人”（early fouler/fowler）。",
+      "text": "三词首字母为 H、C、E。Huges Caput 近似 Hugh Capet，caput 又是拉丁语「头」；Earlyfouler 连着本页反复提起的脏衫，也近 fowler「捕鸟人」。姓名戏拟在本处仍是拟读。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -35,9 +35,11 @@
       "lemma": "Pilcomayo! Suchcaughtawan!",
       "kind": "wordplay",
       "certainty": "proposal",
-      "text": "谐音南美洲皮尔科马约河（Pilcomayo）与加拿大萨斯喀彻温河（Saskatchewan，且嵌“such caught a one”）；本章对白密集织入世界各地河流名称。",
+      "text": "Pilcomayo 与南美河名同形，Suchcaughtawan 近加拿大河名 Saskatchewan，又能听出 caught，接着便说鲸抢走灰鳟。译名特意扭写第二处，留住急叫声；两河名近声不表示船实航此处。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "pilcomayo-commission",
+        "nrcan-geographical-names"
       ]
     },
     {
@@ -46,6 +48,49 @@
       "kind": "wordplay",
       "certainty": "proposal",
       "text": "ambushure 叠合法语 embouchure（河流入海口、管乐器吹口）与英语 ambush（伏击），saywint 兼涉海风（sea wind），兼写河口迎风与妇人张口闲谈。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "i8-fiendish-threed",
+      "lemma": "they threed to make out he thried to two in the Fiendish park.",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "threed、thried、two 让 three、tried、two 彼此错位。Fiendish park 可听作都柏林凤凰公园，同时添恶魔语气，译作「魔凰公园」。转述者只说旁人想编排，未明说有两个姑娘。",
+      "source_ids": [
+        "joyce-fp",
+        "opw-phoenix-park"
+      ]
+    },
+    {
+      "id": "i8-loch-neagh",
+      "lemma": "under loch and neagh",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "拆开的 loch 与 neagh 合读近 Lough Neagh，整个短语又像 under lock and key「锁起来」。译作「在内伊湖底下锁了多久」，让水下和关押两义同在。",
+      "source_ids": [
+        "joyce-fp",
+        "daera-neagh-bann"
+      ]
+    },
+    {
+      "id": "i8-spring-neap",
+      "lemma": "As you spring so shall you neap.",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "用大潮 spring tide、小潮 neap tide 改写先种后收的句式。大小潮按月相交替，中文用涌、消摹潮幅开合。",
+      "source_ids": [
+        "joyce-fp",
+        "marine-institute-galway-tides"
+      ]
+    },
+    {
+      "id": "i8-proxenete-spate",
+      "lemma": "franca langua. And call a spate a spate.",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "对方嫌 proxenete 一词费解，要求用通行话。call a spate a spate 将惯用语 call a spade a spade 的 spade 换成表示暴涨水势的 spate。正文并列洪水和铲子，补出原词只改一声的效果。",
       "source_ids": [
         "joyce-fp"
       ]
