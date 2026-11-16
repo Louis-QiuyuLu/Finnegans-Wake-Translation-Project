@@ -491,7 +491,7 @@
       "lemma": "here in Gizzygazelle",
       "kind": "wordplay",
       "certainty": "uncertain",
-      "text": "gazelle 字形可辨，地名状组合跨接下一段 Tark’s bimboowood。正文暂留拟音，不据此另添童话竹林实景。",
+      "text": "gazelle 字形可辨，地名状组合跨页接 Tark’s bimboowood。译文将「吉兹羚羊」与「塔克竹竹林」留在原页缝两边。专名所指待核。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -501,9 +501,10 @@
       "lemma": "Teomeo! Daurdour!",
       "kind": "sound",
       "certainty": "uncertain",
-      "text": "这两个叹声插在蜜蜂与花粉之后。盖尔语来源未给原词或词典，暂按声音呼号处理。",
+      "text": "Schenoni 将 Teomeo! 对读意大利语 Dio mio!（我的天）。两声仍用拟音，让它们接住前头的蜜蜂嗡鸣；Daurdour 所指待核。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "schenoni-newslitter-1978-xv-4"
       ]
     },
     {
@@ -610,6 +611,75 @@
       "kind": "sound",
       "certainty": "proposal",
       "text": "前两句同词同拍，第三句延长并换出 puerity。译「你纯。你纯。你纯得正童年」，把童年听感留在第三句。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii1-elleb-titep-reversal",
+      "lemma": "Elleb Inam, Titep Notep",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "逐词倒读得 belle mani、petit peton；Schenoni 也释首组为倒读，连上文 Amanti 对读意大利语 amanti。正文让两组貌似人名继续入荣誉堂，倒读另记于此。",
+      "source_ids": [
+        "joyce-fp",
+        "schenoni-newslitter-1978-xv-4"
+      ]
+    },
+    {
+      "id": "ii1-harlene-cuticura",
+      "lemma": "the god Enel-Rah and your face has been brightened by the goddess Aruc-Ituc",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "两名各倒读并去连字符，即 Harlene 和 Cuticura。历史广告可核前者护发，后者护肤。神摸头、女神照脸与商品用途相应。正文留倒名神祇，所用广告版本待核。",
+      "source_ids": [
+        "joyce-fp",
+        "harlene-highland-news-1898",
+        "cuticura-argus-1906"
+      ]
+    },
+    {
+      "id": "ii1-demani-masikal-baraza",
+      "lemma": "The rains of Demani are masikal as of yere. And Baraza is all aflower.",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "TUKI 词典列 demani 可指八月底至十一月初一季，masika 指长雨季，baraza 可指门廊。译文用「德马尼季」「马西卡卡」「巴拉扎廊」，保留音形及季节错接。Schenoni 另把 Demani 同意大利语 domani 对读。",
+      "source_ids": [
+        "joyce-fp",
+        "tuki-demani",
+        "tuki-masika",
+        "tuki-baraza",
+        "schenoni-newslitter-1978-xv-4"
+      ]
+    },
+    {
+      "id": "ii1-labbeycliath",
+      "lemma": "Labbeycliath longs.",
+      "kind": "culture",
+      "certainty": "proposal",
+      "text": "联合国地名库列 Dublin 的爱尔兰语名 Baile Átha Cliath。Labbeycliath 可以与其拼读，亦带 abbey 字形。译文留拟音，不定为利菲河边哪座修院。",
+      "source_ids": [
+        "joyce-fp",
+        "ungegn-baile-atha-cliath"
+      ]
+    },
+    {
+      "id": "ii1-bvd-dot-drawpairs",
+      "lemma": "were drawpairs with two pinmarks, BVD and BVD dot",
+      "kind": "wordplay",
+      "certainty": "uncertain",
+      "text": "drawpairs 可兼听两两成对、抽签和 drawers；1908 年广告确列 B. V. D. 内衣裤。正文保留配对、针印及字母，随后才求快邮小票。「带点」确指待核。",
+      "source_ids": [
+        "joyce-fp",
+        "bvd-americus-1908"
+      ]
+    },
+    {
+      "id": "ii1-duel-triel",
+      "lemma": "How their duel makes their triel!",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "duel 增出三，紧承 three chancers，又接剑、枪、蜂房三项。译「双决怎样变成三决」，具体赛制待核。",
       "source_ids": [
         "joyce-fp"
       ]
