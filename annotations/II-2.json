@@ -412,7 +412,7 @@
       "lemma": "Anama anamaba anamabapa",
       "kind": "sound",
       "certainty": "uncertain",
-      "text": "Anama、anamaba、anamabapa依次添音，末尾可听Mama、Papa一类儿语回声。译文保留递增，不把语言发生学当作已证作者用意。",
+      "text": "Anama、anamaba、anamabapa 逐级添音，末两节可让妈、爸一类儿语回响。正文保留三次递增。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -422,9 +422,11 @@
       "lemma": "All abunk for Tarararat!",
       "kind": "allusion",
       "certainty": "uncertain",
-      "text": "Tarararat可与Tara、Ararat作声形比较；All abunk可听见上铺、胡扯等近音。具体地名典故待核，正文只保留登舟、山名与马槽铺位，不增洪水后情节。",
+      "text": "《创世记》8:4 中，舟停在亚拉腊群山。此处 Tarararat 又与 Tara 和歌曲副歌 Ta-ra-ra 声近；abunk 让登船与铺位同响，下一句果然言及马槽睡铺。山、歌及呼号可并听。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "usccb-genesis-8-ararat",
+        "morgan-tarara-boom-de-ay"
       ]
     },
     {
@@ -432,9 +434,10 @@
       "lemma": "we've a doss in the manger",
       "kind": "allusion",
       "certainty": "uncertain",
-      "text": "原注直接说在manger有一处doss，译作马槽里的铺位。基督降生与狗占马槽可作互文候选，本轮未核具体文献。",
+      "text": "《路加福音》2:7 写新生儿安放在马槽。小说将马槽改成众人口中的睡铺，紧接方舟般的开船吆喝。「狗占马槽」仍只属另一路读法。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "usccb-luke-2-manger"
       ]
     },
     {
@@ -442,7 +445,7 @@
       "lemma": "fathering law",
       "kind": "wordplay",
       "certainty": "uncertain",
-      "text": "fathering law把父亲、生育与law并放，亦近father-in-law。译文以岳父、法律父亲并列补偿，不据这串词新增家谱关系。",
+      "text": "fathering law 叠起生父与姻亲称谓。译成「生父岳父」，听来仍像搅在一起的称呼。法律义留在注里，不据此定家谱。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -728,6 +731,93 @@
       "text": "第四条脚注紧随追随者出现。pull 兼拉力、吸引，也可能带门路之意。正文把扑翅动作放在 266 页末，药未服足者到 267 页开头才出现。页缝保留悬接，未把 under- 改成尚未用药。",
       "source_ids": [
         "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-267-seek-see-find",
+      "lemma": "lead us seek, lote us see, light us find",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "三句连换 lead、lote、light，seek、see、find 紧接。译为「领咱寻，引咱看，照咱找」，仍从脚下寻路转到看见、照见。Maidadate 夹少女与相约、时令，未定哪一种。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-267-elpis",
+      "lemma": "Elpis, thou fountain of the greeces",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "赫西俄德《工作与时日》96—99行，罐中独留 Elpis。小说写希望为泉，左旁注又称 hopeful。greeces 可能让 Greece 与 graces 叠响，正文暂写「希腊美惠」，不把泉指成赫西俄德原句。",
+      "source_ids": [
+        "joyce-fp",
+        "hesiod-works-days-elpis"
+      ]
+    },
+    {
+      "id": "ii2-267-storiella",
+      "lemma": "Storiella as she is syung.",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "同句也是乔伊斯 1937 年节选本书名，Morgan 馆藏 PML 197877 可核 Corvinus Press 印本与露琪亚所绘首字。这里随拟唱词而来，译文按题名处理；开头 Singalingalying 又带唱与诓的声音。",
+      "source_ids": [
+        "joyce-fp",
+        "morgan-storiella-1937"
+      ]
+    },
+    {
+      "id": "ii2-267-proserpronette",
+      "lemma": "Proserpronette whose slit satchel spilleth peas.",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "奥维德《变形记》卷五 391—401 行写冥王掳走采花少女，她衣襟撕开，花随之掉落。这里前有 plutonically，后换成裂包撒豌豆。留拟名与豌豆，和古典花景对读。",
+      "source_ids": [
+        "joyce-fp",
+        "ovid-metamorphoses-v-proserpine"
+      ]
+    },
+    {
+      "id": "ii2-267-belisha",
+      "lemma": "Belisha beacon, beckon bright!",
+      "kind": "culture",
+      "certainty": "proposal",
+      "text": "1934 年英国下议院讨论以 Belisha 标识人行过街处，记录所谈是标识设备。译文用「灯标」。小说以 beacon、beckon 连音，随即点绿、红、蓝、黄，又有引座姑娘与乐音。",
+      "source_ids": [
+        "joyce-fp",
+        "hansard-belisha-1934"
+      ]
+    },
+    {
+      "id": "ii2-267-shibboleth",
+      "lemma": "our shibboleth that we may syllable her well!",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "《士师记》12:5—6 写渡口以 Shibboleth 发音辨人。小说把小女先知、口令、逐音节拼念相接。Uwayoei 保留原字串，供读者看拼音回响。",
+      "source_ids": [
+        "joyce-fp",
+        "usccb-judges-12-voice"
+      ]
+    },
+    {
+      "id": "ii2-267-young-women",
+      "lemma": "Forening Unge Kristlike Kvinne.",
+      "kind": "culture",
+      "certainty": "uncertain",
+      "text": "此左旁注近挪威语「青年基督徒女子协会」。挪威 KFUK-KFUM 章程确有近似用语，组织对应仍存疑：小说写 Kristlike 和 Kvinne，不能据此恢复成章程全名。",
+      "source_ids": [
+        "joyce-fp",
+        "kfuk-kfum-vedtekter"
+      ]
+    },
+    {
+      "id": "ii2-267-maybe-if",
+      "lemma": "the maybe mantles the meiblume or ever her",
+      "kind": "structure",
+      "certainty": "proposal",
+      "text": "第 267 页末停在 her，第 268 页起首才接 if。JJDA 此段校样转录把 Maybe 和 If 大写，支持读作两个相应的拟名词。译文试作「也许」「倘若」并隔页相接，五月花和衣罩同留。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii2-lcd15-corrections"
       ]
     }
   ],
