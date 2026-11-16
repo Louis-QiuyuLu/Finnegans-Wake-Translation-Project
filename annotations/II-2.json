@@ -1583,6 +1583,124 @@
       "source_ids": [
         "gazette-waterloo-dispatch-273"
       ]
+    },
+    {
+      "id": "ii2-274-monte",
+      "lemma": "broke the ranks on Monte Sinjon.",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "Mink 并列滑铁卢的 Mont St Jean 与 Monte Carlo。Sandulescu、Vianu 将破阵句与 Fred Gilbert 歌曲《在蒙特卡洛赢倒庄家的人》相对读。中文保阵列和蒙特辛琼的声形；赌场意象留在注中。",
+      "source_ids": [
+        "sandulescu-mink-gazetteer-9-11-257",
+        "nli-gilbert-monte-carlo-274",
+        "sandulescu-vianu-sayings-274"
+      ]
+    },
+    {
+      "id": "ii2-274-allriddle",
+      "lemma": "The allriddle of it? That that is allruddy with us",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "谜问 allriddle、红润 allruddy 与下文 ahead of schedule 互相牵引；已然、提前的声义也可从 already 听出。用「全谜」「红熟」「早」铺开三层。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-274-madderhorn",
+      "lemma": "on the Madderhorn and, entre chats and hobnobs",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Madderhorn 近马特洪峰地名，madder 又可指染料草茜草，承接疯达蒂和红色。entre chats 保猫，又可连读成芭蕾术语 entrechat；hobnobs 可作来往交际，也有举杯之义。译作「茜角峰」「猫儿和碰杯」，五式与舞步的联系仍属推测。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-274-hannibal-hibrahim",
+      "lemma": "Hannibal mac Hamiltan the Hegerite",
+      "kind": "structure",
+      "certainty": "proposal",
+      "text": "Henkes 核早期打字稿，两句原各有主语：汉尼拔在卡普阿城墙旁追人，Hibrahim 在建堂。手稿已合并两人。JJDA 版本比较可查 2010 年读本恢复被省的材料；本项目译所收 Faded Page 读本，仍保合名与连句。",
+      "source_ids": [
+        "henkes-lost-found-274",
+        "jjda-ii2-lc10-274"
+      ]
+    },
+    {
+      "id": "ii2-274-ministerbuilding",
+      "lemma": "ministerbuilding up, as repreaches Timothy",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Henkes 对读 minsterbuilding 与成书 ministerbuilding。前者重堂宇，后者多一层圣职。repreaches 既像再布道，又近 reproaches，回扣前句责责之声。中文用「牧建」「再责再讲」保两层。",
+      "source_ids": [
+        "henkes-lost-found-274",
+        "jjda-ii2-lc10-274"
+      ]
+    },
+    {
+      "id": "ii2-274-calends",
+      "lemma": "From the seven tents of Joseph till the calends of Mary Marian",
+      "kind": "translation",
+      "certainty": "uncertain",
+      "text": "calends 指罗马历每月首日；这里写「月首」，不折算成阴历朔日。JJDA 转录草稿旁注曾写 Maid Marian；旁注七帐至月首的整链还须核。",
+      "source_ids": [
+        "jjda-sheet2-chapelizod"
+      ]
+    },
+    {
+      "id": "ii2-274-dater",
+      "lemma": "datetree doloriferous",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "datetree 是椰枣树，date 也能接上门牌数字与日期读路。doloriferous 形如「生痛、载痛」；用「结痛」接果树和下文神经疼痛。括语插入前置定语与树名之间。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii2-lc10-274"
+      ]
+    },
+    {
+      "id": "ii2-274-jackhouse",
+      "lemma": "jackhouse that jerry built",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "Halliwell 编童谣第 DXCIV 首节说杰克盖屋；乔伊斯把 jack 挪进屋名，让 jerry 盖屋。中文用「杰里盖的杰克棚屋」保两名错位，也让 jerry-built 的草造义仍可听见。",
+      "source_ids": [
+        "halliwell-house-jack-dxciv-274"
+      ]
+    },
+    {
+      "id": "ii2-274-windstill",
+      "lemma": "a nemone at each blink of windstill",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "a nemone 合读近 anemone，可取陆生风花；同句 blows 可解花开也可让人听见吹风，windstill 则点出静风。中文用「风花」保这层牵扯，花种不定。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-274-dagobert",
+      "lemma": "Dagobert is in Clane's clean hometown",
+      "kind": "structure",
+      "certainty": "proposal",
+      "text": "Mink 并列 Clane 与 Slane。JJDA《工作单二》在 274.29 起相应条目的确写 Slane，并把 Brian Aulin 接在学艺动作之后。故跨页译「这手本领学自」，具体学的本领仍随成书的破窗动作。",
+      "source_ids": [
+        "sandulescu-mink-gazetteer-9-11-257",
+        "jjda-sheet2-chapelizod",
+        "jjda-ii2-lc10-274"
+      ]
+    },
+    {
+      "id": "ii2-274-knees",
+      "lemma": "If I gnows me gneesgnobs the both of him is gnatives of Genuas.",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "gnows、gneesgnobs、gnatives 连添 g；Genuas 常连到 Genoa，而膝盖又占据前半句。中文保膝疙瘩、热那亚与「他这一对」，无法原样复现起首字母。",
+      "source_ids": [
+        "sandulescu-mink-gazetteer-9-11-257",
+        "joyce-fp"
+      ]
     }
   ],
   "fw-ii2-276-01": [
