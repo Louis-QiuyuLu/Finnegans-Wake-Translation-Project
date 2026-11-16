@@ -701,10 +701,11 @@
       "id": "ii1-cooley-couley-manna",
       "lemma": "Madame Cooley-Couley, spawife to laird of manna",
       "kind": "wordplay",
-      "certainty": "uncertain",
-      "text": "原文为 spawife，正文试译占卜娇妻，未添温泉地点。前轮报告以 DSL spae 条说明女占卜者；本轮未重开词典，词典事实不冒作原著自释。",
+      "certainty": "proposal",
+      "text": "《苏格兰语词典》spae 条第4项（ix）列 spae-wife，指女占卜者。正文译「卜妻」，同时接 laird 的配偶语法。吗哪与 Cooley-Couley 所指待核。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "dsl-spae-wife"
       ]
     },
     {
@@ -799,6 +800,81 @@
         "joyce-fp",
         "bible-mark-7-usccb",
         "arabian-nights-ali-baba-gutenberg"
+      ]
+    },
+    {
+      "id": "ii1-kaledvalch-haircut",
+      "lemma": "Kaledvalch!",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "威尔士故事《库尔赫与奥尔温》英译中，亚瑟自称手中剑为 Caledfwlch，又应库尔赫所求给他梳剪头发。小说前文已有求剃须修发，后呼 Kaledvalch。译文留剑名拟音，人物对应待核。",
+      "source_ids": [
+        "joyce-fp",
+        "culhwch-cal-ed-csub"
+      ]
+    },
+    {
+      "id": "ii1-just-fication",
+      "lemma": "his Just a Fication of Villumses",
+      "kind": "wordplay",
+      "certainty": "uncertain",
+      "text": "Just a Fication 拆开 justification，接诉案和辩词。译「一辨正」，断词的错接另记于此。Jenkins 研究索引将这两行放在 Gilbert 与 Wilde 的比较中，未据摘要给人物定名。",
+      "source_ids": [
+        "joyce-fp",
+        "jenkins-wake-newslitter-1969-vi-1"
+      ]
+    },
+    {
+      "id": "ii1-assassor-neelson",
+      "lemma": "Mr Heer Assassor Neelson",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Assassor 与 assessor 形近，也可听见 assassin。前文有 lossassinated，后文有审讯。正文用「评刺官」，保留评审和刺杀的声音。姓名指涉待核。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii1-true-bill-matrons",
+      "lemma": "True bill. By a jury of matrons.",
+      "kind": "structure",
+      "certainty": "proposal",
+      "text": "短句接启示与实情，骤转诉案词汇和主妇陪审席。译「大案准诉。陪审席坐着主妇」，不给审后判决。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii1-woman-who-did",
+      "lemma": "woman who did",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "Grant Allen 1895 年小说书名为 The Woman Who Did。此处与女配偶及法庭陈述并列，正文保留 did 留下的动作空位。小说人物对应待核。",
+      "source_ids": [
+        "joyce-fp",
+        "grant-allen-woman-who-did"
+      ]
+    },
+    {
+      "id": "ii1-psalm-psexpeans",
+      "lemma": "Psing a psalm of psexpeans",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "可比较旧童谣 Sing a song of sixpence；小说换入 psalm 和 psexpeans，让六便士、性与赞咏互叠，并接 apocryphul。译「六便士性赞咏」「伪经」。",
+      "source_ids": [
+        "joyce-fp",
+        "halliwell-nursery-rhyme-138"
+      ]
+    },
+    {
+      "id": "ii1-howarden-englandwales",
+      "lemma": "Howarden's Castle, Englandwales",
+      "kind": "culture",
+      "certainty": "proposal",
+      "text": "Cadw 档案区分新霍沃登堡和中世纪旧堡，也列前者与 Gladstone 的关系。小说保留 Howarden 拟拼并连写 Englandwales。译文以「豪沃登堡」近其声，具体建筑待核。",
+      "source_ids": [
+        "joyce-fp",
+        "cadw-hawarden-castle"
       ]
     }
   ],
