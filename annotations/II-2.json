@@ -68,9 +68,10 @@
       "lemma": "O Evol, kool in the salg and ees how Dozi pits what a drows er.",
       "kind": "translation",
       "certainty": "proposal",
-      "text": "本句若干词倒拼或拆拼：Evol可倒读love，kool倒读look，ees倒读see。译文只保留镜子、观看与睡意，未复造全部镜像拼写。salg与末串仍待核，不据猜读添正文。",
+      "text": "Evol、kool、ees 倒拼正见 love、look、see，salg 倒读 glas，留少一个 s 的缺口。McVey 解作伊佐把词儿传给人；靠近末尾的 drows 亦可原样倒成 sword。正文取一处倒告，保留词语读法；全句并不逐字一律倒排。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "mcvey-sync-cosmopolitanisms-fw262"
       ]
     },
     {
@@ -205,6 +206,82 @@
       "source_ids": [
         "joyce-fp",
         "cambridge-sotto-voce"
+      ]
+    },
+    {
+      "id": "ii2-262-decemt",
+      "lemma": "anyway, the decemt man?",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Faded Page 为 decemt，与前页 decans 的十度分段有声形牵连，decent「体面」仍听得见。译作「十全得体」，给第261页星盘总问收尾。",
+      "source_ids": [
+        "joyce-fp",
+        "manilius-astronomica-4-decans"
+      ]
+    },
+    {
+      "id": "ii2-262-pearse-oreally",
+      "lemma": "Yes, pearse. Well, all be dumbed! O really?",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "敲门后接问答，pearse、really 可听成姓氏，又像 please、really 等门口话。JJDA 缺稿重建的 O Really 同样可两读。译留皮尔斯和奥赖利，未裁作两名具体历史人物。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii2-missing-draft-3"
+      ]
+    },
+    {
+      "id": "ii2-262-erdnacrusha-lux",
+      "lemma": "Erdnacrusha, requiestress, wake em!",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "ESB 的 Ardnacrusha 水电站在香农河水系，1929 年启用首批机组。小说改首音而让安息娘叫醒大伙儿。下一句可与天主教亡者短祷的永光照临相听，露西、安逸又保留原有英语变形。",
+      "source_ids": [
+        "joyce-fp",
+        "esb-ardnacrusha-hydro",
+        "vatican-requiem-ass-1908"
+      ]
+    },
+    {
+      "id": "ii2-262-apis-luna-pulla",
+      "lemma": "Apis amat aram. Luna legit librum. Pulla petit pascua.",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "原注仿拉丁语练习，蜂、月、雏鸡依次作主词，三小句各押 a、l、p 的起音。译成三个四字短句并保留动作，原字母起音在此难以重现。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-262-sow-byg-eat",
+      "lemma": "Sow byg eat.",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Christiani 在 262.19 并列丹麦语大麦义与筑造的命令式，又把三个声脉连作播、筑、吃。译「播，筑麦，吃」，让麦粒兼顾盖屋一线，也可把三个短声连听作祝成语。",
+      "source_ids": [
+        "joyce-fp",
+        "christiani-scandinavian-262"
+      ]
+    },
+    {
+      "id": "ii2-262-skimmelk",
+      "lemma": "skimmelk steed",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "荷兰语 ANW 的 schimmel 可指渐白、看起来带灰的马。skimmelk 同时贴近 skim milk，译「脱脂奶灰骏马」，让两层一同入句。地阁风扇究指何物尚待查。",
+      "source_ids": [
+        "joyce-fp",
+        "anw-schimmel-horse"
+      ]
+    },
+    {
+      "id": "ii2-262-inn-from",
+      "lemma": "The babbers ply the pen. The bibbers drang the den.",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "babbers／bibbers 换一处元音，pen／den 换一处起音，续文从 papplicom 跳到 pubblicam，末又说 tin／ten。译文保留两组对应；Inn inn 承去酒馆，末字 From 悬住，须接第263页。",
+      "source_ids": [
+        "joyce-fp"
       ]
     }
   ],
