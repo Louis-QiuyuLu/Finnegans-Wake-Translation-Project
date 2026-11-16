@@ -2556,6 +2556,139 @@
         "horace-odes-3-13-280",
         "joyce-fp"
       ]
+    },
+    {
+      "id": "ii2-281-venuse",
+      "lemma": "Mai maintenante elle est venuse.",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "可听出法语「可如今她来了」，末词又拖出 Vénus。译保维纳斯般到来；变音留给原文。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-281-lammas",
+      "lemma": "Lammas is led in by baith our washwives",
+      "kind": "culture",
+      "certainty": "proposal",
+      "text": "Bosworth–Toller 收古英语 hláfmæsse，释作八月初一的 Lammas。中文译名加「收获节」供定位，未等同特定爱尔兰节仪。",
+      "source_ids": [
+        "bosworth-lammas-281",
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-281-bellum",
+      "lemma": "the bellumpax-bellum. mutuomorphomutation.",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "bellum、pax、bellum 依战、和、战相叠；后词把彼此、形与变缀为一词。译保两层在右栏。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-281-quinet",
+      "lemma": "Aujourd'hui comme aux temps de Pline et de Columelle",
+      "kind": "allusion",
+      "certainty": "supported",
+      "text": "花目出自埃德加·基内为赫尔德著作所写导言。1877年《两世界评论》引作 aux jours，本页用 aux temps。Hart 并列两种文本。普林尼与科卢梅拉标示年代。",
+      "source_ids": [
+        "hart-structure-motif-quinet-281",
+        "revue-quinet-281",
+        "jjda-ii2-lfd4-281"
+      ]
+    },
+    {
+      "id": "ii2-281-generations",
+      "lemma": "paisibles générations ont traversé les âges et sont arrivées jusqu'à nous",
+      "kind": "syntax",
+      "certainty": "supported",
+      "text": "主语是开头三种花草。早稿及旧引作 se sont succédé l’une à l’autre；本页作 sont arrivées。译「来到我们面前」，用「花草却」接清隔栏指代。",
+      "source_ids": [
+        "revue-quinet-281",
+        "jjda-ii2-lfd4-281",
+        "hart-structure-motif-quinet-281"
+      ]
+    },
+    {
+      "id": "ii2-281-spuke",
+      "lemma": "Also Spuke Zerothruster.",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "此条可对读 Nietzsche 书题 Also sprach Zarathustra。Spuke 和 Zerothruster 又让喷声、zero 和 thrust 挤入；译试用「查拉零斯特也这般喷话」。",
+      "source_ids": [
+        "nietzsche-zarathustra-281",
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-281-sortes",
+      "lemma": "sortes virginianae.",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "《罗马皇帝传》哈德良传 2.8 记以维吉尔问签。原栏所写 virginianae 形近 Vergilianae，又带 virgin；译用「维吉尔贞女神签」。",
+      "source_ids": [
+        "hadrian-oracle-281",
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-281-flowers",
+      "lemma": "Margaritomancy! Hyacinthinous pervinciveness!",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "两声重配引文三花：雏菊连占卜，风信子接近 pervenche 与 convincing 的词形。试用「雏菊占」「长春劝服力」。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-281-folsoletto",
+      "lemma": "il folsoletto nel falsoletto col fazzolotto dal fuzzolezzo",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "Treccani 收 folletto（小精灵）和 fazzoletto（手帕）；letto 可听作床。试译「假灵精」「假小床」「小手帕」，末词「绒臭」仍存疑。",
+      "source_ids": [
+        "treccani-folletto-281",
+        "treccani-fazzoletto-281",
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-281-sycamore",
+      "lemma": "Sickamoor's so woful sally. Ancient's aerger.",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "《奥赛罗》四幕三场柳歌起头写人在 sycamore 旁叹息。Sickamoor 近树名，也可听患病的摩尔人；后文 ancient 可指旗官。译保树名、悲愁与旗官。",
+      "source_ids": [
+        "folger-othello-willow-281",
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-281-sieger",
+      "lemma": "What if she love Sieger less though she leave Ruhm moan?",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "德语 Sieger 为胜者，Ruhm 是名声或荣耀；大写又像名字。正文留西格、鲁姆的声，也给胜者、功名两词；所指未定。",
+      "source_ids": [
+        "duden-sieger-281",
+        "duden-ruhm-281",
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-281-enten",
+      "lemma": "Enten eller, either or.",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "丹麦皇家图书馆藏 Kierkegaard 1843年《Enten – Eller》影印。这里丹麦语后立刻附英语，接右栏问、叹及正文并且、宁可。译保丹麦语声形与汉语两拍。",
+      "source_ids": [
+        "kb-kierkegaard-enten-281",
+        "joyce-fp"
+      ]
     }
   ],
   "fw-ii2-284-01": [
