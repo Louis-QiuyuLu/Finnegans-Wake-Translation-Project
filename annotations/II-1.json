@@ -213,9 +213,10 @@
       "lemma": "wiles of Winsure",
       "kind": "wordplay",
       "certainty": "uncertain",
-      "text": "wiles、Winsure 可使人想到温莎妇人与诡计。与莎剧的确切对应待核，正文只作题目式声形试读。",
+      "text": "Winsure 与 Windsor 近音，wiles 随后引一串女子的花招。莎剧《温莎的风流娘儿们》第三幕第三场有两位太太用洗衣篮戏弄求爱者的安排。可并读花招和日常器具，未将各女子逐一认作莎剧角色。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "folger-merry-wives-3-3"
       ]
     },
     {
@@ -223,7 +224,7 @@
       "lemma": "his farced epistol to the hibruws",
       "kind": "allusion",
       "certainty": "uncertain",
-      "text": "词形近 Epistle to the Hebrews，farced 又有塞馅、闹剧的语感。Hibernians 及谢姆作者身分仍是解释，未作确指。",
+      "text": "信件套用 Epistle to the Hebrews 的题式，hibruws 与 Hebrews 近音，farced 有塞馅和闹剧的两层。正文用「给希布鲁人的一封馅闹信」，保留拟名及书信模仿。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -233,7 +234,7 @@
       "lemma": "Ukalepe. Loathers' leave. Had Days. Nemo in Patria. The Luncher Out. Skilly and Carubdish. A Wondering Wreck. From the Mermaids' Tavern. Bullyfamous. Naughtsycalves. Mother of Misery. Walpurgas Nackt",
       "kind": "allusion",
       "certainty": "uncertain",
-      "text": "本段连续列十二个题名状短语。可试与《尤利西斯》篇目比照，但本轮未核前作与具名研究，不保留逐一对应的确定目录。正文按现有词形保留其顺序。",
+      "text": "从 Ukalepe 到 Walpurgas Nackt 连排十二个题名状短句。有几处可与《尤利西斯》篇目或古典情节并读，但此处没有按前作顺序逐一列名。译文把这些题名先照词形扭写，不拿熟悉的整套目录盖过去。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -266,6 +267,28 @@
       "text": "原文从 propsperups treed 转到 stohong baroque，树／石与繁盛／强固彼此叠声。哈姆雷特、霍斯、巴别塔、维柯四条外部连线尚待各自取证。",
       "source_ids": [
         "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii1-bo-peep-teens",
+      "lemma": "All runaway sheep bound back bopeep, trailing their teenes behind them.",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "朗编童谣集写波皮普失羊，羊归时拖着尾巴。此处把 tails 一类尾音扭成 teenes，与紧随的少女队相接，译作「青少年尾巴」。",
+      "source_ids": [
+        "joyce-fp",
+        "lang-bo-peep"
+      ]
+    },
+    {
+      "id": "ii1-euro-pra-nobis",
+      "lemma": "Beate Laurentie O'Tuli, Euro pra nobis!",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "都柏林总教区以劳伦斯·奥图尔为主保，名形可对读。句末扭写祈求格式 ora pro nobis，正文照拟声保留 Euro。",
+      "source_ids": [
+        "joyce-fp",
+        "dublin-diocese-laurence"
       ]
     }
   ],
