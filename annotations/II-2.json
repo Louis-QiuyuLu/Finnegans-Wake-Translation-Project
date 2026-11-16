@@ -2106,6 +2106,124 @@
         "sandulescu-mink-gazetteer-9-11-257",
         "joyce-fp"
       ]
+    },
+    {
+      "id": "ii2-278-cud",
+      "lemma": "cheat the choker's got to learn to chew the cud.",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "choker 可指勒喉的人或物，紧接 chew 的咀嚼声；块肉从上页接入。中文译「掐喉」「嚼回嚼」，保吞咽受阻与反刍动作。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii2-l39ld-276"
+      ]
+    },
+    {
+      "id": "ii2-278-pitchcap",
+      "lemma": "Pitchcap and triangle, noose and tinctunc.",
+      "kind": "culture",
+      "certainty": "proposal",
+      "text": "爱尔兰国家档案馆 1798 年档案选第6件转录 W. Kildal 来函，提到沥青帽刑罚。此据只核首词；并列三角与绞索仍照原，tinctunc 暂存音，所指未定。",
+      "source_ids": [
+        "nai-1798-pitchcap-278",
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-278-scroll",
+      "lemma": "circuminiuminluminatedhave encuoniams here and improperies there.",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "卷轴后让环绕、光彩和 have 连写，赞词与辱辞又分立两边。中文用「绕四周描彩照亮」及「这厢／那厢」。没有拆成两次照明动作。",
+      "source_ids": [
+        "jjda-ii2-l39ld-276",
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-278-fanciulla",
+      "lemma": "Bewise of Fanciulla's heart, the heart of Fanciulla!",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "意大利语 fanciulla 可指姑娘、少女。中文保名称「凡丘拉」，同时留原句对心的重复呼告；未指认她是某部歌剧人物。",
+      "source_ids": [
+        "treccani-fanciulla-278",
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-278-letters",
+      "lemma": "All the world's in want and is writing a letters.",
+      "kind": "syntax",
+      "certainty": "proposal",
+      "text": "a 与复数 letters 相迕。本页重用，随即又把人、地点、事物排成写信公式。译「一封封信」保量词重复和数目张力，不能原样呈现冠词语法。",
+      "source_ids": [
+        "jjda-ii2-l39ld-276",
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-278-brotus",
+      "lemma": "Dear Brotus, land me arrears.",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "莎士比亚《裘力斯·凯撒》第三幕第二场，安东尼请听众借耳。旁注却向 Brotus 开口，lend／ears 的声形仿佛转到 land／arrears，句意也转向欠账。译文保拟名和借账，角色关系仍存疑。",
+      "source_ids": [
+        "folger-julius-caesar-3-2-278",
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-278-browning",
+      "lemma": "How he broke the good news to Gent.",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "布朗宁诗题是从根特向亚琛传喜讯。这一栏换成一人把好消息送往 Gent；译文保方向变化，Gent 是否也让人联想到 gentleman 仍存疑。",
+      "source_ids": [
+        "browning-good-news-278",
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-278-babel",
+      "lemma": "Rockaby, babel, flatten a wall.",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "《创世记》11:1–9 写巴别人筑城造塔、语言随即混乱。旁注呼唤巴别摇动并推墙，正文旁排梯子和头领。推平墙是小说改写，不能当作经文原情节。",
+      "source_ids": [
+        "kjv-genesis-babel-11",
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-278-ladder",
+      "lemma": "ladder. And den men, dun men, fen men, fun men, hen men, hun men wend to raze a leader.",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "rise a ladder 与 raze a leader 互换元音和词义，十、吨、笔、谐四称与后一串六称同用 men。译文留四加六队列，仍让登梯、推首领相照；英语两组近音只能在注中补足。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-278-posy",
+      "lemma": "A posy cord. Plece.",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "posy 可读作小花束或短题诗，与 cord 连在一起也近 postcard；Plece 近 please 与 place。正文保花诗与绳，后词只取请求语气，未增写明信片这一实体。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-278-wounded",
+      "lemma": "We have wounded our way on foe tris prince",
+      "kind": "wordplay",
+      "certainty": "uncertain",
+      "text": "wounded 带伤，与前行的曲折近音相叠，中文保「带伤蜿蜒」。foe tris 读路未定，译留敌及特里斯声形，不据 tris 判为三王。跨页延续鳃力衰弱与树皮面孔。",
+      "source_ids": [
+        "joyce-fp"
+      ]
     }
   ],
   "fw-ii2-280-01": [
