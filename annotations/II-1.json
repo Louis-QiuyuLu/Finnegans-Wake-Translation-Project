@@ -1792,6 +1792,86 @@
       "source_ids": [
         "joyce-fp"
       ]
+    },
+    {
+      "id": "ii1-taskbooks-jaggery",
+      "lemma": "tasbooks and goody, hominy bread and bible bee, with jaggery-yo to juju-jaw",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "点心同书袋里的课业并排来。tasbooks 可听作 task books，课本又像塞进一只书囊。bible bee 像把拼字赛搬进《圣经》课，玩法未明。jaggery-yo 与 juju-jaw 各复两下辅音，大致从糖甜改口到咒声。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii1-four-massores",
+      "lemma": "Four Massores, Mattatias, Marusias, Lucanias, Jokinias",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "四个变形名字可按顺序听成马太、马可、路加、约翰。又有爱尔兰《四大师编年史》的标题回声，下文也忙着给爱尔兰定年。两条线索可以并听。后说「十一在三十二」，可与 I.1 中 fw-i1-013-33 两次报出 1132 对读，确指哪一年或哪一队仍待查。正文留「马索师」和四个变形名字。",
+      "source_ids": [
+        "joyce-fp",
+        "usccb-four-gospels-intro",
+        "ucc-celt-four-masters-a"
+      ]
+    },
+    {
+      "id": "ii1-doc-doil",
+      "lemma": "what the doc did in the doil",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "doc、did、doil 连碰三个 d；doil 可听见爱尔兰议会 Dáil，机构可核，这一问所影射的人与事未明。「大夫在多伊尔议会干了啥」接下问句，也留变形读音。",
+      "source_ids": [
+        "joyce-fp",
+        "oireachtas-dail-naming"
+      ]
+    },
+    {
+      "id": "ii1-tram-geometry",
+      "lemma": "G.P.O. is zentrum and D.U.T.C. are radients",
+      "kind": "culture",
+      "certainty": "proposal",
+      "text": "都柏林总邮局坐落奥康奈尔街。交通档案可核 Dublin United Tramways Company，市档案亦分别登记北、南环路。原句把邮局设成心，把电车说成辐，且接折射、频率、估价，仿佛出了一道地方算题。四处缩写留在正文。",
+      "source_ids": [
+        "joyce-fp",
+        "an-post-gpo-archive",
+        "tii-dublin-tram-94",
+        "dublin-city-circular-roads-archive"
+      ]
+    },
+    {
+      "id": "ii1-crores-pice",
+      "lemma": "crores of your refractions the valuations in the pice",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "1921 年名录把 crore 记作一千万，pice 列作小额币。原文以大数频率配小钱估价，前文还有 scores，即二十成组。译「二十叠二十、千万叠千万」及「派斯钱」，避开用某一时期汇率替算题作答。",
+      "source_ids": [
+        "joyce-fp",
+        "india-office-list-1921-units"
+      ]
+    },
+    {
+      "id": "ii1-alps-druckhouse",
+      "lemma": "alps on his druckhouse",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Sandulescu 在此处并列 Druck 的印刷读法与 Alpdruck 的噩梦义；Duden 收 Alpdruck 为 Albdruck 的异形。上一句刚说入睡。正文用「阿尔卑斯压着他的印屋」，保留山名、重量及印刷，噩梦一层留注。",
+      "source_ids": [
+        "joyce-fp",
+        "sandulescu-german-9-11-256",
+        "duden-albdruck"
+      ]
+    },
+    {
+      "id": "ii1-angelland-izzy",
+      "lemma": "angelland all weeping bin that Izzy",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Mink 地名格本在 257.01 将 angelland 对读 England。句内仍可听到 angel，与满地哭声同在。「天使兰」保留人土两层回声。伊齐与下句埃茜仍各称各名；未从拟音裁定两者关系。",
+      "source_ids": [
+        "joyce-fp",
+        "sandulescu-mink-gazetteer-9-11-257"
+      ]
     }
   ]
 }
