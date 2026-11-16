@@ -926,7 +926,7 @@
       "lemma": "Jeremy, the chastenot coulter",
       "kind": "wordplay",
       "certainty": "uncertain",
-      "text": "coulter 可按犁头试读，chastenot 又写不受训。Jeremy 与格拉格／谢姆对应尚属读法，不定为唯一身分。",
+      "text": "coulter 可按切土犁刀试读，chastenot 写不受训，也近 chaste。译文以「奔流的」跨页接「话」，保留犁刀、人物与话流的突转。Jeremy 对应身份待核。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -936,7 +936,7 @@
       "lemma": "Else there is danger of. Solitude.",
       "kind": "syntax",
       "certainty": "uncertain",
-      "text": "原文将 danger of 与 Solitude 各自截停。正文保留两次顿挫；不额外断言幽暗宿命或固定少女心理。",
+      "text": "danger of 戛然而止，Solitude 另起一拍。译「否则就有……之险。孤单」，让危险暂时缺宾语，再抛出一词。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -1060,6 +1060,64 @@
       "source_ids": [
         "joyce-fp"
       ]
+    },
+    {
+      "id": "ii1-joyous-guard",
+      "lemma": "the ring in her mouth of joyous guard",
+      "kind": "allusion",
+      "certainty": "uncertain",
+      "text": "Malory《亚瑟王之死》确有 Joyous Gard 堡名。这里和她的口、圈环挤在一起，译「欢卫堡」留住专名听感，堡名之外的指涉待核。",
+      "source_ids": [
+        "joyce-fp",
+        "malory-morte-ii-joyous-gard"
+      ]
+    },
+    {
+      "id": "ii1-bohemey-stage-names",
+      "lemma": "Florestan, Thaddeus, Hardress or Myles",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "国会图书馆藏歌剧脚本题录列 Florestan 于《莱奥诺蕾》，列 Thaddeus 于《波希米亚女郎》；《金发姑娘》剧本文本可核 Hardress 与 Myles 同台。候选名单并置数剧人物，正文保留四名及疑问。",
+      "source_ids": [
+        "joyce-fp",
+        "loc-leonore-florestan",
+        "loc-bohemian-girl-thaddeus",
+        "gutenberg-colleen-bawn"
+      ]
+    },
+    {
+      "id": "ii1-raptivity-captive",
+      "lemma": "And lead raptivity captive.",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "《以弗所书》4:8 KJV 将 captivity 与 captive 复叠。小说换成 raptivity，可听见 rapture。译「把销魂俘走」，保留俘获和入迷。",
+      "source_ids": [
+        "joyce-fp",
+        "kjv-ephesians-4-8"
+      ]
+    },
+    {
+      "id": "ii1-dolly-brae-orangeray",
+      "lemma": "that old orangeray, Dolly Brae",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "1849年《观察家》同月记唐郡奥兰治游行经过 Dolly’s Brae 的冲突。爱尔兰传统音乐档案另录同名歌。小说让阵列、赴斗、橙芒连在一起。译「多莉坡」，具体借用歌词待核。",
+      "source_ids": [
+        "joyce-fp",
+        "examiner-dolly-brae-1849",
+        "itma-dollys-brae-song"
+      ]
+    },
+    {
+      "id": "ii1-felixed-culpas",
+      "lemma": "felixed is who culpas does",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "复活节宣报在亚当的罪之后称 O happy fault，对应拉丁 felix culpa。小说让做错事者显得幸运，紧接疗伤和滑铁卢拟拼。在译文与注释分留此处逆转。",
+      "source_ids": [
+        "joyce-fp",
+        "usccb-exsultet"
+      ]
     }
   ],
   "fw-ii1-247-01": [
@@ -1121,6 +1179,29 @@
       "text": "dubble、dabble 可兼听 double 与涉水，下一工作段才接 on the bay。正文两段联动，只留一次海湾，未自行确定都柏林湾。",
       "source_ids": [
         "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii1-arubyat-knychts",
+      "lemma": "arubyat knychts",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "形近 FitzGerald 英译诗题 Rubáiyát，也可连听 Arabian Nights，knychts 又可作骑士。译「鲁拜夜骑士」，暂留诗题、夜与骑士。",
+      "source_ids": [
+        "joyce-fp",
+        "fitzgerald-rubaiyat-gutenberg",
+        "arabian-nights-ali-baba-gutenberg"
+      ]
+    },
+    {
+      "id": "ii1-tales-within-wheels",
+      "lemma": "their tales within wheels and stucks between spokes",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "《以西结书》1:16 KJV 写轮中之轮。小说换一层成故事，再夹入车辐间的棍。译「轮里套着故事，辐间卡着棍」，具体车戏与互文范围待核。",
+      "source_ids": [
+        "joyce-fp",
+        "kjv-ezekiel-1-16"
       ]
     }
   ],
