@@ -1824,20 +1824,22 @@
       "id": "ii2-twoheaded-dulcarnons",
       "lemma": "twoheaded dulcarnons",
       "kind": "allusion",
-      "certainty": "uncertain",
-      "text": "原旁注明写twoheaded dulcarnons，并与偷芜菁对照。译文保留双角、两难。阿拉伯词源、亚历山大称号及《几何原本》I.47沿用史均待专门来源，不作已证事实。",
+      "certainty": "proposal",
+      "text": "乔叟《特洛伊罗斯与克丽西德》第三卷第133节中，克丽西德用 dulcarnon 说自己进退两难，第134节接续其解释。Joyce 又加 twoheaded，译作「双头两难」，与偷芜菁同列；这里不以该词唯一指称某一道几何题。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "chaucer-troilus-iii-276"
       ]
     },
     {
       "id": "ii2-dove-without-gall",
       "lemma": "dove without gall",
       "kind": "allusion",
-      "certainty": "uncertain",
-      "text": "字面为无胆鸽子，和前面的gale、blost对照。古代博物学传统、圣徒身份及肖恩兄弟关系尚未核实，不以角色解释替换原词。",
+      "certainty": "proposal",
+      "text": "托马斯·布朗《流俗讹误》卷三第三章记鸽无胆的旧说与其温驯寓意，同时引亚里士多德等反驳。中文留「无胆」，容纳温驯与胆怯两读；古说不作动物解剖结论。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "browne-dove-276"
       ]
     },
     {
@@ -1876,6 +1878,115 @@
       "kind": "wordplay",
       "certainty": "uncertain",
       "text": "字面写拍背、热情握手的汉子，可读为社交热络。市侩政客及肖恩钻营属于未证角色解释，现不作定说。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-276-beadroll",
+      "lemma": "beadroll his own properer mistakes",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "beadroll 可作逐项报数，bead 又引念珠。用「一颗颗数」衔接换页后自数差错，并与稍后的晚祷、父祷连响。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii2-l39ld-276"
+      ]
+    },
+    {
+      "id": "ii2-276-knutshedell",
+      "lemma": "Omnitudes in a knutshedell.",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "《哈姆雷特》二幕二场，哈姆雷特说可囿于坚果壳却自认无限空间之王。此处转作小壳收万有，置于撕信正文旁。",
+      "source_ids": [
+        "folger-hamlet-2-2-276",
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-276-hiccupper",
+      "lemma": "What's Hiccupper to hem or her to Hagaba?",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "《哈姆雷特》二幕二场有赫卡柏与伶人互问。乔伊斯让 Hecuba 的回声裂成 Hiccupper（还像打嗝的人）与 Hagaba，并换动代词。译文留问句的双向结构和人名变调。",
+      "source_ids": [
+        "folger-hamlet-2-2-276",
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-276-vesper",
+      "lemma": "Vespertiliabitur.",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "拉丁语 vespertilio 为蝙蝠，词尾改作近似拉丁语将来式的形态，又接前一句 vespers。译成「晚来要化蝠」；「化」只是这一夜相变的译法。",
+      "source_ids": [
+        "lewis-short-vespertilio-276",
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-276-goatherd",
+      "lemma": "Goteshoppard quits his gabhard cloke to sate with Becchus.",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "羊倌、厚斗篷与酒神似名接成一串；sate 可带饱食，也近 sit 的声音。中文留戈特与贝克科斯，顺着「饱餐」接上稍后的粥羹；并未认定羊倌就是潘。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii2-l39ld-276"
+      ]
+    },
+    {
+      "id": "ii2-276-daindy",
+      "lemma": "the daindy dish, the lecking out!",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "《唱支六便士歌》写鸟馅饼上桌，以 dainty dish 赞盘中食。Joyce 略变词形，又把舔舐声拖到菜后面；不必把后页的王提前补进本页。",
+      "source_ids": [
+        "sixpence-caldecott-276",
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-276-brannan",
+      "lemma": "At Brannan's on the moor.",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "圣母大学爱尔兰单页歌谣目录收《Brennan on the Moor》同名印件。原句把人名变作 Brannan’s，仍留荒原短拍，中文用「在……那儿」保两句反复。",
+      "source_ids": [
+        "notredame-brennan-moor-276",
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-276-fanagan",
+      "lemma": "At Tam Fanagan's weak yat his still's going strang.",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "1864 年纽约乐谱题作 Finigan’s Wake。原文 weak 仍听得见 wake，对着 strang 的强音；still 又是蒸馏锅，也能听出仍然。正文留守灵和旺着，弱强对照留注。",
+      "source_ids": [
+        "levy-finigan-wake-276",
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-276-liss",
+      "lemma": "A liss in hunterland.",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "可听作 a kiss，也像 Alice in Wonderland 的换音。爱尔兰语 lios 可指环堡；中文用「吻堡」留吻与堡，hunterland 仍作猎境。堡义只是同音读法。",
+      "source_ids": [
+        "teanglann-lios-276",
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-276-pulpititions",
+      "lemma": "He gives me pulpititions with his Castlecowards",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "pulpititions 同时近 pulpit 与 palpitations，讲坛声压进心悸。以「心砰砰、讲坛砰砰」保两个声源；Castlecowards 作城堡窝囊汉，具体人物未定。",
       "source_ids": [
         "joyce-fp"
       ]
