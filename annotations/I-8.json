@@ -146,9 +146,11 @@
       "lemma": "Onon! Onon! tell me more. Tell me every tiny teign.",
       "kind": "wordplay",
       "certainty": "proposal",
-      "text": "Onon 双关“on and on（接着讲）”与斡难河（Onon），teign 双关“tiny thing（细微末节）”与英格兰廷河（Teign）；洗衣妇借河名谐音急切催促下文。",
+      "text": "Onon 重叠可听作 on and on「接着讲」，又与斡难河同形。tiny teign 牵出小事与英格兰廷河 Teign，随后 ingul、jagsthole 等继续让水名挤进话缝。正文兼留催促和拟音。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "wwf-onon-balj",
+        "ea-teign-kennflood"
       ]
     },
     {
@@ -156,7 +158,7 @@
       "lemma": "a hundred eleven, wan bywan bywan",
       "kind": "wordplay",
       "certainty": "proposal",
-      "text": "一百一十一个（111）儿女对应安娜·利维亚随后获名 Pluhurabelle（多美之女），wan bywan bywan 谐音“one by one（一个接一个）”与苍白水流（wan）。",
+      "text": "一说只有一百一十一，接着反问一百又几，数目留在传闻里。wan bywan bywan 把 one by one 扭成三拍复沓，也可读出 wan「苍白」。后面孩子、牌点与纸牌客混成一窝，Pluhurabelle 又将多数之意叠入名字。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -187,6 +189,50 @@
       "kind": "wordplay",
       "certainty": "proposal",
       "text": "amstel waiting 谐音“I am still waiting（我还在等）”与阿姆斯特尔河（Amstel），Garonne 谐音“Go on, go on（快讲，快讲）”与加龙河（Garonne）。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "i8-hazelhatchery",
+      "lemma": "the hazelhatchery part. After Clondalkin the Kings's Inns.",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "hazelhatchery 可拆 Hazelhatch 和 hatchery「孵化场」，下一话便问多少小鱼娃。爱尔兰铁路资料列 Hazelhatch 与 Clondalkin，King’s Inns 校史确认学院名称。本句可让地名和生养并读，未核成一条铁路或河道行程。",
+      "source_ids": [
+        "joyce-fp",
+        "irish-rail-dublin-network",
+        "kings-inns-history"
+      ]
+    },
+    {
+      "id": "i8-casting-perils",
+      "lemma": "Casting her perils before our swains",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "《马太福音》7:6 写将珍珠扔在猪面前。这里把 pearls 拧成 perils，把 swine 拧成 swains，珍物成险物，猪群变小伙。正文以「珍险」留两层。",
+      "source_ids": [
+        "joyce-fp",
+        "matthew-7-6-kjv"
+      ]
+    },
+    {
+      "id": "i8-first-ever-burst",
+      "lemma": "Waiwhou was the first thurever burst?",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "柯勒律治《古舟子咏》第二部第105–106行写水手头一次冲入寂海；本句保留 first、ever、burst 这一串词形，转作追问谁先闯来。相似处足供对读，诸人身份仍只见问话。",
+      "source_ids": [
+        "joyce-fp",
+        "coleridge-rime-gutenberg"
+      ]
+    },
+    {
+      "id": "i8-tigris-eye",
+      "lemma": "she's sankh neathe the ground with nymphant shame when he gave her the tigris eye!",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "tigris 在虎目和底格里斯河之间摆荡。前文说水溅过她，这里又说她羞得仿佛陷入地下；译作「虎眼底格里斯」，保留地貌与人身互换。",
       "source_ids": [
         "joyce-fp"
       ]
