@@ -2505,7 +2505,7 @@
     "url": "https://api.parliament.uk/historic-hansard/constituencies/dublin-borough",
     "type": "archive",
     "accessed": "2026-11-16",
-    "use": "核 Brooks、Lyons 与 Arthur Guinness 的都柏林议员任期。"
+    "use": "核 Brooks、Lyons 与 Arthur Guinness 的都柏林议员任期。 II.2第272页续核名单交接。"
   },
   {
     "id": "schenoni-newslitter-1978-xv-4",
@@ -3906,5 +3906,69 @@
     "type": "archive",
     "accessed": "2026-11-16",
     "use": "核公园曾立 Hugh Gough 骑马像。"
+  },
+  {
+    "id": "cassius-dio-roman-history-50",
+    "title": "卡西乌斯·狄奥，《罗马史》第50卷，Earnest Cary 英译",
+    "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/50%2A.html",
+    "type": "primary",
+    "accessed": "2026-11-16",
+    "use": "核阿克提乌姆海战及该卷桨列描写。"
+  },
+  {
+    "id": "bede-ecclesiastical-i15",
+    "title": "比德，《英吉利教会史》，A. M. Sellar 英译",
+    "url": "https://www.gutenberg.org/cache/epub/38326/pg38326-images.html",
+    "type": "primary",
+    "accessed": "2026-11-16",
+    "use": "核卷一第15章 Hengist、Horsa。"
+  },
+  {
+    "id": "smithsonian-seidlitz-powders",
+    "title": "Smithsonian National Museum of American History，Seidlitz Powders",
+    "url": "https://americanhistory.si.edu/ru/collections/object/nmah_718944",
+    "type": "archive",
+    "accessed": "2026-11-16",
+    "use": "核实物目录 1979.1144.115.B。"
+  },
+  {
+    "id": "rps-seidlitz-measure",
+    "title": "英国皇家药学会博物馆，Taking the Medicine",
+    "url": "https://www.rpharms.com/Portals/0/MuseumLearningResources/20%20Taking%20the%20Medicine.pdf?ver=2020-02-06-154512-663",
+    "type": "archive",
+    "accessed": "2026-11-16",
+    "use": "核 Seidlitz Measure 与其药粉冲水说明。"
+  },
+  {
+    "id": "glasheen-census-politics-272",
+    "title": "Adaline Glasheen，姓名索引，Sandulescu 编线性化第二册",
+    "url": "https://editura.mttlc.ro/carti/glasheen_fw_part_two.pdf",
+    "type": "commentary",
+    "accessed": "2026-11-16",
+    "use": "核272.25—27及原注四的人名、近音读法。"
+  },
+  {
+    "id": "cnrtl-gueguerre",
+    "title": "TLFi，gueguerre",
+    "url": "https://www.cnrtl.fr/definition/gueguerre",
+    "type": "commentary",
+    "accessed": "2026-11-16",
+    "use": "核与小规模争斗有关的语义。"
+  },
+  {
+    "id": "ovid-metamorphoses-vi-leda",
+    "title": "奥维德，《变形记》卷六，早期英语译文",
+    "url": "https://ovid.lib.virginia.edu/sources/OviEMet.part6.html",
+    "type": "primary",
+    "accessed": "2026-11-16",
+    "use": "核阿拉克涅织图中的勒达与天鹅。"
+  },
+  {
+    "id": "dcc-latin-core-maneo",
+    "title": "Dickinson College Commentaries，Latin Core List",
+    "url": "https://dcc.dickinson.edu/latin-core-list1",
+    "type": "commentary",
+    "accessed": "2026-11-16",
+    "use": "核 maneō 停留义。"
   }
 ]

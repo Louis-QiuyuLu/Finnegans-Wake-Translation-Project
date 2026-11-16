@@ -1309,9 +1309,10 @@
       "lemma": "Leda, Lada, aflutter-afraida",
       "kind": "allusion",
       "certainty": "uncertain",
-      "text": "Leda、Lada与aflutter-afraida连写，译文保留名字、扑翅与惊怕。天鹅神话和ALP身份可供研究，不据未核神话细节增写受孕。",
+      "text": "奥维德《变形记》第六卷以阿拉克涅织图写勒达与天鹅翅膀。小说把 Leda、Lada、aflutter、afraida 并列，译成连着变音的「扑啦啦，怕啦啦」。扑翅动作未指明由谁发出。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "ovid-metamorphoses-vi-leda"
       ]
     },
     {
@@ -1319,9 +1320,10 @@
       "lemma": "Pappapassos, Mammamanet",
       "kind": "wordplay",
       "certainty": "uncertain",
-      "text": "原字串是Pappapassos, Mammamanet，不是旧注所改写的pappa passus, mamma manet。译文保留儿语姓名，不再将‘父亲已逝’写成定意；拉丁语与英语回声须另核。",
+      "text": "原字串保留爸爸、妈妈两处儿语。Mammamanet 末段可联拉丁语 maneō「停留」一义，前段又近英语 passes；它们并未合成通顺拉丁句，正文不替家里定去留。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "dcc-latin-core-maneo"
       ]
     },
     {
@@ -1362,6 +1364,114 @@
       "text": "boyjones与hairyoddities可作姓名、古史的声形线索。本轮未查Boy Jones传记或希罗多德文本，旧注潜宫史实与明确出处均暂撤。",
       "source_ids": [
         "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-272-globing",
+      "lemma": "Hoots fromm, we're globing.",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "上页末以宽嘶和枯皱收声，本页接 hoots 与绕地球。fromm 还近德语虔敬一义，但此处声音转折仍以呼嘘作底。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-272-tails-and-totties",
+      "lemma": "tails for toughs and titties for totties",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "t 连串把成丁、乳头、小娃缠在一起。保留两组配对，桶和棒又有两声 come，左栏 Pige pas 从中插话。deeleet 暂按 delete 之声。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-272-naval-actiums",
+      "lemma": "hot off Minnowaurs and naval actiums, picked engagements and banks of rowers.",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "卡西乌斯·狄奥《罗马史》第50卷记阿克提乌姆交锋，也写安东尼船只的成排船桨及冲撞。此处把 actiums 用成复数，挨着拟词 Minnowaurs。译文留海阵与排桨场面，米诺战场可令人想起 Minos、Minoan 或 minnow，尚未定实。",
+      "source_ids": [
+        "joyce-fp",
+        "cassius-dio-roman-history-50"
+      ]
+    },
+    {
+      "id": "ii2-272-musical-bar",
+      "lemma": "[FIGURE:musical bar]",
+      "kind": "structure",
+      "certainty": "uncertain",
+      "text": "原页左栏的谱图夹在 Please stop if you’re a 与 B.C. minding missy 之间。所录底图可见高音谱号、五线与四个音符。中文就地加图示说明，英文原页仍可看图。未判定曲名、调性，也未将 B.C. 与 A.D. 定成谱音。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-272-hengist-horsa",
+      "lemma": "Hengegst and Horsesauce",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "比德《英吉利教会史》卷一第15章称 Hengist 和 Horsa 是兄弟。小说首名多出一串音，次名又成马与酱。加上后文挽带、马镫，保持两声马名相对。未把此处叙述定为比德记载。",
+      "source_ids": [
+        "joyce-fp",
+        "bede-ecclesiastical-i15"
+      ]
+    },
+    {
+      "id": "ii2-272-size-and-stammer",
+      "lemma": "you threehandshighs put your twofootlarge timepates",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "hand 在量马中可作高度单位，紧接呼喝和马具。原句三 hand 与两 foot 对量，也让手脚重入故事桶。译留三掌高、两英尺大。先前 understouttered 又有清楚声明和口吃相拧的声气。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-272-seidlitz",
+      "lemma": "Seidlitz powther for slogan plumpers.",
+      "kind": "culture",
+      "certainty": "proposal",
+      "text": "史密森尼藏品号 1979.1144.115.B 可核 Seidlitz Powders。英国皇家药学会博物馆史料讲这种粉在水里混用。译名留泡腾；powther 的火药回声与政治口号相邻。旁注比喻不等于药效叙述。",
+      "source_ids": [
+        "joyce-fp",
+        "smithsonian-seidlitz-powders",
+        "rps-seidlitz-measure"
+      ]
+    },
+    {
+      "id": "ii2-272-grinning-politicians",
+      "lemma": "the grinning statesmen, Brock and Leon, have shunted the grumbling coundedtouts, Starlin and Ser Artur Ghinis.",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "都柏林议员名册列 Brooks、Lyons 与 Arthur Guinness，后两者在1880年3月相接。Glasheen 又分别给 Leon、Starlin 列列昂·托洛茨基与斯大林。正文留布罗克、莱昂、斯塔尔林、吉尼斯拟名，让议会更迭和另一层政治名号并存。",
+      "source_ids": [
+        "joyce-fp",
+        "hansard-dublin-borough",
+        "glasheen-census-politics-272"
+      ]
+    },
+    {
+      "id": "ii2-272-bottle-battle",
+      "lemma": "Foamous homely brew, bebattled by bottle, Hoploits and atthems. gageure de guegerre.",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "foamous 兼出名、泡沫，bebattled 与 bottle 让酿酒借用战话。Hoploits 把重兵、功业相缠，atthems 让冲谁去与 anthem 相搅。guegerre 像法语 gueguerre，小打小闹。留赌赛与小战，同时保住左栏打断。",
+      "source_ids": [
+        "joyce-fp",
+        "cnrtl-gueguerre"
+      ]
+    },
+    {
+      "id": "ii2-272-lovelives",
+      "lemma": "the shessock of his stimmstammer and we caught the pepettes of our lovelives.",
+      "kind": "sound",
+      "certainty": "uncertain",
+      "text": "stimmstammer 仍在结巴，shessock 可带棋声及受震之意。Glasheen 给 pepettes 列法语钱物、烟管、伙食等近音。中文保「佩佩特」，无从断言所得是孩子或钱。",
+      "source_ids": [
+        "joyce-fp",
+        "glasheen-census-politics-272"
       ]
     }
   ],
