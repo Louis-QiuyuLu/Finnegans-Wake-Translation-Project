@@ -848,7 +848,7 @@
       "lemma": "Understudy my understandings",
       "kind": "wordplay",
       "certainty": "uncertain",
-      "text": "原注把understudy与understandings并列，译文兼留替演、下身与理解的交错。下装俗义及说话者身份尚待词典、研究，不认定伊瑟独白。",
+      "text": "understudy 与 understandings 同头，前者有替演义，后者通常是理解。译成「替演我的下解」，保两次「下」的声意。是否兼指下装，仍待证。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -858,7 +858,7 @@
       "lemma": "gymnufleshed",
       "kind": "wordplay",
       "certainty": "uncertain",
-      "text": "gymnufleshed可与flesh、genuflection等词形比较，译作赤肉屈膝。体操词源与修道学堂场景未获外证，只留作候选。",
+      "text": "gymnufleshed 同时像裸身、皮肉与 genuflection 的屈膝礼。中文把裸身和屈膝一同放在奉承之前。未指定学堂、宗派或说话者。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -868,7 +868,7 @@
       "lemma": "deadleaf brown with quicksilver appliques",
       "kind": "wordplay",
       "certainty": "uncertain",
-      "text": "原注确有枯叶褐、水银贴花、家中衣装与想要另一件衣服的对照。维柯对应尚无此注所列来源支持，不作事实。",
+      "text": "家里已有枯叶褐并缀水银亮贴花的一件，说话者仍想要亮滑的新丝衣。旧衣色、金属亮与新衣触感逐层分开。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -878,9 +878,10 @@
       "lemma": "slippering snake charmeuse",
       "kind": "allusion",
       "certainty": "uncertain",
-      "text": "slippering、snake、charmeuse串起滑动、蛇与衣料。译文作滑蛇缎，保留触感；伊甸园互文仍是待核提议。",
+      "text": "slippering、snake、charmeuse 把滑声、蛇形与衣料织在一起。正文刚报赫娃和眼镜蛇，再念树果。《创世记》第三章可供对读，衣料仍译「滑蛇缎」。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "bible-genesis-3-usccb"
       ]
     },
     {
@@ -1186,6 +1187,119 @@
       "source_ids": [
         "joyce-fp",
         "miller-night-lessons-narrative"
+      ]
+    },
+    {
+      "id": "ii2-271-four-places",
+      "lemma": "Monastir, Leninstar and Connecticut.",
+      "kind": "culture",
+      "certainty": "proposal",
+      "text": "左栏承第270页 Ulstria。Mink 地名表在对应栏位列 Munster、Leinster、Connacht 等读法，又指出 Monastir、Connecticut 等外地重影。译文保留四项拟形，不以爱尔兰四省通名齐刷刷抹平。",
+      "source_ids": [
+        "joyce-fp",
+        "mink-gazetteer-271"
+      ]
+    },
+    {
+      "id": "ii2-271-jeallyous-seizer",
+      "lemma": "Sire Jeallyous Seizer",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "拟名使 Julius Caesar 同嫉妒和攫取叠响，故用「妒利厄斯·攫撒」。紧跟的 gamely 与 torskmester 挨着，但给左栏 Cliopatria 插断。Cliopatria 可同时听见 Cleopatra 与掌史的 Clio，下一字 history 复接史意。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-271-cod-master",
+      "lemma": "torskmester,",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Bokmålsordboka 中 torsk 指鳕鱼，mester 指精通某项技艺者等。小说拼在一起，把凯撒下接成鳕鱼大师。未核出固定职名或特定人。",
+      "source_ids": [
+        "joyce-fp",
+        "bokmalsordboka-torsk",
+        "bokmalsordboka-mester"
+      ]
+    },
+    {
+      "id": "ii2-271-triumvirs",
+      "lemma": "the tryonforit of Oxthievious, Lapidous and Malthouse Anthemy.",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "阿庇安《内战记》第四卷第2节记屋大维、雷必达、安东尼设五年三人职权。小说将三名拗写，让 Oxthievious 带贼音，Malthouse 带麦芽坊，也把 triumvirate 拗成 try-on。译作「三头试穿治」，接前句连身裤。史名由此注交代。",
+      "source_ids": [
+        "joyce-fp",
+        "appian-civil-wars-iv"
+      ]
+    },
+    {
+      "id": "ii2-271-suetonia",
+      "lemma": "the lie of that layout, Suetonia,",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "呼名 Suetonia 可对读 Suetonius；《奥古斯都传》第27节也记三人共掌与后续更替。lay、lie 兼近布局与藏谎，正文保留女声呼名与双重语气。原注三仍讥刺装腔口吻。",
+      "source_ids": [
+        "joyce-fp",
+        "suetonius-augustus-lacus"
+      ]
+    },
+    {
+      "id": "ii2-271-candle-caudle",
+      "lemma": "as Mutua of your mirror holds her candle to your caudle",
+      "kind": "wordplay",
+      "certainty": "uncertain",
+      "text": "candle／caudle 只差一个字位，镜面又让左右错位。约克历史词典有 caudle 作温热饮物释义，故用「举烛」「热羹」。下一组 cuddle／coddle 也相黏，译作「搂不搂他那煨宝」。未决定镜中人名及三生儿指谁。",
+      "source_ids": [
+        "joyce-fp",
+        "york-historical-caudle"
+      ]
+    },
+    {
+      "id": "ii2-271-heber-heremon",
+      "lemma": "From the butts of Heber and",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "Keating《爱尔兰史》第23节载 Eibhear 和 Eireamhon 分地，其后又记兄弟相争。正文让 Heber 与 Heremon 分在左旁注两边。butts 可作残茬、根脚；不从史事补写三色堇因何长成。",
+      "source_ids": [
+        "joyce-fp",
+        "celt-keating-history"
+      ]
+    },
+    {
+      "id": "ii2-271-eroico",
+      "lemma": "The Eroico Furioso makes the valet like smiling.",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "Eroico Furioso 可叠布鲁诺 De gli eroici furori 与阿里奥斯托 Orlando furioso。译文「英雄狂客」勉留两题交界。当中的贴身侍从及笑另照旁注字面。",
+      "source_ids": [
+        "joyce-fp",
+        "bruno-eroici-furori",
+        "ariosto-orlando-furioso"
+      ]
+    },
+    {
+      "id": "ii2-271-split-infinitive",
+      "lemma": "from to have to have been to will be.",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "开头两个形式可读作不定式或完成不定式，to will be 却让限定将来混进这列，三串也故意不另加标界。译成「有」「曾是」「将是」，保留不定式错裂，英文原形在此供查。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-271-glider-chain",
+      "lemma": "wind that lifted the leaves that folded the fruit that hung on the tree that grew in the garden Gough gave.",
+      "kind": "structure",
+      "certainty": "proposal",
+      "text": "句法近《杰克造的房子》累加童谣。这里依次返套女孩、风、叶、果、树、园，并接在赫娃、蛇、地苹果之后。Mink 列凤凰公园戈夫像为地名线索，公园史也载曾有此像。像和园相邻的读法不等于戈夫赠园的史实。",
+      "source_ids": [
+        "joyce-fp",
+        "caldecott-house-that-jack-built",
+        "mink-gazetteer-271",
+        "phoenix-park-history",
+        "bible-genesis-3-usccb"
       ]
     }
   ],
