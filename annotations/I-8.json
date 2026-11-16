@@ -47,7 +47,7 @@
       "lemma": "of the saywint up me ambushure.",
       "kind": "wordplay",
       "certainty": "proposal",
-      "text": "ambushure 叠合法语 embouchure（河流入海口、管乐器吹口）与英语 ambush（伏击），saywint 兼涉海风（sea wind），兼写河口迎风与妇人张口闲谈。",
+      "text": "ambushure 近法语 embouchure「河口、管乐吹口」，也藏 ambush 的形；saywint 让人听见海风。译为「河口唇嘴」，同留水域与口腔。伏击义保留在注释。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -91,6 +91,50 @@
       "kind": "wordplay",
       "certainty": "proposal",
       "text": "对方嫌 proxenete 一词费解，要求用通行话。call a spate a spate 将惯用语 call a spade a spade 的 spade 换成表示暴涨水势的 spate。正文并列洪水和铲子，补出原词只改一声的效果。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "i8-severn-years",
+      "lemma": "He had been belching for severn years.",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "severn 比 seven 多一个 r，又与英国河名 Severn 同形。译作「塞文七年」，留住七年叙时和河名。此处与上文 Humber、thames 一起把水名缀入闭门独处。",
+      "source_ids": [
+        "joyce-fp",
+        "uk-mca-categorisation-of-waters"
+      ]
+    },
+    {
+      "id": "i8-heart-mallow",
+      "lemma": "The Heart Bowed Down or The Rakes of Mallow",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "美国国会图书馆所藏一份乐谱将首曲列作歌剧《波希米亚女郎》中的歌。该馆另藏题为 The Rakes of Mallow 的录音。两名并列，正文保留曲名。",
+      "source_ids": [
+        "joyce-fp",
+        "loc-heart-bowd-down",
+        "loc-rakes-mallow"
+      ]
+    },
+    {
+      "id": "i8-vermicelli",
+      "lemma": "La Calumnia è un Vermicelli",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "斯泰尔比尼为罗西尼《塞维利亚的理发师》写的歌剧脚本，以轻风 venticello 喻传开的诽谤。这处把轻风换成细面条 Vermicelli，译文保留食物和乐曲两层。",
+      "source_ids": [
+        "joyce-fp",
+        "sterbini-barbiere-act1"
+      ]
+    },
+    {
+      "id": "i8-bankside-song",
+      "lemma": "I badly want a brandnew bankside, bedamp and I do, and a plumper at that!",
+      "kind": "structure",
+      "certainty": "proposal",
+      "text": "两方再三确认听见之后，见证本另起段，以斜体呈现第一人称歌辞。四段相继写换岸、候人、洗袜换钱和奔湾。译文按四段起行，保留人物身体与河岸相叠。",
       "source_ids": [
         "joyce-fp"
       ]
