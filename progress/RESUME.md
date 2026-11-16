@@ -123,6 +123,7 @@
 - 2026-11-16 定点修订 II.1 249.06–250.36，核呼吸之屋、三轮问答、拟麦克白及湾上下注，修订或新增8条注释。续核251.01 on the bay?，见 reports/reviews/2026-11-16-ii1-breathings-and-mime.r0.md。
 - 2026-11-16 定点修订 II.1 251.01–252.32，核承雨池、翻书双关、论争及达尔文歌句，修订或新增8条注释。续核252.33 Creedless, croonless，见 reports/reviews/2026-11-16-ii1-book-and-duel.r0.md。
 - 2026-11-16 定点修订 II.1 252.33–253.32，核四代亲属、拟誓、紫仓园与竞逐收场，新增6条注释。续核253.33 But, vrayedevraye，见 reports/reviews/2026-11-16-ii1-kinship-oath-and-garden.r0.md。
+- 2026-11-16 定点修订 II.1 253.33–254.36，核拆合拟词、见证传递、巴别拟声与阿尔索页缝，新增8条注释。续核255.01 name is on the hero，见 reports/reviews/2026-11-16-ii1-annals-and-babel.r0.md。
 - 外部史实、跨文本互文与多语词源尚有uncertain；未逐页核初版扫描，不声称全部典故已证。
 - 篇末停在628.16，不存在作为下一正文的628.17；cycle_original仅供首尾回环参照。
 - 后续据具名问题或新证据定点修订，保留初译、冻结交稿与历史裁定。

@@ -1568,6 +1568,93 @@
       "source_ids": [
         "joyce-fp"
       ]
+    },
+    {
+      "id": "ii1-mortisection-vivisuture",
+      "lemma": "by mortisection or vivisuture",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "mortisection 和 vivisuture 让死／活对着剖／缝，紧接拆散与重配。译「死剖」「活缝」，留住两组反向动作。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii1-john-polycarp-irenews",
+      "lemma": "John, Polycarp and Irenews eye-to-eye ayewitnessed",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "Eusebius《教会史》5.20 引 Irenaeus 追忆 Polycarp 转述他与 John 等见证人的往来。小说将三代压进见眼传眼，又顺接 Paddy Palmer。译文保留错拼姓名的近音和相传动作。",
+      "source_ids": [
+        "joyce-fp",
+        "eusebius-v-20-florinus"
+      ]
+    },
+    {
+      "id": "ii1-sara-isaac-lauph",
+      "lemma": "Isaac's, the lauphed butt one",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "《创世记》21:1–7 写莎拉生以撒并提到笑。小说让水从 Sara 流向 Isaac，又把笑压进 lauphed butt。译「笑柄小以撒」，水道不作经文情节。",
+      "source_ids": [
+        "joyce-fp",
+        "bible-genesis-21-usccb"
+      ]
+    },
+    {
+      "id": "ii1-perrichon-bastienne",
+      "lemma": "So Perrichon with Bastienne",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "Perrichon 可对读 Labiche 与 Martin 的《佩里雄先生出游》，Bastienne 可对读莫扎特歌剧《巴斯蒂安与巴斯蒂安娜》的同名角色。小说把异剧人名相配，借用的剧情待核。",
+      "source_ids": [
+        "joyce-fp",
+        "labiche-martin-perrichon",
+        "mozarteum-bastienne-libretto"
+      ]
+    },
+    {
+      "id": "ii1-babbel-gulch",
+      "lemma": "A babbel men dub gulch of tears.",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "《创世记》11:1–9 讲巴别与言语相乱。小说在一串阿音后用 babbel，继而写耳中低声。译「巴别巴舌」，原句保留泪水深沟。",
+      "source_ids": [
+        "joyce-fp",
+        "bible-genesis-11-usccb"
+      ]
+    },
+    {
+      "id": "ii1-merodach-king",
+      "lemma": "Merodach! Defend the King!",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "《耶利米书》50:2 KJV 写 Merodach 及巴比伦陷落。小说只呼名，随即呼保王。译「梅罗达克」留该拼法声形，保王所指待核。",
+      "source_ids": [
+        "joyce-fp",
+        "kjv-jeremiah-50-2"
+      ]
+    },
+    {
+      "id": "ii1-hut-hissarlik",
+      "lemma": "he whose hut is a hissarlik",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "联合国教科文组织档案将特洛伊遗址定位于 Hisarlık 山丘。小说将 hut 折进近形地名，译「茅屋就是一座希萨尔利克」，不将茅屋实定为遗址。",
+      "source_ids": [
+        "joyce-fp",
+        "unesco-troy-hisarlik"
+      ]
+    },
+    {
+      "id": "ii1-artho-crosspage",
+      "lemma": "Artho is the",
+      "kind": "syntax",
+      "certainty": "uncertain",
+      "text": "本页末只有 Artho is the，下一页以 name is 承接。译文留「阿尔索就是那／名字，就安在……」使两处 is 均有着落。称名与亚瑟是否同指待核。",
+      "source_ids": [
+        "joyce-fp"
+      ]
     }
   ],
   "fw-ii1-255-01": [
