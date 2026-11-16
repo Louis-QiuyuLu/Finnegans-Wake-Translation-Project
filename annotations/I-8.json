@@ -279,7 +279,7 @@
       "lemma": "she bergened a zakbag, a shammy mailsack",
       "kind": "wordplay",
       "certainty": "proposal",
-      "text": "zakbag 叠合荷兰语 zak（袋）与英语 bag；shammy mailsack 兼指羚羊皮邮袋与 Shem/Shaun 兄弟音影。安娜向「邮差肖恩」借袋盛礼，引出后文圣诞老人式派礼长段。",
+      "text": "zakbag 并写 zak 和 bag。shammy 可指软皮，又近 Shem 一音；紧接着明说袋与灯光来自邮差肖恩。正文将软皮与人名分开，保留借袋和借光两动作。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -289,7 +289,7 @@
       "lemma": "First she let her hair fal and down it flussed to her feet",
       "kind": "structure",
       "certainty": "proposal",
-      "text": "206–207 页写安娜解发、赤身以河水香泥洗浴、用河草柳枝编花环、以卵石贝壳串饰物并盛装打扮；全段将河流地貌、植物与泥沙转化为女性梳妆细节。",
+      "text": "梳妆先解发，次洗身和给龙骨上油，再编花圈、做腕脚等饰物，末了才画眼唇、抹腮。河名、浅滩和舟身术语夹在身体动作内。乳膏香草与河名相叠，未一一落实指涉。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -322,6 +322,39 @@
       "text": "gihon 指《创世记》2:13 伊甸四河中的基训河（Gihon），又拟爱尔兰感叹语 go on；lovat 嵌苏格兰洛瓦特河（River Lovat）并谐音 love it。",
       "source_ids": [
         "joyce-fp"
+      ]
+    },
+    {
+      "id": "i8-hausman-jack-house",
+      "lemma": "This is the Hausman all paven and stoned, that cribbed the Cabin that never was owned that cocked his leg and hennad his Egg.",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "童谣《杰克造的房子》用 This is 和一串 that 叠句，逐节添一个人物或动作。乔伊斯在铺石人、无主棚、腿和蛋之间沿用这一声音框架，正文分行复沓。",
+      "source_ids": [
+        "joyce-fp",
+        "caldecott-house-that-jack-built"
+      ]
+    },
+    {
+      "id": "i8-caseys-euclid",
+      "lemma": "old Mot Moore, Casey's Euclid and the Fashion Display",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "凯西增注的《欧几里得几何原本前六卷》1885 年第三版有书名和署名可核。此处与老莫尔及服饰刊名一道，入安娜翻阅的小册子清单。另两项保留拟名。",
+      "source_ids": [
+        "joyce-fp",
+        "casey-euclid-1885"
+      ]
+    },
+    {
+      "id": "i8-mulhuddart-vow",
+      "lemma": "By the holy well of Mulhuddart I swear",
+      "kind": "culture",
+      "certainty": "proposal",
+      "text": "芬戈尔郡议会保护计划第21页收录圣井条目 DU013-009，旧地图称 Lady’s Well。此处借井起誓，随后连能否上天堂也愿拿来押；出处核井名，未据其旧俗解释誓词。",
+      "source_ids": [
+        "joyce-fp",
+        "fingal-mulhuddart-plan"
       ]
     }
   ],
