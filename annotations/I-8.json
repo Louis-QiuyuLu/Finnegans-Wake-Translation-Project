@@ -168,9 +168,10 @@
       "lemma": "Michael Arklow was his riverend name",
       "kind": "wordplay",
       "certainty": "proposal",
-      "text": "riverend 叠合 reverend（尊贵的教士）与 river-end（河端），Arklow 为威克洛郡海滨城镇与奥沃卡河入海处，引出隐士在拉格洛山谷抚发亲吻少女安娜的往事。",
+      "text": "riverend 可听作 reverend「教士的尊称」，也可拆成 river 与 end。阿克洛港在奥沃卡河口，地名可与「河端尊号」并读；并无这位隐士的传记断言。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "wicklow-arklow-harbour"
       ]
     },
     {
@@ -178,7 +179,7 @@
       "lemma": "The one with the bells on it.",
       "kind": "culture",
       "certainty": "proposal",
-      "text": "洗衣妇检视破损衬裤时认出缀有铃铛的那条裤腿，呼应市井歌谣与调情服饰意象。",
+      "text": "问答从绣字、别针跳到撕破的衬裤，最后才说是哪条裤腿。译文保留铃铛作为核对衣物的具体线索。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -188,9 +189,11 @@
       "lemma": "amstel waiting. Garonne, garonne!",
       "kind": "wordplay",
       "certainty": "proposal",
-      "text": "amstel waiting 谐音“I am still waiting（我还在等）”与阿姆斯特尔河（Amstel），Garonne 谐音“Go on, go on（快讲，快讲）”与加龙河（Garonne）。",
+      "text": "amstel waiting 可听出 am still waiting；Garonne 的反复又像 go on 的催声。荷兰 Amstel 与法国 Garonne 的水名并入等待、催讲，正文同时留音译和说话动作，与本段开头的河名催声照应。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "amsterdam-amstel-waterway",
+        "sandre-garonne"
       ]
     },
     {
@@ -233,6 +236,38 @@
       "kind": "wordplay",
       "certainty": "proposal",
       "text": "tigris 在虎目和底格里斯河之间摆荡。前文说水溅过她，这里又说她羞得仿佛陷入地下；译作「虎眼底格里斯」，保留地貌与人身互换。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "i8-anna-na-poghue",
+      "lemma": "Anna-na-Poghue's of the freckled forehead.",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "Anna-na-Poghue 近布西科剧名 Arrah-na-Pogue。南佛罗里达大学登记的 1865 年提词本副题为《威克洛婚礼》，专藏导读释为「吻之阿拉」。小说此处连写亲吻，注作可并读的词形线索；未从提词本引认具体场景。",
+      "source_ids": [
+        "joyce-fp",
+        "usf-arrah-na-pogue",
+        "usf-boucicault-collection"
+      ]
+    },
+    {
+      "id": "i8-before-first-of-all",
+      "lemma": "before that, Barefoot Burn and Wallowme Wade",
+      "kind": "structure",
+      "certainty": "proposal",
+      "text": "叙述反复把所谓头一回向前推，由隐士退到两个小伙，再退到山脊猎犬、保姆熟睡与溢水堰。burn 可作溪，wade 是蹚水，人物动作随之化入河貌。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "i8-she-has-sinned",
+      "lemma": "Baptiste me, father, for she has sinned!",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "仿向神父告罪的口吻，却把宽赦动作换成施洗，把罪移到她身上。跟着又提集水圈、衣褶和湿衣，洗衣与宗教用语相挤。",
       "source_ids": [
         "joyce-fp"
       ]
