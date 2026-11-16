@@ -101,6 +101,7 @@
 - 2026-11-16 定点修订 I.8 201.21–203.16 前半，核鱼娃数目、牌面与追问初遇，修订或新增6条注释。续核203.16 行末 I will if you listen，见 reports/reviews/2026-11-16-i8-first-encounter.r0.md。
 - 2026-11-16 定点修订 I.8 203.16 行末–205.15，核山谷倒叙、洗衣问答与河名催讲，修订或新增6条注释。续核205.16 Well, after it was put，见 reports/reviews/2026-11-16-i8-valley-and-laundry.r0.md。
 - 2026-11-16 定点修订 I.8 205.16–207.19，核流言、借袋借灯、划船催讲与梳妆，修订或新增5条注释。续核207.20 Describe her!，见 reports/reviews/2026-11-16-i8-rumour-and-dressing.r0.md。
+- 2026-11-16 定点修订 I.8 207.20–210.06 前半，核衣装、沿岸流言与众孩领礼，修订或新增6条注释。续核210.06 后半 A tinker's bann，见 reports/reviews/2026-11-16-i8-clothes-and-gathering.r0.md。
 - 外部史实、跨文本互文与多语词源尚有uncertain；未逐页核初版扫描，不声称全部典故已证。
 - 篇末停在628.16，不存在作为下一正文的628.17；cycle_original仅供首尾回环参照。
 - 后续据具名问题或新证据定点修订，保留初译、冻结交稿与历史裁定。

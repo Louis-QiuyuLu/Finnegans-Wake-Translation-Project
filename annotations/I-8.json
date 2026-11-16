@@ -299,7 +299,7 @@
       "lemma": "a thousand and one of them, and wickerpotluck for each of them.",
       "kind": "structure",
       "certainty": "proposal",
-      "text": "原文此处明言向「一千零一个」（a thousand and one）儿女逐一分赐礼物（呼应《一千零一夜》，有别于 201 页所提「一百一十一个」），随后以长串分号句列举吉普赛·李、谢默斯、双生吉姆、邮差谢默斯·奥肖恩及众少女所得之物。",
+      "text": "这里说一千零一，每人从柳编罐各得一份碰手气的小礼，下一句即逐项点名。此前一百一十一来自问答里的传闻，两处各照原数。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -355,6 +355,59 @@
       "source_ids": [
         "joyce-fp",
         "fingal-mulhuddart-plan"
+      ]
+    },
+    {
+      "id": "i8-hat-gaudyquiviry",
+      "lemma": "a sugarloaf hat with a gaudyquiviry peak",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "帽尖的 gaudyquiviry 兼带 gaudy「花哨」与瓜达尔奎维尔河近音。译文把声与样一起写出；西班牙水文站名表核河名。",
+      "source_ids": [
+        "joyce-fp",
+        "ch-guadalquivir-stations"
+      ]
+    },
+    {
+      "id": "i8-fast-ran",
+      "lemma": "that never was fast till it ran in the washing",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "fast 可说染色牢，run 可说下水走色，却又引出快与跑。译文先说跑色，再转跑快，保留反话。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "i8-boggers",
+      "lemma": "showed natural nigger boggers",
+      "kind": "translation",
+      "certainty": "uncertain",
+      "text": "原词含侮辱性种族称呼，后接近泥沼词根的 boggers，具体衣物或身体指向未定。正文取泥沼与深色两层，这会减弱原处刺耳声层。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "i8-poddle-puddle",
+      "lemma": "Lotsy trotsy, mind the poddle!",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "都柏林有波德尔河，poddle 同时近水坑 puddle。叫对方小心脚下时两声可并读，译作「波德尔水坑」。",
+      "source_ids": [
+        "joyce-fp",
+        "dublin-liberties-plan-poddle"
+      ]
+    },
+    {
+      "id": "i8-waveney-line",
+      "lemma": "arundgirond in a waveney lyne",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "waveney 既近波浪起伏，又与英格兰 Waveney 河同形。后续梅德韦、威悉和查塔胡奇也穿进安娜往复的步态；正文「韦弗尼波浪线」留两层。",
+      "source_ids": [
+        "joyce-fp",
+        "broads-waveney"
       ]
     }
   ],
