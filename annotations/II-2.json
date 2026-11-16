@@ -2689,6 +2689,127 @@
         "kb-kierkegaard-enten-281",
         "joyce-fp"
       ]
+    },
+    {
+      "id": "ii2-282-ambidual",
+      "lemma": "antithesis of ambidual anticipation.",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "ambidual 用 ambi 与 dual 双叠，双向预期正接上页的非此即彼。译「两歧」兼顾方向与分岔，下一短句仍留心灵工厂的给、取。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-282-auspicium",
+      "lemma": "auspicium.",
+      "kind": "culture",
+      "certainty": "supported",
+      "text": "Lewis & Short 可核 auspicium 的察鸟飞占义，右栏用「观鸟占」。邻栏 auguria 取较宽的兆占，两栏仍是并列名目。",
+      "source_ids": [
+        "lewis-short-auspicium-282",
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-282-begyndelse",
+      "lemma": "Boon on begyndelse.",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "丹麦历史词典载 begyndelse 为开始。Boon 带恩惠或好事，暂译「开头见吉」承观鸟旁注；英文、丹麦文在一句中混行。",
+      "source_ids": [
+        "ods-begyndelse-282",
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-282-fingures",
+      "lemma": "his fingures were giving him whatfor to fife",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "早稿明写 ten fingures，并作 no boy better；成书撤 ten，换成 no bird better。fingures 让 finger、figure 叠合，译作「手指数」；fife 是横笛，又近 five，原句未说笛孔多少。",
+      "source_ids": [
+        "jjda-ii2-lgd7-282",
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-282-metrical",
+      "lemma": "Truckeys' cant for dactyl and spondee.",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "诗律中 dactyl 是扬抑抑，spondee 是扬扬。哈佛诗律指南也用手指一长两短的指节提示 dactyl 的希腊词义。旁注夹在吹笛句中间，向下还扣手指。",
+      "source_ids": [
+        "harvard-prosody-282",
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-282-fingers",
+      "lemma": "there came boko and nigh him wigworms and nigh him tittlies and nigh him cheekadeekchimple",
+      "kind": "structure",
+      "certainty": "proposal",
+      "text": "前文讲指算，随后五个拟称逐个挨近。「拇博科」取开头大指读路，其余兼虫、奶头和颊下巴形声；不据次序硬定每一指名的词源。",
+      "source_ids": [
+        "jjda-ii2-lgd7-282",
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-282-curdinals",
+      "lemma": "his null four lovedroyd curdinals",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "curd 借进 cardinal。眼前既是四位教士式人物，也是零、四或几项基数的把戏。译作「零四位酪衣枢机」；四名按成书次序，各名所指未定。",
+      "source_ids": [
+        "jjda-ii2-lgd7-282",
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-282-fanden",
+      "lemma": "his Fanden's catachysm from fursed to laced",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "丹麦历史词典收 Fanden 为恶魔名。catachysm 近教理问答，fursed、laced 沿 from first to last 的轮背结构。译用「范登魔鬼问答」，保首尾两端。",
+      "source_ids": [
+        "ods-fanden-282",
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-282-decemvers",
+      "lemma": "quickmarch to decemvers, so as to pin the tenners, thumbs down.",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "decemvers 可兼听 Latin decem（十）与 December；随后的 tenners 和拇指压下又把日历接回计数。试译「十数十二月」，让十与十二月同处一句。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-282-pive",
+      "lemma": "pin puff pive piff, piff puff pive poo, poo puff pive pree, pree puff pive pfoor, pfoor puff pive pippive, poopive,",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "Sandulescu 格本将 puff 与 pive 分解为 plus、five，并释 poo、pree、pfoor 为二、三、四；这串口令仍反复把上一句尾音拿来做下一句头音，数面不服从正常加五。译保存尾首相接和反复的「噗五」。",
+      "source_ids": [
+        "sandulescu-unenglish-282",
+        "jjda-ii2-lgd15-282",
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-282-niall",
+      "lemma": "Niall Dhu,",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Niall 似姓名，也近 nil；格本还把 Dhu 对读 two。爱尔兰语 dubh 表黑，译保「黑尼尔」及逗点，后页拟名仍接数词，未定他是历史上哪个尼尔。",
+      "source_ids": [
+        "teanglann-dubh-282",
+        "sandulescu-unenglish-282",
+        "jjda-ii2-lgd15-282"
+      ]
     }
   ],
   "fw-ii2-284-01": [
