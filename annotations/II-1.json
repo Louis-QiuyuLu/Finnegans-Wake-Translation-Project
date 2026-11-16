@@ -1176,7 +1176,7 @@
       "lemma": "Will any dubble dabble",
       "kind": "sound",
       "certainty": "uncertain",
-      "text": "dubble、dabble 可兼听 double 与涉水，下一工作段才接 on the bay。正文两段联动，只留一次海湾，未自行确定都柏林湾。",
+      "text": "所录 Faded Page 行文是 dubble dabble，行号对读本站有 tubble dabble。译用「双双弄水」，保留 double 和涉水听感。「在湾上」从下一工作段接，地点没有定名。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -1299,6 +1299,81 @@
       "source_ids": [
         "joyce-fp",
         "heritage-ireland-glendalough"
+      ]
+    },
+    {
+      "id": "ii1-house-of-breathings",
+      "lemma": "In the house of breathings",
+      "kind": "allusion",
+      "certainty": "uncertain",
+      "text": "本书另处明写 Book of Breathings；大英博物馆展览档案可核古埃及《呼吸之书》的标题用例。《启示录》21:18–21 可供比较碧玉、墙与珠门。此处仍译「呼吸之屋」及仙骨、宝石，场景所指待核。",
+      "source_ids": [
+        "joyce-fp",
+        "british-museum-breathing-isis",
+        "bible-revelation-21-usccb"
+      ]
+    },
+    {
+      "id": "ii1-fairness-refrain",
+      "lemma": "the fairness of fondance",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "fairness 在饮食、爱昵与诺词间反复。正文留「美好」复唱，让食物带上赞辞节奏。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii1-shem-direction",
+      "lemma": "All point in the shem direction as if to shun.",
+      "kind": "structure",
+      "certainty": "proposal",
+      "text": "众人朝 shem 所指方向指去，又好像避他。译保留「谢姆」和舞台指向。此处也可能戏写 same，谁避谁留一层含混。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii1-sheidam-mime",
+      "lemma": "Can you ajew ajew fro' Sheidam?",
+      "kind": "structure",
+      "certainty": "uncertain",
+      "text": "三问总接一项装样动作。第三问重复 ajew，近 adieu，随后剪切、买咬及吐头连串发生在佯装中。译用「阿啾」和「摆出……架势」。地名双关待核。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii1-glamours-coldours-macbeth",
+      "lemma": "Glamours hath moidered's lieb",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "《麦克白》2.2 把葛莱密斯谋杀睡眠连到考特再不能睡。此处 Glamours、Coldours、leap 将地名和睡眠字形折入拟色名与跳舞。译用「格拉莫斯」「科尔多斯」「爱眠」，保留两次不得跳。",
+      "source_ids": [
+        "joyce-fp",
+        "folger-macbeth-play"
+      ]
+    },
+    {
+      "id": "ii1-lignifer-four-hops",
+      "lemma": "ach beth cac duff",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "《麦克白》5.4 有麦克德夫随军，马尔科姆命士兵各执伯南林树枝。附近又见 Lignifer、四跳与冠地。正文留拟名和执木，四跳确指待核。",
+      "source_ids": [
+        "joyce-fp",
+        "folger-macbeth-play"
+      ]
+    },
+    {
+      "id": "ii1-behind-frees",
+      "lemma": "Behind, me, frees from evil smells!",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "可对读《马太福音》16:23 的退后斥令。此处紧接 Perdition 的臭味，译保留退到身后与恶臭，句法中的 frees 层待核。",
+      "source_ids": [
+        "joyce-fp",
+        "bible-matthew-16-usccb"
       ]
     }
   ],
