@@ -995,6 +995,71 @@
         "joyce-fp",
         "loc-isegrim-reineken"
       ]
+    },
+    {
+      "id": "ii1-behemuth-mahamoth",
+      "lemma": "for behemuth and mahamoth",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "《约伯记》40:15 以下列 Behemoth。小说让它近押 mahamoth，并列巨牙象与跪祷。译「贝希姆斯、玛哈姆斯」保存音尾，第二兽名所指待核。",
+      "source_ids": [
+        "joyce-fp",
+        "bible-job-40-usccb"
+      ]
+    },
+    {
+      "id": "ii1-hanoukan-lamp",
+      "lemma": "With help of Hanoukan's lamp.",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "《塔木德·安息日》21b 讨论 Hanukkah 灯的灯油和用法。小说写汉努卡近形和借灯，译保留拟人所有格的声形。灯在此所起的戏剧作用待核。",
+      "source_ids": [
+        "joyce-fp",
+        "talmud-shabbat-21b"
+      ]
+    },
+    {
+      "id": "ii1-feriaquintaism",
+      "lemma": "feriaquintaism",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "拉丁礼文标题以 Feria Quinta 指星期四，本文又添 ism。译「礼拜第五日教」，留下礼历计数和派别式词尾。是否专指圣周四待核。",
+      "source_ids": [
+        "joyce-fp",
+        "missale-feria-quinta"
+      ]
+    },
+    {
+      "id": "ii1-witchman-watch",
+      "lemma": "Witchman, watch of your night?",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "《以赛亚书》21:11 KJV 两问 Watchman 的夜况。本文开头换成 Witchman 并重复 watch 声形，随后杂语和两句一肯一否。译「巫更人」，让巡守声兼响巫术。",
+      "source_ids": [
+        "joyce-fp",
+        "kjv-isaiah-21-11"
+      ]
+    },
+    {
+      "id": "ii1-mulligrubs-mulsum",
+      "lemma": "the mulligrubs and we lack mulsum",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "mulligrubs 与 mulsum 紧挨，前指心绪不舒，后属甜酒语域。拉丁食谱可核 mulsum 词形，正文留「闷闷不乐」「甜蜜酒」的挨声。具体酒方待核。",
+      "source_ids": [
+        "joyce-fp",
+        "apicius-de-re-coquinaria-latin"
+      ]
+    },
+    {
+      "id": "ii1-alull-gorey",
+      "lemma": "Our thirty minutes war's alull. All's quiet on the felled of Gorey.",
+      "kind": "structure",
+      "certainty": "uncertain",
+      "text": "三十分钟战事暂歇，静声后又接号角。felled 与 field 相擦，也让场上带倒下之感。译文留「戈里」与战场停顿，历史战役和讽拟出处待核。",
+      "source_ids": [
+        "joyce-fp"
+      ]
     }
   ],
   "fw-ii1-247-01": [
