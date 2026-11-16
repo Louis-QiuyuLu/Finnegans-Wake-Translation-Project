@@ -690,10 +690,11 @@
       "id": "ii1-vania-ecclesiastes",
       "lemma": "Vania, Vania Vaniorum, Domne Vanias!",
       "kind": "allusion",
-      "certainty": "uncertain",
-      "text": "Vania 与 Vaniorum 构成反复，近 Vanitas 的声音可供比较。拉丁经句原文、俄语人名与具体典故本轮未外核。",
+      "certainty": "proposal",
+      "text": "《传道书》1:2 拉丁文本以 vanitas vanitatum 复唱。Vania、Vaniorum、Vanias 改动词尾，中间插入 Domne。译文让声音近似人名和拟祷，俄语专名所指仍待核。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "vulgate-ecclesiastes-1-2"
       ]
     },
     {
@@ -721,7 +722,7 @@
       "lemma": "brood blackmail, dooly redecant allbigenesis",
       "kind": "allusion",
       "certainty": "uncertain",
-      "text": "可辨 brood、blackmail、Genesis 的近形。阿尔比派教义史及谢姆写作反抗须外证，不把字形并置直接转成历史论断。",
+      "text": "brood、blackmail、Genesis 字形可辨，allbigenesis 也近 Albi。译「阿尔比生经异谬」将两声并留；教义及人事指涉仍待核。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -730,10 +731,11 @@
       "id": "ii1-master-of-snakes",
       "lemma": "master of snakes",
       "kind": "allusion",
-      "certainty": "uncertain",
-      "text": "原文称呼蛇之主，后接 sloughchange、napple。可试联想蜕皮与苹果；伊甸、阿波菲斯、帕特里克三条典故均未外核，不合称已证。",
+      "certainty": "proposal",
+      "text": "前句原罪与下文蛇、咬果可以对读《创世记》第3章；经文只写果实，苹果声形来自小说 napple。sloughchange 自带换皮动作。其他蛇典不据此确定。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "bible-genesis-3-usccb"
       ]
     },
     {
@@ -744,6 +746,59 @@
       "text": "原文把胸针与冬日斗篷相连，fox 字形可见。具体都柏林地名未给证据，撤回旧注地名断言。",
       "source_ids": [
         "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii1-communicake-original-sinse",
+      "lemma": "communicake with the original sinse",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "communicake 夹带 cake，又可近 communicate 或 communion。sinse 同时可听 sin 和 since。译「跟原罪通饼吧，缘因为」以中文短读保留饼、罪和因由。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii1-eat-on-earth",
+      "lemma": "eat on earth as there's hot in oven",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "《马太福音》6:10–11 接写在地如在天、赐日用食粮。小说将地上、热炉和吃挤在一句，译文保留次序，宴食所指待核。",
+      "source_ids": [
+        "joyce-fp",
+        "bible-matthew-6-usccb"
+      ]
+    },
+    {
+      "id": "ii1-amanseprated-maidfree",
+      "lemma": "ones for all amanseprated",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "amanseprated 近 emancipated，又可听 man 和 separate。后接 maidfree，既可读女仆获自由，也可读世界脱了女仆。译文并留两面。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii1-yasha-crave-grave",
+      "lemma": "Yasha Yash ate sassage and mash",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "矮句将 Yash、mash、bash 排成尾音，后文 Glugger 一句又让 crave 转 grave。中文留菜单和撞击，再让「馋」滑向「坟」。专名指涉待核。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii1-ephthah-cisamis",
+      "lemma": "Ephthah! Cisamis!",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "《马可福音》7:33–35 有唾沫、说话与 Ephphatha 开启之令；前文恰有唾怒眼、变嗓。Cisamis 可听作 Sesame，《一千零一夜》英译节录可核阿里巴巴开洞之令。译文各保留拟音，两句是否合借待核。",
+      "source_ids": [
+        "joyce-fp",
+        "bible-mark-7-usccb",
+        "arabian-nights-ali-baba-gutenberg"
       ]
     }
   ],
