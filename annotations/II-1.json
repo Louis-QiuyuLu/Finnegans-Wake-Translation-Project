@@ -903,20 +903,22 @@
       "id": "ii1-durant-coverture",
       "lemma": "durant coverture",
       "kind": "culture",
-      "certainty": "uncertain",
-      "text": "原文紧接 bound her，并说 so as she could not steal from him，确有婚姻束缚和财物语境。英国普通法中的完整法律效果待法史证据，不凭原著确认妻子财产权范围。",
+      "certainty": "proposal",
+      "text": "Blackstone 卷一第15章页430–431用 coverture 论婚内妻子的法律身分，也举可按 feme sole 诉讼的例外。小说先写 feme sole，再以 bound her durant coverture 折入绑缚和财物。译「独身女子」「婚覆」，保留法语状词组的落差。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "blackstone-bk1-15-coverture"
       ]
     },
     {
       "id": "ii1-maccumhal-funeral",
       "lemma": "Hetman MacCumhal foots the funeral",
       "kind": "allusion",
-      "certainty": "uncertain",
-      "text": "foot the funeral 在此可按承担葬礼费用读。Hetman 与 MacCumhal 的人物、语言和神话联系待外核。",
+      "certainty": "proposal",
+      "text": "《芬恩少年事迹》英译确有 Finn mac Cumaill。小说把相近名字同 Hetman 放在一处，又把葬礼换作付账，译「赫特曼·麦库哈尔付葬钱」。所指芬恩传说情节待核。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "celt-finn-boyish-exploits"
       ]
     },
     {
@@ -937,6 +939,61 @@
       "text": "原文将 danger of 与 Solitude 各自截停。正文保留两次顿挫；不额外断言幽暗宿命或固定少女心理。",
       "source_ids": [
         "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii1-checkenbrooth-parties",
+      "lemma": "checkenbrooth death since both was parties to the feed",
+      "kind": "syntax",
+      "certainty": "proposal",
+      "text": "句子假设鸡汤死，继而把同桌吃饭写成双方同为当事人。译「鸡汤死」「赴宴当事人」，保留食物、法律与付账语域错接。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii1-renownse-devlins",
+      "lemma": "renownse the devlins in all their pumbs",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "《公祷书》教理载弃绝魔鬼和世间浮华的措辞。小说把拟礼句放在烟斗与防瘟疫等杂事之间。译文留弃绝的套语，具体礼仪版本待核。",
+      "source_ids": [
+        "joyce-fp",
+        "bcp-catechism-renounce"
+      ]
+    },
+    {
+      "id": "ii1-lolave-ceder-tubbournigglers",
+      "lemma": "Bring lolave branches to mud cabins",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "《诗篇》120:5–7 相邻几节写基达帐棚与和平。《利未记》23:39–43 另写采枝、住棚。《密西拿·住棚节》3:1 可核 lulav 用作棕枝的礼俗词。小说枝、和平和帐棚并列，又接拟节名。译作「洛拉夫枝」「塞德尔」「塔伯尼格尔节」，节俗所指留作候选。",
+      "source_ids": [
+        "joyce-fp",
+        "psalm-120-usccb",
+        "leviticus-23-booths",
+        "mishnah-sukkah-3-1"
+      ]
+    },
+    {
+      "id": "ii1-coverfew-comeho-roo",
+      "lemma": "Coverfew hists from her lane",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "Coverfew 近 curfew，也带 cover 字形。巷中嘘声接成串唤孩子回屋、雏鸟回巢的短促韵脚。正文保留「罩宵」和两次催归。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii1-isegrim-lolling",
+      "lemma": "Isegrim under lolling ears",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "美国国会图书馆收录的旧版图题写 Isegrim der Wolf，题录并定为列那狐故事。本文有垂耳、狼与先行逃走的猎犬，译文保住狼名。具体故事回目待核。",
+      "source_ids": [
+        "joyce-fp",
+        "loc-isegrim-reineken"
       ]
     }
   ],
