@@ -256,9 +256,11 @@
       "lemma": "Yet the bumpersprinkler used to boast aloud alone to himself",
       "kind": "wordplay",
       "certainty": "proposal",
-      "text": "以 bumpersprinkler（斟满大酒杯者兼洒水者）戏称谢姆，描写他独自一人模仿舞台英国腔自吹自擂，炫耀自己因身上恶臭（意大利语 puzzo 臭气与 pozzo 深井／粪坑谐音）而遭京城各暴发户家庭（klondykers）厨娘轰出门外。",
+      "text": "满杯与洒酒都挤进 bumpersprinkler。台词靠假重音串起掌声。后头的 puzzo 和 pozzo 照意大利词典可对读为臭气与井，后者无需定作粪坑。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "treccani-puzzo",
+        "treccani-pozzo"
       ]
     },
     {
@@ -266,7 +268,7 @@
       "lemma": "how cutely to copy all their various styles of signature so as one day to utter an epical forged cheque on the public",
       "kind": "allusion",
       "certainty": "proposal",
-      "text": "叙述者指控谢姆在模范家庭当家庭教师时，非但不教孩童写端正的弯钩字母（pothooks），反而偷学各家签名笔迹，企图向公众开出一张「史诗般的伪造支票」牟取私利，将文学戏拟与文体拼贴比作票据造假。",
+      "text": "pothooks 是钩形习字笔画。他未教好人家的字，倒把签名笔样一一摹下，要开一张「史诗大假票」。此事出自叙述者口中的指控，也可读作对文体仿写的反讽。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -276,7 +278,7 @@
       "lemma": "[Jymes wishes to hear from wearers of abandoned female costumes",
       "kind": "structure",
       "certainty": "proposal",
-      "text": "方括号内插入一则征求废弃女装（粗呢套头衫、宽大裙裤与内衣）的荒诞启事，主人公名为 Jymes（谐音 James），自称失业在家写作、刚犯下一条十诫、同样挨踢出门，末尾将报刊常见的 ADVERTISEMENT（广告）改拼为 ABORTISEMENT（流产广告）。",
+      "text": "方括号内的招贴混写征友、女装、失业和下蛋。Jymes 擦着 James，then commandments 又贴着 ten commandments。Copies 独立成句，ABORTISEMENT 把流产塞进广告套头。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -286,7 +288,7 @@
       "lemma": "the Haunted Inkbottle, no number Brimstone Walk, Asia in Ireland",
       "kind": "allusion",
       "certainty": "proposal",
-      "text": "谢姆的居所称为「闹鬼墨水瓶」（the Haunted Inkbottle），地址位于「爱尔兰之亚洲、硫磺步道无门牌号」，门牌刮刻笔名 SHUT，窗户挂黑帆布帘，以此描绘作家自我幽闭的暗室。",
+      "text": "门牌刮上 SHUT，屋内响个不停，窗又挂黑帆布。屋名由奥谢错向奥羞，地址落在「爱尔兰之亚洲」却没有门牌号。招贴口吻一路缠到这间闭室。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -296,7 +298,7 @@
       "lemma": "persianly literatured with burst loveletters, telltale stories, stickyback snaps, doubtful eggshells",
       "kind": "structure",
       "certainty": "proposal",
-      "text": "此段展开长达百余项的室内堆积物清单（从撑破的情书、搬弄是非的故事、带胶快照、可疑蛋壳，到十五种不同身份女子的吊袜带、假眼假牙，再到十余种语言的肯定词 ahs ohs ouis sis jas... yeses and yeses and yeses），将日常残骸与语言碎片混编为作家的书房景观。",
+      "text": "地板、四壁、立柱和门楣都铺满文字与物件。吊袜带前连列十六组人称，从女学生到教母。末尾先是拟声和多语短词，再把 yeses 连喊三遍。中文留住这串声形，未逐个指定语言。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -306,9 +308,32 @@
       "lemma": "writing the mystery of himsel in furniture.",
       "kind": "structure",
       "certainty": "proposal",
-      "text": "段末将谢姆称作「雷霆之子喧嚣」（Tumult, son of Thunder，化用《马可福音》中耶稣赐予雅各与约翰的称号「雷子」Boanerges），描绘他自我放逐于自我之中，在破碎颠倒的室内家具上书写自身的奥秘。",
+      "text": "《马可福音》3:17 以「雷之子」称雅各与约翰，原经文用复数；本段只叫喧嚣一人作 son of Thunder。末句 in furniture 让家具既是落笔处也像书写材料，译文用「借家具写」留住后一层。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "kjv-mark3-17"
+      ]
+    },
+    {
+      "id": "i7-hamlet-monolook",
+      "lemma": "Hanno, o Nonanno, acce'l brubblemm'as, ser Autore, q.e.d.",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "开头有／无有的节拍和「难题」可与《哈姆雷特》第三幕第一场独白对读。前面偏叫尼恰贝利，末尾又插 q.e.d.，译文留住这些声口跳接。",
+      "source_ids": [
+        "joyce-fp",
+        "folger-hamlet-3-1"
+      ]
+    },
+    {
+      "id": "i7-niggs-reply",
+      "lemma": "Niggs, niggs and niggs again.",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "紧跟炫耀宅院的问句，三次 Niggs 可作接连否答。德语口语 nix 意为「没有什么」，供近音对照。译文取「没」的三叠，保留原词供异读。",
+      "source_ids": [
+        "joyce-fp",
+        "duden-nix"
       ]
     }
   ],
