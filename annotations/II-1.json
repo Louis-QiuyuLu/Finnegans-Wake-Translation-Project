@@ -5,7 +5,7 @@
       "lemma": "Feenichts Playhouse",
       "kind": "wordplay",
       "certainty": "uncertain",
-      "text": "原文以戏院名开场。可试听 Phoenix 与 nichts 的声音；具体戏院、德语整词与不死鸟典故均待外证，不据此固定场所。",
+      "text": "Feenichts 听来近 Phoenix，末缀又近德语 nichts「无」。正文用菲尼希特留拟音。剧场告示与都柏林凤凰公园只宜并读，具体场所仍悬着。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -24,10 +24,11 @@
       "id": "ii1-four-coroners-cities",
       "lemma": "Findrias, Murias, Gorias and Falias",
       "kind": "allusion",
-      "certainty": "uncertain",
-      "text": "原文明列四地名，与四隅长老相连。前轮报告按 CELT《The Second Battle of Moytura》区分学艺四城与携出圣物；本轮未重开该书，暂不扩述神族史，更不说四城本身遭搬走。四省与四老对应仍待研究。",
+      "certainty": "proposal",
+      "text": "《第二次莫伊图拉战役》第2至7节列四座学艺城、四名老师及各城携出的物件。乔伊斯换了城名次序，并令老长老与 four coroners 并出，coroners 同时可听出 corners。正文把四角和验官并写，未将四名赞助者逐一指配古城。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "celt-moytura-stokes"
       ]
     },
     {
@@ -35,7 +36,7 @@
       "lemma": "cellelleneteutoslavzendlatinsoundscript",
       "kind": "wordplay",
       "certainty": "uncertain",
-      "text": "长词可分辨 Celt、Hellene、Teuto、Slav、Zend、Latin 等近形，串作多语声音文字。各语言规范名称与词源未逐项外核。",
+      "text": "长词继续黏入 Celt、Hellen-、Teuto、Slav、Zend、Latin 等近形；译文用紧密连写保留声谱合成长串的样子。具体对应语言暂存疑。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -45,7 +46,7 @@
       "lemma": "The Mime of Mick, Nick and the Maggies",
       "kind": "structure",
       "certainty": "uncertain",
-      "text": "标题列 Mick、Nick、Maggies。正文另列格拉格、肖夫、伊佐德与少女队；米迦勒／魔鬼、谢姆／肖恩对应是读法，未据本段确认玛吉女郎人数，不保留二十八人的确定断言。",
+      "text": "Mick、Nick 和 Maggies 排成剧名。台上另列格拉格、弗洛拉、伊佐德与肖夫等；后几页的人物不依序一一等同剧名。译文保留默戏和滑稽表演气味，也保留 adopted 近 adapted 的「领来改编」。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -56,6 +57,26 @@
       "kind": "wordplay",
       "certainty": "uncertain",
       "text": "nangel、soard、light、likening 使天使与剑光的读法可见，后文以 Glugger 的硫磺相对。米迦勒和兄弟身分的确指仍待外证。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii1-admission-tokens",
+      "lemma": "Entrancings: gads, a scrab; the quality, one large shilling.",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "gads 可听作剧场最高处的 gods，与体面客对照。一大先令写明，scrab 面值存疑，正文拟音。下文另收旧瓶罐作代价。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii1-cast-sentence",
+      "lemma": "the show must go on.",
+      "kind": "structure",
+      "certainty": "proposal",
+      "text": "节目单从格拉格一角挂到下一角，最后才落在凯特的「戏还得演」。中文逐角分行，句末留接话，让名单同时是一条长句。",
       "source_ids": [
         "joyce-fp"
       ]
