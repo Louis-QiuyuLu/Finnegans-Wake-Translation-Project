@@ -3137,7 +3137,7 @@
     "url": "https://www.editura.mttlc.ro/carti/c_g_sandulescu_vol_26_geographical_allusions_ep_9-11.pdf",
     "type": "commentary",
     "accessed": "2026-11-16",
-    "use": "核第107页 FW 257.01 angelland 的地名读法与段落行号。"
+    "use": "核第107页 FW 257.01 angelland 的地名读法与段落行号。 另核第125页 FW 263.13–15 拟地名及 Emeratic 的存疑标记。"
   },
   {
     "id": "jjda-ii1-mime-proof-feb1934",
@@ -3426,5 +3426,53 @@
     "type": "commentary",
     "accessed": "2026-11-16",
     "use": "核同形的白马、灰马义。"
+  },
+  {
+    "id": "indiana-newton-emerald-tablet-28",
+    "title": "印第安纳大学，牛顿《翡翠碑》译文，Keynes MS.28",
+    "url": "https://webapp1.dlib.indiana.edu/newton/mss/norm/ALCH00017",
+    "type": "primary",
+    "accessed": "2026-11-16",
+    "use": "核第 2r 叶上下互照一段。"
+  },
+  {
+    "id": "reading-huntley-palmers-catalogue-1884",
+    "title": "雷丁博物馆，Huntley & Palmers 1884 年饼干目录",
+    "url": "https://collections.readingmuseum.org.uk/index.asp?filename=REDMG&hitsStart=38&mwsquery=%28%7Bdate%7D%3D%2A%7B1880s%7D%29&page=record",
+    "type": "archive",
+    "accessed": "2026-11-16",
+    "use": "核目录的字母饼干图版和馆方所述动物造型。"
+  },
+  {
+    "id": "heimskringla-rolf-ganger",
+    "title": "斯诺里《挪威诸王列传》，Harald Harfager 传第24节",
+    "url": "https://www.gutenberg.org/files/598/598-h/598-h",
+    "type": "primary",
+    "accessed": "2026-11-16",
+    "use": "核 Rolf Ganger 的绰号、徒步由来与赫布里底行程。"
+  },
+  {
+    "id": "manx-heritage-godred-crovan",
+    "title": "马恩岛国家遗产机构，Vikings in Mann 教师指南",
+    "url": "https://manxnationalheritage.im/wp-content/uploads/2020/01/Vikings-in-Mann-Teachers-Guide.pdf",
+    "type": "archive",
+    "accessed": "2026-11-16",
+    "use": "核 Godred Crovan 的人名与指南所述编年史。"
+  },
+  {
+    "id": "smithsonian-cassowary-communication",
+    "title": "史密森尼国家动物园，Southern cassowary",
+    "url": "https://www.nationalzoo.si.edu/animals/southern-cassowary?qt-learn_more_about_the_animal=1",
+    "type": "commentary",
+    "accessed": "2026-11-16",
+    "use": "核 Communication 节所述鹤鸵低沉轰鸣。"
+  },
+  {
+    "id": "shaw-letter-smallpox-1928",
+    "title": "萧伯纳 1928 年 11 月 22 日来信，JAMA 刊载",
+    "url": "https://jamanetwork.com/journals/jama/article-abstract/660133",
+    "type": "primary",
+    "accessed": "2026-11-16",
+    "use": "核作者本人自述患过天花，不引用信中医疗推断。"
   }
 ]

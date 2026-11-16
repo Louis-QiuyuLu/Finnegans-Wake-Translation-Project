@@ -47,10 +47,11 @@
       "id": "ii2-booming-cursowarries",
       "lemma": "booming cursowarries",
       "kind": "wordplay",
-      "certainty": "uncertain",
-      "text": "cursowarries可与cassowary、curse作声形比较；corsair也是候选，不能据候选径补海战。此处只译可辨的轰鸣鸟声，不把各成分当作已证词源。",
+      "certainty": "proposal",
+      "text": "cursowarries 近 cassowaries「鹤鸵」，也碰到 curse。史密森尼动物园资料核鹤鸵会发低沉轰鸣，支持此处轰声意象，不能单凭此裁定语源。译「咒鹤鸵」，保留鸟与诅咒的回声。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "smithsonian-cassowary-communication"
       ]
     },
     {
@@ -58,7 +59,7 @@
       "lemma": "And he was a gay Lutharius anyway, Sinobiled",
       "kind": "allusion",
       "certainty": "uncertain",
-      "text": "Lutharius可与Lothario、Luther比较声形；Sinobiled如何拆读仍存疑。正文保留名字的陌生感，不再增公爵、贵族尊号或确定的HCE身份。",
+      "text": "Lutharius 可对读 Lothario、Luther 的名字声形。Sinobiled 仍存疑。正文保留陌生拟名，并照脚注加回从衣裳辨认此人的口气。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -282,6 +283,106 @@
       "text": "babbers／bibbers 换一处元音，pen／den 换一处起音，续文从 papplicom 跳到 pubblicam，末又说 tin／ten。译文保留两组对应；Inn inn 承去酒馆，末字 From 悬住，须接第263页。",
       "source_ids": [
         "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-262-goodrid-croven",
+      "lemma": "A goodrid croven in a tynwalled tub.",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "前页第三条作者脚注可补一层。Christiani 词表在该处列 Godrid Croven，马恩岛机构所引编年背景写 Godred Crovan。拟名与历史人名靠近，余下的锡壁桶仍未释定；正文保留声形。",
+      "source_ids": [
+        "joyce-fp",
+        "christiani-scandinavian-262",
+        "manx-heritage-godred-crovan"
+      ]
+    },
+    {
+      "id": "ii2-263-seldomers",
+      "lemma": "seldomers that most frequent him",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "上页 From 悬住，此处接取钱的来处。seldomers 表面很少来，most frequent 却最常登门；Christiani 又列近音的丹麦语自判者一说，可与后文评断并读。中文先留罕来与常来相撞。",
+      "source_ids": [
+        "joyce-fp",
+        "christiani-scandinavian-262"
+      ]
+    },
+    {
+      "id": "ii2-263-shaw-smellpex",
+      "lemma": "Major A. Shaw after he got the miner smellpex",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "Shaw、smellpex 合读可牵到天花。萧伯纳在 1928 年书信自述患过天花；这条材料只支持病名与姓氏相邻的读法，并不能证明小说少校的身份。译留Ａ·肖和小小臭花疮。",
+      "source_ids": [
+        "joyce-fp",
+        "shaw-letter-smallpox-1928"
+      ]
+    },
+    {
+      "id": "ii2-263-rolf-rough",
+      "lemma": "Rolf the Ganger, Rough the Gangster",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "《挪威诸王列传》把 Rolf Ganger 绰号同徒步相连。小说在人名旁紧贴一个帮匪，五官无一相像却共一张脸。译「行脚罗尔夫，帮匪莽尔夫」保留陌生名字和双人回响。",
+      "source_ids": [
+        "joyce-fp",
+        "heimskringla-rolf-ganger"
+      ]
+    },
+    {
+      "id": "ii2-263-hce-geographies",
+      "lemma": "Hispano-Cathayan-Euxine, Castillian-Emeratic-Hebridian",
+      "kind": "structure",
+      "certainty": "proposal",
+      "text": "三个连写词簇依次各以 H、C、E 三字母轮换领头，即 HCE、CEH、ECH。地名与语名拼着走，末组希腊声又隔左注才到。Mink 格本第125页在 Emeratic 下只试列爱尔兰，带问号。Emeratic 音译「埃梅拉」，不坐实现代政区。",
+      "source_ids": [
+        "joyce-fp",
+        "sandulescu-mink-gazetteer-9-11-257"
+      ]
+    },
+    {
+      "id": "ii2-263-tasks-flasks",
+      "lemma": "The tasks above are as the flasks below",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "牛顿所译《翡翠碑》第 2r 叶说上方与下方相似，互为镜照。小说换入课业和烧瓶，接赫尔墨斯的翡翠颂。译保留这一改写，未把它恢复成格言原句。",
+      "source_ids": [
+        "joyce-fp",
+        "indiana-newton-emerald-tablet-28"
+      ]
+    },
+    {
+      "id": "ii2-263-orbis-iudicat",
+      "lemma": "Securely judges orb terrestrial.",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "奥古斯丁《驳帕尔梅尼亚努斯书》III.4.24 称全世界稳妥地作判断；拉丁主语为 orbis terrarum。小说缩成英词再补 Haud certo ergo，反收上一句的确定口吻。译以普天下作判断者。",
+      "source_ids": [
+        "joyce-fp",
+        "augustine-parmenian-iii-24"
+      ]
+    },
+    {
+      "id": "ii2-263-felicitous-culpability",
+      "lemma": "O felicitous culpability, sweet bad cess to you for an archetypt!",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "复活节《逾越颂》称亚当之罪带来救赎，唱「有福的过失」。小说把礼文拉向甜的坏运，再以 archetypt 错拼收尾。译「有福的罪错」「原型错字」，留下祝福和咒语相贴。",
+      "source_ids": [
+        "joyce-fp",
+        "usccb-exsultet"
+      ]
+    },
+    {
+      "id": "ii2-263-alphabites-aab-zoo",
+      "lemma": "Huntler and Pumar's animal alphabites",
+      "kind": "culture",
+      "certainty": "proposal",
+      "text": "雷丁博物馆所藏 1884 年 Huntley & Palmers 目录可核字母饼干，馆方亦记动物造型。Joyce 改两个姓，alphabites 让字母可咬，aab 到 zoo 同时像字母首尾和动物园。照留 aab、zoo，不改正为 A 到 Z。",
+      "source_ids": [
+        "joyce-fp",
+        "reading-huntley-palmers-catalogue-1884"
       ]
     }
   ],
