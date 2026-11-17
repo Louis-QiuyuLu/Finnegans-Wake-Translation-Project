@@ -174,6 +174,145 @@
       "source_ids": [
         "joyce-fp"
       ]
+    },
+    {
+      "id": "ii3-310-condenser",
+      "lemma": "harmonic condenser enginium (the Mole)",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "condenser 在上页的无线电语域可指电容器。enginium 又把机器名拗了一步。译作谐波电容机，鼹鼠仍单列。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii3-310-valves",
+      "lemma": "twintriodic singulvalvulous pipelines",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "triode 与 valve 在收音机语境可指三极管和电子管，valve 仍有阀义，再与管线连写。正文保存双、三、单的数目串。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii3-310-head",
+      "lemma": "howdrocephalous enlargement",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "近 hydrocephalous，形似积水脑胀大。正好插在装置形制和增益控制之间，机器长出肉身特征。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii3-310-ranges",
+      "lemma": "from the antidulibnium onto the serostaatarean",
+      "kind": "wordplay",
+      "certainty": "uncertain",
+      "text": "首词可听近 antediluvian，第二词夹 static 等近形。两端仿频段，也像从古到今。次端具体所指待考。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii3-310-pinna",
+      "lemma": "the pip of the lin (to) pinnatrate inthro",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "pip 有细响，lin 近 line。Halper 将 pinnatrate 连到耳廓 pinna。Volpone 第383页亦从收音讯号经耳进入解读。译文留括号和穿钻动作。",
+      "source_ids": [
+        "joyce-fp",
+        "halper-newslitter-310",
+        "volpone-telecommunication-fw"
+      ]
+    },
+    {
+      "id": "ii3-310-tube",
+      "lemma": "tympan founder, Eustache Straight",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "Halper 析出鼓膜和咽鼓管。医学论文说明咽鼓管连中耳与鼻咽；正文还像铸工兼门牌，故保尤斯塔赫人名和直管街。",
+      "source_ids": [
+        "joyce-fp",
+        "halper-newslitter-310",
+        "pmc-eustachian-anatomy"
+      ]
+    },
+    {
+      "id": "ii3-310-corti",
+      "lemma": "Naul and Santry and the forty routs of Corthy",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Halper 的索引摘录把 Naul、Corthy 联系到 Nuel、Corti 等耳部名称。正文仍作地名和四十条路，保存地理与传声的双向。",
+      "source_ids": [
+        "joyce-fp",
+        "halper-newslitter-310"
+      ]
+    },
+    {
+      "id": "ii3-310-bones",
+      "lemma": "hummer, enville and cstorrap",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "Halper 指三词近锤、砧、镫。NIDCD 列三块中耳听小骨为 malleus、incus、stapes。正文用嗡、音、厮，留拟音与器形。",
+      "source_ids": [
+        "joyce-fp",
+        "halper-newslitter-310",
+        "nidcd-how-we-hear"
+      ]
+    },
+    {
+      "id": "ii3-310-maze",
+      "lemma": "the lubberendth of his otological life",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "lubberendth 近 labyrinth，也能听见 end。收音端转成耳，中文用耳迷宫，在尾部留尽头感。",
+      "source_ids": [
+        "joyce-fp",
+        "halper-newslitter-310"
+      ]
+    },
+    {
+      "id": "ii3-310-time",
+      "lemma": "till time jings pleas",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "time 与 please 前后夹叮响，可听成酒馆打烊催客。正文按喊话译；未指定官方收店口令或钟式。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii3-310-ale",
+      "lemma": "this ale of man",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "ale 近 Isle，串起来会擦过 Isle of Man。正文保啤酒，马恩岛只列声音旁路。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii3-310-peat",
+      "lemma": "the turfeycork by the greats of gobble out of Lougk Neagk",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "Lougk Neagk 可对官方湖名 Lough Neagh。句中明写拔泥炭塞，湖如酒瓶。地名相似不单独证明湖中有瓶塞。",
+      "source_ids": [
+        "joyce-fp",
+        "daera-lough-neagh-map"
+      ]
+    },
+    {
+      "id": "ii3-310-pop",
+      "lemma": "the pop gave his sullen bulletaction",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "pop 与子弹动作相接，又紧贴上文拔塞和泡沫。译文从砰声续到闷弹，跨页接流下斜槽。",
+      "source_ids": [
+        "joyce-fp"
+      ]
     }
   ],
   "fw-ii3-315-01": [
