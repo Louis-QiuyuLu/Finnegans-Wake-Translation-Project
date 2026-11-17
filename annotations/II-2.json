@@ -5961,6 +5961,133 @@
       "source_ids": [
         "joyce-fp"
       ]
+    },
+    {
+      "id": "ii2-306-gear",
+      "lemma": "staff, scarf and blessed wallet",
+      "kind": "structure",
+      "certainty": "proposal",
+      "text": "紧接上页 with。手杖、巾和行囊一同带往朝拜，后面又有套在颈上的光环。wallet 在此暂译随身行囊。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-306-daddy",
+      "lemma": "Heavysciusgardaddy",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "本页紧接送甜食的家长，拟名能听出 heavy 与 sugar daddy。JJDA 勘误稿转录作 Heavysciugardaddy，本文沿 Faded Page 保原形。Noblett’s 所指仍待直接材料。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii2-306-corrections"
+      ]
+    },
+    {
+      "id": "ii2-306-single",
+      "lemma": "let us be singulfied",
+      "kind": "wordplay",
+      "certainty": "uncertain",
+      "text": "singulfied 可听见 sing、single，也近 engulfed。声音合起而各自成一，正文保留前两层，吞没读法待核。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-306-mizpah",
+      "lemma": "Item, mizpah ends.",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "《创世记》31:45–49 写雅各立石与拉班立约，米斯巴命名连着分离后仍求上主照看。这里也说你我之间，后用 ends 收口。",
+      "source_ids": [
+        "joyce-fp",
+        "usccb-mizpah-31"
+      ]
+    },
+    {
+      "id": "ii2-306-axes",
+      "lemma": "secures gubernant urbis terrorem.",
+      "kind": "syntax",
+      "certainty": "proposal",
+      "text": "secures 可作拉丁语斧的复数，gubernant 为第三人称复数。故让斧作主语，接上一句警察出场。旁注另有英语 secures 的近形。",
+      "source_ids": [
+        "joyce-fp",
+        "logeion-securis-306"
+      ]
+    },
+    {
+      "id": "ii2-306-chorus",
+      "lemma": "Steady steady steady steady steady studiavimus. Many many many many many manducabimus.",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "两段各重复五下，再拖出拉丁词尾。studiavimus 仿学习已过，manducabimus 指将吃将嚼。译文仍五拍，保前过后未的时态对举。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-306-arts",
+      "lemma": "triv and quad",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "指三艺与四艺。宾大图书馆展陈列语法、修辞、逻辑，以及算术、天文、几何、音乐。正文保三、四简称，接习作题。",
+      "source_ids": [
+        "joyce-fp",
+        "upenn-seven-liberal-arts"
+      ]
+    },
+    {
+      "id": "ii2-306-columns",
+      "lemma": "If Standing Socrates. Stones Could Speak",
+      "kind": "structure",
+      "certainty": "proposal",
+      "text": "旧稿段合列时把左旁注 Socrates 插进英文题名。正文题意是立石若能说话，苏格拉底另居左旁注。中文版仍保分栏与断点。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-306-indulgence",
+      "lemma": "the Indulgence of Portiuncula",
+      "kind": "allusion",
+      "certainty": "supported",
+      "text": "若望保禄二世书信将波提翁库拉教堂与大赦相连。此处题目说虔敬守节，原文所指为天主教大赦。",
+      "source_ids": [
+        "joyce-fp",
+        "vatican-porziuncola-1999"
+      ]
+    },
+    {
+      "id": "ii2-306-hesperus",
+      "lemma": "Homely Anglian Monosyllables the Wreck of the Hesperus",
+      "kind": "allusion",
+      "certainty": "supported",
+      "text": "朗费罗同名诗写船长不听老船员劝告，帆船触礁沉没。习作要求用朴素盎格鲁单音节词描述，原注第六条以海员一句提醒相照。",
+      "source_ids": [
+        "joyce-fp",
+        "longfellow-hesperus-poets"
+      ]
+    },
+    {
+      "id": "ii2-306-grania",
+      "lemma": "What Morals, if any, can be drawn from Diarmuid and Grania?",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "UCC 书目可核迪亚穆德与格拉尼娅故事题名。习作问能得何种教训，又加 if any，译文保留反问，不代答。",
+      "source_ids": [
+        "joyce-fp",
+        "ucc-diarmaid-grainne-sources"
+      ]
+    },
+    {
+      "id": "ii2-306-rc",
+      "lemma": "R. C., disengaged, good character, would help, no salary.",
+      "kind": "translation",
+      "certainty": "proposal",
+      "text": "R. C. 暂释罗马天主教徒。原注仿求职短启，disengaged 在这里译尚无工作，后接品行、帮忙与免薪。",
+      "source_ids": [
+        "joyce-fp"
+      ]
     }
   ]
 }
