@@ -1222,6 +1222,149 @@
         "joyce-fp",
         "royal-navy-splice-mainbrace"
       ]
+    },
+    {
+      "id": "ii3-merrymills",
+      "lemma": "Good marrams and good merrymills",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "复作315.21的海草式早安，又缀上 merry mills 一类声形。译文沿用「海草安」，另加一声「磨坊也安」。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii3-bents-skerries",
+      "lemma": "bobbing his bowing both ways with the bents and skerries",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "bobbing、bowing、both、bents 连敲 b 音。鞠躬和草茎弯伏相随，礁岛又保海岸景。中文用两次「两边」接声。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii3-kinkincaraborg",
+      "lemma": "the old walled of Kinkincaraborg",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "Mink 第104页将拟地名接向 Kincora；O Hehir 第163页还列爱尔兰语 Ceann Cora 及布赖恩·博鲁的关联。中文沿拟音并留「堡」，地名回声不限定场景。",
+      "source_ids": [
+        "joyce-fp",
+        "mink-gazetteer-316",
+        "ohehir-gaelic-316"
+      ]
+    },
+    {
+      "id": "ii3-hiberniating",
+      "lemma": "hiberniating after seven oak ages",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Mink 指出 Hibernia（爱尔兰）嵌进 hibernating（冬眠）。中文并留「爱尔兰式冬眠」与七段橡树岁月。岁月长短存疑。",
+      "source_ids": [
+        "joyce-fp",
+        "mink-gazetteer-316"
+      ]
+    },
+    {
+      "id": "ii3-peixies-pickle",
+      "lemma": "the peixies would pickle him",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "peixies 近 pixies，又可让人联想到葡萄牙语鱼词 peixe。腌渍动作紧接其后，暂译「鱼仙」，保鱼形与妖气。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii3-erinly-boelgein",
+      "lemma": "his sess old soss Erinly into the boelgein",
+      "kind": "wordplay",
+      "certainty": "uncertain",
+      "text": "O Hehir 在 Erinly 下记 Éirinn 爱尔兰词形。Mink 对 boelgein 的 Belgium 声义标问号。正文先以陈酱、沸锅贯起腌鱼动作，容比利时等语音另读。",
+      "source_ids": [
+        "joyce-fp",
+        "mink-gazetteer-316",
+        "ohehir-gaelic-316"
+      ]
+    },
+    {
+      "id": "ii3-rans-cattle",
+      "lemma": "Ran's cattle of fish",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "Brodeur 英译《散文埃达·诗语法》记兰恩以网捕捉出海者。此处 cattle of fish 又近 kettle of fish，中文用「一锅鱼牲」留炊器与牲畜两义。",
+      "source_ids": [
+        "joyce-fp",
+        "edda-brodeur-ran-net"
+      ]
+    },
+    {
+      "id": "ii3-morya-ballshee",
+      "lemma": "Morya Mortimer! Allapalla overus! Howoft had the ballshee tried!",
+      "kind": "allusion",
+      "certainty": "uncertain",
+      "text": "O Hehir 比 Morya 与爱尔兰语讥讽感叹语，又列 ballshee 可分别与女妖及妖灵场所比声。正文保莫里亚和两声呼号，以「哭妖」暂接女妖义。两声呼号所指仍待查。",
+      "source_ids": [
+        "joyce-fp",
+        "ohehir-gaelic-316"
+      ]
+    },
+    {
+      "id": "ii3-foe-things",
+      "lemma": "The foe things",
+      "kind": "sound",
+      "certainty": "supported",
+      "text": "JJDA 转录乔伊斯笔记在316.24回链下列 foe (4)，并追到 Twain 第八章 fo' dollars。正文用「四、四样」让数字显出走调，敌义留注。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-vi-b46-twain-316"
+      ]
+    },
+    {
+      "id": "ii3-chewing-tobacco",
+      "lemma": "niggerhead",
+      "kind": "allusion",
+      "certainty": "supported",
+      "text": "JJDA 在316.24回链下列该词，并追到 Twain 第二十一章。原章紧接嚼烟、烟块交易语境，故正文译「黑烟块」。英语旧烟名含种族辱词；对人的骂语仍可能回响。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-vi-b46-twain-316",
+        "twain-huck-ch21-lit2go"
+      ]
+    },
+    {
+      "id": "ii3-drought-daze",
+      "lemma": "God's drought, he sayd, after a few daze",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "drought 与 daze 一前一后；daze 可兼听 days。正文让旱渴与晕过几天并存。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii3-blasil-brast-portocall",
+      "lemma": "from Blasil the Brast to our povotogesus portocall",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "O Hehir 将前半接到传说乐岛 Brasil the Blest。Mink 列 Brazil 与 Portugal 的地名回声。正文保「极乐布拉西尔」与「停靠港」，仍留另读余地。",
+      "source_ids": [
+        "joyce-fp",
+        "mink-gazetteer-316",
+        "ohehir-gaelic-316"
+      ]
+    },
+    {
+      "id": "ii3-iceslant-handlegs",
+      "lemma": "A kumpavin on iceslant! Here's open handlegs",
+      "kind": "wordplay",
+      "certainty": "uncertain",
+      "text": "Mink 将 iceslant 系于 Iceland。句中仍听得见 ice 和 slant，正文留冰斜坡，手脚合词译「张着手腿」。kumpavin、faulker 保拟声。",
+      "source_ids": [
+        "joyce-fp",
+        "mink-gazetteer-316"
+      ]
     }
   ],
   "fw-ii3-321-01": [
