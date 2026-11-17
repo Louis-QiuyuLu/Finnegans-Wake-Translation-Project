@@ -5837,6 +5837,130 @@
       "source_ids": [
         "joyce-fp"
       ]
+    },
+    {
+      "id": "ii2-305-must",
+      "lemma": "read we in must book",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "read 承上页 So。must book 可听近 mass book，又像「非读不可」的书。后文归耳于书，正文用「必读经」留此两向。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-305-profits",
+      "lemma": "He prophets most who bilks the best.",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "prophets 与 profits 近音，一边预言，一边从赖账骗术获利。保留两层，接前页算题。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-305-commands",
+      "lemma": "leg in a tee, lug in a law, two at a tie, three on a thricky",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "leg、lug 对着喊，tee、tie 连音。two、three 逐个数上去，末尾叠响 ohio。中文保步数、动作与回环，具体游戏待查。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-305-eye",
+      "lemma": "Eyeinstye!",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "字面可拆 eye 与 stye，也听近 Einstein。正文用「眼针斯坦」，把针眼和拟名并在一处。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-305-truth",
+      "lemma": "The Twofold Truth and the Conjunctive Appetites of Oppositional Orexes.",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "McIntyre 第75页用 twofold truth 述布鲁诺受审时援引的辩法。此旁注叠上相反的食欲，正文另有合拢羊皮。词形相接，未核乔伊斯笔记原件。",
+      "source_ids": [
+        "joyce-fp",
+        "mcintyre-bruno-twofold"
+      ]
+    },
+    {
+      "id": "ii2-305-beast",
+      "lemma": "Trionfante di bestia!",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "布鲁诺书名 Spaccio de la bestia trionfante 将 bestia 与 trionfante 连用。此处乔伊斯换序，短呼保兽与凯旋，未补出书名中的驱逐动作。",
+      "source_ids": [
+        "joyce-fp",
+        "bruno-spaccio-1863"
+      ]
+    },
+    {
+      "id": "ii2-305-silver",
+      "lemma": "were born with a solver arm up your",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "solver 可作解题者，又近 silver。「解题银胳膊」并放两层。半句停在 your，三圣颂旁注插入，下一行才落 sleep；译文用「睡袖」收近声。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-305-trisagion",
+      "lemma": "Trishagion.",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "东正教三圣颂三称神圣，下接祈怜。原词多出 h，邻段三次喊棚，末注也分成短声三叠。三重声势可同看。",
+      "source_ids": [
+        "joyce-fp",
+        "oca-trisagion-prayer"
+      ]
+    },
+    {
+      "id": "ii2-305-aloud",
+      "lemma": "The law does not aloud you to shout.",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "aloud 占 allow 的位置，一边说不许，一边把大声嵌进禁令。译成「法不准你叫出声」。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-305-syne",
+      "lemma": "For auld lang salvy steyne.",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "开头贴近 Auld Lang Syne 副歌。salvy、steyne 又带救度与石形的线索。中文把怀旧与石并放，未锁定某块石。",
+      "source_ids": [
+        "joyce-fp",
+        "glasgow-burns-auld-lang-syne"
+      ]
+    },
+    {
+      "id": "ii2-305-pilgrimage",
+      "lemma": "making pilscrummage to whaboggeryin with",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "pilscrummage 融朝圣与混战近形，地名含 bog。with 下接第306页的杖、巾、袋与光环，中文悬在「带着」。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-305-shell",
+      "lemma": "From three shellings.",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "one shilling 的货币声叠进炮击 shelling。译文两层并排保 three，脚注再接蓝染与献祭。",
+      "source_ids": [
+        "joyce-fp"
+      ]
     }
   ]
 }
