@@ -1869,6 +1869,173 @@
       "source_ids": [
         "joyce-fp"
       ]
+    },
+    {
+      "id": "ii3-shoddied",
+      "lemma": "I shot be shoddied, throttle me, fine me cowheel for ever",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "shot 可贴近 should，shoddy 同时指低劣与旧毛料。中文「罚我穿烂呢」收骂语和衣料，另留喉及牛蹄笑骂。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii3-usquebauched",
+      "lemma": "usquebauched the ersewild aleconner",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "usquebauched 交听 usquebaugh 与 debauch。Ó Dónaill 词典列 uisce beatha 为威士忌；Skeat 与 Mayhew 释 ale-conner 为检点面包与麦酒的官。译保酒、醉与职分。",
+      "source_ids": [
+        "joyce-fp",
+        "teanglann-uisce-319",
+        "skeat-mayhew-aleconner"
+      ]
+    },
+    {
+      "id": "ii3-suirsites-stircus",
+      "lemma": "a suirsite's stircus haunting hesteries round old volcanoes",
+      "kind": "wordplay",
+      "certainty": "uncertain",
+      "text": "几个扭形词可听见 suicide、circus 与 histories。译以自戕、马戏、旧史闹鬼贯串；是否还藏具体人名、河名或地名，待查。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii3-gin-gnir",
+      "lemma": "We gin too gnir and thus plinary indulgence makes collemullas of us all.",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "gin／gnir 让 begin、grin 或酒名互响；plinary indulgence 可比 plenary indulgence 的全赦，又有放纵。中文用「全赦尽纵」。collemullas 仍作拟名。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii3-talerman-tap",
+      "lemma": "Time is for talerman tasting his tap. Tiptoptap, Mister Maut.",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "taler 近 tailor 及讲述声，tap 是酒龙头，三次 t 起音像敲点。译为「裁缝说书匠」「滴答，点龙头」。Time 是否带打烊旧令，留待考证。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii3-three-swallows",
+      "lemma": "the three swallows",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "swallow 可读燕子及吞咽，与酒、喉管连看。译用「三燕三咽」，让两义连响。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii3-quicklining",
+      "lemma": "a slake for the quicklining, to the tickle of his tube and the twobble of his fable",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "内衬可同时接裁缝与内脏，喉管与故事又押节。译保活衬、喉管、故事抖两抖，电子或裁衣细部另待核。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii3-rheumaniscences",
+      "lemma": "Ampsterdampster that had rheumaniscences in his netherlumbs",
+      "kind": "wordplay",
+      "certainty": "uncertain",
+      "text": "rheumaniscences 像风湿与回忆，netherlumbs 像下肢与腰。译为腰腿还记着风湿；前面拟名保音。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii3-plumbing-liners",
+      "lemma": "thinks the cappon, plumbing his liners",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "cappon 沿本段前文译「卡蓬」。plumbing 有探量之义，liners 可在船与衣衬间跳换。中文让同一次探量兼及里衬和航线。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii3-courtin-troopsers",
+      "lemma": "where's Horace's courtin troopsers?",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "courtin 可读求亲，troopsers 近 trousers 和 troops。中文让队伍声挤进求亲长裤；未指定哪位霍拉斯。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii3-oasthouse",
+      "lemma": "I put hem behind the oasthouse",
+      "kind": "culture",
+      "certainty": "supported",
+      "text": "Historic England 说明 oast house 用于干燥啤酒花，核对下文 Hops!。hem 兼 them 和衣边声，中文正文取复数承前。",
+      "source_ids": [
+        "joyce-fp",
+        "historic-england-oasts-319"
+      ]
+    },
+    {
+      "id": "ii3-dyode",
+      "lemma": "tuning wound on the teller, appeased to the cue, that double dyode dealered",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "tuning、cue、dyode 把讲述声推入收音机又拉回对话。正文留调谐、提示、二极管与商人；wound 的绕线、伤口等读法留疑。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii3-fornicular",
+      "lemma": "he sagd in the fornicular",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "fornicular 可比 vernacular 与 fornicate，也能牵 funicular 的索。译以「淫缆话」保荤话和缆索，方言本身未定。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii3-stretcher-lie",
+      "lemma": "at weare or not at weare, I'm sigen no stretcher",
+      "kind": "allusion",
+      "certainty": "supported",
+      "text": "JJDA 笔记 VI.B.46 19(o) 录 a stretcher (lie)，回链319.28，旁列 Twain 第二十六章说夸口一段。故译「没签谎话」。sigen 可听签字，也像开口说，仍存疑。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-vi-b46-stretcher-319",
+        "twain-huck-ch26-lit2go"
+      ]
+    },
+    {
+      "id": "ii3-hops",
+      "lemma": "Hops! sagd he.",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "烘房内可读啤酒花，拟咒语和蹄腿之后又像命令跳。中文双声「酒花！跳啊！」，使房与羊两处都接得上。",
+      "source_ids": [
+        "joyce-fp",
+        "historic-england-oasts-319"
+      ]
+    },
+    {
+      "id": "ii3-empty-dempty",
+      "lemma": "would empty dempty him down to the ground",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "empty 带出倒空，dempty／down 回响此前亨普海、邓普海及童谣跌落。译作「空扑通一路倒空在地」。奥马尔一处未确定引语。",
+      "source_ids": [
+        "joyce-fp",
+        "loc-humpty-dumpty-317"
+      ]
     }
   ],
   "fw-ii3-321-01": [
