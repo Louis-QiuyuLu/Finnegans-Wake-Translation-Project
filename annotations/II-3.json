@@ -5,7 +5,7 @@
       "lemma": "tribalbalbutience",
       "kind": "wordplay",
       "certainty": "uncertain",
-      "text": "tribal与balbutience的词形相连，可按部族与结巴试读。原始史诗、人类初民语言是解释，未由此词证明。",
+      "text": "tribal 与结巴词形相连。中文留两声「巴巴」，接同句 fright/light、height/life 的绕口回声。词中是否另含特定民族或文学传统待查。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -25,7 +25,7 @@
       "lemma": "Hiberio-Miletians and Argloe-Noremen",
       "kind": "allusion",
       "certainty": "uncertain",
-      "text": "两串族名状混词置于捐献巨石的问句。Hiberio可与Hibernia比较，Argloe-Noremen可听盎格鲁、北方人；具体迁徙、血统融合尚未获原页支持。正文不径作希伯来。",
+      "text": "两串族名状混词作捐献者。Hiberio 可听近 Hibernia，后接 Miletians，另串露出 Anglo 与北方人近音。正文保拟名，不据此断言具体迁徙。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -35,9 +35,10 @@
       "lemma": "tolvtubular",
       "kind": "wordplay",
       "certainty": "uncertain",
-      "text": "tubular及随后接收器、扬声器支持电子管读路；tolv作十二须另核北欧词典。十二酒客与十二电子管的身份对应仍属解释。",
+      "text": "挪威语 tolv 为十二，tubular 接收音、扬声器等电路措辞。现译十二电子管。数字是否对应酒客，尚无定论。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "ordbokene-tolv-309"
       ]
     },
     {
@@ -45,9 +46,10 @@
       "lemma": "no concern of the Guinnesses",
       "kind": "allusion",
       "certainty": "uncertain",
-      "text": "Guinnesses在这句被说成“与之无关”。可与酒名联读；酒业家族史及全章人物对应另待证据，不能抹去no concern。",
+      "text": "a no concern 直读可作无关，也让 concern 有商行余声。Irish Archives Resource 登记吉尼斯家族经营及圣詹姆斯门酒厂。本章借此开启酒业语域，语气仍卡在 but。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "iar-guinness-company"
       ]
     },
     {
@@ -56,6 +58,119 @@
       "kind": "wordplay",
       "certainty": "uncertain",
       "text": "tumbled、famas近跌落、倾心与fame的声音。正文保留倾倒，不能据此词组预告已确定的婚姻结局。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii3-309-fright",
+      "lemma": "the fright of his light",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "fright/light 与后半 height/life 相互回响。译文用光、一惊、一生、最高处，留这对并行转折。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii3-309-mountain",
+      "lemma": "a man that means a mountain",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "man、means、mountain 开头相连，男子与山互带。下一步又涉淋溪。译文先让言下见山，留全句未定的所指。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii3-309-lymph",
+      "lemma": "wades a lymph",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "lymph 可指淋巴液，附近的 wades 写涉水，又可听出水泽中仙女 nymph 的邻音。译成淋溪，暂不坐实某位河神。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii3-309-bog",
+      "lemma": "that pride that bogs the party begs the glory of a wake",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "bog 作使陷泥沼，begs 紧随。party 可指在场人及聚会，wake 作守灵又牵醒来。译文让一伙人陷沼，留住动作。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii3-309-prompt",
+      "lemma": "the prop of a prompt",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "prop 指撑托，prompt 作催促或提词，两词紧贴。中文用「提词，扶一把」，不定哪一位提词。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii3-309-ocean",
+      "lemma": "birth of an otion that was breeder to sweatoslaves",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "otion 可近 ocean 也近 notion 的后半。前路把海与繁殖相连，后路像观念诞生。正文从海洋，保汗奴，另一读法留注。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii3-309-coupling",
+      "lemma": "Bellini-Tosti coupling system",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "牛津藏品号14937著录 Bellini–Tosi 无线电测向器，拼法 Tosi 少一个 t。美国国会图书馆另著录作曲家托斯蒂与贝利尼的声乐、歌剧曲谱。此处无线电接扬声器，正文保 Tosti，音乐声形仍属并读。",
+      "source_ids": [
+        "joyce-fp",
+        "oxford-marconi-14937",
+        "loc-tosti-score-catalogue",
+        "loc-bellini-sonnambula"
+      ]
+    },
+    {
+      "id": "ii3-309-cleaners",
+      "lemma": "vaticum cleaners",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "拼法在 Vatican 与 vacuum 之间晃动，又和船讯、电键一起充作收来的杂声。中文取梵蒂冈吸尘器，保突兀名单。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii3-309-ham",
+      "lemma": "the whowle hamshack and wobble",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "ham shack 可读业余无线电工作间，字面也有火腿和棚。whowle 可听整座和狼嚎，正文用火腿电台棚和一吼并留。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii3-309-round",
+      "lemma": "melegoturny marygoraumd",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "后词可听 merry-go-round。前词随 turn 转，也近旋律中的调。正文保转调和玛丽转马的声像，未指定曲目。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii3-309-earth",
+      "lemma": "eclectrically filtered for allirish earths and ohmes",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "eclectrically 叠挑择与电。earths 读接地，ohmes 带 ohms 与 homes，末词跨入第310页。中文保「接地与欧姆之家」。",
       "source_ids": [
         "joyce-fp"
       ]
