@@ -5554,9 +5554,10 @@
       "lemma": "from jake, jack and little sousoucie",
       "kind": "wordplay",
       "certainty": "uncertain",
-      "text": "落款原序是jake、jack、little sousoucie；译文保留字串，避免把前两名颠倒。三者与谢姆、肖恩、伊瑟的对应及法语sans souci回声仍待研究，不能冒充正文已点名。",
+      "text": "落款保 jake、jack、little sousoucie 的原序与小写。McCreedy 论文转录一份草稿用 jak，另稿用 jake，将三人读作爱尔威克家的孩子。人物逐名对应和法语 sans souci 的回声仍待查。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "mccreedy-nightletter-2022"
       ]
     },
     {
@@ -5564,7 +5565,7 @@
       "lemma": "Thumb on nose, with crossed forks below",
       "kind": "structure",
       "certainty": "uncertain",
-      "text": "原图可见拇指抵鼻手势与下方交叉双叉，译文留图示说明。是否三兄妹各自签名是解释，不能据图断定。生成读本的实际排图另由构建核对。",
+      "text": "Faded Page 将此图排在落款后、两条原注前的左侧。见证图画掌指拇指抵鼻，下方两叉交错。中文标出图位，读本原文区收相应图像。图是否另作署名，待查。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -5584,7 +5585,7 @@
       "lemma": "our drawings on the line",
       "kind": "wordplay",
       "certainty": "uncertain",
-      "text": "drawings on the line可兼线条上的画与绳线晾物。译文保留两路，不再用圆满落幕代替正文覆盖检查。",
+      "text": "line 可读书写线条，也可读晾绳。中文保在线画、在绳挂两层。该句和对方自乐连着说，未指定绳上挂何物。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -5594,9 +5595,10 @@
       "lemma": "Aun Do Tri Car Cush1 Shay Shockt Ockt Ni Geg2",
       "kind": "translation",
       "certainty": "proposal",
-      "text": "十项以变音字串计数，译文保留原音形，不只用一至十替换；精确语言归属未在本轮外核。jake、jack及sousoucie也照存落款次序，人物对应另待研究。",
+      "text": "按顺序可对照爱尔兰语独立数词：一至十依次为 a haon、a dó、a trí、a ceathair、a cúig、a sé、a seacht、a hocht、a naoi、a deich。正文逐行保乔伊斯写法，第五、第十项各留原注。现代标准足以核对数序，作者口音及每字成因待查。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "oireachtas-caighdean-counting"
       ]
     },
     {
@@ -6213,6 +6215,89 @@
       "kind": "wordplay",
       "certainty": "proposal",
       "text": "hit the hay 是就寝口语。译文用睡草铺，留口语里的草；祷词应答再和下一页开饭前的齐声衔接。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-308-delays",
+      "lemma": "Delays are Dangerous. Vitavite!",
+      "kind": "structure",
+      "certainty": "proposal",
+      "text": "「耽搁危险」接上页「要做，就现在做」。Vitavite 近法语 vite 的重复，中文催两下，立刻转入茶已摆好。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-308-ticker",
+      "lemma": "per the chancellory of his exticker",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "chancellory 与 exticker 可连英国国库大臣一类官称，后一词又显 ticker 的钟声。正文用国库和滴答并置，未认定特指某位官员。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-308-opposites",
+      "lemma": "Superfetation. Stabimobilism.",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "前词指孕中再孕，后一词并稳定与运动。译文保两组内部冲突，接可互换、周期、互渗等旁注语汇。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-308-books",
+      "lemma": "Boox and Coox, Amallagamated.",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "Boox 和 Coox 并响 books 和 cooks，Amallagamated 像公司合并措辞。译成合股的书·厨公司，留读书与开饭并场。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-308-night",
+      "lemma": "NIGHTLETTER",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "McCreedy 以二十世纪初夜间电报比对数份草稿，又指出初刊版面与成书第308页有别。中文用「夜电」，排位仍循当前见证。",
+      "source_ids": [
+        "joyce-fp",
+        "mccreedy-nightletter-2022"
+      ]
+    },
+    {
+      "id": "ii2-308-greed",
+      "lemma": "youlldied greedings",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Yuletide、you’ll die 与问候声相擦，greedings 又带 greed。译文把圣诞祝声、死话与贪字挤在一处。早稿加词与定稿读法参见 McCreedy 所录。",
+      "source_ids": [
+        "joyce-fp",
+        "mccreedy-nightletter-2022"
+      ]
+    },
+    {
+      "id": "ii2-308-yonks",
+      "lemma": "plenty of preprosperousness through their coming new yonks",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "贺词排出富足和先发的词形，末尾 new yonks 又把 New Year 的预祝拖长成漫长年头。中文复说「发」，暂不补地名。",
+      "source_ids": [
+        "joyce-fp",
+        "mccreedy-nightletter-2022"
+      ]
+    },
+    {
+      "id": "ii2-308-feed",
+      "lemma": "Their feed begins.",
+      "kind": "structure",
+      "certainty": "proposal",
+      "text": "数完第十声才开始吃。短句收束茶饭动作，随后另起夜电。",
       "source_ids": [
         "joyce-fp"
       ]
