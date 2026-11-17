@@ -1069,23 +1069,158 @@
       ]
     },
     {
-      "id": "ii3-prepatrickularly",
-      "lemma": "Prepatrickularly",
+      "id": "ii3-hitch-hatch",
+      "lemma": "how the hitch did do this my fand sulkers",
+      "kind": "syntax",
+      "certainty": "uncertain",
+      "text": "可听见走调的问候。hitch 又可指结扣，并与后文 hatch 呼应。中文借结扣起问，留水手语气。fand、sulkers 及两个 he 的指向仍待判。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii3-mone-kidballacks",
+      "lemma": "mone met the Kidballacks",
       "kind": "wordplay",
       "certainty": "uncertain",
-      "text": "词形可与particularly及Patrick比较。主保圣人生平与宗教史未在本轮核过，不扩作确定背景。",
+      "text": "保 met 的碰面义，以「蒙」记 mone 变声。旧译取钱，缺乏依据。Kidballacks 保拟名，未定指地或人。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii3-penincular-fraimd",
+      "lemma": "a penincular fraimd of mind",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "将 peninsula 一类地形词形塞进 frame of mind。译作「脑里好一座半岛」，留心境和地貌叠合，未落实为地图地点。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii3-cablen-clifftop",
+      "lemma": "Cablen: Clifftop. Shelvling tobay oppelong tomeadow. Ware cobbles. Posh.",
+      "kind": "structure",
+      "certainty": "proposal",
+      "text": "缆索、崖顶、湾、草地和卵石一连串报来。中文保短促顿声与地形方向。Cablen 与 Posh. 是否还藏地名或人名，待查。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii3-skibbereen-common-inn",
+      "lemma": "Skibbereen has common inn",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "common inn 既可拆作公共客栈，也近 come in。中文先留客栈一义，第二层入场声留注，地名是否兼作人称待判。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii3-sadder-raven",
+      "lemma": "sadder raven evermore",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "Poe《乌鸦》手稿反复用 Nevermore。此处仍有乌鸦，却响成 evermore。译「更愁的鸦，永远如此」，保留反转。有无第二首诗相叠，待证。",
+      "source_ids": [
+        "joyce-fp",
+        "poe-raven-whittaker"
+      ]
+    },
+    {
+      "id": "ii3-frankish-gallic",
+      "lemma": "lauwering frankish for his kicker who, through the medium of gallic",
+      "kind": "syntax",
+      "certainty": "uncertain",
+      "text": "frankish 与 gallic 可牵出法兰克语、法语与盖尔语声形。踢脚人从句断在页末，中文让「借高卢话」悬到下一声。人物关系待判。",
       "source_ids": [
         "joyce-fp"
       ]
     },
     {
       "id": "ii3-pukkelsen",
-      "lemma": "Pukkelsen",
+      "lemma": "—Pukkelsen, tilltold.",
       "kind": "allusion",
       "certainty": "uncertain",
-      "text": "姓名状词近pukkel的读法待北欧词典；驼背、船长与移民身世也须分别取证。正文保留拟音，不靠词源猜测添履历。",
+      "text": "丹麦历史词典记 Pukkel 可指隆起、脊背凸起。此处拼开能见 pukkel，仍不足以锁定人物。Faded Page 与 JJDA 1939文字层均在316页首另列一声。",
+      "source_ids": [
+        "joyce-fp",
+        "ordnet-historical-pukkel"
+      ]
+    },
+    {
+      "id": "ii3-ulstravoliance",
+      "lemma": "ulstravoliance led them infroraids",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "ulstravoliance 可交听 ultraviolet、violence，亦近 Ulster。infroraids 把红外和袭击压在一起。正文以「超紫暴光」「红外劫袭」接天线语汇，地点待证。",
       "source_ids": [
         "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii3-two-boards",
+      "lemma": "two boards that beached ast one",
+      "kind": "wordplay",
+      "certainty": "uncertain",
+      "text": "boards 与 beached 把板材、舷侧或转舷用语推向同一处岸。译保「两板一道搁上岸」。船数与阵营仍难断。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii3-prepatrickularly",
+      "lemma": "Prepatrickularly",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Patrick 插入 particularly 一类词形。译以「帕特里克，特特一提」留人名和特提口气。人物身份待证。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii3-kish-met",
+      "lemma": "Kish met. Bound to.",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Kish met 连读近 kismet（命数），Bound to 又兼必然与航向。爱尔兰灯塔机构记都柏林港曾在 Kish Bank 设置灯船，地名可与此处船语对读。航线待证。",
+      "source_ids": [
+        "joyce-fp",
+        "irish-lights-kish-bank"
+      ]
+    },
+    {
+      "id": "ii3-over-proof",
+      "lemma": "proof plenty, over proof",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "proof 接上文作证，可指凭据。over proof 又把耳朵引向高酒精度。以「凭证够多，够烈」使法律口气转回酒桌。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii3-swore-eric",
+      "lemma": "swore his eric",
+      "kind": "wordplay",
+      "certainty": "supported",
+      "text": "Ó Dónaill 词典列 éiric 为死亡或伤害赔偿，也可泛指补偿、追偿。正文译「发了赔偿重誓」。谁受伤、谁收钱，原句未交代。",
+      "source_ids": [
+        "joyce-fp",
+        "teanglann-oda-eiric"
+      ]
+    },
+    {
+      "id": "ii3-splice-menbrace",
+      "lemma": "Heaved two, spluiced the menbrace",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "splice 与 mainbrace 变成 spluiced 与 menbrace。绞接主转桁索是字面，英国皇家海军也用旧令指赏一份朗姆酒。正文保索具动作，让敬酒口气带出酒义。",
+      "source_ids": [
+        "joyce-fp",
+        "royal-navy-splice-mainbrace"
       ]
     }
   ],
