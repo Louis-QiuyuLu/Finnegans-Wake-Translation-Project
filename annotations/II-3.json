@@ -452,6 +452,147 @@
       "source_ids": [
         "joyce-fp"
       ]
+    },
+    {
+      "id": "ii3-312-stop",
+      "lemma": "Stolp, tief, stolp, come bag to Moy Eireann!",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "船家管事上页刚开始喊，今页两次拟 stop，中间夹 thief。bag 近 back，汉语用「打包回」保存包形与返程。Moy Eireann 暂按拟地名。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii3-312"
+      ]
+    },
+    {
+      "id": "ii3-312-fish",
+      "lemma": "some blowfish out of schooling",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "school 可作鱼群，也作学校。紧挨绞盘咒声，保鼓胀鱼离群，又用「鱼学群」补学校一层。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii3-312"
+      ]
+    },
+    {
+      "id": "ii3-312-waters",
+      "lemma": "they broken waters and they made whole waters",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "一划破、一复合，Gordon 提议可看作船首分水、船尾水合，原句也容别读。正文暂取船行，保破与合的转折。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii3-312"
+      ]
+    },
+    {
+      "id": "ii3-312-aweigh",
+      "lemma": "aweigh he yankered on the Norgean run",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "aweigh 用于锚离底，yankered 近 yank 和 anchor。改为猛拉起锚，随后上航线。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii3-312-rounds",
+      "lemma": "seven sailend sonnenrounders",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "从 sailing、sun、rounds 听出七回绕日的航行。正文保七与日转，先不定七日还是七年。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii3-312-capes",
+      "lemma": "fram Franz José Land til Cabo Thormendoso",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "挪威极地资料记 Frans Josef Land。葡萄牙海事博物馆记好望角旧称风暴角。拟写仍留 José 和 Thormendoso 的近声，暂不把航程落成实测路线。",
+      "source_ids": [
+        "joyce-fp",
+        "npolar-frans-josef",
+        "museu-marinha-cabo-tormentas"
+      ]
+    },
+    {
+      "id": "ii3-312-flood",
+      "lemma": "Farety days and fearty nights",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "《创世记》7:4、7:12 有四十昼夜之雨。原词声音各拗一下，仍数四十，且近 fare、fear。中文用漂去、惊惧补。",
+      "source_ids": [
+        "joyce-fp",
+        "usccb-genesis-7-flood"
+      ]
+    },
+    {
+      "id": "ii3-312-snip",
+      "lemma": "a quick piddysnip that wee halfbit a second",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "snip 接剪子，bit 接咬。halfbit 又像还不到一秒的半口，译成一口咔嚓未满半秒。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii3-312-rigout",
+      "lemma": "mainingstaying the rigout for her wife's lairdship",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "mainstay 是主撑索一类船具，rigout 带穿戴。Gordon 把后半读作船与管船人之间的拟婚配。译文让撑索撑行头，留 laird 的领主口吻。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii3-312"
+      ]
+    },
+    {
+      "id": "ii3-312-howth",
+      "lemma": "Cape of Good Howthe",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "Howthe 贴都柏林 Howth Head，整串又靠 Cape of Good Hope。译成「好望霍斯角」，两岬共用一口气。",
+      "source_ids": [
+        "joyce-fp",
+        "npws-howth-head-004113",
+        "museu-marinha-cabo-tormentas",
+        "gordon-ii3-312"
+      ]
+    },
+    {
+      "id": "ii3-312-group",
+      "lemma": "Group drinkards maaks grope thinkards",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "group 到 grope 只换近音，drinkards 与 thinkards 互押。正文保成伙喝酒到摸索思索的转口。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii3-312-pub",
+      "lemma": "plubs will be plebs but plabs by low frequency amplification",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "plubs、plebs、plabs 近音递换，从酒馆和平民一路拐到闲谈。无线电放大词又回接章首。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii3-312-trades",
+      "lemma": "Lorimers and leathersellers, skinners and salters, pewterers and paperstainers, parishclerks, fletcherbowyers",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "ROLLCO 索引列相近行会称呼，Fletchers 与 Bowyers 分列。本页故并成 fletcherbowyers。中文合译箭弓匠，清单跨第313页才收尾。",
+      "source_ids": [
+        "joyce-fp",
+        "rollco-livery-312"
+      ]
     }
   ],
   "fw-ii3-315-01": [
