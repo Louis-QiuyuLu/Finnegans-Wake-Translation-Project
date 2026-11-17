@@ -2445,6 +2445,180 @@
       "source_ids": [
         "joyce-fp"
       ]
+    },
+    {
+      "id": "ii3-whitehat-echo",
+      "lemma": "Take off thatch whitehat",
+      "kind": "structure",
+      "certainty": "proposal",
+      "text": "接照320.08的白灰。JJDA 抄本同一词源节点录 take off that white hat。此处印本写回帽子，又加 thatch，译「茅白帽」，未改去缀音。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-vi-c9-whitehat-320"
+      ]
+    },
+    {
+      "id": "ii3-loungeon",
+      "lemma": "bespoking of loungeon off the Boildawl stuumplecheats",
+      "kind": "wordplay",
+      "certainty": "uncertain",
+      "text": "bespoking 可听定制衣装，loungeon 近 lounge 一类便服；stuumplecheats 暂参 Gordon 的马房骗手读法。中文保便服与拟名，交易方向仍待查。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii3-322"
+      ]
+    },
+    {
+      "id": "ii3-gallant-shouldier",
+      "lemma": "his old Conan over his top gallant shouldier",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "topgallant 可接上桅，gallant 又可称骑士和风流人，shouldier 叠肩与兵。中文让老柯南搭在「上桅骑士肩头」，不判所搭实物。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii3-322"
+      ]
+    },
+    {
+      "id": "ii3-stage-syllables",
+      "lemma": "lao yiu shao",
+      "kind": "sound",
+      "certainty": "uncertain",
+      "text": "本页另有 hwen ching hwan chang 与 hou he pouly hung hoang tseu。Gordon 以舞台拟华语称这些声串。本章中文保底本罗马字，无确定字读时不代写汉字。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii3-322"
+      ]
+    },
+    {
+      "id": "ii3-whitehat-variations",
+      "lemma": "Tick off that whilehot",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "Take off thatch whitehat、Tick off that whilehot、Tape oaf that saw foull 三次改声。中文以摘帽、剔白热、拿尺量的动作推进，译音相承较弱，原文留三处逐对核。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii3-saw-sew-wrong",
+      "lemma": "Tape oaf that saw foull and sew wrong, welsher",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "saw／sew 在锯与缝之间扯动，兼可听 so foul and so wrong。welsher 可指赖账者，也保 Welsh 字形。正文取「锯臭缝歪」「赖账鬼」。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii3-322"
+      ]
+    },
+    {
+      "id": "ii3-confiteor-fit",
+      "lemma": "confiteor yourself",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Confiteor 为拉丁认罪起语，fit 又嵌在词中。译文取自己告罪，括注以外套剪裁和错配续 fit 一层。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii3-322"
+      ]
+    },
+    {
+      "id": "ii3-masthard-fitther",
+      "lemma": "for that poor old bridge's masthard slouch a shook of cloakses the wise, hou he pouly hung hoang tseu, his own fitther couldn't nose him",
+      "kind": "syntax",
+      "certainty": "uncertain",
+      "text": "Gordon 将 bridge／master 读成舰桥掌舵人，又听争骂声。fitther 可叠父亲与试衣者；nose 也近 knows。中文连剪衣、错配及亲爹认不出，拟声保底本。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii3-322"
+      ]
+    },
+    {
+      "id": "ii3-grey-coate",
+      "lemma": "With his coate so graye. And his pounds that he pawned from the burning.",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "同317.35的绿岸问句互照。Clapham 收猎歌 John Peel 开头的灰衣异词。此处第一行回曲，第二行押火中典镑，至于何火与金额仍待证。",
+      "source_ids": [
+        "joyce-fp",
+        "clapham-john-peel-317",
+        "gordon-ii3-322"
+      ]
+    },
+    {
+      "id": "ii3-serge-kersey",
+      "lemma": "Serge Mee, suit! sazd he, tersey kersey.",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Gordon 听出 serge suit。serge 可取哔叽；kersey 又有粗呢义，并贴着 Kersse、tersey 的声形。中文保料子和裁缝拟声，「给我搜身」一义不独断。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii3-322"
+      ]
+    },
+    {
+      "id": "ii3-spark-phoenish",
+      "lemma": "from lambkinsback to sliving board and from spark to phoenish",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "从羊背到裁布，从火星到结局的两道进程。phoenish 把 phoenix 压进 finish。中文留凤凰及「尽头」，未指定焚烧谁或何物。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii3-322"
+      ]
+    },
+    {
+      "id": "ii3-tig-strop",
+      "lemma": "tig for tager, strop for stripe, as long as there's a lyasher on a kyat",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "以牙还牙类句型被挠、虎、鞭、纹推着走。Gordon 另以 cat-o'-nine-tails 猜 cat 的鞭义。译「猫身上还留一股鞭绺」，不替底本添出鞭股数。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii3-322"
+      ]
+    },
+    {
+      "id": "ii3-admittance-impedance",
+      "lemma": "admittance to that impedance",
+      "kind": "wordplay",
+      "certainty": "supported",
+      "text": "admittance 和 impedance 也是电路里的导纳和阻抗；此处一词还可照进酒馆准入。译中「虽有阻抗，竟也准他们入座」拼接电路与来客。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii3-mhos-dielectrick",
+      "lemma": "mhos for mhos, those who, would it not be for that dielectrick",
+      "kind": "wordplay",
+      "certainty": "supported",
+      "text": "NIST 将旧名 mho 对应西门子（电导单位，等于欧姆倒数）。正文沿旧名作「姆欧」，不读作毫欧。dielectrick 又可听 dielectric 与 trick，译「电介诡计」。",
+      "source_ids": [
+        "joyce-fp",
+        "nist-mho-322"
+      ]
+    },
+    {
+      "id": "ii3-libitate-pillar",
+      "lemma": "from the pillary of the Nilsens and from the statutes of the Kongbullies and from the millestones of Ovlergroamlius libitate nos, Domnial!",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "三项 from 连排，末尾近拉丁祷语 libera nos, Domine，译「主啊，救救我等」。Gordon 将 pillary、millestones 牵到耻柱、里程碑与磨石。保拟名，未逐一定历史对应。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii3-322"
+      ]
+    },
+    {
+      "id": "ii3-beauw-crosspage",
+      "lemma": "recoursing, all cholers and coughs with his beauw on the bummell",
+      "kind": "structure",
+      "certainty": "proposal",
+      "text": "Faded Page 页边切在 beauw 后，on the bummell 过页续读。译文随句跨页，暂听 bow／bum 一类近声作领结与屁股，也可另听船首与船尾。",
+      "source_ids": [
+        "joyce-fp"
+      ]
     }
   ],
   "fw-ii3-327-01": [
