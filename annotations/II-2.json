@@ -5530,20 +5530,23 @@
       "id": "ii2-force-centres-kundalini",
       "lemma": "Force Centres of the Fire Serpentine: heart, throat, navel, spleen, sacral, fontanella, intertemporal eye",
       "kind": "allusion",
-      "certainty": "uncertain",
-      "text": "原左旁注按序列心、喉、脐、脾、骶、囟、颞间眼七处。译文照列，不拿另一套脉轮次序替换。Kundalini传统及这份清单的来源仍待专门查证。",
+      "certainty": "proposal",
+      "text": "Leadbeater 的七处按脊柱底、脐、脾、心、喉、眉间、头顶排列。Silva 据 Van Mierlo 追至乔伊斯笔记 VI.C.7-260。此处换过次序，也改了骶、囟、颞间眼等称呼。旁注照《守灵夜》列，笔记到本页的成稿步骤仍待核。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "leadbeater-serpent-fire-1910",
+        "silva-floundering-2020"
       ]
     },
     {
       "id": "ii2-according-to-cocker",
       "lemma": "according to cocker",
       "kind": "allusion",
-      "certainty": "uncertain",
-      "text": "according to cocker位于右旁注，译作照科克规矩。Edward Cocker身份、教材年代与俚语沿用史尚待词典书目，不以原著一项来源担保。",
+      "certainty": "supported",
+      "text": "本页右旁注接上页 all square and。Fox 记爱德华·科克算术书于1678年初刊，成语意为「照规矩办」。此处保人名，以便与算术语境连读。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "fox-cocker-arithmetick"
       ]
     },
     {
@@ -5592,6 +5595,119 @@
       "kind": "translation",
       "certainty": "proposal",
       "text": "十项以变音字串计数，译文保留原音形，不只用一至十替换；精确语言归属未在本轮外核。jake、jack及sousoucie也照存落款次序，人物对应另待研究。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-303-romeo",
+      "lemma": "Romeopullupalleaps",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "名字与上拉、跃跳缀成一词。《罗密欧与朱丽叶》2.2 有果园高墙和罗密欧越墙，给这里的跃势作对照。原词仍兼作下句笔势示范的引子。",
+      "source_ids": [
+        "joyce-fp",
+        "folger-romeo-juliet-2-2"
+      ]
+    },
+    {
+      "id": "ii2-303-pose",
+      "lemma": "Pose the pen, man",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "pose 和 pen 连响，下接大胆挥笔。译成摆好笔，留住手势，随后才行笔。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-303-writers",
+      "lemma": "Steal, this is Barke, this is Starn, this is Swhipt, this is Wiles, this is Pshaw, this is Doubbllinnbbayyates.",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "拟名依次可听出 Steele、Burke、Sterne、Swift、Wilde、Shaw、Yeats。首项还可听成偷，Pshaw 带轻蔑语气，末项重叠都柏林湾。正文添几个声形提示，仍照原序。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-303-speaks",
+      "lemma": "weeping his spache for the popers",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "weeping 与演说并写。popers 可指涉教皇党，拼法也靠近 papers，正文暂取前一层。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-303-parnell",
+      "lemma": "Chawleses Skewered parparaparnelligoes",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "Broes 的索引摘录把这一处连到 Charles I、Charles II 与 Parnell。音形也容 Charles Stewart Parnell 和 skewered 的串穿动作。正文留串声与叠起的帕。",
+      "source_ids": [
+        "joyce-fp",
+        "broes-newslitter-303"
+      ]
+    },
+    {
+      "id": "ii2-303-fruit",
+      "lemma": "forebitten fruit",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "forbidden fruit 与 bitten 贴合，把受禁和已经咬过挤进一个词。前面叫 Jacoby，后面还馋薄脆饼。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-303-paraboles",
+      "lemma": "paraboles of famellicurbs",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "paraboles 并响寓言与抛物线，famellicurbs 又牵家室、饥饿与曲线。正文用「抛物线寓言」叠两层，保留前文作图的余响。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-303-awl",
+      "lemma": "triperforator awlrite",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "triperforator 强调三穿，awlrite 露出锥子 awl，又可听作 all right。随后钻破拟作羊皮纸的 pergaman。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-303-adder",
+      "lemma": "adder's badder cadder",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "三个词依次起 a、b、c。adder 可牵加法和蛇。译文用「加、坏、刻」与反复的蛇替补，三连尾韵减弱。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-303-cain",
+      "lemma": "was misocain. Wince",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "《创世记》4.8 写该隐杀弟。这里方说两人打到死，misocain 叠该隐之名。Wince 跨页接 wan’s won! 的音串。",
+      "source_ids": [
+        "joyce-fp",
+        "bible-genesis-4-usccb"
+      ]
+    },
+    {
+      "id": "ii2-303-spell",
+      "lemma": "not aebel to speel eelyotripes.",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "aebel 兼近 able 和 Abel，speel 近 spell。eelyotripes 可听成 heliotrope，连到第二卷第一章颜色猜谜。「天鳗芥菜」借鳗字留住开头的 eel，也照应第二卷第一章「天芥菜」。末尾仍可听出杂碎 tripe。",
       "source_ids": [
         "joyce-fp"
       ]
