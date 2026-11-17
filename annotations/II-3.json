@@ -3398,9 +3398,10 @@
       "lemma": "Kaemper Daemper",
       "kind": "wordplay",
       "certainty": "uncertain",
-      "text": "原文将Kaemper Daemper同Jetty de Waarft并列，前文又写落床。荷兰语词源、damper的器物释义及巨人确指均未外核，正文以拟音留余地。",
+      "text": "正文保拟名。Gordon 由海泥读 damper，又将 Jetty de Waarft 拆作突堤、码头；连读还是目的地仍未定。此处不以拟名定荷兰语词源。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "gordon-ii3-332"
       ]
     },
     {
@@ -4368,6 +4369,210 @@
       "source_ids": [
         "joyce-fp",
         "bornholm-baltic-331"
+      ]
+    },
+    {
+      "id": "ii3-332-snip",
+      "lemma": "Snip snap snoody. Noo err historyend goody.",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "剪、咔两声引出像童话收梢的俏话。snoody 可听近围巾 snood；译「剪围围」和「故事收梢」，保短拍而不给动作增设明确施事。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii3-l39mb-332"
+      ]
+    },
+    {
+      "id": "ii3-332-treeskooner",
+      "lemma": "a lil trip trap and a big treeskooner",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Gordon 既读大树，也听三桅 schooner。中文留小绊板与大树帆船；三桅是候选联想，船型不写死。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii3-332"
+      ]
+    },
+    {
+      "id": "ii3-332-three",
+      "lemma": "he put off the ketyl and they made three (for fie!)",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "ketyl 近 kettle，也带拟人名余响。Gordon 将三数读作婚后两兄弟与一女孩；for fie 可听谴叹，又近 four／five，正文保叹声，数目可能变奏留注。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii3-332"
+      ]
+    },
+    {
+      "id": "ii3-332-hec",
+      "lemma": "if hec dont love alpy then lad you annoy me",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "小写 hec／alpy 把熟悉的字母藏进歌口；中文沿用 hec／alpy 留字序和直呼。它们会牵出人物代号，读本里依然是歪念。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii3-332-hunt",
+      "lemma": "hanigen with hunigen still haunt ahunt to finnd their hinnigen",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "三拟名互换元音，haunt／ahunt 和 finnd 再反复。中文保哈、胡、欣三声及「猎呀猎」，finnd 还可听出 Finn。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii3-l39mb-332"
+      ]
+    },
+    {
+      "id": "ii3-332-thunder",
+      "lemma": "Pappappapparrassannuaragheallachnatullaghmonganmacmacmacwhackfalltherdebblenonthedubblandaddydoodled",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "第八道雷词。Faded Page 两处行末连字符、JJDA 软连字符去掉后，同为100字母。Gordon 将中段同 099.26–27 的 Tullymongan 对读；末段 doodled 可和《扬基歌》对听。Lewty 记录 Eric McLuhan 的声画并置读法。本译保连写拟声，未将任一拆词坐实为唯一来源。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii3-l39mb-332",
+        "gordon-ii3-332",
+        "loc-yankee-doodle-332",
+        "lewty-broadcast-thunder-332"
+      ]
+    },
+    {
+      "id": "ii3-332-gestapose",
+      "lemma": "Gestapose to parry off cheekars or frankfurters on the odor",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Gestapose 混 Gestapo 与 pose，后文又让德国地名词听成香肠、气味。译「盖世太保架势」，保动作和滑稽嗅觉；cheekars 仍待核。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii3-332"
+      ]
+    },
+    {
+      "id": "ii3-332-wattle",
+      "lemma": "drain and plantage, wattle and daub",
+      "kind": "culture",
+      "certainty": "proposal",
+      "text": "排水、栽种、枝条编结、抹泥连续落下。译「开渠、栽地，编篱、抹泥」，把两组工程动作放回原次序。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii3-332-boath",
+      "lemma": "we'll pull the boath toground togutter",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "boath 有 boat、both，togutter 近 together 又带沟槽。Gordon 联彭斯《约翰·安德森，我的心上人》同登山、同下山与同眠。译「咱俩」「一起」保同去与拖船。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii3-332",
+        "burns-john-anderson-332"
+      ]
+    },
+    {
+      "id": "ii3-332-gaauspices",
+      "lemma": "gaauspices (incorporated)",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "GAA 为盖尔体育协会，协会自述沿革可核全名。小说把缩写塞进 auspices，括号又加注册语气。译「吉兆盖协（注册在案）」，不把整句当实有社团名称。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii3-332",
+        "gaa-history-332"
+      ]
+    },
+    {
+      "id": "ii3-332-reining",
+      "lemma": "gribgrobgrab reining trippetytrappety",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "抓握与连踏串在一起，reining 还带缰绳和雨声。Gordon 听出雨点；正文暂取收绳与踢踏，后文接海泥扑落。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii3-332"
+      ]
+    },
+    {
+      "id": "ii3-332-lifflebed",
+      "lemma": "sealump becamedump to bumpslump a lifflebed",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "lump／dump／slump 叠坨与坠落；Gordon 听见利菲河床，liffle 又近 little。译「扑塌落入利菲小床」，并保人躺进床和泥砸河底两景。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii3-332"
+      ]
+    },
+    {
+      "id": "ii3-332-theogamy",
+      "lemma": "a little theogamyjig incidence",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "theogamy 与 jig 同写；神婚、舞步和小插曲一起进来。译「神婚小吉格舞曾插上一场」，下接拟月份与结盟，不另定神祇。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii3-332-piers",
+      "lemma": "forcecaused a bridge of the piers, at Inverleffy, mating pontine",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "《尤利西斯·涅斯托尔》实有斯蒂芬将金斯敦栈桥说成落空的桥；Gordon 反向读这里由栈墩造桥。Ó Dónaill 释 inbhear 为河口，故译「栈墩架在利菲河口」，桥与婚约同句。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii3-332",
+        "teanglann-inbhear-332",
+        "ulysses-nestor-pier-332"
+      ]
+    },
+    {
+      "id": "ii3-332-cataraction",
+      "lemma": "the first cataraction",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Gordon 听出产程的 contraction，字形同时露出 cataract 瀑布。下句又出阿斯旺坝。译「头一遭瀑宫收缩」，保水势和产兆。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii3-332"
+      ]
+    },
+    {
+      "id": "ii3-332-assuan",
+      "lemma": "cared an assuan damm",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "阿斯旺旧坝档案记首坝建于1899–1902年，并见 Assuan 异写。原语又近 care a damn。正文把「在乎」接「一座阿斯旺坝」，借双关转入下一串水具与身体。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii3-332",
+        "huntington-old-aswan-332"
+      ]
+    },
+    {
+      "id": "ii3-332-booths",
+      "lemma": "old booths, booths, booths, booths",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "Gordon 读到 old boots，并联《尤利西斯·欧迈俄斯》的惯语；本轮未核所引原段。中文复读四次「摊靴」，把 booth 的摊和 boots 的靴压在同一声口。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii3-332"
+      ]
+    },
+    {
+      "id": "ii3-332-diversion",
+      "lemma": "Enterruption. Check or slowback. Dvershen.",
+      "kind": "structure",
+      "certainty": "proposal",
+      "text": "两见证都把三句独立排在页末；停机、回退的字样紧邻333页变声。Gordon 又听出转入带捷克语声形的段落。译「插断。停机或倒慢。岔播。」，留短指令和响声切换。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii3-l39mb-332",
+        "gordon-ii3-332"
       ]
     }
   ],
