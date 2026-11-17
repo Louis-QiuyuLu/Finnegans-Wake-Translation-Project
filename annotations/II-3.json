@@ -2273,6 +2273,178 @@
       "source_ids": [
         "joyce-fp"
       ]
+    },
+    {
+      "id": "ii3-elbow-powers",
+      "lemma": "liquorally no more powers to their elbow",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "liquorally 把「气力」拐入酒话，与肘弯一道落到半滴酒劲。Gordon 另听 powers 为 Powers 酒名，正文保普通力义，品牌未坐实。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii3-321"
+      ]
+    },
+    {
+      "id": "ii3-ignorinsers",
+      "lemma": "Ignorinsers' bliss",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "把无知有福一句打进 rinser 涮洗声，译「无知涮瓶汉有他的福」。酒馆仆役的身份暂为章读候选。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii3-321"
+      ]
+    },
+    {
+      "id": "ii3-poor-fish-passives",
+      "lemma": "he is eating, he is spun, is milked, he dives",
+      "kind": "syntax",
+      "certainty": "supported",
+      "text": "吃与下潜用主动。纺、挤奶两项落在他身上，中文添泛指「有人」保存方向。四动作仍让鱼、纱线与牲畜相撞。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii3-kipsie",
+      "lemma": "that kipsie point",
+      "kind": "allusion",
+      "certainty": "supported",
+      "text": "JJDA 笔记 VI.X.5 5(u) 抄 Downing 的澳军俚语 kippsie，列棚屋、藏身处等义，回链321.07。译「歇脚棚」，与出自内陆的来路相接。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-vi-x5-kippsie-321"
+      ]
+    },
+    {
+      "id": "ii3-watts-bianconi",
+      "lemma": "by wattsismade or bianconi",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "爱尔兰国家图书馆所藏 Bianconi 班车时刻价目册支持陆路声；watts 有电力声，Gordon 还把 bianconi 对读 Marconi 的无线电。正文保两个拟名，不替人物指定交通工具。",
+      "source_ids": [
+        "joyce-fp",
+        "nli-bianconi-coach-list",
+        "gordon-ii3-321"
+      ]
+    },
+    {
+      "id": "ii3-astraylians",
+      "lemma": "astraylians in island",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "astray 与 Australians 拧到一起，island 也近 Ireland。译作「走迷路的澳洲客，流落岛上」；岛与国声形的损失写在注里。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii3-gael-beerings",
+      "lemma": "gael warnings towards Wazwollenzee Haven to give them their beerings",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "gael 近 gale，beerings 近 bearings 又夹啤酒。译用「风警，盖尔风」「啤酒方位」。港名继续保拟音。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii3-luck-will",
+      "lemma": "Open, 'tis luck will have it!",
+      "kind": "syntax",
+      "certainty": "proposal",
+      "text": "可将 Open 听成当前状态，后半近如运气所愿的惯用句。译「开着呢，亏这份运气」，也留兴奋的口吻；说话人未定。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii3-321"
+      ]
+    },
+    {
+      "id": "ii3-music-flammagen",
+      "lemma": "And old lotts have funn at Flammagen's ball.",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "funn、拟姓与舞会相邻，又在 Music. 后。可听《芬尼根的守灵夜》歌谣里的欢闹声。中文保舞会，未把它径改写成守灵。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii3-daylight-dark",
+      "lemma": "by courting daylight in saving darkness",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "daylight 与 saving 分处两边，常见的节省日光一语可听成省下黑夜。译「追着白昼，怎么倒省下黑夜」，保倒转。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii3-321"
+      ]
+    },
+    {
+      "id": "ii3-contre-scene",
+      "lemma": "Contrescene.",
+      "kind": "structure",
+      "certainty": "supported",
+      "text": "底本另列舞台短令，前有 Music.，末又见再上场、退场。中文用「过场」独立成段。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii3-ears-years",
+      "lemma": "He cupped his years",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "cupped 的拢手形与 years 中的 ears 声相接。译「把两只年耳拢成杯」，兼收拿杯与侧耳。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii3-bow-hapence",
+      "lemma": "bow on the hapence",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "印本文字两见证均作 bow，正文保向半便士弯腰。Gordon 转述 JJDA 笔记读 sow on 1/2 d，并据此猜测排印错字。钱币史证半便士有猪图，猪义留注，未用猜测更正底本。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii3-321",
+        "royal-mint-irish-free-state-321"
+      ]
+    },
+    {
+      "id": "ii3-scooped-animals",
+      "lemma": "he scooped the hens, hounds and horses biddy by bunny",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "皇家铸币博物馆列自由邦旧币母鸡、猎犬、马和野兔图案。动物可同时是柜上钱币与待救活物。正文留捞起动作，面值不添入故事。",
+      "source_ids": [
+        "joyce-fp",
+        "royal-mint-irish-free-state-321"
+      ]
+    },
+    {
+      "id": "ii3-covethand-cubid",
+      "lemma": "with an arc of his covethand, saved from the drohnings they might encounter, untill his cubid long, to hide in dry",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "捞动物、弧形手势、留干处与 cubid 让人联想到用肘尺量的方舟。译「一肘长」保手与尺度，未改名为诺亚。",
+      "source_ids": [
+        "joyce-fp",
+        "usccb-genesis-6-ark-321",
+        "gordon-ii3-321"
+      ]
+    },
+    {
+      "id": "ii3-reenter-ashe",
+      "lemma": "Reenter Ashe Junior. Peiwei toptip, nankeen pontdelounges. Gives fair day. Cheroot. Cheevio! Off.",
+      "kind": "structure",
+      "certainty": "proposal",
+      "text": "先再上场，后退场，中间用装束和致意短句。南京布保衣料，Peiwei 暂拟音，未据此立一处地名。",
+      "source_ids": [
+        "joyce-fp"
+      ]
     }
   ],
   "fw-ii3-327-01": [
