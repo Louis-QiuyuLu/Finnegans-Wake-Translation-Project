@@ -313,6 +313,145 @@
       "source_ids": [
         "joyce-fp"
       ]
+    },
+    {
+      "id": "ii3-311-orbit",
+      "lemma": "in the ambit of its orbit heaved a sink her sailer",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "ambit、orbit 叠环绕，heaved 带推举。sailor 能沉船，drainer 把酒喝干，两人并排，写法像号子贴上酒话。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii3-311-bass",
+      "lemma": "the basses brothers, those two theygottheres",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "basses 可听低音，也接下文呼巴斯酒。正文保酒名与低音，未核此处是否特指两位历史人物。",
+      "source_ids": [
+        "joyce-fp",
+        "miller-picture-letter-311"
+      ]
+    },
+    {
+      "id": "ii3-311-time",
+      "lemma": "it was note before he drew out the moddle of Kersse",
+      "kind": "syntax",
+      "certainty": "proposal",
+      "text": "long after、less after、note before、not before 反复试探起点。保时间词反拨，不替它排成先后确切的情节。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii3-311-capstan",
+      "lemma": "athwartships he buttonhaled the Norweeger's capstan",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "athwartships 指横过船身，capstan 是绞盘。buttonhaled 牵钮孔及拉拽，船上动作突然拿来穿扣。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii3-311-pencil",
+      "lemma": "the lobestir claw of his propencil",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "lobestir 可听 lobster，也像 lobe 加 stir，兼写耳垂。clue、wickser 像线头与灯芯。译文让铅笔像钳，仍在耳里寻线。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii3-efas-taem"
+      ]
+    },
+    {
+      "id": "ii3-311-safe",
+      "lemma": "the key of Efas-Taem",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Gordon 指 Efas-Taem 两半各倒写，成 safe、meat。合成 meat safe 是存肉柜。中文保假名和钥匙，另给柜义。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii3-efas-taem"
+      ]
+    },
+    {
+      "id": "ii3-311-barrels",
+      "lemma": "O, lord of the barrels, comer forth from Anow",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "Miller 将召桶主及后续埋葬读成酒馆中的礼仪重演。中文保来者祷声和对安娜的并列呼唤，人名所指仍悬。",
+      "source_ids": [
+        "joyce-fp",
+        "miller-picture-letter-311"
+      ]
+    },
+    {
+      "id": "ii3-311-thirst",
+      "lemma": "Link of a leadder, dubble in it, slake your thirdst thoughts awake",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "leadder 近 ladder 与 leader，dubble、thirdst 牵双重、第三及口渴。正文保攀梯、叠双和解渴。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii3-311-burial",
+      "lemma": "O Connibell, with mouth burial!",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "Miller 将此呼声与巴斯、奥康奈尔酒并读。正文保康尼贝尔拟名和以口为坟的动作，未坐实某款酒。",
+      "source_ids": [
+        "joyce-fp",
+        "miller-picture-letter-311"
+      ]
+    },
+    {
+      "id": "ii3-311-husband",
+      "lemma": "sagd he to the ship's husband",
+      "kind": "translation",
+      "certainty": "supported",
+      "text": "1906年下议院辩论称 ship’s husband 是管船之人，也明说该术语靠「船称她」成双关。結城英雄的日文研究提要称船舶管理人。正文译船家管事，婚配声留注。",
+      "source_ids": [
+        "joyce-fp",
+        "hansard-ships-husband-1906",
+        "yuki-wake-orientation-3"
+      ]
+    },
+    {
+      "id": "ii3-311-shoes",
+      "lemma": "a ketch or hook alive a suit and sowterkins",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "ketch 可指双桅船，也听近 catch。sowter 与鞋匠旧拼相连，尾巴 kins 像小称，正文暂取鞋匠娃。",
+      "source_ids": [
+        "joyce-fp",
+        "dsl-soutar-311"
+      ]
+    },
+    {
+      "id": "ii3-311-shop",
+      "lemma": "Ashe and Whitehead, closechop, successor to.",
+      "kind": "syntax",
+      "certainty": "proposal",
+      "text": "Volpone 将两名读成前任商号。原句 successor to 拖在末尾，中文用承续店业补清关系。closechop 仍可听近衣铺与剪。",
+      "source_ids": [
+        "joyce-fp",
+        "volpone-telecommunication-fw"
+      ]
+    },
+    {
+      "id": "ii3-311-fitting",
+      "lemma": "he tape the raw baste (paddin)",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "tape 可取量尺，baste 在裁缝可指粗疏缝合，也能牵肉食浇汁。下一词指衬垫，仍保原括号。",
+      "source_ids": [
+        "joyce-fp"
+      ]
     }
   ],
   "fw-ii3-315-01": [
