@@ -5282,6 +5282,122 @@
         "joyce-fp",
         "brooke-black-sheep-300"
       ]
+    },
+    {
+      "id": "ii2-301-rope",
+      "lemma": "taughtropes.",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "上页收在 tamquam，接 taughtropes 才落到绷紧的绳。taught 还带教学声，译「绷紧的教绳」，与上一页学写和算术回响。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-301-war",
+      "lemma": "Es war itwas in his priesterrite.",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "Es war 与 itwas 重说「曾是」，先德语，后缩合英语；priesterrite 合祭司与礼。正文保原德语开头，加中文复沓。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-301-fire",
+      "lemma": "this misbelieving feacemaker to his noncredible fancyflame",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "feacemaker 可听调停者、捏脸者，又带粪声；fancyflame 是幻想中的情火，也像心仪者。译文试留调停、污物和火的两端。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-301-sheep",
+      "lemma": "pray for blaablaablack sheep.",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "续第300页作者脚注改写的黑羊童谣。本页正文又把 baa 母音拉长，接祷告；只还原听感，不替角色补唱其余歌词。",
+      "source_ids": [
+        "joyce-fp",
+        "brooke-black-sheep-300"
+      ]
+    },
+    {
+      "id": "ii2-301-pen",
+      "lemma": "he would pen for her, he would pine for her",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "pen 执笔与 pine 消瘦、思慕组成近音对句；前面的 gentlemine、milady bread 同写身世和面包。两次为她并存。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-301-voice",
+      "lemma": "Ascription of the Active.",
+      "kind": "structure",
+      "certainty": "proposal",
+      "text": "左旁注夹在潦倒写与人物叠句之间，Active 兼主动语态及施事归责；稍后转为 Proscription of the Passive，两个同韵名词一归一禁。本页两条旁注位置照底本。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-301-trieste",
+      "lemma": "And trieste, ah trieste ate I my liver!",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "trieste 可联的里雅斯特及意大利语 triste（悲）。下文 Se non é vero son trovatore 改写以 se non è vero 起首的俗语；布鲁诺作品录有可参照的句子，trovatore 亦是威尔第歌剧标题。正文保地名、愁音与行吟说法，不指定乔伊斯所引版本。",
+      "source_ids": [
+        "joyce-fp",
+        "bruno-furori-301",
+        "verdi-trovatore-301"
+      ]
+    },
+    {
+      "id": "ii2-301-days",
+      "lemma": "All moanday, tearsday, wailsday, thumpsday, frightday, shatterday till the fear of the Law.",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "六个词依次套周一至周六的声形，给每一天添哀、泪、嚎、捶、惧、裂。收尾另说惧法；原文没有第七个 -day，译文照留六日。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii2-lgd15-282"
+      ]
+    },
+    {
+      "id": "ii2-301-wood",
+      "lemma": "his plankraft of shittim wood",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "英王钦定本《出埃及记》25:10 用 shittim wood 指造约柜的木料，现代 NIV 作 acacia wood。此处木料编成板筏；「什廷皂荚木」留音及常译木名，读者仍可在原词听见污语干扰。",
+      "source_ids": [
+        "joyce-fp",
+        "exodus-shittim-301"
+      ]
+    },
+    {
+      "id": "ii2-301-spring",
+      "lemma": "touch not the Cartesian spring!",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Cartesian 指笛卡尔，spring 可读泉与弹簧；和 artesian spring 仅近形，不能直接改成水文名词。USGS 所述承压水泉提供术语对照。译并留「笛卡尔承压泉」。",
+      "source_ids": [
+        "joyce-fp",
+        "usgs-artesian-spring-301"
+      ]
+    },
+    {
+      "id": "ii2-301-letter",
+      "lemma": "Dear old Erosmas.",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Erosmas 近 Erasmus，又拼入 Eros。Penmark 带 Denmark 与笔 mark 的近形，corner 也可回照作图角。原注按短札顺序保问候、旅地、地址、署名，未认定真有此信。",
+      "source_ids": [
+        "joyce-fp"
+      ]
     }
   ],
   "fw-ii2-303-01": [
