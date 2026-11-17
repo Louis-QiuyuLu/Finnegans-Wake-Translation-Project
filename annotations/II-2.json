@@ -5164,6 +5164,124 @@
       "source_ids": [
         "joyce-fp"
       ]
+    },
+    {
+      "id": "ii2-300-thrice",
+      "lemma": "since a foot made you an unmentionable, fakes!",
+      "kind": "structure",
+      "certainty": "proposal",
+      "text": "本页三次 You know，依次收在 fakes、hoax、carrotty 等称呼；中文逐次保发端、插叫和转折。unmentionable 一边说不可言，一边像旧称内衣。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-300-angle",
+      "lemma": "aequal to yoursell and wanigel to anglyother",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "等于自己与对别人斜成角，两样看法接前页几何。wanigel 可听不等之声，但 anglyother 又牵角，译文保方向，不定义数学量。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-300-birth",
+      "lemma": "Primanouriture and Ultimogeniture.",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Ultimogeniture 指幼子优先承继。Primanouriture 借相反的长子继承词形，却将其中一段扭向 nouriture、养育。译「长子先养，末子继承」，把两端的不对称留在旁注。",
+      "source_ids": [
+        "joyce-fp",
+        "blackstone-inheritance-300"
+      ]
+    },
+    {
+      "id": "ii2-300-sock",
+      "lemma": "sick us a sock with some sediment in it",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "sick、sock 与 sediment 相扣，湿脏袜里又装沉渣；darning 既可郑重补袜，也像发牢骚。译文保骂咳声及补袜。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-300-foster",
+      "lemma": "at the slidepage of de Vere Foster",
+      "kind": "culture",
+      "certainty": "proposal",
+      "text": "维尔·福斯特确曾设计上栏印范字、下栏留空的习字帖。slidepage 在此可见翻滑样页；未核对本段具体引用哪册或哪一课。",
+      "source_ids": [
+        "joyce-fp",
+        "dib-vere-foster-300"
+      ]
+    },
+    {
+      "id": "ii2-300-heart",
+      "lemma": "to fress up the rinnerung and to ate by hart",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "rinnerung 像记忆一词 Erinnerung，fress 又接吃，ate by hart 把 by heart 的背诵变成吃进心里。译保再起记忆、按心啃熟。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-300-contrast",
+      "lemma": "the booty of fight our Same with the holp of the bounty of food",
+      "kind": "structure",
+      "certainty": "proposal",
+      "text": "展平的底本一气连过 Other／Same；两侧各有 halp／holp、booty／bounty、fight／food。前说释放 mass，后说从 mess 去掉肥杂。中文保称谓及句法镜面对照。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii2-lgd15-282"
+      ]
+    },
+    {
+      "id": "ii2-300-hamilton",
+      "lemma": "their rovinghamilton selves",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "词形含 Hamilton，前接三重与螺旋，后面明说 quartos。汉密尔顿1840年代的论文确立由四个实数分量组成的四元数；此处保游转、图式与书籍尺寸，相互牵引，不以公式替原文。",
+      "source_ids": [
+        "joyce-fp",
+        "hamilton-quaternions-300"
+      ]
+    },
+    {
+      "id": "ii2-300-sturm",
+      "lemma": "No Sturm. No Drang.",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "No 把克林格剧名 Sturm und Drang 的两个德语词各自否定。旁注仍是「无狂飙。无突进。」让常用合名拆成两拍。",
+      "source_ids": [
+        "joyce-fp",
+        "klinger-sturm-drang-300"
+      ]
+    },
+    {
+      "id": "ii2-300-napier",
+      "lemma": "in his napier scrag stud out bursthright tamquam",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "纳皮尔《算筹术》有计数棒，常称纳皮尔骨；scrag 又写颈骨，兼见凸出。bursthright 可听迸出及生来权利，遥承继承旁注。tamquam 在页末只意为宛如，下页接绷紧的绳。",
+      "source_ids": [
+        "joyce-fp",
+        "smithsonian-napier-300",
+        "jjda-ii2-lgd15-282"
+      ]
+    },
+    {
+      "id": "ii2-300-black-sheep",
+      "lemma": "Bag bag blockcheap, have you any will?",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "童谣以咩声、黑羊和羊毛起问，这里改成袋、便宜货及遗嘱。保包裹与遗嘱语，连本页继承、次页咩咩黑羊。",
+      "source_ids": [
+        "joyce-fp",
+        "brooke-black-sheep-300"
+      ]
     }
   ],
   "fw-ii2-303-01": [
