@@ -3369,6 +3369,138 @@
       "source_ids": [
         "joyce-fp"
       ]
+    },
+    {
+      "id": "ii2-287-deva",
+      "lemma": "What the D.V. would I do that for?",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "先省写 D.V.，后复问作 Deva；口吻像 what the devil，Deva 又带神祇之名。「鬼事」「天魔事」留两次发问、两种声形，不把缩写展开成唯一释义。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-287-road",
+      "lemma": "sknow royol road to Puddlin",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "普罗克洛斯转述欧几里得答托勒密，学几何无王家大道。此处把 royol road 接到形似都柏林又像泥水动作的 Puddlin，紧接作图取泥。普罗克洛斯记为传闻。",
+      "source_ids": [
+        "joyce-fp",
+        "proclus-royal-road-287"
+      ]
+    },
+    {
+      "id": "ii2-287-mud",
+      "lemma": "Anny liffle mud which cometh out of Mam",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "liffle 外形接近 little，也令人听出 Liffey。Mam 先可作母亲称呼，且留大写原形；未在正文指定某条河或某一处泥源。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-287-locus",
+      "lemma": "a locus for an alp",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "locus 可作几何轨迹，也可作地点；alp 近高山，下文的 howlth 可牵都柏林 Howth，bayrings 兼湾与方位。原文先取一个 O，再开圆规作第二个 O，尚未交代整套构图。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii2-lgd15-282"
+      ]
+    },
+    {
+      "id": "ii2-287-brothers",
+      "lemma": "I cain but are you able?",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "can/able 的能力问答藏 Cain/Abel 两兄弟，seth off 又在出发一语中插入 Seth。译句三处都留人名声，前两处仍问会与能。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-287-alpha",
+      "lemma": "to be called a but pronounced olfa",
+      "kind": "structure",
+      "certainty": "proposal",
+      "text": "底本写 a，JJDA 第十五稿此处用希腊小写 α。中文按底本保 a 与 olfa，字名和读法各从原句；紧随的啊与 O 也逐一保留。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii2-lgd15-282"
+      ]
+    },
+    {
+      "id": "ii2-287-flesh-pots",
+      "lemma": "sedentes in letitiae super ollas carnium",
+      "kind": "allusion",
+      "certainty": "supported",
+      "text": "拉丁《出埃及记》16:3 用同一组肉锅词写以色列人追忆在埃及吃饱的日子。乔伊斯改成人坐而欢喜，并把场景带往卢泰西亚；不把引语复原成经文全文。",
+      "source_ids": [
+        "joyce-fp",
+        "vulgate-exodus16-3-287"
+      ]
+    },
+    {
+      "id": "ii2-287-lutetia",
+      "lemma": "situm lutetiae",
+      "kind": "culture",
+      "certainty": "supported",
+      "text": "Lutetia 为古罗马时代巴黎旧名。前面 letitiae 与 lutetiae 外形相似，一处关乎欢喜，一处落在地势；「卢泰西亚」保旧地名，正文不直接写巴黎。",
+      "source_ids": [
+        "joyce-fp",
+        "paris-catacombes-lutetia-287"
+      ]
+    },
+    {
+      "id": "ii2-287-flamens",
+      "lemma": "antiquissimam flaminum amborium Jordani et Jambaptistae mentibus revolvamus sapientiam",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "flaminum 是祭司一词 flamen 的复数属格，也与河流 flumen 近形；后接约旦和变形的施洗者名。译作「河祭司」兼取两面。amborium 按两位合读；第十五稿写 amborum，底本异形保留。",
+      "source_ids": [
+        "joyce-fp",
+        "lewis-short-flamen-287",
+        "lewis-short-flumen-287",
+        "jjda-ii2-lgd15-282"
+      ]
+    },
+    {
+      "id": "ii2-287-banks",
+      "lemma": "omnem demun amnem ripis rivalibus amplecti",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "rivalis 既可指用同一道水的人，也可指对手。ripis 与 rivalibus 连写，译成争水两岸；保抱河动作，句法只取一读。底本 demun 与稿本 demum 各存。",
+      "source_ids": [
+        "joyce-fp",
+        "lewis-short-rivalis-287",
+        "jjda-ii2-lgd15-282"
+      ]
+    },
+    {
+      "id": "ii2-287-flow",
+      "lemma": "eadem quae ex aggere fututa fuere iterum inter alveum fore futura",
+      "kind": "syntax",
+      "certainty": "proposal",
+      "text": "fututa 与 futura 近形反复，前者带交媾，后者转到未来；fuere 和 fore 又牵过去与将来。底本作 inter，稿本作 intra，正文保河床之间和动作回返。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii2-lgd15-282"
+      ]
+    },
+    {
+      "id": "ii2-287-web",
+      "lemma": "Will you walk into my wavetrap? said the spiter to the shy.",
+      "kind": "allusion",
+      "certainty": "supported",
+      "text": "玛丽·豪伊特《蜘蛛与苍蝇》首句的蜘蛛邀苍蝇进客厅。乔伊斯保邀请句式，改作浪网，又把两物写成 spiter、shy；译为唾蛛、怯蝇。",
+      "source_ids": [
+        "joyce-fp",
+        "mary-howitt-spider-fly-287"
+      ]
     }
   ],
   "fw-ii2-288-01": [
