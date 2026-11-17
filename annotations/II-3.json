@@ -859,6 +859,69 @@
       ]
     },
     {
+      "id": "ii3-roalls-davors",
+      "lemma": "roalls davors",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "此处接上页 his famas，仍属一语。两词可听作 royal favours 的变声，译作「罗尔厚恩」，兼留拟音与恩惠义。roalls 是否还指车名或人物，待证。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii3-l39ma-315"
+      ]
+    },
+    {
+      "id": "ii3-cradler-stetched",
+      "lemma": "Diddled he daddle a drop of the cradler on delight mebold laddy was stetched?",
+      "kind": "sound",
+      "certainty": "uncertain",
+      "text": "Diddled、daddle、drop 连敲 d 音，译文用两层「晃」接续。cradler 留摇篮与酒滴并置，stetched 暂取伸展。两动作怎样嵌套，仍难断。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii3-knit-wear",
+      "lemma": "Knit wear?",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "两词合听可成 knitwear（针织衣），拆开后 wear 又近 where。中文用两声短问接回裁缝口吻。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii3-ducks-drills",
+      "lemma": "his ducks fore his drills",
+      "kind": "wordplay",
+      "certainty": "supported",
+      "text": "旧服装词典列 duck 为结实平织布，drilling 为厚斜纹布。两词与里衬同现，支持布料义。中文借「鸭布」留 duck 的动物词形，drill 的操练或钻孔义未入正文。",
+      "source_ids": [
+        "joyce-fp",
+        "baker-mens-wear-duck-drilling"
+      ]
+    },
+    {
+      "id": "ii3-brass-rap",
+      "lemma": "forgiving a brass rap",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Hotten 记 rap 可指半便士，并列不值一文的俗语。本句与 tokens 同现，暂把 forgiving 听作免掉一枚小钱。面额与敲击双关仍存疑。",
+      "source_ids": [
+        "joyce-fp",
+        "hotten-slang-rap"
+      ]
+    },
+    {
+      "id": "ii3-length-short-shift",
+      "lemma": "sneither a whole length nor a short shift",
+      "kind": "syntax",
+      "certainty": "uncertain",
+      "text": "全长与短衫相对，sneither 扭写 neither。暂把 so full 接在两件之后，保留「都没这么足」的比较口气。具体衡量哪件衣料，原句未说清。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
       "id": "ii3-shufflebotham",
       "lemma": "Shufflebotham",
       "kind": "allusion",
