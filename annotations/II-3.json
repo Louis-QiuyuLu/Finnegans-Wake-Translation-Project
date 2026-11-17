@@ -1365,6 +1365,176 @@
         "joyce-fp",
         "mink-gazetteer-316"
       ]
+    },
+    {
+      "id": "ii3-sell-me-gundy",
+      "lemma": "So sell me gundy",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "JJDA 第四张笔记表有 Sel me gundy!，回链316.33。合读近菜名 salmagundi，邻句也确在点食。中文留「卖我冈迪」，让叫卖和菜名两层并响。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-sheet4-gundy-316",
+        "mount-vernon-salamongundy"
+      ]
+    },
+    {
+      "id": "ii3-waging-cappon",
+      "lemma": "the now waging cappon",
+      "kind": "wordplay",
+      "certainty": "uncertain",
+      "text": "waging 可牵工钱，也可听争战；cappon 近 capon，又可朝 captain 听。正文保「卡蓬」与挣工钱一层，身份待定。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii3-til-dennis-jantar",
+      "lemma": "til Dennis, for this jantar (and let the dobblins roast perus,)",
+      "kind": "wordplay",
+      "certainty": "supported",
+      "text": "JJDA 笔记分别为 jantar 录晚饭，为 peru 录火鸡，回链316.36与317.01。正文译「晚饭」「秘鲁火鸡」，兼留国名回声。括号在底本跨页。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-vi-b46-food-song-317"
+      ]
+    },
+    {
+      "id": "ii3-stinger",
+      "lemma": "or a stinger, he sagd, t. d.",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Bullock 1917 年酒谱印页47有同名调酒，用白兰地与白薄荷酒。这里邻接点食及后文酒语，正文取「刺口酒」。配方、缩记 t. d. 与价格仍待证。",
+      "source_ids": [
+        "joyce-fp",
+        "bullock-stinger-1917"
+      ]
+    },
+    {
+      "id": "ii3-doroughbread",
+      "lemma": "a doroughbread kennedy's",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "doroughbread 可把 dough、bread 与 thoroughbred 并听。Mink 在317.01列都柏林面包商 Peter Kennedy。正文取「肯尼迪的纯种面包」，未凭地名录认定本句货品。",
+      "source_ids": [
+        "joyce-fp",
+        "mink-gazetteer-317"
+      ]
+    },
+    {
+      "id": "ii3-soured-tipple",
+      "lemma": "when I'm soured to the tipple you can sink me lead",
+      "kind": "wordplay",
+      "certainty": "uncertain",
+      "text": "喝酒、喝酸与铅坠下沉同句。译文将「下水」借给铅坠口气。soured 是否另藏专名及酒类，待查。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii3-tomtartarum",
+      "lemma": "a pusspull of tomtartarum",
+      "kind": "wordplay",
+      "certainty": "uncertain",
+      "text": "工作稿 V 层较短，作 a pull of tamtartarum。现本文字多出 puss 及换音，保嘬一口与混成酒名，未把拟名登记为真品牌。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii3-mad5-food-317"
+      ]
+    },
+    {
+      "id": "ii3-allkey-dallkey",
+      "lemma": "Allkey dallkey",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "语头可听成应允，尾音近 Dalkey。Mink 在317.05录 Dalkey。正文用「全开尔，达尔基」留两拍，没有另加钥匙情节。",
+      "source_ids": [
+        "joyce-fp",
+        "mink-gazetteer-317"
+      ]
+    },
+    {
+      "id": "ii3-sealer-solder",
+      "lemma": "tolk sealer's solder into tankar's tolder",
+      "kind": "sound",
+      "certainty": "uncertain",
+      "text": "tolk／tolder 夹住 sealer／solder，像说话也像焊接。tankar 还近盛酒器词形。正文以焊锡和酒罐搭接，留海豹字面。器械与双关指向仍待判。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii3-cater-million",
+      "lemma": "my cater million falls to you",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "million falls 可把欢迎语 míle fáilte 的声形拗入数目，用「四百万声欢迎」接后句食槽招呼。四数及具体祝辞为暂读。",
+      "source_ids": [
+        "joyce-fp",
+        "teanglann-failte"
+      ]
+    },
+    {
+      "id": "ii3-hombreyhambrey",
+      "lemma": "Hombreyhambrey wilcomer",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "西班牙语 hombre 与 hambre 可同响。wilcomer 又近欢迎声和西班牙语 comer 的进食义。正文保洪布雷拟音、饥肠与来吃。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii3-sand",
+      "lemma": "he sure had the most sand",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "sand 可听作胆量，也留沙粒形象。译文保「胆气也最大」，下文鱼丸与配料仍按招呼菜式处理。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii3-gombolier",
+      "lemma": "For a dan of a ven of a fin of a son of a gun of a gombolier.",
+      "kind": "allusion",
+      "certainty": "supported",
+      "text": "JJDA 笔记317.14回链摘〈The Son of a Gambolier〉多次重复 son of a 的唱词。中文从祖辈唱到后代，以「生的」逐个相接，留枪、郎、鳍、凡、丹间的变声。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-vi-b46-food-song-317"
+      ]
+    },
+    {
+      "id": "ii3-shackleton-sulten",
+      "lemma": "Shackleton Sulten",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "丹麦词典列 sulten 为饥饿。贴近催上菜处，译作「沙克尔顿饿汉」。Shackleton 指向探险家、磨坊家族或别处，名字暂沿。",
+      "source_ids": [
+        "joyce-fp",
+        "ordnet-sulten-317"
+      ]
+    },
+    {
+      "id": "ii3-heeling-toeing",
+      "lemma": "Waldemar was heeling it and Maldemaer was toeing it",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "两姓名互相倒影，heel、toe 对举，也容船体倾侧的回声。中文保脚跟与脚尖，未指定乐舞或航行动作。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii3-fare-wehrn",
+      "lemma": "Till they plied him behaste on the fare. Say wehrn!",
+      "kind": "syntax",
+      "certainty": "uncertain",
+      "text": "fare 接吃食，也可牵价钱或行程。先取催用饭，wehrn 暂从 when 的声形译「几时」，未定谁催谁答。",
+      "source_ids": [
+        "joyce-fp"
+      ]
     }
   ],
   "fw-ii3-321-01": [

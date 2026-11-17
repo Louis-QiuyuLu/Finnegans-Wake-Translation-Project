@@ -190,6 +190,7 @@
 - 2026-11-17 定点修订 II.3 315.09至315.27上半行，补11注、重订2注。续核315.27同一行 And he asked from him，见 reports/reviews/2026-11-17-ii3-315-09-27.r0.md。
 - 2026-11-17 定点修订 II.3 315.27后半行至316.10，补13注、重订2注。续核316.11 Good marrams and good merrymills，见 reports/reviews/2026-11-17-ii3-315-27-316-10.r0.md。
 - 2026-11-17 定点修订 II.3 316.11至316.33前半行，补13注。续核316.33 So sell me gundy，见 reports/reviews/2026-11-17-ii3-316-11-33.r0.md。
+- 2026-11-17 定点修订 II.3 316.33后半行至317.21，补16注。续核317.22 Nohow did he kersse，见 reports/reviews/2026-11-17-ii3-316-33-317-21.r0.md。
 
 ## 下次如何继续
 
