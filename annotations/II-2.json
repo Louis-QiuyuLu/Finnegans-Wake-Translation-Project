@@ -6088,6 +6088,134 @@
       "source_ids": [
         "joyce-fp"
       ]
+    },
+    {
+      "id": "ii2-307-visit",
+      "lemma": "Visit to Guinness' Brewery",
+      "kind": "structure",
+      "certainty": "proposal",
+      "text": "visit 承第306页末不定冠词 A。正文跨页合成访厂习作。诺亚、柏拉图另列左旁注。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-307-animus",
+      "lemma": "Co-Education of Animus and Marius. Anima Wholly Desirable?",
+      "kind": "structure",
+      "certainty": "proposal",
+      "text": "稿段英文把左旁注 Marius 插入题中。合读正文只有 Animus 和 Anima 并列，问共同受教是否全然可取。译文保两名与旁注分栏。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii2-306-corrections"
+      ]
+    },
+    {
+      "id": "ii2-307-clontarf",
+      "lemma": "What Happened at Diogenes. Clontarf?",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "第欧根尼另居左旁注。题目问克朗塔夫发生何事。《阿尔斯特编年史》U1014.2 记布赖恩等赴都柏林作战及其阵亡，可供对读。该条未给克朗塔夫地名。",
+      "source_ids": [
+        "joyce-fp",
+        "celt-annals-ulster-1014"
+      ]
+    },
+    {
+      "id": "ii2-307-pledge",
+      "lemma": "the Pledge or the Meditations of Two Young",
+      "kind": "syntax",
+      "certainty": "proposal",
+      "text": "or 可接同一篇习作的副题。两位年轻老姑娘故意并置年龄张力，亚伯拉罕仍单列旁注。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii2-306-corrections"
+      ]
+    },
+    {
+      "id": "ii2-307-circus",
+      "lemma": "Hengler's Circus Entertainment",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "爱尔兰国家图书馆目录著录 Hengler’s Circus 周年节目单，与十九世纪都柏林相关。只核题名，未将本题定为目录所指场次。",
+      "source_ids": [
+        "joyce-fp",
+        "nli-henglers-circus"
+      ]
+    },
+    {
+      "id": "ii2-307-ants",
+      "lemma": "Grasshopper and the Ant",
+      "kind": "allusion",
+      "certainty": "supported",
+      "text": "美国国会图书馆所载英译写蚱蜢向存粮的蚂蚁讨食。乔伊斯给的写作形式是致友人的闲谈信，正文保留其转述框架。",
+      "source_ids": [
+        "joyce-fp",
+        "loc-ants-grasshopper"
+      ]
+    },
+    {
+      "id": "ii2-307-spelling",
+      "lemma": "Should Spelling?",
+      "kind": "syntax",
+      "certainty": "proposal",
+      "text": "Faded Page 与 JJDA 所见均止于 Spelling?，题目故意缺一截似的。译作「拼写该不该？」，保留无宾语断问。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii2-306-corrections"
+      ]
+    },
+    {
+      "id": "ii2-307-bean",
+      "lemma": "Jests and the Beastalk",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "Jacobs 所录旧童话题名是 Jack and the Beanstalk。原注改 Jack 为 Jests，豆茎变作带 beast 字形的 Beastalk。「笑克」兼拟名与笑，「兽豆茎」保变形。",
+      "source_ids": [
+        "joyce-fp",
+        "jacobs-jack-beanstalk-1890"
+      ]
+    },
+    {
+      "id": "ii2-307-whale",
+      "lemma": "Wherry like the whaled prophet",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "《约拿书》2:1–2 写大鱼吞先知，先知从鱼腹祈祷。乔伊斯写 whaled，把鲸化成动作。Wherry 可听近 very，也可作小艇名，正文两层并留。",
+      "source_ids": [
+        "joyce-fp",
+        "usccb-jonah-2"
+      ]
+    },
+    {
+      "id": "ii2-307-broth",
+      "lemma": "toglieresti in brodoall",
+      "kind": "wordplay",
+      "certainty": "uncertain",
+      "text": "in brodo 保留汤中声形，brodo 后贴英文 all。toglieresti 具体构词和是否暗指菜名待查，暂按声译。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-307-eu",
+      "lemma": "Eh, Monsieur? Où, Monsieur? Eu, Monsieur? Nenni No, Monsieur!",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "原注按 Eh、Où、Eu 连问，再用 Nenni No 复重否定。译文逐声推进，正文仍留 Eu，免先填实残题。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-307-hay",
+      "lemma": "Ere we hit the hay, brothers, let's have that response to prayer!",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "hit the hay 是就寝口语。译文用睡草铺，留口语里的草；祷词应答再和下一页开饭前的齐声衔接。",
+      "source_ids": [
+        "joyce-fp"
+      ]
     }
   ]
 }
