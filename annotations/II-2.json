@@ -4067,6 +4067,133 @@
         "joyce-fp",
         "ashton-hat-ballad-291"
       ]
+    },
+    {
+      "id": "ii2-292-vae",
+      "lemma": "Vae Vinctis",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "李维《罗马史》5.48.9 记高卢首领争赎金秤重时发出 vae victis，意为败者有祸。底本插 n，可联读 vinctis「受缚者」。中文兼保败、缚，未将正文改写作古史叙事。",
+      "source_ids": [
+        "joyce-fp",
+        "livy-vae-victis-292"
+      ]
+    },
+    {
+      "id": "ii2-292-lamoor",
+      "lemma": "what lamoor that of gentle breast rathe is intaken",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "lamoor 可听法语 l’amour，也带情事的追拿语气；rathe 早或急之意接 intaken。中文暂按从柔软心胸急取的爱，保条件句未稳的势头。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-292-magazine",
+      "lemma": "the Saint Lubbock's Day number of that most improving of roundshows",
+      "kind": "wordplay",
+      "certainty": "uncertain",
+      "text": "number 同题名及新版相连，兼期号与数；roundshows 又可想象巡回演出。译文不编造刊名出处；diorems 保图表读法，节日名照译。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-292-song",
+      "lemma": "più la gonna è mobile",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "皮亚韦写的《弄臣》第三幕第二场，公爵唱起 La donna è mobile。乔伊斯改 donna 为 gonna（裙子），还添 più。旧译只留女人善变，今留裙子转动及「更」。",
+      "source_ids": [
+        "joyce-fp",
+        "piave-rigoletto-292"
+      ]
+    },
+    {
+      "id": "ii2-292-logic",
+      "lemma": "by cows ∵ man, in shirt, is how he is più la gonna è mobile and ∴ they wonet do ut",
+      "kind": "structure",
+      "certainty": "proposal",
+      "text": "by cows 可听 because，又保牛。底本用 ∵ 和 ∴ 连起看似推论的玩语；JJDA 第十五稿转录在这两个位置显示 Q 和斜线。中文照底本符号、衫裙对举及否定，不把它改成正常逻辑式。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii2-lgd15-282"
+      ]
+    },
+    {
+      "id": "ii2-292-thoughtsam",
+      "lemma": "his house of thoughtsam",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "thoughtsam 像 thought 与 flotsam 叠写，紧接 jetsam，抛弃之物也可回漂。中文留屋、漂思及抛海物；不将海漂只释为头脑垃圾。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-292-convolvuli",
+      "lemma": "convolvuli of times lost or strayed",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "convolvuli 可联旋花与卷曲回旋，稍后 convolvulis 又折回自身。译作旋花旋回，与落失时、荒地、掉队舌头并列，未把拉丁外形定作正式格位。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-292-future",
+      "lemma": "beaushelled à la Mer pharahead into faturity",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "贝壳、法语 à la Mer 及 pharahead 把海、法老声与朝前叠在一处。faturity 近 future 与 maturity，译「未熟未来」，同后文新东西旧词交替并读。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-292-duplex",
+      "lemma": "the swiftshut scareyss of our pupilteachertaut duplex",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "swiftshut、scareyss 留急闭与受惊眼声；pupilteachertaut 将学生、教师与绷紧、taught 同聚。正文试留双联及闭眼，不指定为某套仪器。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii2-lgd15-282"
+      ]
+    },
+    {
+      "id": "ii2-292-charge",
+      "lemma": "in half a sylb, helf a solb, holf a salb onward",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "丁尼生《轻骑兵冲锋》首两行三复半里格接向前。这里三次半随元音滑动，里格退到音节，中文保三拍及「往前」。",
+      "source_ids": [
+        "joyce-fp",
+        "tennyson-light-brigade-292"
+      ]
+    },
+    {
+      "id": "ii2-292-twins",
+      "lemma": "Plutonic loveliaks twinnt Platonic yearlings",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "并列冥府／普路托声与柏拉图声，yearlings 写初岁者，twinnt 作孪缀。「恋链」参读第十五稿 lovelinks；底本仍为 loveliaks，旧读爱恋者亦存。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii2-lgd15-282"
+      ]
+    },
+    {
+      "id": "ii2-292-line",
+      "lemma": "in undivided reawlity draw the line somewhawre)",
+      "kind": "structure",
+      "certainty": "proposal",
+      "text": "draw the line 是划界惯语，又为下页作图预备；undivided 遂与划线矛盾。底本括号在句尾，回扣第287页打开的插叙；第十五稿在 how 后提前收括号，成稿从底本。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii2-lgd15-282"
+      ]
     }
   ],
   "fw-ii2-293-01": [
