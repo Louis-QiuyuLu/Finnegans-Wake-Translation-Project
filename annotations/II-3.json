@@ -4058,9 +4058,10 @@
       "lemma": "it was dim upon the floods only and there was day on all the ground",
       "kind": "allusion",
       "certainty": "proposal",
-      "text": "《创世记》1.2–5 并置深渊昏暗、水面与昼夜，《出埃及记》10.22–23 划开暗地和有光的住处。两处供句法和景象对照；原句把暗水与亮地分开，中文照此。",
+      "text": "《士师记》6.40 的「唯独……，而全地……」及句尾 all the ground 最贴此句，原文将羊毛与露水变作暗水与亮地。《创世记》1.2–5 和《出埃及记》10.22–23 所见昏暗与光只列主题对照。",
       "source_ids": [
         "joyce-fp",
+        "kjv-judges-fleece-331",
         "kjv-genesis-light-330",
         "kjv-exodus-dark-330"
       ]
@@ -4165,6 +4166,208 @@
       "source_ids": [
         "joyce-fp",
         "gordon-ii3-330"
+      ]
+    },
+    {
+      "id": "ii3-331-poppa",
+      "lemma": "And where was hunty, poppa the gun?",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "Halliwell 辑童谣第 CCCXCVI 首写爸爸出门打猎。Gordon 据此读跨页问句。原作把打猎、爸爸与枪名拆开再拼合，译「猎猎人上哪儿了，枪爸爸？」。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii3-331",
+        "halliwell-baby-bunting-331"
+      ]
+    },
+    {
+      "id": "ii3-331-skyless",
+      "lemma": "Pointing up to skyless heaven like the spoon out of sergeantmajor's tay",
+      "kind": "syntax",
+      "certainty": "proposal",
+      "text": "分词开句缺显名主语，承前枪，也可指持枪者。中文沿用无遮饰的「朝无天的天上指」，保一把茶勺的突转。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii3-331"
+      ]
+    },
+    {
+      "id": "ii3-331-altared",
+      "lemma": "her faiths is altared",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "altared 贴 altered，又有 altar 的祭坛。译「信誓上了祭坛，改了样」，让信仰、婚誓与更改同起。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii3-331-liamstone",
+      "lemma": "liamstone deaf do his part",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "《公祷书》婚誓有 till death us do part。Gordon 还引 Mink 联想塔拉 Lia Fáil；爱尔兰遗产机构记当地立石及其鸣叫传说。原文改 deaf，译「哑石利亚姆至死拆散这对」，塔拉对应存疑。",
+      "source_ids": [
+        "joyce-fp",
+        "bcp-matrimony-318",
+        "gordon-ii3-331",
+        "heritage-tara-liafail-331"
+      ]
+    },
+    {
+      "id": "ii3-331-whipples",
+      "lemma": "a windtreetop whipples the damp off the mourning",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "whipples 可让鞭打、哨音和耳语靠拢。mourning 又近 morning；译「唿哨吹去晨丧的湿」保树梢风动与晨／丧。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii3-331"
+      ]
+    },
+    {
+      "id": "ii3-331-wellasits",
+      "lemma": "tellusit allasif wellasits end",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "tell us it 与 all’s well that ends well 一类的收场语互相卷入。译「把事情全告诉咱，好像收尾便算好」；未把俗套收场判定为特定剧本引文。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii3-331-tulip",
+      "lemma": "The threelegged man and the tulippied dewydress",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "Gordon 读为三腿与郁金香含露两边相对，并指出身体暗示。译「三腿汉与郁金露衣」，保拟物两名与短句突然点题。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii3-331"
+      ]
+    },
+    {
+      "id": "ii3-331-dance",
+      "lemma": "this isn't the polkar, catch as you cancan when high land fling",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "polka、cancan 和 Highland fling 挤在捉与跳的指令里。译文同时留波尔卡、康康、高地舞，又保 catch as you can 的急口。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii3-331-trisexnone",
+      "lemma": "in the names of the balder and of the sol and of the hollichrost, ogsowearit, trisexnone",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "《公祷书》婚礼套语列父、子、圣灵。此处三个名号拆换，balder、sol、hollichrost 还能引向北欧神名、太阳与十字；译「秃父、太阳儿、圣十字」，神名所指未坐实。",
+      "source_ids": [
+        "joyce-fp",
+        "bcp-matrimony-318"
+      ]
+    },
+    {
+      "id": "ii3-331-delude",
+      "lemma": "the high places of Delude of Isreal",
+      "kind": "sound",
+      "certainty": "uncertain",
+      "text": "Gordon 将 Delude 同 de Lawd 联系，原文还可见 delude，并列高处、以色列、都柏林老丘及维肯。正文音译，未把它定位在单一地图。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii3-331"
+      ]
+    },
+    {
+      "id": "ii3-331-tarns",
+      "lemma": "tarns, thwaites and thorpes, withes, tofts and fosses, fells, haughs and shaws, lunds, garths and dales",
+      "kind": "culture",
+      "certainty": "proposal",
+      "text": "地貌、村宅、树木与围地三词一组。苏格兰语词典可核 haugh 为河畔平地、shaw 为小林。译文按原四组排列，保山湖至山谷的地貌跨度。",
+      "source_ids": [
+        "joyce-fp",
+        "dsl-haugh-331",
+        "dsl-shaw-331"
+      ]
+    },
+    {
+      "id": "ii3-331-myrio",
+      "lemma": "the myrioheartzed with toroidal coil",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Gordon 从声音联到频率和线圈。heart 与 hertz 相搅，myrio 近万数与无数。译「万赫兹心套一环形线圈」，此处数词只是拟声读法。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii3-331"
+      ]
+    },
+    {
+      "id": "ii3-331-eira",
+      "lemma": "eira area round wantanajocky",
+      "kind": "culture",
+      "certainty": "proposal",
+      "text": "赫尔辛基市资料可核 Eira 区及 Vantaanjoki 河。原词形近二名，正文保拟名「埃拉」「万塔纳约基」；不把 round 当实地位置关系。",
+      "source_ids": [
+        "joyce-fp",
+        "helsinki-eira-331",
+        "helsinki-vantaa-331"
+      ]
+    },
+    {
+      "id": "ii3-331-gage",
+      "lemma": "Big Bil Brine Borumoter first took his gage",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Gordon 并听气压表、量度与凝视，也可听见 Brian Boru。译「布赖恩·博鲁气压计」「瞧量」，同时让人、气象器与视线入句。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii3-331"
+      ]
+    },
+    {
+      "id": "ii3-331-crane",
+      "lemma": "lil lolly lavvander waader since when capriole legs covets limbs of a crane",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "《青年艺术家的画像》第四章写涉水者小腿如鹤、望向海面，斯蒂芬注视她。Gordon 以此解 gage／gaze。译「薰衣涉水儿」「羡慕鹤长腿」，气味一层仍联系下句。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii3-331",
+        "joyce-portrait-crane-331"
+      ]
+    },
+    {
+      "id": "ii3-331-neuhumor",
+      "lemma": "laetification of disgeneration by neuhumorisation of our kristianiasation",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Gordon 并读一代人欢欣、新添幽默及基督教化；kristianiasation 也露出 Kristiania。译「克里斯蒂亚尼亚化的新谐默」「蜕代」，保拟地名和祷词口气。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii3-331"
+      ]
+    },
+    {
+      "id": "ii3-331-dew",
+      "lemma": "the dew on the flower of the fleets",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "《士师记》6.36–40 写基甸以羊毛和满地露水两求征兆。Gordon 又联系《尤利西斯·太阳神牛》的露水、羊毛读法；本轮未取得对应原页。译文保本页舰队与七层连缀。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii3-331",
+        "kjv-judges-fleece-331"
+      ]
+    },
+    {
+      "id": "ii3-331-borneholm",
+      "lemma": "of the wild main from Borneholm has jest come to crown",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "博恩霍尔姆当地资料载其位于波罗的海。Borneholm 近 Bornholm，jest 又近 just。沿原语序让地名挂在海景末端，以「刚好加冕，刚好开个玩笑」留下尾响。",
+      "source_ids": [
+        "joyce-fp",
+        "bornholm-baltic-331"
       ]
     }
   ],
