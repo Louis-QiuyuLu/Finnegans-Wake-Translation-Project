@@ -5398,6 +5398,131 @@
       "source_ids": [
         "joyce-fp"
       ]
+    },
+    {
+      "id": "ii2-302-candle",
+      "lemma": "my pascol's kondyl",
+      "kind": "wordplay",
+      "certainty": "uncertain",
+      "text": "pascol 近 paschal，kondyl 连着借物和敷药钱。正文暂沿旧译「帕斯卡的烛台」。节期、烛台或人名能否并读，待查。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-302-apology",
+      "lemma": "best apolojigs",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "apologies 接上舞步 jig。后面 guerdon 保留报偿口气，听来像一面致歉、一面讨赏。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-302-thirst",
+      "lemma": "a capital Tea for Thirst",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Tea 与字母 T 同音，Thirst 也以大写 T 起头。一句兼说写字与喝茶解渴。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-302-buvard",
+      "lemma": "Buvard to dear Picuchet. Blott.",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "福楼拜第一章写布瓦尔与佩居谢互见帽内姓名。这里两名均变形，Buvard 又是法语吸墨纸，接下句墨斑。帽与书写可相照。",
+      "source_ids": [
+        "joyce-fp",
+        "flaubert-bouvard-conard",
+        "cnrtl-eponge-buvard"
+      ]
+    },
+    {
+      "id": "ii2-302-pen",
+      "lemma": "bifurking calamum in his bolsillos",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "bifurking 带叉分声形，calamum 可作拉丁语芦管笔宾格。句末 bolsillos 近西班牙语口袋。先取抓笔动作，再接签字与戏写。",
+      "source_ids": [
+        "joyce-fp",
+        "logeion-calamus-302"
+      ]
+    },
+    {
+      "id": "ii2-302-key",
+      "lemma": "The Key Signature.",
+      "kind": "structure",
+      "certainty": "proposal",
+      "text": "旁注用音乐术语「调号」。正文正写签字，后有 key 和末行。调号、签名与钥匙互照，尚无证据指定实际曲调。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-302-ear",
+      "lemma": "Ohr for oral, key for crib",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "德语 Ohr 是耳，oral 指口头。key 与 crib 可指解题线索与小抄，又回照旁注调号和芝麻开门。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-302-post",
+      "lemma": "And i Romain, hup u bn gd grl.",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "落款把 remain 写近 Romain，后半仿省字急写，仍可听见望对方当乖女孩的口气。正文保留简札节拍。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-302-dice",
+      "lemma": "Two dies of one rafflement.",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "dies 可借 dice 听成两颗骰子，又保有模具字义。后句立刻盖印分寄，骰戏和印制相挨。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-302-macbeth",
+      "lemma": "Macbeths Jerseys knacking spots of the Plumpduffs Pants.",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "《麦克白》5.1 逐斑，5.8 麦克白与麦克德夫交锋。此处借队衣、球裤和打飞斑点改写成赛场口吻。",
+      "source_ids": [
+        "joyce-fp",
+        "folger-macbeth-play"
+      ]
+    },
+    {
+      "id": "ii2-302-lisp",
+      "lemma": "Lifp year fends you all and moe",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "Lifp 叠 lisp 与 leap year。后列多处用 f 换 s，像口齿漏风，也像旧式长 s 字形。中文用叠音替补。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-302-saens",
+      "lemma": "San holypolypools.",
+      "kind": "allusion",
+      "certainty": "uncertain",
+      "text": "音形可牵到作曲家圣桑。holy、pools 仍露在词面。法国国家图书馆目录可核姓名，所指曲目待考。",
+      "source_ids": [
+        "joyce-fp",
+        "bnf-saint-saens-samson"
+      ]
     }
   ],
   "fw-ii2-303-01": [
