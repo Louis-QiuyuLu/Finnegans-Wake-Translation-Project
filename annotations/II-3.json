@@ -593,6 +593,133 @@
         "joyce-fp",
         "rollco-livery-312"
       ]
+    },
+    {
+      "id": "ii3-313-trades",
+      "lemma": "girdlers, mercers, cordwainers and first, and not last, the weavers.",
+      "kind": "structure",
+      "certainty": "proposal",
+      "text": "束带匠、布料商、皮鞋匠接上页箭弓匠。ROLLCO 分列相关行业。织工在列尾却说 first、not last。译文照留这句轻重倒转。",
+      "source_ids": [
+        "joyce-fp",
+        "rollco-livery-312"
+      ]
+    },
+    {
+      "id": "ii3-313-holder",
+      "lemma": "Innholder, upholder.",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "两词共用 holder。ROLLCO 的两个行会名称各自存在，常义可分别牵客栈经营、软装业，后一词还可作扶持者。译文取掌柜和撑店，补足声义。",
+      "source_ids": [
+        "joyce-fp",
+        "rollco-livery-312"
+      ]
+    },
+    {
+      "id": "ii3-313-bassoon",
+      "lemma": "they bassabosuned over the flowre of their hoose",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "bassabosuned 里听见低音与巴松。flowre 仍靠楼板 floor，又靠花 flower。此处以满屋低响承上页低频。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii3-313-moses",
+      "lemma": "Godeown moseys and skeep thy beeble bee!",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "前半近灵歌 Go Down, Moses，曲名见国会图书馆目录。后半让 keep、Bible 和蜂鸣堆在一起。译文保摩西及经蜂拟响，未指定演唱。",
+      "source_ids": [
+        "joyce-fp",
+        "loc-go-down-moses-1924"
+      ]
+    },
+    {
+      "id": "ii3-313-cod",
+      "lemma": "sazd Kersse, piece Cod, and in the flap of a jacket",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "piece Cod 可能有上帝誓词的近音，也露出鱼和衣襟前片。中文将上帝、鳕鱼和随后的短袄襟并置，祭词具体形式待核。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii3-313-saga",
+      "lemma": "well and jurily sagasfide",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "sagasfide 近 satisfied，中含 saga，jurily 又带陪审与宣誓。译文留法庭口气，萨迦与确证的复声留此。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii3-313-thing",
+      "lemma": "his suzerain law the Thing",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "丹麦国家博物馆用 ting 指可集会和审案的场所或议事制度。Thing 又是英语常词。此处邻领主法与吧台，译作廷会，原词另留。",
+      "source_ids": [
+        "joyce-fp",
+        "natmus-viking-ting"
+      ]
+    },
+    {
+      "id": "ii3-313-recknar",
+      "lemma": "Recknar Jarl",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Sandulescu 的313.15词条并列 jarl、计数近形与 Ragnar。正文保伯爵拟名，对照后一连串找零与数目。",
+      "source_ids": [
+        "joyce-fp",
+        "sandulescu-scandinavian-304"
+      ]
+    },
+    {
+      "id": "ii3-313-sixtric",
+      "lemma": "this good sixtric",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "sixtric 可听见 six 和 Sihtric。爱尔兰国家博物馆将都柏林早期银便士定在约997或998年。Sandulescu 连到同一币名，但所列世纪与馆方不合。正文仍作拟币名。",
+      "source_ids": [
+        "joyce-fp",
+        "nmi-sihtric-pennies",
+        "sandulescu-scandinavian-304"
+      ]
+    },
+    {
+      "id": "ii3-313-numbers",
+      "lemma": "Nummers that is summus that is toptip that is bottombay",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "从数到总，尖尖顶对船底湾，借同一个 that is 逐个往下报。图米、迪格斯与赫尔斯的确切人名联系待查。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii3-313-mint",
+      "lemma": "It is minely well mint.",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "尾声 mint 既可见铸币，又近 meant，minely 带 mine。中文以铸意、铸得伴两遍，接金属和荣耀。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii3-313-gauger",
+      "lemma": "a bullyon gauger",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "bullyon 形近 bullion，又可近汽船 bullgine。gauger 让人想到量计，后面钱成批进舱。中文保金锭与锅炉双向。",
+      "source_ids": [
+        "joyce-fp"
+      ]
     }
   ],
   "fw-ii3-315-01": [
