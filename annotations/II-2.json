@@ -3812,6 +3812,134 @@
       "source_ids": [
         "joyce-fp"
       ]
+    },
+    {
+      "id": "ii2-290-sceptre",
+      "lemma": "deceptered, in what niche of time",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "承上页 uncrowned，再去权杖；deceptered 又似欺骗声。niche 连接时间与建筑的龛，脚注随即写修院与揭藤。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-290-peg",
+      "lemma": "the peg-of-my-heart of all the tompull",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "美国国会图书馆藏1913年歌曲《Peg o’ My Heart》录音，署 Alfred Bryan 作词、Fred Fisher 作曲。原文连字号保歌名声，tompull 又近 temple。中文以「佩格，我心头人」夹入歌声，不指定某一版唱片。",
+      "source_ids": [
+        "joyce-fp",
+        "loc-peg-heart-290"
+      ]
+    },
+    {
+      "id": "ii2-290-waterburies",
+      "lemma": "4.32 m.p., old time, to be precise, according to all three doctors waterburies",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "底本 m.p. 倒置通用 p.m.；正文照印，删除旧译擅定的「下午」。史密森藏沃特伯里机械怀表，证此表名；不据藏品指定书中表款。三医听表，第四医稍后复核。",
+      "source_ids": [
+        "joyce-fp",
+        "smithsonian-waterbury-290",
+        "jjda-ii2-lgd15-282"
+      ]
+    },
+    {
+      "id": "ii2-290-witness",
+      "lemma": "with notary,",
+      "kind": "syntax",
+      "certainty": "proposal",
+      "text": "whose 就近接 notary，故中文明写依法到场者为公证人；其前确认时报者仍是第四位医师，并有公证人在场。草稿法律名加连字号，底本无，未更换人名。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii2-lgd15-282"
+      ]
+    },
+    {
+      "id": "ii2-290-feel",
+      "lemma": "she could never have forefelt, as she yet will fearfeel",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "forefelt 写预先感受，fearfeel 把怕与感受合拢。其间跨到下一次恋情，中文两次用触感，保留冷水与来人重叠。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-290-wash",
+      "lemma": "a vartryproof name, Multalusi (would it wash?)",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Vartry 是威克洛一带的实际水系及供水来源，proof 又接防水，would it wash 兼问洗不洗得和名号是否站得住。「瓦特里水不透」是试译，未认定 Multalusi 词源。",
+      "source_ids": [
+        "joyce-fp",
+        "uisce-vartry-290"
+      ]
+    },
+    {
+      "id": "ii2-290-professed",
+      "lemma": "a single professed claire's",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "professed 可指宣愿修士，single 又兼单独与未婚。claire 保克莱尔声及明净色感；近贫穷克莱尔修会的名称，未核具体修女身份。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-290-tub",
+      "lemma": "his washawash tubatubtub and his diagonoser's lampblick",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "洗与盆各自反复，diagonoser 与 lampblick 接诊察、斜线、灯光及 lampblack。译中保可听的桶响和灯黑光；未将其解释为具体诊疗动作。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-290-bargain",
+      "lemma": "par jure, il you plait, nuncandtunc and for simper",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "par jure 兼似誓与伪誓；il you plait 模拟法语礼语而用 you、plait 混音，故试作「犹您织意」。nunc、tunc 对举现在与当时，simper 又近 semper，保「直到恒久」，微笑义留注。",
+      "source_ids": [
+        "joyce-fp",
+        "lewis-short-nunc-290"
+      ]
+    },
+    {
+      "id": "ii2-290-geography",
+      "lemma": "from Arklow Vikloe to Louth super Luck",
+      "kind": "structure",
+      "certainty": "proposal",
+      "text": "按底本 Luck 试译好运，JJDA 第十五稿作 Lusk。威克洛、劳斯及拟地名连缀，译文未把稿本路线实化成正文地点。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii2-lgd15-282"
+      ]
+    },
+    {
+      "id": "ii2-290-abbey",
+      "lemma": "Muckross Abbey with the creepers taken off.",
+      "kind": "culture",
+      "certainty": "supported",
+      "text": "爱尔兰遗产部门确认马克罗斯修院旧址与回廊。脚注拆下攀藤，是书中想象动作；遗产介绍不证明历史上发生过这次拆除。",
+      "source_ids": [
+        "joyce-fp",
+        "heritage-muckross-290"
+      ]
+    },
+    {
+      "id": "ii2-290-nash",
+      "lemma": "Grindings of Nash",
+      "kind": "translation",
+      "certainty": "uncertain",
+      "text": "可从 grind 读磨碾，也听 gnash 咬牙；保非爱尔兰名号与下一页继续用的定冠词「那」，未认定它是实有书名或商号。",
+      "source_ids": [
+        "joyce-fp"
+      ]
     }
   ],
   "fw-ii2-293-01": [
