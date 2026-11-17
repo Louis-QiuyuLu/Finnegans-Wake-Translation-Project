@@ -3783,6 +3783,207 @@
       "source_ids": [
         "joyce-fp"
       ]
+    },
+    {
+      "id": "ii3-329-suomease",
+      "lemma": "a suomease pair and singlette",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "suomease 近 Siamese，又可见芬兰语自称 Suomi 的字形。Gordon 读作双孩加一女，singlette 又贴贴身单衣。译「苏奥梅孪双和个单衣小妞」，保两件衣／三孩子的叠影。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii3-329"
+      ]
+    },
+    {
+      "id": "ii3-329-smalls",
+      "lemma": "jodhpur smalls and tailorless",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Gordon 将 jodhpur 解作马裤，smalls 又读小衣。tailorless 让衣物脱开裁缝，也像回应前页裁缝家。译「小马裤，免裁衣」。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii3-329"
+      ]
+    },
+    {
+      "id": "ii3-329-cribful",
+      "lemma": "a copener's cribful",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "Gordon 听见 carpenter，也从 crib 读出摇篮。copener 后面又可沿哥本哈根展开，译文保木匠、摇篮、地名读法；书目学家一说来自转引，未回查。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii3-329"
+      ]
+    },
+    {
+      "id": "ii3-329-mimmykin",
+      "lemma": "the divlin's own little mimmykin puss",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "divlin 像 Dublin 夹 devil。Gordon 在 mimmykin 里听见小小仿母儿，puss 又兼猫与女孩；译「都柏魔自家那仿娘小猫咪」。雕像一说保留为线索。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii3-329"
+      ]
+    },
+    {
+      "id": "ii3-329-horatia",
+      "lemma": "hip, hip, horatia!",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "借庆贺呼声带出 Horatia。承上一页情人艾玛串，格林尼治藏有纳尔逊寄给女儿霍拉提亚的信。译「嘿，嘿，霍拉提亚万岁！」；人物对应仍属项目解读。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii3-329",
+        "rmg-horatia-letter-329"
+      ]
+    },
+    {
+      "id": "ii3-329-briganteen",
+      "lemma": "Briganteen—General Sir A. I. Magnus",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Gordon 并听 brigantine 船名类与将官头衔，也指出 brigand 近音。译「双桅舰将」，兼海船、军阶；不定实际官阶。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii3-329"
+      ]
+    },
+    {
+      "id": "ii3-329-ulivengrene",
+      "lemma": "the good lifebark Ulivengrene of Onslought",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "lifebark 叠救生之舟及树皮，Ulivengrene 可听见橄榄绿。Gordon 读橄榄枝为和意，与 Onslought 冲击声相拗。正文保两拟名。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii3-329"
+      ]
+    },
+    {
+      "id": "ii3-329-manowhood",
+      "lemma": "a hulldread pursunk manowhood",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "hulldread 与 pursunk 带船壳、沉没，manowhood 可并读男子气与 man-of-war。译「百惧沉舰的战舰男子汉」保人舰相叠，确数未定。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii3-329"
+      ]
+    },
+    {
+      "id": "ii3-329-blondblubber",
+      "lemma": "the bettest bluffy blondblubber of an olewidgeon",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "Gordon 并读 blond、blubber、landlubber。译「最闯、最胖的金发旱水手」并留老野鸭，男子、鸟和海上陆上相撞。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii3-329"
+      ]
+    },
+    {
+      "id": "ii3-329-cawcaught",
+      "lemma": "Cawcaught. Coocaged.",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "各以拟鸟声接逮捕、关笼。Gordon 视为成婚男子入笼，另接 327 页呱呱与咕咕。译「呱，逮住。咕，关笼。」",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii3-329"
+      ]
+    },
+    {
+      "id": "ii3-329-cathlin",
+      "lemma": "Cannmatha and Cathlin sang together",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "麦克弗森诗集中确有 Cathlin of Clutha；此处与芬格尔及后续诗名相邻。原页未核到 Cannmatha 的对应，译文两人同唱，保具体行动。",
+      "source_ids": [
+        "joyce-fp",
+        "macpherson-cathlin-329"
+      ]
+    },
+    {
+      "id": "ii3-329-darthoola",
+      "lemma": "Surly Tuhal smiled upon drear Darthoola",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "麦克弗森 1762 年《芬格尔》附诗《达苏拉》写她同 Nathos 出逃；原诗所见场景支持人名回声，上下人物关系仍依本页。",
+      "source_ids": [
+        "joyce-fp",
+        "macpherson-darthula-329"
+      ]
+    },
+    {
+      "id": "ii3-329-roscranna",
+      "lemma": "Roscranna's bolgaboyo begirlified the daughter of Cormac",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "麦克弗森《Cath-Loda》题解将 Ros-crana 称作科马克之女、芬格尔之妻。原作让姓名与身份在同句错位重现，故保留两称及「娇成少女」，不把句法抹平。",
+      "source_ids": [
+        "joyce-fp",
+        "macpherson-cathloda-329"
+      ]
+    },
+    {
+      "id": "ii3-329-holy-ryssia",
+      "lemma": "Holyryssia, what boom of bells!",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "Gordon 听见 Holy Russia 和婚礼撒米声；下文 ryce 呼应，另有钟鸣与鞋步。正文译「圣俄罗斯呀，钟多响！」。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii3-329"
+      ]
+    },
+    {
+      "id": "ii3-329-tombs",
+      "lemma": "Even Tombs left doss and dunnage down in Demidoff's tomb",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Tombs 与 tomb 相照，铺位与船上行李挤入墓室。正文保人名与墓地之间的动作，未按戴米多夫家族某座真墓定位。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii3-329"
+      ]
+    },
+    {
+      "id": "ii3-329-joobilee",
+      "lemma": "joobileejeu that All Sorts' Jour",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Gordon 读出 jubilee 与法语 jeu、jour，后句又带啤酒。译「万般节，好一场庆典欢游」，具体庆典留疑。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii3-329"
+      ]
+    },
+    {
+      "id": "ii3-329-auld",
+      "lemma": "Nevertoletta! Evertomind!",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "Gordon 从后句听出《友谊地久天长》开头的忘却与想起。苏格兰国家图书馆的文本资料可对读 never brought to mind；中文一抑一扬，保口号转折。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii3-329",
+        "nls-auld-lang-syne-329"
+      ]
+    },
+    {
+      "id": "ii3-329-scape",
+      "lemma": "Scape the Goat, that gafr, ate the Suenders bible",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "英王钦定版《利未记》16章写活羊负罪入旷野。原作把 scapegoat 拆成拟姓名，再让羊吃经书；后半是此处戏拟，跨到330页首行才收束。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii3-329",
+        "leviticus-kjv-goat-329"
+      ]
     }
   ],
   "fw-ii3-333-01": [
