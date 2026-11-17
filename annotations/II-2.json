@@ -5041,6 +5041,129 @@
       "source_ids": [
         "joyce-fp"
       ]
+    },
+    {
+      "id": "ii2-299-sides",
+      "lemma": "there are trist sigheds to everysing",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "trist、sigheds 近三与边，又能带悲声、叹声；everysing 接 every thing 和唱。中文并留三边、三叹、事与唱。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-299-ich",
+      "lemma": "ichs on the freed brings euchs to the feared",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "ich、euch 可分别听作德语我、你一方，末 s 又扰动人称；euchs 亦有吻声候选，freed／feared 成对。译暂留两组拟音与吻，不作完整德语句。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-299-lay",
+      "lemma": "the beatenest lay I ever see",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "lay 可牵摆放样式、歌谣乃至交合语；see 与后面图形叠置使视觉突出。中文暂写「一铺」，仍留几层声意在注。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-299-dimension",
+      "lemma": "I don't know is it your spictre or my omination but I'm glad you dimentioned it!",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "spictre 可将鬼影谱叠进图像，omination 像征兆，dimentioned 同时近 dimension 与 mentioned。译作量出，顺后面的叠置；「你提到了」这一读仍存。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-299-venus",
+      "lemma": "Canine Venus sublimated to Aulidic Aphrodite.",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "Mink 地名录在 299.L1 把 Aulidic 读到 Aulis。中文保犬形、两种女神名与升华动作，不认定此处援引某一部古剧。",
+      "source_ids": [
+        "joyce-fp",
+        "mink-aulis-299"
+      ]
+    },
+    {
+      "id": "ii2-299-wall",
+      "lemma": "Omnius Kollidimus.",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "形似拉丁 omnis、collidimus，连全体与撞击；后面接 Krumwall 墙声。译「咱全撞在一处」，未将原形改成标准拉丁。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii2-lgd15-282"
+      ]
+    },
+    {
+      "id": "ii2-299-wrong",
+      "lemma": "gaping up the wrong palce",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "palce 在 place 和 palace 间换位，且 gaping 明写口张开。译同时留地方、宫殿。下句接对面幽灵，未定地名。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-299-reflect",
+      "lemma": "the bluishing refluction below",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "refluction 既近 reflection 也像回流；泛蓝色与下方视线都留。它接着上页图解与本页听、看的调换，不能只读成物理反射题。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-299-tell",
+      "lemma": "Hear where the bolgylines, Yseen here the puncture.",
+      "kind": "syntax",
+      "certainty": "proposal",
+      "text": "先听线在哪儿，后看这孔点，where／here 再错换。译保听和看各自分任；puncture 兼穿刺与点，未指定身体部位。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-299-lozenge",
+      "lemma": "it will be a lozenge to me all my lauffe",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "lozenge 兼菱形和含片；lauffe 可听一生或笑。译把菱形润喉糖同一生、口的动作绑在一起。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-299-fish",
+      "lemma": "Gee each owe tea eye smells fish. That's U.",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "按口语字母名读出 G H O T I，常以 enough 末尾 gh、women 的 o、nation 的 ti 拼拟 fish。末句 U 同 you；正文保五字母、鱼腥及 U，不把拼写故事归给特定发明者。",
+      "source_ids": [
+        "joyce-fp",
+        "bartnicki-ghoti-299"
+      ]
+    },
+    {
+      "id": "ii2-299-doodles",
+      "lemma": "[FIGURE:Doodles family]",
+      "kind": "structure",
+      "certainty": "supported",
+      "text": "全章英文第299页第四条作者脚注内嵌此图，图前 The Doodles family，图后 Hoodle doodle, fam.?。图上横排七个记号，逐一辨角、框和交叉。正文不按现代字母代写，也未把图形对应到特定家人。",
+      "source_ids": [
+        "joyce-fp"
+      ]
     }
   ],
   "fw-ii2-303-01": [
