@@ -4263,10 +4263,12 @@
       "id": "ii2-296-diagram-line-loss",
       "lemma": "eelpie and paleale by trunkles",
       "kind": "translation",
-      "certainty": "uncertain",
-      "text": "本轮看过geometricdiagram.jpg：上交点π、下交点P、左Aα、右λL；图中Aα—P与λL—P为虚线，Aα—π与λL—π为实线。正文保留四串音形，不将每串强定为某一对端点；eelpie还显出鳗鱼派，paleale显出淡麦酒。各词与图边的精确一一对应仍待核。",
+      "certainty": "proposal",
+      "text": "对第293页图，左端 Aα、右端 λL，上交点 π、下交点 P。麦克莫兰转引 McHugh，把 alfa pea、pull loose 分别读作 α—P、P—λ，把 eelpie、paleale 分别读作 L—π、π—A；麦克里迪把最后一端写作 α。A 与 α 合标同一端。图中下边虚、上边实；正文保四个叠词，以免鳗鱼派、淡麦酒等声义消失。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "mcmorran-geometry-296",
+        "mccreedy-ocone-296"
       ]
     },
     {
@@ -4633,6 +4635,123 @@
       "source_ids": [
         "joyce-fp",
         "dib-dunlop-295"
+      ]
+    },
+    {
+      "id": "ii2-296-seeds",
+      "lemma": "The doubleviewed seeds.",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "两重视角及两圈交点在上页已有铺垫，seeds 又引下文 semenal。正文保看与籽；未将它单定为图上哪两点。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-296-lemmas",
+      "lemma": "Nun, lemmas quatsch, vide pervoys akstiom",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Nun 与 Quatsch 带德语「现在」与胡扯声，vide 是拉丁参见语，引理和公理相夹。译保叫停与前指，暂不替前文编号。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-296-pride",
+      "lemma": "mack a capital Pee for Pride down there on the batom",
+      "kind": "structure",
+      "certainty": "proposal",
+      "text": "Pee 是大写 P 的音名，接 Pride 而落下端；对照底本图的下交点。capital 同时可唤大写、首位。中文保 Pee 及 P。",
+      "source_ids": [
+        "joyce-fp",
+        "mcmorran-geometry-296",
+        "mccreedy-ocone-296"
+      ]
+    },
+    {
+      "id": "ii2-296-humble",
+      "lemma": "your modest mock Pie out of Humbles up your end",
+      "kind": "structure",
+      "certainty": "proposal",
+      "text": "上端与骄傲的下 P 对照，Pie 衔谦卑及假货之声。图形所示上端为 π；正文保 Pie，图字解释入注。",
+      "source_ids": [
+        "joyce-fp",
+        "mcmorran-geometry-296",
+        "mccreedy-ocone-296"
+      ]
+    },
+    {
+      "id": "ii2-296-division",
+      "lemma": "Zweispaltung as Fundemaintalish of Wiederherstellung.",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "德语 Zweispaltung、Wiederherstellung 分读二分及复原；中间 Fundemaintalish 又掺英文 fundamental 的声。保「二分，作为复原的根基」。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-296-order",
+      "lemma": "Where your apexojesus will be a point of order.",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "apexojesus 合尖顶 apex 与 Jesus 声影；point of order 一面像议事规则提问，一面仍是图上一点。译「秩序之点」，避免把具名声部消成纯几何。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-296-french",
+      "lemma": "Are you right there, Michael, are you right?",
+      "kind": "allusion",
+      "certainty": "supported",
+      "text": "爱尔兰传统音乐档案目录归载 Percy French 歌曲。Braslasu 与 MacArthur 所录副歌第二行问能否夜前抵达，本页转为坐紧、撑住，继以天使、危险、写及声部双关。歌名未直接替掉正文。",
+      "source_ids": [
+        "joyce-fp",
+        "itma-percy-french-296",
+        "gjs-percy-french-notebook-296"
+      ]
+    },
+    {
+      "id": "ii2-296-right",
+      "lemma": "Ay, I'm right here, Nickel, and I'll write.",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "Michael 回来成 Nickel；right 跟 write 如同回声，一个落在这里，一个落在书写。中译仍保两个人名异形及回应口气。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-296-angler",
+      "lemma": "to compleat anglers",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "与 Izaak Walton 的 The Compleat Angler 近形；anglers 又让 angle 近身，随后恰是接线成角。「钓角人」保钓者与角。",
+      "source_ids": [
+        "joyce-fp",
+        "walton-angler-296"
+      ]
+    },
+    {
+      "id": "ii2-296-muddest",
+      "lemma": "the muddest thick that was ever heard dump",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "muddest 取泥与极化，heard dump 把厚泥落下写成可听声；还拉过蛋、平锅与扣闷。此处保声势，不把叠语改回一条平顺格言。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-296-water",
+      "lemma": "Now, aqua in buccat.",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "aqua、bucca 指水和口颊，句尾多 t。末句 whome 可牵 who、whom 及 home，又接次页 geomater。中文此处留含水和未完归属，词尾与字母联想不锁为一义。",
+      "source_ids": [
+        "joyce-fp"
       ]
     }
   ],
