@@ -4859,10 +4859,11 @@
       "id": "ii2-ambages-role",
       "lemma": "Ambages and Their Rôle",
       "kind": "wordplay",
-      "certainty": "uncertain",
-      "text": "Ambages与Rôle并列，正文暂译迂回与角色。拉丁词义史与具体兄弟心理戏尚未另核，不锁角色。",
+      "certainty": "proposal",
+      "text": "Lewis & Short 释 ambages 为绕行、迂行，也可指绕弯的话；旁注 Rôle 又带角色或功用。译保迂回及角色，不锁定说话者心理。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "lewis-short-ambages-298"
       ]
     },
     {
@@ -4911,6 +4912,132 @@
       "kind": "wordplay",
       "certainty": "uncertain",
       "text": "原注把Macbeths Jerseys与Plumpduffs Pants并列，译文保留球衣、短裤及击点动作。具体橄榄球赛事与兄弟拳脚剧情尚待证，不由此断言。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-298-egg",
+      "lemma": "if you could goaneggbetter",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "结构近 go one better，又把 egg 塞进加码；中文留「再蛋一步」。后随 scrumala riffa 的争球动静，游戏规则未定。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-298-flag",
+      "lemma": "haul up that languil pennant",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "旗名在 pennant，languil 形近 languid，亦有长声。「病恹长旗」兼留长和乏力。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-298-dissimilar",
+      "lemma": "Doll the laziest can be dissimulant with all respects from Doll the fiercst",
+      "kind": "syntax",
+      "certainty": "proposal",
+      "text": "两方同名 Doll，前最懒，后最凶；dissimulant 似 dissimilar 与 dissimulate。译保两者异同条件；人名与假装的余义留注。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-298-empty",
+      "lemma": "in the power of empthood",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "空无作指数可让读者想到零次方；代数规则下非零量的零次方等于一。本句偏说比单位大或小，且底数只说随便什么，中文保它的反例式口气与缺省条件。",
+      "source_ids": [
+        "joyce-fp",
+        "openstax-zero-power-298"
+      ]
+    },
+    {
+      "id": "ii2-298-orders",
+      "lemma": "Ecclasiastical and Celestial Hierarchies. The Ascending. The Descending.",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "伪狄奥尼修斯文集中有《教会等级》与《天界等级》；此处 Ecclasiastical 异拼照底本，继以上升下降。旁注夹在大、小比较前，语词互照，不能移进算式充当项。",
+      "source_ids": [
+        "joyce-fp",
+        "dionysius-hierarchies-298",
+        "jjda-ii2-lgd15-282"
+      ]
+    },
+    {
+      "id": "ii2-298-than",
+      "lemma": "greater T H a N or less T H a N",
+      "kind": "structure",
+      "certainty": "proposal",
+      "text": "底本两处 T H a N 都隔字，a 小写；JJDA 第十五稿显示两次 THAN。中文用字距回响比较的重复，保两边而无等于。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii2-lgd15-282"
+      ]
+    },
+    {
+      "id": "ii2-298-lenses",
+      "lemma": "the vectorious readyeyes of evertwo circumflicksrent searclhers",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "vectorious 近 vector 和 victorious，随后兼圆周、闪烁和搜寻。film 的摄录与 elipsities 的椭圆及省略相遇；译保「矢胜」和「椭圆隙」。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-298-quarrel",
+      "lemma": "Which is unpassible. Quarrellary.",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "前句像 impossible 又说无法通过，后句将 corollary 推论揉入 quarrel 吵架声。译「通不过」「吵论」，让所谓推论反过来发难。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-298-log",
+      "lemma": "when most characteristically mantissa minus, comes to nullum in the endth",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "常用对数表分首数 characteristic、尾数 mantissa，往往留尾数非负。原文偏写 mantissa minus，logos 同时似话语与对数；endth 并有末尾序数声。译不把这句当恒等式。",
+      "source_ids": [
+        "joyce-fp",
+        "glaisher-log-tables-298"
+      ]
+    },
+    {
+      "id": "ii2-298-trig",
+      "lemma": "the sin of Aha with his cosin Lil, verswaysed on coverswised",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "sin 同罪与正弦，cosin 同亲属和 cos；翻向词组又像旧三角函数术语的字形，后来接余割余切及坐标。中文暂保正弦罪与表亲，不指定具体角或函数值。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-298-sexagesima",
+      "lemma": "our Frivulteeny Sexuagesima",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "1929年苏格兰《公祷书》称 Sexagesima 为四旬期前第二个主日。正文插 u，连轻佻、少年和 sex 声，试译「骚六旬主日」，不把它等同六十天斋期。",
+      "source_ids": [
+        "joyce-fp",
+        "scottish-bcp-sexagesima-298"
+      ]
+    },
+    {
+      "id": "ii2-298-fabric",
+      "lemma": "the calicolum of her umdescribables",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "calicolum 近印花棉布 calico 与课程，umdescribables 近无法描述、难以启齿的事物。中文保棉布与课目，服饰收缩后的那件衣物留到次页首词。",
       "source_ids": [
         "joyce-fp"
       ]
