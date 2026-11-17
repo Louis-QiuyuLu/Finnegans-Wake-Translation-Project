@@ -5711,6 +5711,132 @@
       "source_ids": [
         "joyce-fp"
       ]
+    },
+    {
+      "id": "ii2-304-wince",
+      "lemma": "wan's won! Rip!",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "跨页接 Wince，再响 wan、won，响过才裂。正文添「温呀温」留回声，「赢」保 won。Rip 兼可让人想起墓铭缩写，正文取撕裂声。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-304-counting",
+      "lemma": "his countinghands rose",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "计数与手并成一词。紧承该隐拟名，可以对读《创世记》4.5 该隐面色沉下的写法。此处举手，中文保动作。",
+      "source_ids": [
+        "joyce-fp",
+        "bible-genesis-4-usccb"
+      ]
+    },
+    {
+      "id": "ii2-304-bane",
+      "lemma": "Slutningsbane",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Sandulescu 词表将 slutning 释为结末，bane 兼轨道和死亡等义。正文让路和命一起到头，与前句 death 连读。",
+      "source_ids": [
+        "joyce-fp",
+        "sandulescu-scandinavian-304"
+      ]
+    },
+    {
+      "id": "ii2-304-service",
+      "lemma": "Service superseding self.",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "扶轮组织记1911年已有 Service Above Self 的前身。此处把 above 改成主动压过的 superseding，本页后部另有 rotary 旁注，两个线索可同看。",
+      "source_ids": [
+        "joyce-fp",
+        "rotary-motto-1911"
+      ]
+    },
+    {
+      "id": "ii2-304-buckup",
+      "lemma": "merci buckup",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "merci buckup 靠近法语道谢 merci beaucoup，buck up 又是振作。译文并排保音和催促。右旁注同排还有牌戏与挥击。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-304-point",
+      "lemma": "Thanks eversore much, Pointcarried!",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "eversore 加入痛感，紧接一击。Pointcarried 可听成动议通过，又像游戏得点。正文取表决口气。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-304-move",
+      "lemma": "present momentum, potential as I am",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "momentum 与 potential 并列，下一句光环又有绕转。译文用「动量」与「势能」保一层物理语汇，原文只写 potential。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-304-saxo",
+      "lemma": "Saxon Chromaticus",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "Sandulescu 在304.18 指向写《丹麦史》的 Saxo Grammaticus。此处 Grammaticus 变成 Chromaticus，语法名换出音阶或色彩语汇。正文保变形名。",
+      "source_ids": [
+        "joyce-fp",
+        "sandulescu-scandinavian-304",
+        "saxo-gesta-baltic"
+      ]
+    },
+    {
+      "id": "ii2-304-coiffure",
+      "lemma": "listeningin coiffure",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "无线电收听语汇贴上发式。正文写「收听发式」，保两物的突兀接合。是头戴装置还是发式比拟，待考。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-304-gloss",
+      "lemma": "Wipe your glosses",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "擦拭的动作让 glosses 可听成 glasses，词形又让人想到释词。原注两层并留。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-304-delph",
+      "lemma": "throwing delph",
+      "kind": "wordplay",
+      "certainty": "supported",
+      "text": "Collins 将 delph 连到代尔夫特式锡釉陶器。原注又敲汤盆，两处都留器皿的实感。正文概译陶碟。",
+      "source_ids": [
+        "joyce-fp",
+        "collins-delph-304"
+      ]
+    },
+    {
+      "id": "ii2-304-crumbs",
+      "lemma": "crambs as they crumbed",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "碎屑名词扭作动词再响一次。桌上落碎屑，口里唱，转眼又算，句末 So 悬到下一页。",
+      "source_ids": [
+        "joyce-fp"
+      ]
     }
   ]
 }
