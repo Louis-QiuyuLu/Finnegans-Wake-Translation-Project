@@ -4381,6 +4381,134 @@
       "source_ids": [
         "joyce-fp"
       ]
+    },
+    {
+      "id": "ii2-294-lens",
+      "lemma": "your dappled yeye here, mine's presbyoperian",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "上页透镜括弧相承，yeye 双叠眼声，presbyoperian 合老花眼与 Presbyterian 的近音。「长老老花」把宗派和视力扣在一起，后面的货币与墙语仍读不定。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-294-al",
+      "lemma": "the copyngink strayedline AL",
+      "kind": "structure",
+      "certainty": "proposal",
+      "text": "第293页图以 Aα、λL 为横线两端。第294页明说 AL 未再延伸，停于 Lambday；中文兼留日名、羊声和 λ，未把原文改成标准几何指令。稿本另作 copyink；底本照录。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii2-lgd15-282"
+      ]
+    },
+    {
+      "id": "ii2-294-bring",
+      "lemma": "I bring down noth and carry awe.",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "bring down、carry 借竖式里的落数与进位，noth 近零无，awe 既有敬畏又可同 O 声相接。「进一位」指位置，未断定进位数值为一。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-294-sarga",
+      "lemma": "Sarga, or the Path of outgoing.",
+      "kind": "structure",
+      "certainty": "proposal",
+      "text": "底本左旁注以英语 Path of outgoing 对举 Sarga。译留音名及向外之路，不代定某一梵文典籍章句。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-294-circle",
+      "lemma": "With Olaf as centrum and Olaf's lambtail for his spokesman circumscript a cyclone.",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "明确给奥拉夫为中心，羊尾作 spokesman。比照欧几里得第一题的圆心与半径，spoke 可联辐条；正文保发言与辐条，也保被圈画出来的仍是旋风。",
+      "source_ids": [
+        "joyce-fp",
+        "casey-euclid-286"
+      ]
+    },
+    {
+      "id": "ii2-294-quok",
+      "lemma": "You've actuary entducked one! Quok!",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "actuary 带精算师与 actually 同声，entducked 可并听 introduced／inducted 及 duck。译以引鸭及叫声连下，未补作普通孵卵。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-294-swift",
+      "lemma": "to Swift's, alas, the galehus!",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "丹麦语历史词典载 Galehus 指疯人院。圣帕特里克医院记斯威夫特以遗嘱捐资兴建精神病院。两个线索支持这一读法，正文留 Swift 呼声与旧语口吻。",
+      "source_ids": [
+        "joyce-fp",
+        "danish-galehus-294",
+        "stpatricks-swift-294"
+      ]
+    },
+    {
+      "id": "ii2-294-gunas",
+      "lemma": "TamasRajas-Sattvas.",
+      "kind": "allusion",
+      "certainty": "supported",
+      "text": "《薄伽梵歌》14.5 说 sattva、rajas、tamas 三种性质生于自性；本页逆置顺序，并加连写。中文按昏、动、明三质，不恢复经文本来的排列。",
+      "source_ids": [
+        "joyce-fp",
+        "iitk-gita-14-5-294"
+      ]
+    },
+    {
+      "id": "ii2-294-gulliver",
+      "lemma": "Gorotsky Gollovar's Troubles",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "Gollovar 近 Gulliver，上句才喊 Swift；作品内仍像杂耍歌题，故译留戈洛瓦尔，未认定实有这首歌。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-294-king",
+      "lemma": "Abraham Bradley King?",
+      "kind": "culture",
+      "certainty": "proposal",
+      "text": "资料有同名都柏林商人和市政人物，曾任市长，其家经营装订和文具。magmasine 接火山名声，也近 magazine；旧稿把名单与 King 分置，底本依连续句保问号。人名互文可追，不能据传记认定他参与书中烟熏场面。",
+      "source_ids": [
+        "joyce-fp",
+        "dib-king-294",
+        "jjda-ii2-lgd15-282"
+      ]
+    },
+    {
+      "id": "ii2-294-baginbun",
+      "lemma": "At the foot of Bagnabun Banbasday was lost on one.",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "发掘报告记1170年雷蒙德部在韦克斯福德 Baginbun 加固工事，并抵挡沃特福德军队进攻。Bagnabun 近该地名；译留班芭与输在一人身上，不将脚注明作史记。",
+      "source_ids": [
+        "joyce-fp",
+        "excavations-baginbun-294"
+      ]
+    },
+    {
+      "id": "ii2-294-sing",
+      "lemma": "now and then consinuously over her possetpot in her quer",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "now and then 与 consinuously 使时断时续和连唱并存，possetpot 仍是一锅奶酒。quer 悬在页末，次页才接唱腔，中文把修饰语留悬。",
+      "source_ids": [
+        "joyce-fp"
+      ]
     }
   ],
   "fw-ii2-298-01": [
