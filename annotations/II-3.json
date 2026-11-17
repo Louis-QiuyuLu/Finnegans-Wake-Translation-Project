@@ -3366,9 +3366,10 @@
       "lemma": "pianutunar",
       "kind": "wordplay",
       "certainty": "uncertain",
-      "text": "字形可与piano tuner比较；周围有听觉、隔湾与说梦话。海潮调音是解释，不另添为真实声景。",
+      "text": "Gordon 听出隔海钢琴调音师，并联系《尤利西斯·塞壬》中的音叉。本轮未核该章原页，正文只取调琴人与隔湾声。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "gordon-ii3-327"
       ]
     },
     {
@@ -3376,9 +3377,10 @@
       "lemma": "dollimonde",
       "kind": "wordplay",
       "certainty": "uncertain",
-      "text": "doll与monde是可比较的声形；demi-monde释义与特定性身份均未外核。正文保留拟音，不直接称烟花女子。",
+      "text": "Gordon 听出 demimonde，字形又露出 doll。正文保拟音，身份仍存疑。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "gordon-ii3-327"
       ]
     },
     {
@@ -3399,6 +3401,185 @@
       "text": "原文将Kaemper Daemper同Jetty de Waarft并列，前文又写落床。荷兰语词源、damper的器物释义及巨人确指均未外核，正文以拟音留余地。",
       "source_ids": [
         "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii3-327-smukklers",
+      "lemma": "smukklers he would behave in juteyfrieze being forelooper to her",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "上页说他暗笑，这里才交代想扮什么。Gordon 并读走私、耳鬓厮磨、免税与冷冻，又转述订婚词源；译「走私客」「免税粗呢」，留海商与衣料，另两层留注。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii3-327"
+      ]
+    },
+    {
+      "id": "ii3-327-nittlewoman",
+      "lemma": "the nicesth pert of a nittlewoman",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "可听见 nicest part 与 little woman，又可联到针线。Gordon 与上页猪肉汉相对读，视作性暗示。译「针尖儿小娘子可有个顶妙处」，保裁缝线索及身体双关。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii3-327"
+      ]
+    },
+    {
+      "id": "ii3-327-cif-fob",
+      "lemma": "cif for your fob",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "ICC 列 CIF 为成本、保险及运费，FOB 为船上交货。原文小写 fob 还可指表袋，将贸易术语塞进衣袋。译「给你表袋一宗到岸货」；现代规则只佐缩写释义。",
+      "source_ids": [
+        "joyce-fp",
+        "icc-cif-fob-327"
+      ]
+    },
+    {
+      "id": "ii3-327-eslucylamp",
+      "lemma": "eslucylamp aswhen the surge seas sombren",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "暗海、浪头和灯同句。Gordon 听见 Lucia，也读出灯塔；另从 aswhen 猜阿斯旺。正文保「露西灯」与航海景，无据处留待核查。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii3-327"
+      ]
+    },
+    {
+      "id": "ii3-327-lippeyear",
+      "lemma": "the lippeyear's wonder of Totty go, Newschool",
+      "kind": "wordplay",
+      "certainty": "uncertain",
+      "text": "lippeyear 近 leap year，又露出 lip。Gordon 转引 McHugh，从后两个词联读冰岛语数词；未核原书，正文保闰唇、拟名和后续数字节奏。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii3-327"
+      ]
+    },
+    {
+      "id": "ii3-327-rheadoromanscing",
+      "lemma": "rheadoromanscing long evmans invairn",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "读书、罗曼斯和冬夜的声形相挤，下接安妮与拉维尼娅。译「漫漫冬夜读罗曼奇书」；几位人名的具体所指另查。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii3-327"
+      ]
+    },
+    {
+      "id": "ii3-327-prim-rossies",
+      "lemma": "all the prim rossies are out dressparading",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "式样端庄而又轻佻。Gordon 联系《尤利西斯》用语，另猜救世军游行。正文保衣着、队列和反语；未据此点定队伍。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii3-327"
+      ]
+    },
+    {
+      "id": "ii3-327-blusterbuss",
+      "lemma": "blusterbuss, you're marchadant too forte",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "接上句大号嘟嘟，forte 有音乐强声义。译「吵号手，你把进行曲吹得太响」，留军乐口气；Gordon 另听出催促求亲。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii3-327"
+      ]
+    },
+    {
+      "id": "ii3-327-furlan",
+      "lemma": "furlan your ladins till you've learned the lie of her landuage",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Gordon 听见卷收船梯；landuage 又夹着 land 与 language。译「拉丁舷梯」「话乡的地势」，让出航与学话同时绊住吹号人。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii3-327"
+      ]
+    },
+    {
+      "id": "ii3-327-flyend",
+      "lemma": "the flyend of a touchman",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "Gordon 听见 Flying Dutchman，又指出 fly end 可指旗帜远离旗杆一端。译文让飞荷兰客与飞旗梢并现；未核华格纳或易卜生的具体原页。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii3-327"
+      ]
+    },
+    {
+      "id": "ii3-327-saksalaisance",
+      "lemma": "Kilbarrack bell pings saksalaisance",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "钟声 pings 由下文括号内 pong 回应。Gordon 读怪词为纵情许可；译「叮响一声纵情通行令」，把两声钟响分开。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii3-327"
+      ]
+    },
+    {
+      "id": "ii3-327-wright",
+      "lemma": "Mr Fortunatus Wright since winksome Miss Bulkeley",
+      "kind": "allusion",
+      "certainty": "supported",
+      "text": "《牛津国家传记辞典》载利物浦商人兼私掠船主赖特在 1738 年与玛丽·布尔克利成婚。原作让这对姓氏同现。Gordon 又听出 Mr Right，本轮未见布尔克利日记原件。",
+      "source_ids": [
+        "joyce-fp",
+        "odnb-wright-327",
+        "gordon-ii3-327"
+      ]
+    },
+    {
+      "id": "ii3-327-rover",
+      "lemma": "he took her to be a rover",
+      "kind": "syntax",
+      "certainty": "proposal",
+      "text": "Gordon 分读「以为她爱漂泊」与「带她去漂泊」。正文暂取前者，后者更突出带离丈夫的动作。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii3-327"
+      ]
+    },
+    {
+      "id": "ii3-327-turf-flu",
+      "lemma": "her fresh racy turf is kindly kindling up the lovver with the flu",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Gordon 把 lovver 与通烟器联系，又并读 flu 和 flue。译「点起伤风恋人的烟道」，保恋人、着凉、泥炭和烟道；人物关系仍悬。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii3-327"
+      ]
+    },
+    {
+      "id": "ii3-327-huggin-munin",
+      "lemma": "old cawcaws huggin and munin",
+      "kind": "allusion",
+      "certainty": "supported",
+      "text": "《格里姆尼尔之歌》第20节并列 Huginn、Muninn，每日飞越大地。原作让两名跟着拟鸦声，又与前一声咕咕相对。",
+      "source_ids": [
+        "joyce-fp",
+        "grimnismal-ravens-327",
+        "gordon-ii3-327"
+      ]
+    },
+    {
+      "id": "ii3-327-privatear",
+      "lemma": "his strict privatear",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "耳边私语与海上私掠同音相逼，上文赖特的身份也带出 privateer。译「私掠耳朵」；后面的 which 跨到328页，中文仍留接口。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii3-327",
+        "odnb-wright-327"
       ]
     }
   ],

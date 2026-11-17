@@ -201,6 +201,7 @@
 - 2026-11-17 定点修订 II.3 324.01后半行至324.36，补18注。续核325.01 Burial of Lifetenant-Groevener，见 reports/reviews/2026-11-17-ii3-324-01-36.r0.md。
 - 2026-11-17 定点修订 II.3 325.01至325.36，补17注。续核326.01 or be the hooley tabell，见 reports/reviews/2026-11-17-ii3-325-01-36.r0.md。
 - 2026-11-17 定点修订 II.3 326.01至326.36，补16注。续核327.01 smukklers he would behave，见 reports/reviews/2026-11-17-ii3-326-01-36.r0.md。
+- 2026-11-17 定点修订 II.3 327.01至327.36，补16注、重订2注。续核328.01 there's no pure rube，见 reports/reviews/2026-11-17-ii3-327-01-36.r0.md。
 
 ## 下次如何继续
 
