@@ -1689,6 +1689,186 @@
       "source_ids": [
         "joyce-fp"
       ]
+    },
+    {
+      "id": "ii3-take-thee",
+      "lemma": "Take thee live will save thee wive?",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "《公祷书》婚礼誓词有 take thee 与 wedded wife，小说将它拗进问句，live 与 wive 呼应。译作「娶汝为活，可保汝为妻」，先保人称、问调及活／妻。",
+      "source_ids": [
+        "joyce-fp",
+        "bcp-matrimony-318"
+      ]
+    },
+    {
+      "id": "ii3-duinnafear",
+      "lemma": "Should anerous enthroproise call homovirtue, duinnafear!",
+      "kind": "wordplay",
+      "certainty": "uncertain",
+      "text": "几词可听出事业召唤与男性德行。duinnafear 近 do not fear；O Hehir 另列爱尔兰语 duine（人）与 fear（男子）。译主取「休怕」，其余音义留注。",
+      "source_ids": [
+        "joyce-fp",
+        "ohehir-gaelic-318"
+      ]
+    },
+    {
+      "id": "ii3-ghoom-obsit",
+      "lemma": "The ghem's to the ghoom be she nere zo zma. Obsit nemon!",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "ghem／ghoom 保宝珠与新郎的近声，zma 暂从 small 听。后句拟拉丁感叹，联读婚礼例行询问阻碍的环节，试译为「愿无人横拦」；原词形未改。",
+      "source_ids": [
+        "joyce-fp",
+        "bcp-matrimony-318"
+      ]
+    },
+    {
+      "id": "ii3-floodlift",
+      "lemma": "Floodlift, her ancient of rights regaining",
+      "kind": "structure",
+      "certainty": "supported",
+      "text": "JJDA 抄本 VI.C.3 转录 flood regains old rights，并回链318.06。由此以涨潮作收回旧权者；her 仍让水成为她，不把她落实为独立历史人物。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-vi-c3-flood-318"
+      ]
+    },
+    {
+      "id": "ii3-panoromacron",
+      "lemma": "a mouse, a mere tittle, trots off with the whole panoromacron picture",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "一丁点小鼠带走一整幅画，长度声藏在 macron，可与微小的 tittle 反衬。译「一丁点」「整轴大长全景」，保大小倒置。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii3-wandercursus",
+      "lemma": "Her youngfree yoke stilling his wandercursus, jilt the spin of a curl and jolt the broadth of a buoy.",
+      "kind": "sound",
+      "certainty": "uncertain",
+      "text": "yoke 有婚姻羁绊与轭的两面。jilt、jolt 一音相换，发卷和浮标又接水岸。译「甩掉」「撞晃」分留两动作；原串并未钉死每一动词的主语。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii3-ethna-hooghly",
+      "lemma": "Ethna Prettyplume, Hooghly Spaight.",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "Mink 将两个拟名分别与 Etna、Hooghly 河比读。O Hehir 又从 Eithne 读出爱尔兰女性名字。正文沿姓名拟音，山与河及后接三角洲在注里同读。",
+      "source_ids": [
+        "joyce-fp",
+        "mink-gazetteer-318",
+        "ohehir-gaelic-318"
+      ]
+    },
+    {
+      "id": "ii3-ditcher-plower",
+      "lemma": "Him her first lap, her his fast pal, for ditcher for plower, till deltas twoport.",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "lap 与 pal 倒拼，两半句男女相换。for ditcher for plower 可听婚誓 for richer for poorer，被换成挖沟与犁地。中文用「也罢」接誓词节奏，保两种劳动及三角洲双港。",
+      "source_ids": [
+        "joyce-fp",
+        "bcp-matrimony-318"
+      ]
+    },
+    {
+      "id": "ii3-hende-grow",
+      "lemma": "han in hende will grow",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "短句近 hand in hand，又留旧词形的回声。译作「手在手中长」，让牵握继续长下去。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii3-amilikan-honey",
+      "lemma": "amilikan honey and datish fruits",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "amilikan 近 America；O Hehir 还听见爱尔兰语 mil（蜜）。datish 可叠 dates 与近似 Danish 的音形，故用「丹枣果」。两处都未定实际产地。",
+      "source_ids": [
+        "joyce-fp",
+        "ohehir-gaelic-318"
+      ]
+    },
+    {
+      "id": "ii3-wanderness-wondernest",
+      "lemma": "O wanderness be wondernest and now!",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "wander 变 wonder，尾声再变 nest。译「漂游荒野变了惊奇鸟巢」，将行旅和归巢接在一句，未抹平元音变换。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii3-walsh-preechup",
+      "lemma": "I oldways did me walsh and preechup ere we set to sope and fash.",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "walsh 让 wash 与 Welsh 相叠，preechup 保说教，sope／fash 续洗刷与烦心。正文「洗威尔士澡」用地名声越过普通洗涤，洗礼等更远关联暂存疑。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii3-annapolis-youthrib",
+      "lemma": "Annapolis, my youthrib city",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Mink 在此列 Annapolis 并作都柏林地名比读。youthrib 既可拆青春与肋骨，也有拟名质感。中文保「青春肋城」，不落实为单一城市。",
+      "source_ids": [
+        "joyce-fp",
+        "mink-gazetteer-318"
+      ]
+    },
+    {
+      "id": "ii3-mussabotomia",
+      "lemma": "Mussabotomia before the guards of the city",
+      "kind": "allusion",
+      "certainty": "uncertain",
+      "text": "Mink 将 Mussabotomia 与 Mesopotamia 比读，前半另列 Ireland 问号。正文保穆萨博托米亚拟音及城卫，未据拼形定一处古城或族属。",
+      "source_ids": [
+        "joyce-fp",
+        "mink-gazetteer-318"
+      ]
+    },
+    {
+      "id": "ii3-nicknumber",
+      "lemma": "Not a knocker on his head nor a nicknumber on the manyoumeant.",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "门环、刻数及纪念碑近音连排；manyoumeant 可把 monument 切读成人及意指。译「人意碑」收人声与碑形。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii3-spectrem",
+      "lemma": "his spectrem onlymergeant crested from the irised sea",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "spectrem 可合幽灵与光谱，onlymergeant 可听 only 与 emergent，crested 又像波峰。译「幽谱只从虹映海里冒个尖」，留显影与水势。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii3-change-chance",
+      "lemma": "your change of my life but there's the chance of a night for my lifting.",
+      "kind": "structure",
+      "certainty": "proposal",
+      "text": "句从318页末 a 跨入319页首 night。change 与 chance 只易一声。中文一口气接「变迁」「机会」，末尾 lifting 的起身或抬举仍可另读。",
+      "source_ids": [
+        "joyce-fp"
+      ]
     }
   ],
   "fw-ii3-321-01": [
