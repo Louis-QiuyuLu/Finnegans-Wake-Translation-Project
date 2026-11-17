@@ -2787,6 +2787,202 @@
         "joyce-fp",
         "gordon-ii3-323"
       ]
+    },
+    {
+      "id": "ii3-fillibustered",
+      "lemma": "the fillibustered, the fully bellied.",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "前词可听海盗及鼓胸，后词再鼓肚，也接船帆吃风。中文「海盗鼓着胸，鼓着满满一肚」，保两个膨胀动作。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii3-324"
+      ]
+    },
+    {
+      "id": "ii3-satin-atlas",
+      "lemma": "the new satin atlas onder his uxter",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "atlas 可听地图册及织物术语；satin 接前文裁衣，uxter 合腋下。正文把缎与地图夹在一起，未给地图指定港线。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii3-lizod-lights",
+      "lemma": "picking up the emberose of the lizod lights",
+      "kind": "allusion",
+      "certainty": "supported",
+      "text": "JJDA 抄本 VI.C.5 139(g) 录 picked up Lizard lights，回链324.04。Trinity House 记康沃尔利泽德岬灯作航标。译保灯的余烬红，Lizod 仍可能回响人名。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-vi-c5-lizard-324",
+        "trinity-lizard-324"
+      ]
+    },
+    {
+      "id": "ii3-bulk-hulk",
+      "lemma": "and the bulk of him, and hulk of him",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "bulk 是人的硕块，hulk 可让船体入场，两词押韵。译「那身硕肉，那副巨壳」，让肉身与船体并置。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii3-ruad-riddle",
+      "lemma": "he reddled a ruad to riddle a rede from the sphinxish pairc",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "红、路、谜与谜谕各拗一字，音列与斯芬克斯同现。中文保涂红、一路和猜谜。可能另含航标口令，未据此定航法。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii3-324"
+      ]
+    },
+    {
+      "id": "ii3-ede-guardin",
+      "lemma": "while Ede was a guardin, ere love a side issue",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "Ede、guardin 可听 Eden、garden 与守护。《创世记》2:15将人置于园中照料。译「伊德还守着园」，保守人与园，未给伊德确定性别。",
+      "source_ids": [
+        "joyce-fp",
+        "usccb-genesis-2-garden-324"
+      ]
+    },
+    {
+      "id": "ii3-encient-walruse",
+      "lemma": "their encient, the murrainer, and wallruse",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Gordon 将 encient 接 ancient 的旧旗手义。wallruse 又响 walrus。译「老旗手、海疫客、海象」，未把拟称锁成海军军衔。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii3-324"
+      ]
+    },
+    {
+      "id": "ii3-heave-coves",
+      "lemma": "Heave, coves, emptybloddy!",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "Heave 有合力拉起的呼声，coves 既可听伙计，也像海湾。中文保拉与呼人；emptybloddy 留空肚与血字。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii3-324"
+      ]
+    },
+    {
+      "id": "ii3-overraskelled",
+      "lemma": "Underbund was overraskelled.",
+      "kind": "wordplay",
+      "certainty": "uncertain",
+      "text": "JJDA 抄本 VI.C.18 84(e) 录 overrascally 并回链324.13。丹麦语 overraske 有使人猝惊义；也可听 rascal。译「下层帮早吓翻闹翻」，地点存疑。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-vi-c18-overrascally-324",
+        "ordnet-overraske-324"
+      ]
+    },
+    {
+      "id": "ii3-our-set",
+      "lemma": "change all that whole set. Shut down and shet up. Our set, our set's allohn.",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "set 同时接一套衣物与收音机，关机、闭嘴两个命令并排。Gordon 亦在此听到换节目。中文从「这一套」转「我台」；allohn 还有 all on 的回声。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii3-324"
+      ]
+    },
+    {
+      "id": "ii3-scaald-rowdiose",
+      "lemma": "Scaald! Rowdiose wodhalooing.",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "Scaald 可听滚烫与 skald，下一声近广播名。Gordon 转引 O Hehir 比 Radio Athlone，本文只作为读路，译文保罗迪欧拟音。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii3-324"
+      ]
+    },
+    {
+      "id": "ii3-missage",
+      "lemma": "Theirs is one lessonless missage for good and truesirs.",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "听见 lesson、listen 和 message 的错接。译「无课无听的捎话」，带出台上广播，又照前文吵声。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii3-politymester",
+      "lemma": "to the Hoved politymester",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "丹麦历史词典释 politimester 为地方警务主管，英词又有 polity 之形。译保霍维德与警务长，未落实某一位官员。",
+      "source_ids": [
+        "joyce-fp",
+        "ordnet-politi-324"
+      ]
+    },
+    {
+      "id": "ii3-am-dg",
+      "lemma": "Am. Dg.",
+      "kind": "allusion",
+      "certainty": "uncertain",
+      "text": "两截缩记可能遥应耶稣会格言 AMDG，也可揉进播报简记。耶稣会词表给出拉丁全式。正文照印本保点号与字形。",
+      "source_ids": [
+        "joyce-fp",
+        "jesuit-amdg-324"
+      ]
+    },
+    {
+      "id": "ii3-welter",
+      "lemma": "Welter focussed.",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "像 weather forecast 换音，仍听得见乱流与聚焦。译「天气焦报」，依印本另起一行。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii3-324"
+      ]
+    },
+    {
+      "id": "ii3-low-pleasure",
+      "lemma": "a sotten retch of low pleasure",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "low pleasure 交听 low pressure，sotten、retch 又带醉呕。译「醉酒作呕的低乐压」，保气压与败兴。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii3-324"
+      ]
+    },
+    {
+      "id": "ii3-tomarry",
+      "lemma": "the outlook for tomarry (Streamstress Mandig) beamed brider, his ability good.",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "tomarry 并听 tomorrow 与 to marry；streamstress 近小溪和缝衣人，brider 与 ability 又近亮度／能见度口吻。译让「明儿婚」与晴报同响。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii3-324"
+      ]
+    },
+    {
+      "id": "ii3-aden-nubtials",
+      "lemma": "Giant crash in Aden. Birdflights confirm abbroaching nubtials.",
+      "kind": "sound",
+      "certainty": "uncertain",
+      "text": "Aden 可是地名，放在本页 Ede 后亦回响伊甸。abbroaching 接近 approaching 及 break 一类错音，译试保婚近与冲撞两个声势；无确证某次亚丁事故或哪场婚礼。",
+      "source_ids": [
+        "joyce-fp"
+      ]
     }
   ],
   "fw-ii3-327-01": [
