@@ -1404,10 +1404,11 @@
       "lemma": "or a stinger, he sagd, t. d.",
       "kind": "wordplay",
       "certainty": "proposal",
-      "text": "Bullock 1917 年酒谱印页47有同名调酒，用白兰地与白薄荷酒。这里邻接点食及后文酒语，正文取「刺口酒」。配方、缩记 t. d. 与价格仍待证。",
+      "text": "Bullock 1917 年酒谱印页47有同名调酒，用白兰地与白薄荷酒。这里邻接点食及后文酒语，正文取「刺口酒」。O Hehir 在同句将 t. d. 比读为爱尔兰议员缩记，价格读法尚乏证据。正文保缩记，酒方也未定。",
       "source_ids": [
         "joyce-fp",
-        "bullock-stinger-1917"
+        "bullock-stinger-1917",
+        "ohehir-gaelic-317"
       ]
     },
     {
@@ -1532,6 +1533,159 @@
       "kind": "syntax",
       "certainty": "uncertain",
       "text": "fare 接吃食，也可牵价钱或行程。先取催用饭，wehrn 暂从 when 的声形译「几时」，未定谁催谁答。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii3-suit-solder",
+      "lemma": "Nohow did he kersse or hoot alike the suit and solder skins",
+      "kind": "wordplay",
+      "certainty": "uncertain",
+      "text": "开头把否定压进 Nohow。suit 留衣套；solder 可读焊料，又贴近 soldier。译试合「焊皮兵装」。kersse 接裁缝拟名与咒骂声，器物及人物都还有歧义。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii3-breachesmaker-way",
+      "lemma": "first breachesmaker with considerable way on",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "breachesmaker 可听裤匠 breeches-maker，亦可能听见破口。with way on 可指船尚有行势，中文保裤匠和「势头」两层，悬着的 and 留到下一声。",
+      "source_ids": [
+        "joyce-fp",
+        "smyth-sailors-word-book-315"
+      ]
+    },
+    {
+      "id": "ii3-humpsea-dumpsea",
+      "lemma": "Humpsea dumpsea, the munchantman",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "Humpty Dumpty 童谣常以墙头跌落起兴；Humpsea dumpsea 与曲名近音，并把 sea 压进两拍。中文作「亨普海，邓普海」，未把童谣剧情塞进对白。",
+      "source_ids": [
+        "joyce-fp",
+        "loc-humpty-dumpty-317"
+      ]
+    },
+    {
+      "id": "ii3-ninth-worth",
+      "lemma": "A ninth for a ninth. Take my worth from it.",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "Hulme 记九位裁缝合成一人的俗谚。此处接裁缝轮话，九数也可牵量寸、分份与报价。worth 主取价，word 的听觉邻义留注。",
+      "source_ids": [
+        "joyce-fp",
+        "hulme-nine-tailors"
+      ]
+    },
+    {
+      "id": "ii3-whyed-taler",
+      "lemma": "they thricetold the taler and they knew the whyed for too",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "taler 兼可听讲述者和账钱语，whyed 夹进 why 与 wide。译「说给那讲账人」「宽故」，免把 for too 锁成两宽。计数及货币声义仍有损失。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii3-hemp-unium",
+      "lemma": "Uglymand fit himshemp but throats fill us all! And three's here's for repeat of the unium!",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "himshemp 让反身语中冒出麻布。three’s here’s 可听 three cheers，unium 近 union。中文从合衣、饱腹转为三声喝彩与复唱，合一所指待核。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii3-bailey-bill",
+      "lemma": "Place the scaurs wore on your groot big bailey bill",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Baily 灯塔机构资料将塔址与 Howth Head 岬角相连；O Hehir 在317.30也列 Bailey。此句表层仍可按账单读，保「贝利账」。scaur 又可听险岩，译先留磨旧疤痕。",
+      "source_ids": [
+        "joyce-fp",
+        "irish-lights-baily-317",
+        "ohehir-gaelic-317"
+      ]
+    },
+    {
+      "id": "ii3-colonel-power",
+      "lemma": "the O'Colonel Power, latterly distented from the O'Conner Dan",
+      "kind": "allusion",
+      "certainty": "uncertain",
+      "text": "O Hehir 在317.30–31分别列 O Conaill 与 O Conchobhair Donn。正文保两个拟名及近来分开，Power 究竟并入哪位历史人名尚无定证。",
+      "source_ids": [
+        "joyce-fp",
+        "ohehir-gaelic-317"
+      ]
+    },
+    {
+      "id": "ii3-howth-promonitory",
+      "lemma": "so promonitory himself that he was obliffious of the headth of hosth",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "promonitory 可叠前岬与预示，headth of hosth 向 Howth Head 倒装变声。obliffious 还压入 Liffey，O Hehir 已列此音。中文优先留「前岬」「霍斯角昂头」，不把前岬误当预警动作。",
+      "source_ids": [
+        "joyce-fp",
+        "irish-lights-baily-317",
+        "ohehir-gaelic-317"
+      ]
+    },
+    {
+      "id": "ii3-sheeroskouro",
+      "lemma": "from Sheeroskouro",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "画语 chiaroscuro 指明暗对照。用「希罗明暗」略保音形。此处从明暗中现出地形；具体画作未定。",
+      "source_ids": [
+        "joyce-fp",
+        "national-gallery-chiaroscuro-317"
+      ]
+    },
+    {
+      "id": "ii3-mardal-mansk",
+      "lemma": "its zembliance of mardal mansk, like a dun darting dullemitter",
+      "kind": "wordplay",
+      "certainty": "uncertain",
+      "text": "zembliance 可听 semblance；mansk 呈北地拟名，dullemitter 又近 Dolomite。译先保一副面貌、马达尔·曼斯克和暗多洛米特，实指留疑。O Hehir 还将 dun 接向爱尔兰语堡字。",
+      "source_ids": [
+        "joyce-fp",
+        "ohehir-gaelic-317"
+      ]
+    },
+    {
+      "id": "ii3-yon-peak",
+      "lemma": "do you kend yon peak with its coast so green?",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "John Gordon 把问句比作猎歌〈D’ye Ken John Peel?〉，Clapham 实录其彩衣、灰衣两种唱法。原章把衣裳声换到绿岸，译「一袭岸衣」留两层。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii3-peel-317",
+        "clapham-john-peel-317"
+      ]
+    },
+    {
+      "id": "ii3-acape-gragh",
+      "lemma": "still trystfully acape for her his gragh knew well in precious memory",
+      "kind": "syntax",
+      "certainty": "proposal",
+      "text": "形貌长句跨页，precious 到页首才接 memory。gragh 可从 O Hehir 所列 grá 爱义来听。正文以岬角守约、心底熟认和珍藏记忆顺接，acape 兼斗篷、所等之人仍可另读。",
+      "source_ids": [
+        "joyce-fp",
+        "ohehir-gaelic-317"
+      ]
+    },
+    {
+      "id": "ii3-montmalency",
+      "lemma": "with that rarefied air of a Montmalency",
+      "kind": "wordplay",
+      "certainty": "uncertain",
+      "text": "rare air 可承峰岸，又可作高贵气息。正文保近似蒙马朗西的姓音与「高处薄气」，不坐实是哪家人物。",
       "source_ids": [
         "joyce-fp"
       ]
