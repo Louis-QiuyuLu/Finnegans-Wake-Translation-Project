@@ -199,6 +199,7 @@
 - 2026-11-17 定点修订 II.3 322.01至322.36，补16注。续核323.01 on the bummell，见 reports/reviews/2026-11-17-ii3-322-01-36.r0.md。
 - 2026-11-17 定点修订 II.3 323.01至324.01前半行，补15注、重订1注。续核324.01 Trolldedroll，见 reports/reviews/2026-11-17-ii3-323-01-324-01.r0.md。
 - 2026-11-17 定点修订 II.3 324.01后半行至324.36，补18注。续核325.01 Burial of Lifetenant-Groevener，见 reports/reviews/2026-11-17-ii3-324-01-36.r0.md。
+- 2026-11-17 定点修订 II.3 325.01至325.36，补17注。续核326.01 or be the hooley tabell，见 reports/reviews/2026-11-17-ii3-325-01-36.r0.md。
 
 ## 下次如何继续
 
