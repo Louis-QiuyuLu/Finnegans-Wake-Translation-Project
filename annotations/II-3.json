@@ -2615,9 +2615,177 @@
       "lemma": "recoursing, all cholers and coughs with his beauw on the bummell",
       "kind": "structure",
       "certainty": "proposal",
-      "text": "Faded Page 页边切在 beauw 后，on the bummell 过页续读。译文随句跨页，暂听 bow／bum 一类近声作领结与屁股，也可另听船首与船尾。",
+      "text": "Faded Page 切在 beauw 后，下页续 on the bummell。正文暂听 bow／bum 作领结与屁股。Gordon 另读船首和漫游（Bummel），两路并存。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii3-323"
+      ]
+    },
+    {
+      "id": "ii3-wanderducken",
+      "lemma": "the bugganeering wanderducken",
+      "kind": "allusion",
+      "certainty": "supported",
+      "text": "《尤利西斯·喀耳刻》布卢姆演说中有 buccaneering Vanderdeckens，接金融幽灵船。Gordon 与较早 Martin 都把这里相近的两词相连。正文取「海盗浪荡鸭」，外来船人声名留注。",
+      "source_ids": [
+        "joyce-fp",
+        "ulysses-circe-vanderdeckens-323",
+        "gordon-ii3-323",
+        "martin-wanderducken-323"
+      ]
+    },
+    {
+      "id": "ii3-pumps-ship",
+      "lemma": "his pumps may ship awhoyle shandymound of the dussard",
+      "kind": "wordplay",
+      "certainty": "uncertain",
+      "text": "船的 ship 作动词可指吃进海水，泵来回应。译「吸上一阵沙酒泥」保泵与混饮声，水的来向及 dussard 所指未定。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii3-323"
+      ]
+    },
+    {
+      "id": "ii3-tugs-togs",
+      "lemma": "there's nice tugs he looks",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "tugs 可作拖船，也近 togs 衣裳。讥讽接向裁衣与海上，译以「拖船衣裳」并存。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii3-323"
+      ]
+    },
+    {
+      "id": "ii3-baltxebec",
+      "lemma": "the bloedaxe bloodooth baltxebec",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "血字连设两拍，balt 与 xebec 连成拟船名。格林尼治海事博物馆记此类船通常设三桅。原章的波罗的海声是拼形，不能据船型推断实有航线。",
+      "source_ids": [
+        "joyce-fp",
+        "rmg-xebec-323"
+      ]
+    },
+    {
+      "id": "ii3-hawsehole",
+      "lemma": "through the lumbsmall of his hawsehole",
+      "kind": "wordplay",
+      "certainty": "supported",
+      "text": "近代航海术语以 hawse hole 为船首过锚链或索缆的孔。此处又与窄腰和肚脐相叠，译「窄腰那锚链孔」。",
+      "source_ids": [
+        "joyce-fp",
+        "usn-hawse-hole-323"
+      ]
+    },
+    {
+      "id": "ii3-split-flags",
+      "lemma": "till I split in his flags, he sazd, one to one, the landslewder, after Donnerbruch fire",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "split 近 spit。Gordon 转述 JJDA 所列 Worsaae 丹旗分叉与劫陆称呼材料，提供另一读路；本轮未核 Worsaae 原页。中文把吐口与裂旗并留，火或争斗地点存疑。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii3-323"
+      ]
+    },
+    {
+      "id": "ii3-reefer",
+      "lemma": "Reefer was a wenchman.",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "reef 从缩帆入句，wenchman 则转成逐姑娘者。接上文航游撵姑娘，译「那缩帆手原是逐姑娘汉」。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii3-323"
+      ]
+    },
+    {
+      "id": "ii3-salestrimmer",
+      "lemma": "Meistr Capteen Gaascooker, a salestrimmer!",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "sales 和 sails 可同响，trimmer 既摆帆也似随风变脸。用「削帆销客」守两拍，煤气灶拟称保住。",
       "source_ids": [
         "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii3-fox-stomach",
+      "lemma": "with his bellows pockets fulled of potchtatos and his fox in a stomach",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "Gordon 比读普鲁塔克关于斯巴达少年藏幼狐的故事。《莱库古传》18写到衣下藏狐与内脏受伤。正文留风箱口袋、土豆和肚里狐狸，未添少年或故事结局。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii3-323",
+        "plutarch-lycurgus-fox-323"
+      ]
+    },
+    {
+      "id": "ii3-colt-thrushes",
+      "lemma": "could milk a colt in thrushes foran furrow follower",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "Gordon 将 milk a colt in thrushes 听向 make a coat and trousers。译文先保挤马、草丛等错位图景，衣裤声音与原词近似另注。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii3-323"
+      ]
+    },
+    {
+      "id": "ii3-selenium-cry",
+      "lemma": "this dry call of selenium cell",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "call／cell 换一音，声音重新转入装置。中文保干巴巴一呼和硒电池；未将整段硬还原成一种接收电路。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii3-salamagunnded",
+      "lemma": "the lord of the saloom, as if for a flash salamagunnded himself",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "saloom 近 saloon，salamagunnded 又续前页菜名冈迪。译「酒厅主人」「把自己搅成一盘杂拌冈迪」，使人随声变菜。",
+      "source_ids": [
+        "joyce-fp",
+        "mount-vernon-salamongundy"
+      ]
+    },
+    {
+      "id": "ii3-uppletoned",
+      "lemma": "from their uppletoned layir",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Gordon 比读 Appleton layer；比利时空间高层大气研究所记 Appleton layer 曾为电离层旧称。译「楼上阿普尔顿那层」兼收建筑和无线电。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii3-323",
+        "bira-ionosphere-heaviside"
+      ]
+    },
+    {
+      "id": "ii3-petrolling",
+      "lemma": "timemarching and petrolling how",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "petrolling 同听 petrol 与 patrolling。译「按时走着，又一路汽油巡游」，保走与巡，也留汽油声。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii3-323"
+      ]
+    },
+    {
+      "id": "ii3-spuk-foetotype",
+      "lemma": "the dud spuk of his first foetotype",
+      "kind": "structure",
+      "certainty": "proposal",
+      "text": "词串横跨323.36–324.01。foetotype 可接胎形与照相，spuk 近幽怪，译「头回胚照印出的哑影」，与硒电池及后文鬼影相接。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii3-323"
       ]
     }
   ],

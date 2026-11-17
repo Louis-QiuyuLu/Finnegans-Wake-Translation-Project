@@ -197,6 +197,7 @@
 - 2026-11-17 定点修订 II.3 320.01至320.36，补17注。续核321.01 had, like the pervious oelkenner，见 reports/reviews/2026-11-17-ii3-320-01-36.r0.md。
 - 2026-11-17 定点修订 II.3 321.01至321.36，补16注。续核322.01 Take off thatch whitehat，见 reports/reviews/2026-11-17-ii3-321-01-36.r0.md。
 - 2026-11-17 定点修订 II.3 322.01至322.36，补16注。续核323.01 on the bummell，见 reports/reviews/2026-11-17-ii3-322-01-36.r0.md。
+- 2026-11-17 定点修订 II.3 323.01至324.01前半行，补15注、重订1注。续核324.01 Trolldedroll，见 reports/reviews/2026-11-17-ii3-323-01-324-01.r0.md。
 
 ## 下次如何继续
 
