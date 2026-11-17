@@ -4202,9 +4202,10 @@
       "lemma": "Coss? Cossist?",
       "kind": "wordplay",
       "certainty": "uncertain",
-      "text": "Coss与Cossist并列，紧随作图数学语境，译文暂按未知数与代数家处理。意大利语至德语的词源链仍待历史词典，cause近音也只是候选。",
+      "text": "Adam Ries 的德语代数手稿题为 Coß。学会页面还引手稿第109页，以 Coß 与根、事物相称，支持未知量这一旧术语。Cossist 就本句暂读从事这门算术的人。正文以「科斯」保问答声；cause 谐音和传入路径待核。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "ries-coss-293"
       ]
     },
     {
@@ -4212,9 +4213,10 @@
       "lemma": "somnione sciupiones",
       "kind": "allusion",
       "certainty": "uncertain",
-      "text": "somnione sciupiones近Somnium Scipionis，可作西庇阿之梦的互文候选。意大利语挥霍词源及经院哲学讽刺未核，不作定说。",
+      "text": "与西塞罗《论共和国》第六卷末《西庇阿之梦》题名近形；正文梦、视线与身份互换也相接。古典文本可核梦名及梦见西庇阿长辈的情节，不能凭近形确定 sciupiones 全部词义。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "cicero-scipio-293"
       ]
     },
     {
@@ -4263,6 +4265,119 @@
       "kind": "translation",
       "certainty": "uncertain",
       "text": "本轮看过geometricdiagram.jpg：上交点π、下交点P、左Aα、右λL；图中Aα—P与λL—P为虚线，Aα—π与λL—π为实线。正文保留四串音形，不将每串强定为某一对端点；eelpie还显出鳗鱼派，paleale显出淡麦酒。各词与图边的精确一一对应仍待核。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-293-why",
+      "lemma": "why my as likewise whis his.",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "why、my 和 whis、his 两对换音；whis 可承第292页 whisth 的低语。右旁注用「为何」「呜嘘」留问声与低音，保我、他的对举。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-293-shift",
+      "lemma": "between shift and shift ere the death he has lived through becomes the life he is to die into",
+      "kind": "syntax",
+      "certainty": "proposal",
+      "text": "shift 可作轮班、换身或状态交替。death 是已经活过的，life 是将死进去的，保两组倒接；he or he 保分身重复。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-293-murphy",
+      "lemma": "murphy come, murphy go, murphy plant, murphy grow",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "四次 murphy 可读人名，也可作马铃薯的俗称。种、长又使名声变作植物；四拍逐一保，末尾才出「薯」。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-293-diagram",
+      "lemma": "[FIGURE:Geometric diagram]",
+      "kind": "structure",
+      "certainty": "supported",
+      "text": "全章英文第293页收本图。目验见两圆相交，横线两端 Aα、λL，交点上标 π、下标 P，上两斜边实线，下两斜边虚线。可参看欧几里得第一卷第一题的双圆作法；书中字母及虚线照图保留。",
+      "source_ids": [
+        "joyce-fp",
+        "casey-euclid-286"
+      ]
+    },
+    {
+      "id": "ii2-293-uter",
+      "lemma": "Uteralterance or the Interplay of Bones in the Womb.",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Uteralterance 可把胎宫、交替与 utterance 叠听，后半明说胎内骨交错。译「胎宫变语」留声与交替，依底本接在几何图旁。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-293-ulm",
+      "lemma": "the Turnpike under the Great Ulm (with Mearingstone in Fore ground)",
+      "kind": "structure",
+      "certainty": "proposal",
+      "text": "收费栅门、榆树和前景界石连成画题；底本 Ulm 与第十五稿 Elm 有别。中文「乌尔姆榆树」兼留底本声和树影，未认定一座实有栅门。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii2-lgd15-282"
+      ]
+    },
+    {
+      "id": "ii2-293-inch",
+      "lemma": "Given now ann linch you take enn all.",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "像让一寸便取全的谚语，句中还把 an、inch、all 拉成 ann、linch、enn all。中文试以「林寸」留近形；随下文 A、L 读，字母归属仍待核。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-293-isaac",
+      "lemma": "out of old Sare Isaac's",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "Sare Isaac 接近 Sir Isaac，同 universal 并读，可联牛顿《通用算术》。藏书馆所示1707年版扉页支持书名；正文不把作者拟名改直，也不判定乔伊斯使用哪版。",
+      "source_ids": [
+        "joyce-fp",
+        "worth-newton-arithmetica-293"
+      ]
+    },
+    {
+      "id": "ii2-293-anna",
+      "lemma": "A is for Anna like L is for liv.",
+      "kind": "structure",
+      "certainty": "supported",
+      "text": "原文明系 A 于 Anna、L 于 liv，与图中两端字母对应。正文保安娜、利芙与拉丁字母，liv 与后面 lives 的近形让人名接活、爱。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-293-verse",
+      "lemma": "The Vortex. Spring of Sprung Verse. The Vertex.",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "涡旋、顶点原词换一元音，中间 spr- 和 verse 声连叠。「腾诗之泉」保涌泉及弹起；未把 Sprung Verse 坐实为一种严格诗律。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-293-betterlies",
+      "lemma": "Draumcondra's Dreamcountry where the betterlies blow.",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Draumcondra 可想都柏林 Drumcondra，又与 Dreamcountry 重复梦声。betterlies 可并听较好的谎话及蝶声，blow 写风；「好谎蝶」留两层，未定独一英语词源。",
       "source_ids": [
         "joyce-fp"
       ]
