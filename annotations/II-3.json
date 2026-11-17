@@ -3984,6 +3984,188 @@
         "gordon-ii3-329",
         "leviticus-kjv-goat-329"
       ]
+    },
+    {
+      "id": "ii3-330-lamps",
+      "lemma": "heaven's lamps to hide us",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Gordon 听见虔敬套语中照路的 guide，却在这里碰上 hide。中文让天灯「遮个影」，保照亮与藏匿的反转；未核某首特定圣歌为来源。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii3-330"
+      ]
+    },
+    {
+      "id": "ii3-330-spurtle",
+      "lemma": "every spark had its several spurtles and each spitfire spurtle",
+      "kind": "wordplay",
+      "certainty": "supported",
+      "text": "《苏格兰语词典》第二义列拌粥汤的圆短棍。原文又让棍喷火，承巷里火星，并转接三桩调情；译「搅粥棍」。",
+      "source_ids": [
+        "joyce-fp",
+        "dsl-spurtle-330"
+      ]
+    },
+    {
+      "id": "ii3-330-mow",
+      "lemma": "a peep at me mow for Peer Pol",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "Gordon 将 mow 联系噘嘴或扮相，也保语势暧昧。译让皮尔·波尔偷觑「我」噘嘴，未把 me 换成第三人称。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii3-330"
+      ]
+    },
+    {
+      "id": "ii3-330-taytotally",
+      "lemma": "Father Matt Hughes looked taytotally threbled",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Gordon 在 taytotally 听出绝对戒酒与茶，在 threbled 听出烦恼。译「戒酒戒了个透，苦恼又添三分」，补回 triple 层；神父与历史人物的关系待查。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii3-330"
+      ]
+    },
+    {
+      "id": "ii3-330-anthem",
+      "lemma": "yeg will elsecare doatty lanv meet they dewscent hyemn",
+      "kind": "allusion",
+      "certainty": "supported",
+      "text": "挪威议会议程刊国歌首节。原文中 elsecare、doatty lanv、meet they dewscent hyemn 声形依次近 elsker、dette landet、med de tusen hjem，中文保爱国与千家万户；hyemn 同时贴 hymn、hymen，译「颂婚歌」。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii3-330",
+        "storting-anthem-330"
+      ]
+    },
+    {
+      "id": "ii3-330-cup",
+      "lemma": "passthecupper to Our Lader's",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "《马太福音》26.39 写耶稣求父让杯离开。Gordon 以此对读传杯句；Our Lader’s 可听 Our Lady’s，又留 Lader 的歪声，译「咱主娘家」。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii3-330",
+        "kjv-matthew-cup-330"
+      ]
+    },
+    {
+      "id": "ii3-330-dim",
+      "lemma": "it was dim upon the floods only and there was day on all the ground",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "《创世记》1.2–5 并置深渊昏暗、水面与昼夜，《出埃及记》10.22–23 划开暗地和有光的住处。两处供句法和景象对照；原句把暗水与亮地分开，中文照此。",
+      "source_ids": [
+        "joyce-fp",
+        "kjv-genesis-light-330",
+        "kjv-exodus-dark-330"
+      ]
+    },
+    {
+      "id": "ii3-330-wharves",
+      "lemma": "street spins legends while wharves woves tales",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "街巷和码头各传一套话；纺线和织布也接前文裁缝。译「街衢纺传说，码头织故事」，保动词成对与倒装。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii3-330"
+      ]
+    },
+    {
+      "id": "ii3-330-vickers",
+      "lemma": "Old Vickers sate down on their airs",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Gordon 并读派头、屁股与继承人三个近声。中文把派头压进坐下动作，姓氏仍译维克斯，未认定某剧院为此处实景。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii3-330"
+      ]
+    },
+    {
+      "id": "ii3-330-feines",
+      "lemma": "paid full feines for their sinns when the Cap and Miss Coolie were roped",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "fines 与 sins 以歪字相押；Gordon 在 roped 听见婚结，又联系后文绞索。译「给绳索结成一对」「照数缴罚」，保婚事和刑罚共句。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii3-330"
+      ]
+    },
+    {
+      "id": "ii3-330-rolloraped",
+      "lemma": "Rolloraped.",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "Faded Page 与 JJDA 单列这个短句。Gordon 听见 Rollo 与掠夺声。译「罗洛卷劫」，保持突兀停顿，未替复合词指定一个动作。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii3-l39ma-315",
+        "gordon-ii3-330"
+      ]
+    },
+    {
+      "id": "ii3-330-finns",
+      "lemma": "that holm in Finn's Hotel Fiord, Nova Norening",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "乔伊斯塔藏品说明核诺拉曾在 Finn’s Hotel 任客房女工，另一件记录载两人 1904 年 10 月 8 日同离爱尔兰。Gordon 据此读出私奔回声；小说把旅店移进峡湾，故保拟地名。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii3-330",
+        "joycetower-nora-finn-330",
+        "joycetower-nora-leave-330"
+      ]
+    },
+    {
+      "id": "ii3-330-berth",
+      "lemma": "He goat a berth. And she cot a manege.",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Gordon 在 goat、cot 中听 got，又分出山羊、小屋；berth 可取船铺，manege 可牵 household 的 ménage。译文以船铺与家圈相对，保山羊、小屋的怪声，马术层留注。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii3-330"
+      ]
+    },
+    {
+      "id": "ii3-330-knock",
+      "lemma": "Knock knock. Woos without! Without what? An apple.",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "门外的 without 被下一话听成缺少。译把「外头」传给下一句，再问少了什么；前一轮 who／war 的误听和双生子呼应，保三轮叩门。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii3-330"
+      ]
+    },
+    {
+      "id": "ii3-330-kilder",
+      "lemma": "The kilder massed, one then and uhindred",
+      "kind": "sound",
+      "certainty": "uncertain",
+      "text": "Gordon 读儿童聚集，又转引 McHugh 可分作一、十、百，并联 Childermas。正文暂取「先一个，接着一百个」，待核节名和数字系列。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii3-330"
+      ]
+    },
+    {
+      "id": "ii3-330-kathareen",
+      "lemma": "barneydansked a kathareen round",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Gordon 听见谷仓圆圈舞。词里还有 dansk 与 kathareen，译「在谷仓里，丹麦舞绕着凯瑟琳打转」，兼地景、舞形及拟名；具体舞曲未定。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii3-330"
+      ]
     }
   ],
   "fw-ii3-333-01": [
