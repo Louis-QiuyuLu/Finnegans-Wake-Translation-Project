@@ -4224,7 +4224,7 @@
       "lemma": "Ugol egal ogle. Mi vidim Mi.",
       "kind": "wordplay",
       "certainty": "uncertain",
-      "text": "原文是Ugol egal ogle. Mi vidim Mi，不能换成mi vidimo se再当同一句释义。译文暂以角、等、凝视与我看我试留重复；语言归属、人称数及互见关系均未坐实，仍待形态核查。",
+      "text": "原注照录 Ugol egal ogle. Mi vidim Mi.，以角、等、斜睨及我看我试传声音和动作。mi 的人称数、句法及语种归属仍存疑，逐字照录可供进一步比对。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -4233,30 +4233,35 @@
       "id": "ii2-sangannons-dream-shannon",
       "lemma": "It is, it is Sangannon's dream.",
       "kind": "allusion",
-      "certainty": "uncertain",
-      "text": "原注只写It is, it is Sangannon's dream。可与Shannon比较声形，尚无具体歌谣出处，不称爱尔兰传统民谣，也不锁定河母身份。",
+      "certainty": "proposal",
+      "text": "杰拉尔德·格里芬诗集有一首写重见香农河，起句重复 it is，和原注在节奏及河名声上近。Henkes 与 Braslasu 所整理笔记 VI.C.15.190(j) 也列香农计划的复沓语，并指出 297.F3 参读。原注仍保拟名桑甘农与梦，香农河联系入注。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "griffin-shannon-stream-297",
+        "henkes-braslasu-shannon-297"
       ]
     },
     {
       "id": "ii2-chape-dona-speranza",
       "lemma": "The chape of Doña Speranza of the Nacion",
       "kind": "allusion",
-      "certainty": "uncertain",
-      "text": "原注把chape、Doña Speranza、Nacion连起。斯佩兰莎身份及chape确切词义待传记、词典支持；正文暂保留夫人名号与斗篷形状，不将王尔德家谱混入原句。",
+      "certainty": "proposal",
+      "text": "《爱尔兰传记词典》载简·弗朗西丝卡·王尔德以 Speranza 署名在 The Nation 发表诗作。历史词典 chape 另有鞘端金属件义，所列法语同源词还可指覆物、礼披。此处紧承巫裙，暂译「斗篷饰端」；仍未确定是某件历史服饰。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "dib-wilde-speranza-297",
+        "webster-chape-297"
       ]
     },
     {
       "id": "ii2-whangpoos-paddle-sound",
       "lemma": "Whangpoos the paddle and whiss whee whoo.",
       "kind": "sound",
-      "certainty": "uncertain",
-      "text": "Whangpoos可作黄浦声形候选，paddle与whiss whee whoo直接显出桨和呼哨拟声。全球水系论仅是解释，不当原文说明。",
+      "certainty": "proposal",
+      "text": "Virtual Shanghai 档案题录记1923年黄浦江全图的原英文题名用 Whangpoo；此处 Whangpoos 多词尾，可听作带动感的水名。中译保「黄浦」与三次呼哨。现有证据支持拼名，仍不能把此段落实成地理场景。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "virtual-shanghai-whangpoo-297"
       ]
     },
     {
@@ -4750,6 +4755,100 @@
       "kind": "wordplay",
       "certainty": "proposal",
       "text": "aqua、bucca 指水和口颊，句尾多 t。末句 whome 可牵 who、whom 及 home，又接次页 geomater。中文此处留含水和未完归属，词尾与字母联想不锁为一义。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-297-geomater",
+      "lemma": "geomater.",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "接上页 whome，geomater 让几何与 mater 母亲互缀，whome 又牵谁、家屋；中文将「几何地母家屋」保在换页后。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-297-design",
+      "lemma": "Destiny, Influence of Design upon.",
+      "kind": "structure",
+      "certainty": "proposal",
+      "text": "像索引倒装条目。design 可兼设计与图样，在本页既相承作图，又领提裙动作；中文保条目式停顿。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-297-subtend",
+      "lemma": "Subtend to me now!",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "subtend 可作几何上的对张、跨距，又像说话人要对方伏低、靠近的命令。先译「朝我张出对边」，不补角度数值。",
+      "source_ids": [
+        "joyce-fp",
+        "casey-euclid-286"
+      ]
+    },
+    {
+      "id": "ii2-297-hem",
+      "lemma": "if she pleats, lift by her seam hem and jabote at the spidsiest of her trickkikant",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "pleats 可听褶和 please。seam、hem 先是服饰的缝边与下摆，trickkikant 又似三角和尖端；按句序先捏边，再在尖处挑起围裙。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-297-navel",
+      "lemma": "its naval's Prometheus or the Promise of Provision. napex",
+      "kind": "structure",
+      "certainty": "proposal",
+      "text": "展平的原文把旁注插在 naval’s 与 napex 中间，按栏拆读后，正文是 naval’s napex，串接海军、肚脐与顶点。旁注的供给之约、暗处划火可参照《被缚的普罗米修斯》所说给人希望与火，但未认定固定引句。",
+      "source_ids": [
+        "joyce-fp",
+        "prometheus-bound-297",
+        "jjda-ii2-lgd15-282"
+      ]
+    },
+    {
+      "id": "ii2-297-sluice",
+      "lemma": "Waaaaaa. Tch! Sluice! Pla!",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "长哇、舌响、闸口、啪声次第推进。中文保四拍，也让开闸承下文死水与活唾。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-297-fen",
+      "lemma": "fastness firm of Hurdlebury Fenn",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "fastness 可作坚固之地，Fenn 带沼泽声，Hurdlebury Fenn 又近 Huckleberry Finn。译保硬堡、泽与拟名，未将地名或人物确认为唯一。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii2-297-delta",
+      "lemma": "midden wedge of the stream's your muddy old triagonal delta",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "wedge、triagonal、delta 把溪楔、三角形与河口相叠；midden 可带污堆，不止写中间。中文「中间那道楔子」「泥乎乎」分留两感。",
+      "source_ids": [
+        "joyce-fp",
+        "mcmorran-geometry-296"
+      ]
+    },
+    {
+      "id": "ii2-297-fluxion",
+      "lemma": "the constant of fluxion, Mahamewetma, pride of the province",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "constant 与 fluxion 把恒定和流变放在一起。译「流数的常项」，连水势及算词；马哈米湿特玛暂保拟名。",
       "source_ids": [
         "joyce-fp"
       ]
