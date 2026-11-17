@@ -934,9 +934,106 @@
     {
       "id": "ii3-burniface",
       "lemma": "Burniface",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "Farquhar 喜剧第一幕第一场，旅店主人自称 Will Boniface。此处姓名近形，又接 shoply 与 hostily，可听见掌柜声。burn 还可带出灼热脸色。没有直接借用证据，正文沿伯尼费斯。",
+      "source_ids": [
+        "joyce-fp",
+        "farquhar-beaux-boniface"
+      ]
+    },
+    {
+      "id": "ii3-shiply-shoply",
+      "lemma": "shiply efter, shoply after",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "两组音节只略换元音，船与店同时入句。保「船里随后，店里稍后」；紧接三次 brabble，中文以「叽咕」三应。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii3-hostily-heavyside",
+      "lemma": "hostily, heavyside breathing",
+      "kind": "wordplay",
+      "certainty": "supported",
+      "text": "JJDA 抄本 VI.C.8 定点连到315.10，所录为 heavyside laye。海维赛德层与无线电传播有关；此处又把词塞进喘息。正文保呼哧声，兼取 host 与 hostile 的东道、敌意两响。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-vi-c8-heavyside-315",
+        "bira-ionosphere-heaviside"
+      ]
+    },
+    {
+      "id": "ii3-shot-three-tailors",
+      "lemma": "check me joule, shot the three tailors",
       "kind": "wordplay",
       "certainty": "uncertain",
-      "text": "burn与Boniface近形，可提议烧红脸及姓名回声；Boniface作为掌柜通称的沿用史未外核，不据原著链接称已证。",
+      "text": "joule 可读能量单位，接无线电语汇；shot 在此有射击字面，是否还牵涉航船或戏谑动作待查。正文保一「射」，未补枪、伤亡或谁先开口。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii3-moyle-herring",
+      "lemma": "butting back to Moyle herring",
+      "kind": "structure",
+      "certainty": "supported",
+      "text": "JJDA 第四张笔记表第42页(f)列 Moyle [herring] 并回链315.12。正文照录莫伊尔鲱鱼；方括号属档案转录，材料不足以判定整句另指哪段传说。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-sheet4-moyle-315"
+      ]
+    },
+    {
+      "id": "ii3-sheets-wind",
+      "lemma": "threw the sheets in the wind",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "旧航海词书引 main sheet 辨帆索与帆。与 skibber、wind、tackle 同读，此处主取帆索，床单义留在注里。",
+      "source_ids": [
+        "joyce-fp",
+        "smyth-sailors-word-book-315"
+      ]
+    },
+    {
+      "id": "ii3-tickle-tackle",
+      "lemma": "at tickle to tackle",
+      "kind": "sound",
+      "certainty": "uncertain",
+      "text": "tickle 与 tackle 交错一音，身上发痒和船上索具在紧裤一句里相接。中文以「从痒处一直绷到索具」保两层，连续音近难同留。",
+      "source_ids": [
+        "joyce-fp",
+        "smyth-sailors-word-book-315"
+      ]
+    },
+    {
+      "id": "ii3-stickup-mushroom",
+      "lemma": "it had a mushroom on it",
+      "kind": "wordplay",
+      "certainty": "uncertain",
+      "text": "前句明确手中有 stickup，并说无敌意；后句却让手杖头顶蘑菇。appentices 可听见 apprentices，也近外观一语。中文兼留学徒和「乍一瞧」，杖头象征暂不判。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii3-paraseuls-atack",
+      "lemma": "paraseuls round, quite taken atack",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "taken aback 可指帆面遇逆风，也指猝然吃惊。atack 变形又近 tack 和 attack；保伞转及「冷不防倒吃一口风」，免把一声惊呼坐实成遇袭。",
+      "source_ids": [
+        "joyce-fp",
+        "smyth-sailors-word-book-315"
+      ]
+    },
+    {
+      "id": "ii3-marrams-watties",
+      "lemma": "Good marrams, sagd he, freshwatties and boasterdes",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "祝早声借 marram 草音入句；freshwatties 可听 fresh water 与 watt。正文以「早安，海草安／淡水瓦客」带出海岸与电气声，boasterdes 留吹嘘与骂语。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -945,8 +1042,28 @@
       "id": "ii3-publin",
       "lemma": "Publin",
       "kind": "wordplay",
-      "certainty": "uncertain",
-      "text": "Publin可把pub与Dublin并听，译文作酒都声形。整座城市化为巨型酒肆是项目解释，非字面事实。",
+      "certainty": "proposal",
+      "text": "词形可把 pub 与 Dublin 并听，且紧邻啤酒港 bierhiven 与酒语。正文留「普布林」，以啤酒港补出酒肆语境。oerasound 可听厄勒海峡，声或地名两义并存，未据此重建航线。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii3-mouths-organs",
+      "lemma": "his horenpipe lug in the lee off their mouths organs",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "嘴、风琴、耳与背风处挤进一句；mouth organ 可指口琴，lug 也可听作耳。中文把角笛耳凑向口风琴背风处，保身体、乐器及航海方位。",
+      "source_ids": [
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii3-tag-tucked-up",
+      "lemma": "with its tag tucked. Up.",
+      "kind": "structure",
+      "certainty": "supported",
+      "text": "Faded Page 在 tucked 后截断，另写 Up.。译文用「签条塞好。朝上。」留住断声，避免揉进前句成一个流畅方向补语。",
       "source_ids": [
         "joyce-fp"
       ]
