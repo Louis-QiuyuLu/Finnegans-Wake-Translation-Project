@@ -3361,6 +3361,189 @@
       ]
     },
     {
+      "id": "ii4-391-dion-cassius",
+      "lemma": "Dion Cassius Poosycomb",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "前两名近《罗马史》作者狄奥·卡西乌斯。Gordon 另从拟名听出溺猫。Poosycomb 可听见 pussy 与 comb，正文取「猫梳」。",
+      "source_ids": [
+        "joyce-fp",
+        "cassius-dio-roman-history-50",
+        "gordon-ii4-391-dion"
+      ]
+    },
+    {
+      "id": "ii4-391-world-husband",
+      "lemma": "before the world and her husband",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "近习语 the world and his wife，指大家。这里倒成全世界和她丈夫，接前段女丈夫、离婚和观众。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383"
+      ]
+    },
+    {
+      "id": "ii4-391-attempted",
+      "lemma": "when he attempted to",
+      "kind": "syntax",
+      "certainty": "proposal",
+      "text": "attempted to 悬住，插入病情，紧跟的 because he 也停在主语。到 392.01 又说他试过，仍未明说做什么。译文用断句留空。",
+      "source_ids": [
+        "joyce-fp",
+        "clp-linear-391",
+        "jjda-ii4-l39nb-383"
+      ]
+    },
+    {
+      "id": "ii4-391-shingles",
+      "lemma": "with the shingles falling off him",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "shingles 可指带状疱疹，也可指屋瓦。Gordon 取病疹一义。falls off 让瓦片脱落也听得通，译作「疱瓦」。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii4-391-dion"
+      ]
+    },
+    {
+      "id": "ii4-391-wedmore",
+      "lemma": "peaces pea to Wedmore",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "peaces 与 pea 近 peace，句中确有韦德莫尔。阿塞尔《阿尔弗雷德传》第56节记古斯鲁姆受洗后在该地卸礼带。正文用叠声与豌豆保留词面，历史上的议和只作旁证。",
+      "source_ids": [
+        "joyce-fp",
+        "asser-alfred-wedmore-391"
+      ]
+    },
+    {
+      "id": "ii4-391-song-ire",
+      "lemma": "let not the song go dumb upon your Ire",
+      "kind": "allusion",
+      "certainty": "supported",
+      "text": "戏拟《以弗所书》4:26 的日落与怒气。Van Hulle 对读 VI.B.22.173(a)、其抄本与 1938 年打字稿，追到 Fraser-Harris 所引经文。正文保日变歌、落变哑。",
+      "source_ids": [
+        "joyce-fp",
+        "kjv-ephesians-4-26-391",
+        "van-hulle-morpheus-391"
+      ]
+    },
+    {
+      "id": "ii4-391-spasms",
+      "lemma": "the Spasms of Davies",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "像把 Psalms of David 换成发作的 spasms。Van Hulle 列 VI.B.22.173(f) 的 spasms of David 及其流转，联系 Fraser-Harris 论支气管痉挛与梦。Davies 留作「大维斯」，书名保抽搐与诗篇。",
+      "source_ids": [
+        "joyce-fp",
+        "van-hulle-morpheus-391"
+      ]
+    },
+    {
+      "id": "ii4-391-rosse",
+      "lemma": "as red as a Rosse is",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "Gordon 对读罗达·布劳顿的 Red as a Rose is She。《尤利西斯·欧迈俄斯》水手也报此书名。正文用「罗丝」存人名与玫瑰近音，另释待核。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii4-391-dion",
+        "broughton-red-rose-391",
+        "jjda-ulysses-eumeus-rose-391"
+      ]
+    },
+    {
+      "id": "ii4-391-berkeleyites",
+      "lemma": "the general of the Berkeleyites",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "Gordon 将 Berkeleyites 联系 Buckley 与俄国将军一段。正文保伯克利派，其身份仍悬。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii4-391-dion"
+      ]
+    },
+    {
+      "id": "ii4-391-rim-rom",
+      "lemma": "at the rim of the rom",
+      "kind": "sound",
+      "certainty": "uncertain",
+      "text": "rim 与 rom 只换一枚元音，近室内边沿，也听得见罗姆。正文保拟空间与边沿。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383"
+      ]
+    },
+    {
+      "id": "ii4-391-marrowbones",
+      "lemma": "on his two bare marrowbones",
+      "kind": "translation",
+      "certainty": "supported",
+      "text": "Johnson 词典列 marrowbone 为膝盖的戏谑说法。正文还原赤膝跪地，保留骨头。",
+      "source_ids": [
+        "joyce-fp",
+        "johnson-marrowbone-391"
+      ]
+    },
+    {
+      "id": "ii4-391-sweainey",
+      "lemma": "Her Worship his Mother and Sister Evangelist Sweainey",
+      "kind": "translation",
+      "certainty": "proposal",
+      "text": "Her Worship 是尊称，Sister 和 Evangelist 紧贴姓氏。Gordon 读作修院长与修女。正文留「母亲」及修女职衔，便于再辨指代。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii4-391-dion",
+        "jjda-ii4-l39nb-383"
+      ]
+    },
+    {
+      "id": "ii4-391-cailcainnin",
+      "lemma": "Cailcainnin widnight",
+      "kind": "wordplay",
+      "certainty": "uncertain",
+      "text": "Cailcainnin 暂音译。Cumpiano 与 174.22 的 hailcannon night 对读，并牵到节日和卷心菜语汇。widnight 近 midnight，也可听见 wid- 的鳏寡回声，译作「寡夜半」。",
+      "source_ids": [
+        "joyce-fp",
+        "cumpiano-cailcainnin-391"
+      ]
+    },
+    {
+      "id": "ii4-391-bootybutton",
+      "lemma": "the bootybutton in the handsome cab",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "booty 与 button 并缀。Gordon 另联想到 Beauty Button 与 392.10 数扣子。handsome cab 近 hansom cab（双轮出租马车），译文保漂亮与小马车。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii4-391-dion"
+      ]
+    },
+    {
+      "id": "ii4-391-messes-dogess",
+      "lemma": "his first messes dogess",
+      "kind": "wordplay",
+      "certainty": "uncertain",
+      "text": "messes 听近 missus，dogess 像给 dog 加阴性词尾。后接毛皮。正文暂并放「太太」「女犬」，所指人名待考。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383"
+      ]
+    },
+    {
+      "id": "ii4-391-peltry",
+      "lemma": "it was a very pretty peltry and there were faults on both sides",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "pretty 与 peltry 押近声，后者有毛皮义。Gordon 听出 paltry party，并把两方有错联系离婚辩词。此处括号跨页，译文连读。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii4-391-dion",
+        "jjda-ii4-l39nb-383"
+      ]
+    },
+    {
       "id": "ii4-matt-emeritus",
       "lemma": "Matt Emeritus",
       "kind": "wordplay",
