@@ -2799,6 +2799,245 @@
         "jjda-ii4-nbd13-383",
         "gordon-ii4-383"
       ]
+    },
+    {
+      "id": "ii4-390-waves",
+      "lemma": "the four of the Welsh waves, leaping laughing",
+      "text": "前句四位鳏夫和威尔士人转成四道威尔士浪。跳与笑并列，中文取短促回摆。",
+      "kind": "structure",
+      "certainty": "proposal",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383"
+      ]
+    },
+    {
+      "id": "ii4-390-lumbag",
+      "lemma": "Lumbag Walk",
+      "text": "拟路线近 lumbago 腰痛。译为「腰痛小径」，实际路名待核。",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "mink-gazetteer-page127-390"
+      ]
+    },
+    {
+      "id": "ii4-390-conch",
+      "lemma": "old Battleshore and Deaddleconch",
+      "text": "并列像地名，也见海滩、战斗与死螺。校勘转录有 Deaddleconchs 复数，章稿单数，照留。",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "mink-gazetteer-page127-390",
+        "gordon-ii4-383"
+      ]
+    },
+    {
+      "id": "ii4-390-gloss",
+      "lemma": "their half a Roman hat, with an ancient Greek gloss on it",
+      "text": "gloss 兼闪光与注词。Gordon 引 Flood 印页92，确可核其所说希腊词散入拉丁文；小说把读文本的习惯挪到帽上。",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "gordon-ii4-383",
+        "flood-greek-gloss-390"
+      ]
+    },
+    {
+      "id": "ii4-390-divorced",
+      "lemma": "they were all summarily divorced, four years before, or so they say, by their dear poor shehusbands",
+      "text": "速判、四年前、传闻三项齐留，女丈夫承接此前男太太。中文用「女丈夫」保称谓错位。",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "jjda-ii4-nbd13-383"
+      ]
+    },
+    {
+      "id": "ii4-390-mind",
+      "lemma": "in dear byword days, and never brought to mind",
+      "text": "后半牵动彭斯〈Auld Lang Syne〉开头问旧识是否该忘，再接下文 be forgot。前半近 bygone 与俗语 byword。",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "gordon-ii4-383",
+        "glasgow-burns-auld-lang-syne"
+      ]
+    },
+    {
+      "id": "ii4-390-rain",
+      "lemma": "to see no more the rainwater on the floor but still they parted, raining water laughing",
+      "text": "先说地板上再见不到雨水，临别又笑得下雨。中文留雨水两现，前半也可听成 Gordon 所说的「且不说」。",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "gordon-ii4-383"
+      ]
+    },
+    {
+      "id": "ii4-390-privius",
+      "lemma": "per Nupiter Privius, only terpary",
+      "text": "拟法庭或人名紧接分手判词。terpary 近 temporary，也可想到塔皮名。正文留拟名与暂离读法。",
+      "kind": "wordplay",
+      "certainty": "uncertain",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "jjda-ii4-nbd13-383"
+      ]
+    },
+    {
+      "id": "ii4-390-terms",
+      "lemma": "on the best of terms and be forgot",
+      "text": "和好语气与遗忘同句。be forgot 回扣彭斯歌词首句，中文让「忘了吧」接旧歌。",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "gordon-ii4-383",
+        "glasgow-burns-auld-lang-syne"
+      ]
+    },
+    {
+      "id": "ii4-390-cocklesong",
+      "lemma": "plainly foretolk by their old pilgrim cocklesong",
+      "text": "预告音形略近讲述，朝圣与蛤壳歌并列。中文留蛤及歌，哪首曲仍待核。",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "gordon-ii4-383"
+      ]
+    },
+    {
+      "id": "ii4-390-burry",
+      "lemma": "As I was going to Burrymecarott we fell in with a lout by the name of Peebles",
+      "text": "原稿斜排。Mink 将两处拟名分别联到贝尔法斯特 Ballymacarret 与苏格兰 Peebles。中文保第一人称从我转咱，拟地名不改。",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "jjda-ii4-nbd13-383",
+        "mink-gazetteer-page127-390"
+      ]
+    },
+    {
+      "id": "ii4-390-milk",
+      "lemma": "That old fellow knows milk though he's not used to it latterly",
+      "text": "句子活像引谚，语意为识得奶却近来不惯喝。Gordon 听出只饮酒的戏谑，中文保喻面。",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "gordon-ii4-383"
+      ]
+    },
+    {
+      "id": "ii4-390-dalky",
+      "lemma": "In Dalkymont nember to",
+      "text": "Mink 列 Dalkey、可疑的 Dalymount 及 Dollymount，地名库可核 Dalkey Hill。中文保「达尔凯蒙特」，编号以「第儿号」拟二与改音。",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "jjda-ii4-nbd13-383",
+        "mink-gazetteer-page127-390",
+        "logainm-dalkey-hill-390"
+      ]
+    },
+    {
+      "id": "ii4-390-ivel",
+      "lemma": "As evil flows so Ivel flows",
+      "text": "两个近音主词共用 flows。译文保恶流与拟名，不替 Ivel 定实地。校订层首个 flows 作 flaws。",
+      "kind": "sound",
+      "certainty": "proposal",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "jjda-ii4-nbd13-383",
+        "gordon-ii4-383"
+      ]
+    },
+    {
+      "id": "ii4-390-kunut",
+      "lemma": "the holymaid of Kunut said to the haryman of Koombe",
+      "text": "两组人物和地点对举。Mink 列 Kunut 的不同候选，以及 Koombe 和 The Coombe 的联想；正文取拟名。",
+      "kind": "wordplay",
+      "certainty": "uncertain",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "jjda-ii4-nbd13-383",
+        "mink-gazetteer-page127-390"
+      ]
+    },
+    {
+      "id": "ii4-390-squash",
+      "lemma": "Woman. Squash. Part.",
+      "text": "三次句号隔开，又接386页 woman squash。中文保挤压、果浆及分离的近义联想，短句原序未动。",
+      "kind": "structure",
+      "certainty": "proposal",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "jjda-ii4-nbd13-383",
+        "gordon-ii4-383"
+      ]
+    },
+    {
+      "id": "ii4-390-decree",
+      "lemma": "By decree absolute.",
+      "text": "英语法庭用语，指离婚终判。英国法规的历史文本将作出暂准判令与其成为终判分开。此处接三词分离，也引下文法官。",
+      "kind": "wordplay",
+      "certainty": "supported",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "uk-decree-absolute-historical-390"
+      ]
+    },
+    {
+      "id": "ii4-390-pool",
+      "lemma": "Carpery of the Goold Fins was in the kingship of Poolland",
+      "text": "Carpery 近 carp，池国又像 Poland。译文用金鳍和池兰接金鱼池及王号。",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "gordon-ii4-383",
+        "mink-gazetteer-page127-390"
+      ]
+    },
+    {
+      "id": "ii4-390-wig",
+      "lemma": "Mrs Dowager Justice Squalchman, foorsitter, in her fullbottom wig",
+      "text": "法院服饰史可以核垂肩式旧假发。Gordon 从 foorsitter 听出四座，亦容坐堂。译句跨页接胡须，保法官夫人与拟名。",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "gordon-ii4-383",
+        "uk-judiciary-wig-390"
+      ]
     }
   ],
   "fw-ii4-391-01": [
