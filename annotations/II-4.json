@@ -3729,10 +3729,216 @@
       "id": "ii4-matt-emeritus",
       "lemma": "Matt Emeritus",
       "kind": "wordplay",
-      "certainty": "uncertain",
-      "text": "emeritus 可按退职名誉者试读，原文另列教会学衔。阿尔斯特及北方代表身分待核，不先锁定。",
+      "certainty": "proposal",
+      "text": "Emeritus 常随名誉保留的退休职衔。此处只叫「荣休马特」，后面才连问职衔，语气像投来一句点名。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "jjda-ii4-l39nb-383"
+      ]
+    },
+    {
+      "id": "ii4-392-laychief",
+      "lemma": "The laychief of Abbotabishop",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "laychief 兼俗人、首领。Abbotabishop 挤在一起，可辨修院长 abbot 与主教 bishop。正文保头衔重叠和问号。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "jjda-ii4-nbd13-383"
+      ]
+    },
+    {
+      "id": "ii4-392-exchullard",
+      "lemma": "exchullard of ffrench and gherman",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Gordon 并听见前学者、优秀学生和 dullard（钝人）。「前优呆生」保住褒贬同现，两种语言也各留一处叠音。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii4-392-matt"
+      ]
+    },
+    {
+      "id": "ii4-392-achoch",
+      "lemma": "Achoch!",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "Gordon 兼听 Ach 感叹与 Achoo 喷嚏。正文把两声并在一起。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii4-392-matt"
+      ]
+    },
+    {
+      "id": "ii4-392-sorgy",
+      "lemma": "so sorgy for poorboir Matt",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "sorgy 近 sorry 与 soggy，poorboir 也听得见 poor boy。以「酸湿」接水帽，「可怜小伙」接老人的倒称。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii4-392-matt"
+      ]
+    },
+    {
+      "id": "ii4-392-saltwater-hat",
+      "lemma": "his saltwater hat",
+      "kind": "culture",
+      "certainty": "proposal",
+      "text": "Gordon 联想到水手防雨帽。正文保「咸海帽」，帽上还有咸水气。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii4-392-matt"
+      ]
+    },
+    {
+      "id": "ii4-392-aran-crown",
+      "lemma": "the Aran crown",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "Gordon 从帽冠与后文的心想到克拉达戒指。戈尔韦市博物馆藏戒上，两手托一颗戴王冠的心。正文保阿兰冠，戒指仅作参照。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii4-392-matt",
+        "galway-claddagh-392"
+      ]
+    },
+    {
+      "id": "ii4-392-mnepos",
+      "lemma": "or Mnepos and his overalls",
+      "kind": "syntax",
+      "certainty": "uncertain",
+      "text": "原文把衣裤、拟名和衣物归属绞在一起。中文保或与他的工装裤，拟名照音，身份与帽裤所指待考。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "jjda-ii4-nbd13-383"
+      ]
+    },
+    {
+      "id": "ii4-392-heart-overalls",
+      "lemma": "he hadn't the heart in her to pull them up",
+      "kind": "syntax",
+      "certainty": "proposal",
+      "text": "he、her 与 them 同句交替。Gordon 读动作是提背带工装裤。译句保他、她并存及提裤动作。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii4-392-matt",
+        "jjda-ii4-l39nb-383"
+      ]
+    },
+    {
+      "id": "ii4-392-perigrime",
+      "lemma": "the old perigrime matriarch",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "校订转录写 peregrine（游历的）。底本 perigrime 又近 grime（污垢）。正文保游方、女族长和尘垢，随后又称女王般的男人。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "jjda-ii4-nbd13-383"
+      ]
+    },
+    {
+      "id": "ii4-392-porple",
+      "lemma": "the porple blussing upon them",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "可听 purple、blessing、blushing。Gordon 另引法语 blesser（伤害）来读紫斑。译文暂以紫红、赐福、伤痕叠写。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii4-392-matt"
+      ]
+    },
+    {
+      "id": "ii4-392-sole",
+      "lemma": "the sole of the settlement, below ground",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Gordon 读 sole 兼 soul。中文将唯一和魂并作「独魂」，后接地底与赎罪。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii4-392-matt"
+      ]
+    },
+    {
+      "id": "ii4-392-postulation",
+      "lemma": "in postulation of his cause",
+      "kind": "translation",
+      "certainty": "proposal",
+      "text": "字面像为自己的事项祈请，Gordon 还指出教会里的候选人之意。下文问谁说得准。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii4-392-matt"
+      ]
+    },
+    {
+      "id": "ii4-392-caucuses",
+      "lemma": "the king of the Caucuses",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Caucuses 也可作若干会议，拼音近 Caucasus（高加索）。正文「高加索众会之王」叠地望和会众。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii4-392-matt",
+        "jjda-ii4-l39nb-383"
+      ]
+    },
+    {
+      "id": "ii4-392-geasa",
+      "lemma": "under geasa",
+      "kind": "translation",
+      "certainty": "supported",
+      "text": "Ó Dónaill 词典列 geasa 为 geis 的复数，释禁忌或禁令。中文作「身负禁约」。具体禁约待考。",
+      "source_ids": [
+        "joyce-fp",
+        "odonaill-geis-392"
+      ]
+    },
+    {
+      "id": "ii4-392-themistletocles",
+      "lemma": "Themistletocles, on his multilingual tombstone",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "拟名近雅典将领忒弥斯托克勒斯，中间嵌入 mistletoe（槲寄生）。普鲁塔克第32节引地志家推测其坟在比雷埃夫斯港旁。多语碑文见乔伊斯这句。",
+      "source_ids": [
+        "joyce-fp",
+        "plutarch-themistocles-392",
+        "jjda-ii4-l39nb-383"
+      ]
+    },
+    {
+      "id": "ii4-392-kamen",
+      "lemma": "Navellicky Kamen",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Sandulescu 对读捷克语 na veliký kámen（到大石上）。原句把三词掰成拟名，正文暂音译，附会墓碑的石头意味留注。",
+      "source_ids": [
+        "joyce-fp",
+        "sandulescu-czech-kamen-392"
+      ]
+    },
+    {
+      "id": "ii4-392-kid",
+      "lemma": "she due to kid by sweetpea time",
+      "kind": "translation",
+      "certainty": "proposal",
+      "text": "kid 作动词可指山羊生产。正文还原她临产及香豌豆时令，借「下崽」留牲畜语感。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii4-392-matt"
+      ]
+    },
+    {
+      "id": "ii4-392-rust",
+      "lemma": "taking his rust in the oxsight of Iren",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "rust 与 rest 近声，oxsight 可拆牛眼也可近 eyesight，Iren 可联爱尔兰与 iron。正文叠歇与生锈，留「爱伦铁牛眼」，具体指涉待考。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383"
       ]
     },
     {
