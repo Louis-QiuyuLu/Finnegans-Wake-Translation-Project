@@ -10596,6 +10596,252 @@
         "gordon-ii3b-353",
         "nasa-magellanic-clouds-358"
       ]
+    },
+    {
+      "id": "n-ii3-358-359-bark",
+      "lemma": "He beached the bark of his tale; and set to husband and vine",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "《创世记》9:20–21 写挪亚务农、种葡萄并饮酒。bark 可指船，也可指犬吠或树皮。正文用船承接靠岸，注中保留声音。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "gordon-ii3b-353",
+        "kjv-genesis-9-358"
+      ]
+    },
+    {
+      "id": "n-ii3-358-359-harper",
+      "lemma": "Meschiameschianah",
+      "kind": "sound",
+      "certainty": "uncertain",
+      "text": "合词或有弥赛亚之音，又回响 003.08 的双重呼声。Gordon 另听作鸟鸣。译文一口念出，保留后半词形。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "gordon-ii3b-353"
+      ]
+    },
+    {
+      "id": "n-ii3-358-359-royal",
+      "lemma": "Flying the Perseoroyal",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "fly 可用于旗帜；royal 也可指高桅帆。Perseo- 连着本章皮尔斯／珀西声群，也可让人想到波斯。正文选帆，保留拟名。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "gordon-ii3b-353"
+      ]
+    },
+    {
+      "id": "n-ii3-358-359-family",
+      "lemma": "padar and madar, hal and sal, the sens of Ere with the duchtars of Iran",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "父母、儿女逐对列出。Ere 与 Iran 并列，duchtars 可听作 daughters，Gordon 又听作 Dutch tars（荷兰水手）。哈尔与萨尔暂留声形。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "gordon-ii3b-353"
+      ]
+    },
+    {
+      "id": "n-ii3-358-359-calls",
+      "lemma": "Qith the tou loulous and the gryffygryffygryffs",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "底本及档案 1939 年转录作 Qith，第七稿作 With。译文保留错首字与复沓。Gordon 提出鸟鸣及《尤利西斯》歌声两条线索；此处未独立核实后者。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "gordon-ii3b-353",
+        "jjda-ii3-mfd7-355"
+      ]
+    },
+    {
+      "id": "n-ii3-358-359-washed",
+      "lemma": "Washed up whight and deliveried rhight",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "washed up 兼有冲上岸与走到尽头；whight 使白色与人影叠声。deliveried 拉出 livery（制服）与 delivered（交付或解救），正文铺开其中两层。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "gordon-ii3b-353"
+      ]
+    },
+    {
+      "id": "n-ii3-358-359-jonahs",
+      "lemma": "luckhump and bejetties on jonahs",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "《约拿书》1:7–15 写船员抽签查祸源并把约拿掷入海。驼峰带来好运，约拿招厄。bejetties 或听出突堤（jetty）；诅咒义仍存疑。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "gordon-ii3b-353",
+        "usccb-jonah-1-358"
+      ]
+    },
+    {
+      "id": "n-ii3-358-359-beacons",
+      "lemma": "winxed and wanxed like baillybeacons",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "眨（wink）、渐长（wax）与灯号闪烁相叠。Gordon 将 baillybeacons 连到贝利灯塔。正文留灯号与生长两层。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "gordon-ii3b-353"
+      ]
+    },
+    {
+      "id": "n-ii3-358-359-oldermen",
+      "lemma": "woksed up oldermen",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "醒来、长大和变老连缀；oldermen 兼响 aldermen（市议员）。此前 wild men，到此转老。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "gordon-ii3b-353"
+      ]
+    },
+    {
+      "id": "n-ii3-358-359-articles",
+      "lemma": "there werenighn on thaurity herouns in that alraschil arthouducks draken",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "Gordon 从近数、教义及错拼听出英格兰教会《三十九条信纲》。哈伦·拉希德之名、鹭、鸭与公鸭冲入同一句。阿瑟读法存疑。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "gordon-ii3b-353",
+        "cofe-articles-358"
+      ]
+    },
+    {
+      "id": "n-ii3-358-359-all",
+      "lemma": "nonbar one",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Gordon 以赛马盘口 bar one（排除一匹）解此反写，读作一概不除。正文把「一件也不例外」落在议题上。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "gordon-ii3b-353"
+      ]
+    },
+    {
+      "id": "n-ii3-358-359-twins",
+      "lemma": "The two Gemuas and Jane Agrah and Judy Tombuys",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "the two 明指一双；Gordon 以拉丁语 geminus 双生解 Gemuas，并联读另两名。译文保留双人及假小子声义，身份仍待考。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "gordon-ii3b-353"
+      ]
+    },
+    {
+      "id": "n-ii3-358-359-disassemble",
+      "lemma": "disassembling and taking him apart",
+      "kind": "structure",
+      "certainty": "proposal",
+      "text": "两次拆解同指一个人，与 358.13 自身重新聚合反向相接。正文复说拆字，保留动作叠层。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "gordon-ii3b-353"
+      ]
+    },
+    {
+      "id": "n-ii3-358-359-stool",
+      "lemma": "frons, fesces and frithstool",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "frons 指额部；fesces 近 feces，也可听作 fauces（咽口），Gordon 取后者。frithstool 可读作庇护石座，并接粪秽引出的器具联想。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "gordon-ii3b-353"
+      ]
+    },
+    {
+      "id": "n-ii3-358-359-die",
+      "lemma": "he hade to die it, the beetle",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "die it 可连读 diet；Gordon 又提出染色 dye 的同音。正文并写死与节食，保留甲虫。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "gordon-ii3b-353"
+      ]
+    },
+    {
+      "id": "n-ii3-358-359-fish",
+      "lemma": "hod's fush",
+      "kind": "sound",
+      "certainty": "uncertain",
+      "text": "第二条评语在 358.36 起头，感叹跨页。Gordon 以誓语 Odd’s fish 相参，另提示上帝之肉与砌砖筐 hod 的谐音。正文保留鱼声。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "gordon-ii3b-353"
+      ]
+    },
+    {
+      "id": "n-ii3-358-359-ore",
+      "lemma": "the orenore under the selfhide of his bessermettle, was forsake in his chiltern",
+      "kind": "wordplay",
+      "certainty": "uncertain",
+      "text": "Gordon 从矿与荣誉、金属与性气两组近音读此语，并提出贝塞麦炼钢之响。forsake 同时近抛弃及为某人之故，两路都留。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "gordon-ii3b-353"
+      ]
+    },
+    {
+      "id": "n-ii3-358-359-fintan",
+      "lemma": "like Fintan fore flood and after",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "Gordon 引芬坦·马克·博克拉洪水幸存的传说。fore 与 after 明列洪水前后；评语反复说他站在获救一边，与 saved／safe 近音相合。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "gordon-ii3b-353"
+      ]
+    },
+    {
+      "id": "n-ii3-358-359-verse",
+      "lemma": "prussyattes or quazzyverzing",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Gordon 以 prosy 与 quasi-verse 对读。正文用散文与准诗，保留叠口；后续比较句仍保留先前与后来两层时间。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "gordon-ii3b-353"
+      ]
+    },
+    {
+      "id": "n-ii3-358-359-bleach",
+      "lemma": "as coked, diamoned or penceloid",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "焦炭、钻石和石墨铅笔芯借碳相串。后句 cohlorine 又让煤色和氯漂叠合，至骨灰才落下。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "gordon-ii3b-353"
+      ]
+    },
+    {
+      "id": "n-ii3-358-359-dust",
+      "lemma": "dustamount on the same old tincoverdull baubleclass",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Gordon 听出旧尘堆与《旧约》、廉价饰物与查经班。正文以「旧尘典」叠字，另保留一班廉价玩意的形貌。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "gordon-ii3b-353"
+      ]
+    },
+    {
+      "id": "n-ii3-358-359-birds",
+      "lemma": "cries to singaloo sweecheeriode and sock him up, the oldcant rogue",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "鸟叫串与包装尸身的动作相接。Gordon 听 sock 作 sack，译文并留袜和袋。下一节目题头另起。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "gordon-ii3b-353"
+      ]
     }
   ],
   "fw-ii3-363-01": [
