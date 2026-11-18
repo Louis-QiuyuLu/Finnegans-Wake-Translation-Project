@@ -15095,9 +15095,11 @@
       "lemma": "Roderick O'Conor",
       "kind": "allusion",
       "certainty": "uncertain",
-      "text": "原文明称Roderick O’Conor与最后的“前电气”爱尔兰国王，且随即反复修正“最后”的说法。历史王朝年代与他等同HCE的解释待外证，不能把笑谈当史实。",
+      "text": "《爱尔兰传记辞典》载 Ruaidrí Ua Conchobair 为康诺特王及爱尔兰至高王，卒于1198年。章稿作 Roderick O’Conor，外加「前电气」和反复限定的「最后」，属小说叙述。此名与 HCE 的等同仍属解释。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "dib-ruaidri-380",
+        "jjda-ii3-l39mg-371"
       ]
     },
     {
@@ -16348,6 +16350,266 @@
       "text": "叠两回传闻源，后面红白两名及圣水利菲巡队作转交。正文补两回传递层及向受嘲陛下报告。",
       "source_ids": [
         "gordon-ii3b-353",
+        "jjda-ii3-l39mg-371",
+        "jjda-ii3-mgd7-371"
+      ]
+    },
+    {
+      "id": "ii3-380-voice",
+      "lemma": "So you were saying, boys? Anyhow he what?",
+      "kind": "structure",
+      "certainty": "proposal",
+      "text": "连抛两问，第二问把动词空出来。下文重说 anyhow，直到下一页才说他做什么。",
+      "source_ids": [
+        "jjda-ii3-l39mg-371",
+        "jjda-ii3-mgd7-371"
+      ]
+    },
+    {
+      "id": "ii3-380-common",
+      "lemma": "melumps and mumpos of the hoose uncommons",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Gordon 听出酒客共饮的 hootch，原短语还扭用了 House of Commons。正文试用「下不常议院」，保假议会声。",
+      "source_ids": [
+        "gordon-ii3b-353",
+        "jjda-ii3-l39mg-371"
+      ]
+    },
+    {
+      "id": "ii3-380-feast",
+      "lemma": "longtobechronickled gettogether thanksbetogiving day",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "聚会拖成长串，再把 Thanksgiving 和 thanks be to 叠在一起。译文前置写入年鉴，保说书人夸词。",
+      "source_ids": [
+        "gordon-ii3b-353",
+        "jjda-ii3-l39mg-371"
+      ]
+    },
+    {
+      "id": "ii3-380-valle",
+      "lemma": "Glenfinnisk-en-la-Valle",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "Glen 与 Valle 两头都提示山谷，中段存芬尼斯克声。这里保拟地名，不用某一实地位置代换。",
+      "source_ids": [
+        "jjda-ii3-l39mg-371"
+      ]
+    },
+    {
+      "id": "ii3-380-commulion",
+      "lemma": "the anniversary of his finst homy commulion",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "原形似 first holy communion，三词均改拼。homy 又近 home，正文把头一次圣餐、周年及家中一层连起。",
+      "source_ids": [
+        "gordon-ii3b-353",
+        "jjda-ii3-l39mg-371"
+      ]
+    },
+    {
+      "id": "ii3-380-barbecue",
+      "lemma": "that same barbecue beanfeast",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "烤肉与豆宴并放；Gordon 又由 barbecue 与前置 same 听 Saint Barbara，正文保宴名，圣名仍属候选。",
+      "source_ids": [
+        "gordon-ii3b-353",
+        "jjda-ii3-l39mg-371"
+      ]
+    },
+    {
+      "id": "ii3-380-polemarch",
+      "lemma": "the paramount chief polemarch and last preelectric king of Ireland",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "polemarch 带领军王号，preelectric 让电气时代带入王朝笑谈。Gordon 还提 pre-elected 一音，正文先存电气。",
+      "source_ids": [
+        "gordon-ii3b-353",
+        "jjda-ii3-l39mg-371"
+      ]
+    },
+    {
+      "id": "ii3-380-fifty",
+      "lemma": "between fiftyodd and fiftyeven years of age",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "奇、偶年龄两端错并。Gordon 提议可能指五十六，现不选具体岁数。中文保「五十单和五十双之间」。",
+      "source_ids": [
+        "gordon-ii3b-353",
+        "jjda-ii3-l39mg-371"
+      ]
+    },
+    {
+      "id": "ii3-380-bottles",
+      "lemma": "his umbrageous house of the hundred bottles",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "瓶以百计，宅名又像王宫称号。umbrageous 可兼阴影、怒气或幽暗，正文先按宅色。",
+      "source_ids": [
+        "jjda-ii3-l39mg-371"
+      ]
+    },
+    {
+      "id": "ii3-380-tower",
+      "lemma": "with the radio beamer tower and its hangars, chimbneys and equilines",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "现代无线电射塔与王宅同处，随后三项并列，chimbneys 与 equilines 仍有扭字。译文逐物保留。",
+      "source_ids": [
+        "jjda-ii3-l39mg-371"
+      ]
+    },
+    {
+      "id": "ii3-380-last",
+      "lemma": "he was'nt actually the then last king of all Ireland for the time being",
+      "kind": "syntax",
+      "certainty": "proposal",
+      "text": "actually、then、for the time being 累出反复限定。下一句再以 eminent、preeminent 拉开两王称号，正文保这股絮语。",
+      "source_ids": [
+        "jjda-ii3-l39mg-371"
+      ]
+    },
+    {
+      "id": "ii3-380-arth",
+      "lemma": "King Arth Mockmorrow Koughenough of the leathered leggions",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "《爱尔兰传记辞典》载伦斯特王 Art Mór Mac Murchadha Caomhánach（1357–1416/17），时序在 Ruaidrí 身后。可比拟名，小说安排他在前，不据以改历史世次。Gordon 又听 Koughenough 的咳嗽声。",
+      "source_ids": [
+        "jjda-ii3-l39mg-371",
+        "gordon-ii3b-353",
+        "dib-art-mor-380",
+        "dib-ruaidri-380"
+      ]
+    },
+    {
+      "id": "ii3-380-pot",
+      "lemma": "put a poached fowl in the poor man's pot",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "poached 可煮，也可偷猎。Gordon 另从王济贫听见故事母题。中文并留两项动作，未锁定典故。",
+      "source_ids": [
+        "jjda-ii3-l39mg-371",
+        "gordon-ii3b-353"
+      ]
+    },
+    {
+      "id": "ii3-380-pallyass",
+      "lemma": "his pallyass with the weeping eczema",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "pallyass 近 palliasse 草褥，也带 palace 音影。weeping 把病灶渗水与哭腔叠起，正文照两处形。",
+      "source_ids": [
+        "jjda-ii3-l39mg-371"
+      ]
+    },
+    {
+      "id": "ii3-380-grass",
+      "lemma": "he went under the grass quilt on us",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "草皮兼一床被，入土用睡眠口吻讲。on us 留说书人的在场声。",
+      "source_ids": [
+        "jjda-ii3-l39mg-371"
+      ]
+    },
+    {
+      "id": "ii3-380-buoy",
+      "lemma": "lather and shave and frizzle him, like a bald surging buoy",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "三道理发动作逐列，bald 与卷毛相冲，buoy 又近 boy。中文留浮标与水势。",
+      "source_ids": [
+        "gordon-ii3b-353",
+        "jjda-ii3-l39mg-371"
+      ]
+    },
+    {
+      "id": "ii3-380-cows",
+      "lemma": "three cows that was meat and drink and dogs and washing to him",
+      "kind": "structure",
+      "certainty": "proposal",
+      "text": "三头牛后明列吃、喝、狗、洗四项。照原文顺序保列谁养他，不把 dogs 单定实际用途。",
+      "source_ids": [
+        "jjda-ii3-l39mg-371"
+      ]
+    },
+    {
+      "id": "ii3-380-sleet",
+      "lemma": "summersultryngs of snow and sleet",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "酷暑声与雪霰并置。后面女家的山羊、牛也分两组，正文留反季节场景。",
+      "source_ids": [
+        "jjda-ii3-l39mg-371"
+      ]
+    },
+    {
+      "id": "ii3-380-rex",
+      "lemma": "poor old Roderick O'Conor Rex, the auspicious waterproof monarch of all Ireland",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Rex 重叠国王称法，waterproof 又把宴后酒水、雨雪串进来。传记只核其历史身份，防水沿叙事夸词。",
+      "source_ids": [
+        "jjda-ii3-l39mg-371",
+        "dib-ruaidri-380"
+      ]
+    },
+    {
+      "id": "ii3-380-mud",
+      "lemma": "their castles of mud, as best they cud, on footback",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "castles of 横过页，381.01 才补 mud。cud 撞 could 与反刍，footback 像 horseback，中文用「骑脚」。",
+      "source_ids": [
+        "gordon-ii3b-353",
+        "jjda-ii3-l39mg-371",
+        "jjda-ii3-mgd7-371"
+      ]
+    },
+    {
+      "id": "ii3-380-mare",
+      "lemma": "owing to the leak of the McCarthy's mare",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "leak 可按漏水，也可与 lack 近读，Gordon 保缺马、只好徒步一层。底本有 the，校订转录省去，正文按底本声口。",
+      "source_ids": [
+        "gordon-ii3b-353",
+        "jjda-ii3-l39mg-371",
+        "jjda-ii3-mgd7-371"
+      ]
+    },
+    {
+      "id": "ii3-380-route",
+      "lemma": "switchbackward slidder of the landsown route of Hauburnea's liveliest vinnage on the brain",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "倒拐坡道与土地话相接，Hauburnea 近 Hibernia，vinnage 让村中饮酒近 vintage。Gordon 提议用 wine on the brain 读神志，正文留脑、村与醉。",
+      "source_ids": [
+        "gordon-ii3b-353",
+        "jjda-ii3-l39mg-371"
+      ]
+    },
+    {
+      "id": "ii3-380-peoples",
+      "lemma": "the unimportant Parthalonians with the mouldy Firbolgs and the Tuatha de Danaan googs",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "CELT 所收基廷《爱尔兰史》第二十四节并列 Partholón、Fir Bolg、Tuatha Dé Danann 的来历传说。Joyce 让三群同散场，修饰词维持揶揄。",
+      "source_ids": [
+        "jjda-ii3-l39mg-371",
+        "celt-keating-381"
+      ]
+    },
+    {
+      "id": "ii3-380-spit",
+      "lemma": "the rest of the notmuchers that he did not care the royal spit out of his ostensible mouth about",
+      "kind": "syntax",
+      "certainty": "proposal",
+      "text": "御唾在长句尾压轻其余闲人，下一声问话从本行往下另接。校订转录在 notmuchers 后另添一类郊区私酒客，章稿保短列。",
+      "source_ids": [
         "jjda-ii3-l39mg-371",
         "jjda-ii3-mgd7-371"
       ]
