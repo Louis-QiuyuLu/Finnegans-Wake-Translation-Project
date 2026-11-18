@@ -1398,6 +1398,215 @@
         "jjda-iii1-l39pa-403",
         "mink-gazetteer-406"
       ]
+    },
+    {
+      "id": "iii1-407-ingestion",
+      "lemma": "make the ingestion",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "句法可还原为 make the suggestion；ingestion 把「提出」染成「摄入」。译用「吞吐」将舌头留在饭桌和话头之间。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403"
+      ]
+    },
+    {
+      "id": "iii1-407-jaffas",
+      "lemma": "menuly some ham and jaffas",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "火腿与雅法橙在菜单上。Gordon 转述 McHugh 的近音读法：some、ham、jaffas 连听谢姆、含和雅弗。人名线索入注，正文保留菜名。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "kjv-genesis-9-358",
+        "gordon-iii1-407-voice"
+      ]
+    },
+    {
+      "id": "iii1-407-months",
+      "lemma": "thermidor oogst or floreal may while the whistling prairial roysters play",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "法国共和历热月、花月、牧月分跨公历七至八月、四至五月、五至六月。原句把历名与月份并排，牧月又冒出吹哨者；Gordon 从 roysters 听出 roisterers 与 oysters。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "upenn-republican-calendar-406",
+        "gordon-iii1-407-voice"
+      ]
+    },
+    {
+      "id": "iii1-407-smorregos",
+      "lemma": "deah smorregos",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Gordon 引 Christiani，连读瑞典语 smörgås（敞口三明治）与 gosse（男孩）；两逗号又留出称呼读者的位置。译作「亲爱的三明治小子」。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-407-voice"
+      ]
+    },
+    {
+      "id": "iii1-407-ardilaun",
+      "lemma": "a bottle of ardilaun",
+      "kind": "culture",
+      "certainty": "proposal",
+      "text": "Mink 在407.04 联系 Ardilaun 与健力士酒厂。爱尔兰传记辞典载阿瑟·爱德华·健力士封 Ardilaun 男爵并曾掌酒厂。正文保留瓶中物借人名的说法，品牌读入注。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "mink-gazetteer-406",
+        "dib-arthur-guinness-407"
+      ]
+    },
+    {
+      "id": "iii1-407-weigh",
+      "lemma": "his net intrants wight weighed nought but a flyblow to his gross and ganz afterduepoise",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "净入口与餐后整副毛重相对，ganz 添一个德语「全」；flyblow 带一星半点，也可见蝇卵和污点。译保留苍蝇与称重用语。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-407-voice"
+      ]
+    },
+    {
+      "id": "iii1-407-completion",
+      "lemma": "a romp of a schoolgirl's completion",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "所用见证及 JJDA 1939 作 completion。Gordon 从中听 complexion，另提示另版词形。译用「成色」贴近脸色，也留下成形义。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-407-voice"
+      ]
+    },
+    {
+      "id": "iii1-407-beginners",
+      "lemma": "Overture and beginners!",
+      "kind": "translation",
+      "certainty": "proposal",
+      "text": "序曲与剧场催首批演员就位的喊声。译为两声短号令，接下文肖恩开嗓。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403"
+      ]
+    },
+    {
+      "id": "iii1-407-deafths",
+      "lemma": "mesaw mestreamed, as the green to the gred was flew, was flown, through deafths of durkness greengrown deeper",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "Gordon 将 mestreamed 听作 meseemed，将 deafths 听作 depths，词形又露出 stream 与 deaf。保留看见、流动、聋深三层；gred 的红读暂取，未坐实颜色变化所指。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-407-voice"
+      ]
+    },
+    {
+      "id": "iii1-407-voise",
+      "lemma": "a voice, the voce of Shaun, vote of the Irish, voise from afar",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "voice、voce、vote、voise 四次挪音。voce 显出意大利语嗓音，vote 带表决，Gordon 从 voise 叠读 voice 与 noise。中文以声字串起四次回响。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-407-voice"
+      ]
+    },
+    {
+      "id": "iii1-407-petrus",
+      "lemma": "puer palestrine e'er chanted panangelical mid the clouds of Tu es Petrus",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "DIAMM 曲录列帕莱斯特里那六声部《你是伯多禄》。词形容纯童声与全体天使合唱，未见特指某位歌童的证据。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "diamm-palestrina-petrus-407",
+        "gordon-iii1-407-voice"
+      ]
+    },
+    {
+      "id": "iii1-407-urinal",
+      "lemma": "rawsucked frish uov in urinal",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "rawsucked 与 frish 连读「生吸鲜蛋」；uov 近意大利语鸡蛋词。urinal 把歌剧嗓门从云间扯回小便池，译文保留具体地点。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-407-voice"
+      ]
+    },
+    {
+      "id": "iii1-407-yverzone",
+      "lemma": "a brieze to Yverzone o'er the brozaozaozing sea",
+      "kind": "sound",
+      "certainty": "uncertain",
+      "text": "Gordon 连 breeze 与 ozone，又由 Y 联想伊瑟；Mink 另列威尔士语爱尔兰名 Iwerddon。正文音译受话方，保留海风带臭氧的读法。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-407-voice",
+        "mink-gazetteer-406"
+      ]
+    },
+    {
+      "id": "iii1-407-nightlife",
+      "lemma": "to scented nightlife",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "Gordon 连《尤利西斯·瑙西卡》：布卢姆闻到香水，继而琢磨传播与导体。此处香气与无线电并行，可作跨文本对读。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-407-voice",
+        "ulysses-nausicaa-scent-407"
+      ]
+    },
+    {
+      "id": "iii1-407-clifden",
+      "lemma": "marconimasts from Clifden sough open tireless secrets (mauveport! mauveport!) to Nova Scotia's listing sisterwands",
+      "kind": "culture",
+      "certainty": "supported",
+      "text": "马可尼1909年诺奖演讲印页213记爱尔兰克利夫登和加拿大格莱斯湾两站于1907年10月开通商业通信。新斯科舍档案亦藏两站首通商用新闻电文当天的收报室照片。译留桅杆、侧耳及两迭呼号。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "marconi-1909-clifden-407",
+        "ns-archives-marconi-407"
+      ]
+    },
+    {
+      "id": "iii1-407-hand",
+      "lemma": "His handpalm lifted, his handshell cupped, his handsign pointed, his handheart mated, his handaxe risen, his handleaf fallen.",
+      "kind": "structure",
+      "certainty": "proposal",
+      "text": "六个 hand- 连续领动作：掌、壳、标、心、斧、叶。译文逐项保留「手」；下文用手承接说话。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-407-voice"
+      ]
+    },
+    {
+      "id": "iii1-407-holemost",
+      "lemma": "Helpsome hand that holemost heals!",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Gordon 叠读 heals、whole、almost。译成「差点全治好」，保留求全和未全同在。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-407-voice"
+      ]
     }
   ],
   "fw-iii1-408-01": [
