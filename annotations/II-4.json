@@ -26,11 +26,15 @@
     {
       "id": "ii4-arrah-na-pogue",
       "lemma": "Arrah-na-pogue",
-      "text": "原文把标题与 Dion Boucicault、亲吻并列。剧作年份、剧情与爱尔兰语 póg 释义待外证，不以原著见证代替戏剧史。",
-      "certainty": "uncertain",
+      "text": "布西考剧名，副题《威克洛婚礼》。南佛罗里达大学专藏记载1864年都柏林首演及1865年伦敦演出。剧本第26–27页释阿拉的绰号，中文以「吻传书的阿拉」点出得名情节。",
+      "certainty": "supported",
       "kind": "allusion",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "bouci-arrah-script-376",
+        "usf-boucicault-collection",
+        "usf-arrah-na-pogue"
       ]
     },
     {
@@ -56,11 +60,12 @@
     {
       "id": "ii4-dion-boucicault",
       "lemma": "Dion Boucicault",
-      "text": "原文列此人名，紧接 Arrah-na-pogue。生卒年、出生地与戏剧史地位待核，撤回无外证的传记说明。",
-      "certainty": "uncertain",
+      "text": "此处点出老狄昂·布西考。馆藏列他为《吻传书的阿拉》与《白皮姑娘》作者。正文保留本项目本章旧用译名，与注释内所列原名对应。",
+      "certainty": "supported",
       "kind": "culture",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "usf-boucicault-collection"
       ]
     },
     {
@@ -362,6 +367,179 @@
         "joyce-fp",
         "jjda-ii4-l39nb-383",
         "glasgow-burns-auld-lang-syne"
+      ]
+    },
+    {
+      "id": "ii4-384-palms",
+      "lemma": "with their palms in their hands",
+      "text": "平常说掌在手中毫不出奇，句子偏把手掌当作手所捧之物。中文保留悖谐。",
+      "certainty": "proposal",
+      "kind": "wordplay",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383"
+      ]
+    },
+    {
+      "id": "ii4-384-proculs",
+      "lemma": "the pulchrum's proculs",
+      "text": "两版照录同形。词貌近拉丁语，所指未定，中文拟音，保留所有关系。",
+      "certainty": "uncertain",
+      "kind": "wordplay",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "jjda-ii4-nbd13-383"
+      ]
+    },
+    {
+      "id": "ii4-384-listening",
+      "lemma": "luistening and listening to the oceans of kissening",
+      "text": "听、吻和下一句眼光在尾音上相缠。先写扯伤耳朵，再用「听呀又听」「汪洋吻声」补回反复；luistening 内部声义待核。",
+      "certainty": "proposal",
+      "kind": "sound",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383"
+      ]
+    },
+    {
+      "id": "ii4-384-colleen",
+      "lemma": "his colleen bawn and dinkum belle",
+      "text": "白皮姑娘一语亦合布西考剧名 The Colleen Bawn。南佛罗里达大学专藏列该剧，与下文点名剧作者互照。并列可指同一人。",
+      "certainty": "proposal",
+      "kind": "allusion",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "usf-boucicault-collection"
+      ]
+    },
+    {
+      "id": "ii4-384-oscar",
+      "lemma": "an oscar sister",
+      "text": "原文小写 oscar。可能唤起人名，也可能使姐、妹或修女称呼重叠。中文用「奥斯卡姐妹」，身份与亲属关系待核。",
+      "certainty": "uncertain",
+      "kind": "wordplay",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383"
+      ]
+    },
+    {
+      "id": "ii4-384-cubin",
+      "lemma": "the chieftaness stewardesses cubin",
+      "text": "Joyce–Léon 校订本有 stewardess’s cabin 形，支持舱房读法。付梓改拼并列女领班与女首领语感；宽十五英寸指双人椅。",
+      "certainty": "proposal",
+      "kind": "wordplay",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "jjda-ii4-nbd13-383"
+      ]
+    },
+    {
+      "id": "ii4-384-bleaueyedeal",
+      "lemma": "her bleaueyedeal of a girl's friend",
+      "text": "前词可听出蓝眼与理想，中文并为「蓝眼睛的如意郎」。随后的 bigugly 与 smallnice 合在词内，两个评价均受 neither 否定。",
+      "certainty": "proposal",
+      "kind": "wordplay",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383"
+      ]
+    },
+    {
+      "id": "ii4-384-rufthandling",
+      "lemma": "his sinister dexterity, light and rufthandling",
+      "text": "同排有灵巧与左手／不祥的冲突，也有轻抚与粗抓的落差。中文取左手灵巧，阴森语感留在注里。",
+      "certainty": "proposal",
+      "kind": "wordplay",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "jjda-ii4-nbd13-383"
+      ]
+    },
+    {
+      "id": "ii4-384-ragbags",
+      "lemma": "her ragbags et assaucyetiams, fore and aft, on and offsides",
+      "text": "从衣物拨弄滑入列举与船上方位。暂取破衣、俏饰一读；第二词内部拼合待核。",
+      "certainty": "proposal",
+      "kind": "wordplay",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383"
+      ]
+    },
+    {
+      "id": "ii4-384-sex-fire",
+      "lemma": "brueburnt sexfutter, handson and huntsem",
+      "text": "校订转录在此作 brineburnt。章稿保 brueburnt，译文取灼烧与蓝色的可能叠形；海盐读法与摸索双关未定。",
+      "certainty": "uncertain",
+      "kind": "wordplay",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "jjda-ii4-nbd13-383"
+      ]
+    },
+    {
+      "id": "ii4-384-goldies",
+      "lemma": "tickled with goldies, Isolamisola",
+      "text": "网衣上的金色兼用 tickled 作轻触；其后的叠名可听见伊索尔德诸名形，正文保留叠音，未明说人物变身。",
+      "certainty": "proposal",
+      "kind": "wordplay",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383"
+      ]
+    },
+    {
+      "id": "ii4-384-trinity",
+      "lemma": "how one was whips for one was two and two was lips for one was three",
+      "text": "三伊索兰后跟一、二、三，将三位一体似的数式接到鞭、唇。中文留两次「因为」及末次「一」，不添鞭数或唇瓣。",
+      "certainty": "proposal",
+      "kind": "wordplay",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "jjda-ii4-nbd13-383"
+      ]
+    },
+    {
+      "id": "ii4-384-arrah-poghue",
+      "lemma": "with his poghue like Arrah-na-poghue",
+      "text": "此处一吻借出剧名，拼作 poghue；第385页紧接另一写法 pogue。剧本第27页交代称号缘由：阿拉借一吻把藏在嘴里的纸条递给狱中的义兄。",
+      "certainty": "supported",
+      "kind": "allusion",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "bouci-arrah-script-376"
+      ]
+    },
+    {
+      "id": "ii4-384-vulgar-ear",
+      "lemma": "in the vulgar ear",
+      "text": "校订转录作 vulgar era，付梓转录作 vulgar ear。译文用「传进俗耳的旧事」兼听传闻与旧时，保留本章偷听线。",
+      "certainty": "proposal",
+      "kind": "sound",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "jjda-ii4-nbd13-383"
+      ]
+    },
+    {
+      "id": "ii4-384-mistlethrush",
+      "lemma": "from under her mistlethrush",
+      "text": "mistlethrush 可按鸟名读作「槲鸫」，也会牵出槲寄生联想。正文留鸟名及其荒唐方位，「她那只」承接原句。",
+      "certainty": "proposal",
+      "kind": "wordplay",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383"
       ]
     }
   ],
