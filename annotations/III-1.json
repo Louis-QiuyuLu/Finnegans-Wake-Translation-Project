@@ -1789,9 +1789,10 @@
       "id": "iii1-tighe",
       "lemma": "Tighe",
       "kind": "allusion",
-      "text": "原文以 Tune in, tune on, old Tighe 呼唤。具体人物未定，旧注所列玛丽·泰伊及生卒年撤回，待核。",
+      "text": "三声 high 接邮差调台口令。Gordon 将 Tighe 与诗人一义相联。正文保留老泰伊，具体人物及词源待核。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "gordon-iii1-408-mirror"
       ],
       "certainty": "uncertain"
     },
@@ -1855,6 +1856,191 @@
         "joyce-fp",
         "jjda-iii1-l39pa-403",
         "gordon-iii1-407-408-rehearsal"
+      ]
+    },
+    {
+      "id": "iii1-408-dished",
+      "lemma": "I'm liberally dished seeing myself in this trim!",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "dished 让「吃得丰盛」与「给整惨了」相撞。Gordon 读体形为一盘盘吃出来；第四套校样作 literally，正文则作 liberally。译为丰盘害惨了，保留席面及自嘲。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-408-mirror",
+        "jjda-iii1-pad11-403"
+      ]
+    },
+    {
+      "id": "iii1-408-unwordy",
+      "lemma": "How all too unwordy am I, a mere mailman of peace",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "unwordy 是无话或不会说话，又贴近 unworthy（一句自谦）。mailman 连 male／man，peace 是所送也似祝语。用「不成话」「送信求平安」保留几层声义。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-408-mirror"
+      ]
+    },
+    {
+      "id": "iii1-408-candia",
+      "lemma": "the principot of Candia, no legs and a tide",
+      "kind": "wordplay",
+      "certainty": "uncertain",
+      "text": "principot 叠头领声与 pot 的容器形；Candia 暂留地名音。Faded Page 作 tide，JJDA 1939 和1928年第四套校样作 title。译文以潮头接下文高位，头衔及酒桶联想入注。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "jjda-iii1-pad11-403",
+        "gordon-iii1-408-mirror"
+      ]
+    },
+    {
+      "id": "iii1-408-missive",
+      "lemma": "bearer extraordinary of these postoomany missive",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "postoomany 可读邮递、太多与 posthumous（身后）；Gordon 亦读送信者抱怨信多压身。译取「这许多迟到的身后信」，不指认某封信。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-408-mirror"
+      ]
+    },
+    {
+      "id": "iii1-408-reposiveness",
+      "lemma": "me and yous and them we're extending us after the pattern of reposiveness!",
+      "kind": "syntax",
+      "certainty": "proposal",
+      "text": "代词在短句里轮番冒出，复数 yous 又带口语。reposiveness 随身体伸展听作 repose，译用「我呀你呀他呀」，保留搭话节拍。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403"
+      ]
+    },
+    {
+      "id": "iii1-408-beam",
+      "lemma": "the mightif beam maircanny, which bit his mirth too early or met his birth too late!",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Gordon 兼读 might-have-been、马可尼电波与 canny，接407页无线电。后句把 mirth／birth 及前后时间掉换。译取「本可辉煌」与电波，保留咬中欢笑、撞上出世。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-408-mirror",
+        "marconi-1909-clifden-407"
+      ]
+    },
+    {
+      "id": "iii1-408-fiend",
+      "lemma": "my other with his leickname for he's the head and I'm an everdevoting fiend of his.",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "leickname 近 nickname，fiend 少 friend 的 r，却仍贴着「永远倾心」。译以「冤友」兼亲近与怨意；原句交代谁是头，未交代受审或共犯。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403"
+      ]
+    },
+    {
+      "id": "iii1-408-tomirror",
+      "lemma": "seeze tomirror in tosdays of yer",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "Gordon 从 seeze 听 see 与 seize，从 tomirror 听 tomorrow 并见 mirror。tosdays of yer 似今日、往日或周二交错。译让镜里明日回照往年今日。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-408-mirror"
+      ]
+    },
+    {
+      "id": "iii1-408-simon",
+      "lemma": "sembal simon pumpkel pieman yers",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "Halliwell 所辑童谣写傻西蒙遇见卖馅饼的人，正文在 Simon 与 pieman 间添 pumpkel。sembal 的相像声也承下句孪生房间。译取傻西蒙、南瓜派与相像。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "halliwell-simple-simon-408",
+        "gordon-iii1-408-mirror"
+      ]
+    },
+    {
+      "id": "iii1-408-reeve",
+      "lemma": "what Sim sobs todie I'll reeve tomorry",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Gordon 汇列说／抽泣与播种、读／梦与收割两组。译让「呜咽播下」连「收来入梦」，留今日、明日相折，todie 的死音交代在此。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-408-mirror"
+      ]
+    },
+    {
+      "id": "iii1-408-dizzier",
+      "lemma": "Sam Dizzier's feedst",
+      "kind": "allusion",
+      "certainty": "uncertain",
+      "text": "feedst 叠 feed 与 feast。Mink 将拟名同法国 Saint-Dizier 相联；Gordon 另联 Isidore。正文沿拟名作宴，神名、节日与日期待核。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "mink-gazetteer-406",
+        "gordon-iii1-408-mirror"
+      ]
+    },
+    {
+      "id": "iii1-408-owl",
+      "lemma": "I'm thine owelglass. Be old!",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "Folger 目录收 MacKenzie 的英语《Tyll Owlglass》，对应蒂尔·欧伦施皮格尔。镜字回扣 tomirror；Be old 又近 behold。翻译以「瞧，老去吧」及猫头鹰镜并存。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "folger-tyll-owlglass-408",
+        "gordon-iii1-408-mirror"
+      ]
+    },
+    {
+      "id": "iii1-408-fish",
+      "lemma": "Fish hands Macsorley! Elien! Obsequies! Bonzeye! Isaac Egari's Ass!",
+      "kind": "sound",
+      "certainty": "uncertain",
+      "text": "五声呼号催快节拍；Fish hands 留鱼与手，Obsequies 是葬仪，Bonzeye 或可听到万岁与眼音，余名暂循拟音。鱼手一声未见送鱼动作。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403"
+      ]
+    },
+    {
+      "id": "iii1-408-swim",
+      "lemma": "swimmyease bladdhers at the Guinness gala in Badeniveagh",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Gordon 听游泳浮囊、游泳者与连体兄弟，Mink 把 Badeniveagh 连到 Iveagh 公共浴场。Iveagh Trust 载当地确有游泳庆会及现场乐队；本场获奖属于书中叙述。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "mink-gazetteer-406",
+        "iveagh-trust-baths-408",
+        "gordon-iii1-408-mirror"
+      ]
+    },
+    {
+      "id": "iii1-408-loser",
+      "lemma": "he' such a game loser! I lift my disk to him.",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "底本 he’ 留截音，JJDA 1939 作 he’s；game 可说输得起，也可直指输掉比赛。Gordon 兼读举帽与啤酒桶圆盖，译作「帽盘」。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-408-mirror"
       ]
     }
   ],
