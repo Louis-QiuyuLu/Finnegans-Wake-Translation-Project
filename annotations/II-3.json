@@ -13191,9 +13191,10 @@
       "lemma": "Pandoria",
       "kind": "allusion",
       "certainty": "uncertain",
-      "text": "Pandoria可与Pandora比较，后接Paullabucca及秘书鸟。Dorian柱式、灾厄之盒等链条未列资料，现不作已证典故。",
+      "text": "Gordon 从 Pandoria 听出 Pandora，秘书鸟和后文 Poulebec 又带禽鸟声。译文留「潘多里娅」的音差。原注所列柱式与盒子细节仍待查。",
       "source_ids": [
-        "joyce-fp"
+        "gordon-ii3b-353",
+        "jjda-ii3-l39mf-355"
       ]
     },
     {
@@ -13201,9 +13202,186 @@
       "lemma": "Paullabucca",
       "kind": "allusion",
       "certainty": "uncertain",
-      "text": "Paullabucca可与Poulaphouca比较。具体瀑布、地名盖尔语原形和“恶魔之潭”词源均待地名资料。",
+      "text": "可和爱尔兰地名 Poulaphouca 对读。官方地名表列英语 Poulaphouca 与爱尔兰语 Poll an Phúca。地名确有其处，此处是否确指该地仍存疑。",
       "source_ids": [
+        "logainm-poulaphouca-369",
+        "gordon-ii3b-353"
+      ]
+    },
+    {
+      "id": "ii3-369-tuff",
+      "lemma": "tuffbettle",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "甲虫形接 beetle，bettle 又贴近 battle。硬、闹和虫一并入译。这里的 while 承上页内德窝进暖座一语。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355"
+      ]
+    },
+    {
+      "id": "ii3-369-waywords",
+      "lemma": "waywords and meansigns",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "一边近 wayward words，一边拆开 ways and means，字面又是话与记号。接下来的 suppliesdemands 将供与需挤成一词。",
+      "source_ids": [
+        "gordon-ii3b-353",
+        "jjda-ii3-l39mf-355"
+      ]
+    },
+    {
+      "id": "ii3-369-splane",
+      "lemma": "splane splication",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "两个词都让解释句打结，近 explain／explication，中文用「解说说明」保留词根回声。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355"
+      ]
+    },
+    {
+      "id": "ii3-369-house",
+      "lemma": "in the house his geust has guest",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "hoose／house 与 geust／guest 在短句里迭写。屋中无人紧挨宾客有客，译文留两层，别把前一个 hoose 指成屋顶。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "jjda-ii3-mfd7-355"
+      ]
+    },
+    {
+      "id": "ii3-369-addresses",
+      "lemma": "G. B. W. Ashburner",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "六人各带两层地址。第七稿首人缩写写 G.B.D.，第三人写 J. J.，章稿保 G. B. W. 和 I. I.。不据拟址归定真人。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "jjda-ii3-mfd7-355"
+      ]
+    },
+    {
+      "id": "ii3-369-house-chain",
+      "lemma": "that lapped at the hoose that Joax pilled",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "关系从句连环回扣，句尾指向《杰克盖的这所房子》的套语。Joax 与 Jack 押近音，pilled 还牵动 spilled 的泼洒，第七稿上文有 sold，章稿保 cold。",
+      "source_ids": [
+        "gordon-ii3b-353",
+        "jjda-ii3-mfd7-355",
+        "lang-house-jack-369"
+      ]
+    },
+    {
+      "id": "ii3-369-hearsay",
+      "lemma": "They had heard or had heard said or had heard said written",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "三层分别为听见、听人说、听说曾写下。第七稿曾把 Fidelisat 写在「鼻子埋低」后并标删，章稿落在传闻链之后，拟拉丁语忠信词与证人口吻相冲。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "jjda-ii3-mfd7-355"
+      ]
+    },
+    {
+      "id": "ii3-369-king",
+      "lemma": "rudrik kingcomed",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "拟罗德里克王，kingcomed 还可听出国度降临。下文竿上手套可和本书 I.2 031.02–03 的高竿悬物相比，具体仪式待核。",
+      "source_ids": [
+        "gordon-ii3b-353",
         "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii3-369-loovah",
+      "lemma": "perchypole with a loovahgloovah on it",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "长竿顶部悬物，loovah／gloovah 把情郎、爱与手套凑成一声。",
+      "source_ids": [
+        "gordon-ii3b-353",
+        "jjda-ii3-l39mf-355"
+      ]
+    },
+    {
+      "id": "ii3-369-manners",
+      "lemma": "last mannarks maketh man when wandshift winneth womans",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "前半改写 Manners makyth man。mannarks 可拆看 manners 和 marks。后半以 wand 起头，接连用 w 音。校训见新学院刊载论文首页，无法从校训推定后一半借自何处。",
+      "source_ids": [
+        "newcollege-manners-369",
+        "jjda-ii3-l39mf-355"
+      ]
+    },
+    {
+      "id": "ii3-369-needles",
+      "lemma": "needles to ponk out to as many noodles",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "needles 对 noodles，随后 noddling 接续 n 音。tutti 为全体齐入，tempo 为节拍。decumans 先按巨个儿试译。",
+      "source_ids": [
+        "gordon-ii3b-353",
+        "jjda-ii3-l39mf-355"
+      ]
+    },
+    {
+      "id": "ii3-369-authors",
+      "lemma": "mid authorsagastions from Schelm the Pelman",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "mid 可作 with。词形叠了作者、建议与惊吓声，正文试用授意与吓唬。Schelm 与书中 Shem 相近，亦可听出德语捣蛋鬼。",
+      "source_ids": [
+        "gordon-ii3b-353",
+        "jjda-ii3-l39mf-355"
+      ]
+    },
+    {
+      "id": "ii3-369-tighe",
+      "lemma": "the postulate auditressee",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "audit 和 addressee 相叠，postulate 又给「拟定」一层，译文保审信收件口吻。",
+      "source_ids": [
+        "gordon-ii3b-353",
+        "jjda-ii3-l39mf-355"
+      ]
+    },
+    {
+      "id": "ii3-369-cupital",
+      "lemma": "Michal for the latter to turn up with a cupital tea",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "第七稿写 Michael，章稿和定稿转录写 Michal，保留人名差别。cupital tea 可听成 capital T，也看得见杯，译文用「大写的茶」。",
+      "source_ids": [
+        "gordon-ii3b-353",
+        "jjda-ii3-l39mf-355",
+        "jjda-ii3-mfd7-355"
+      ]
+    },
+    {
+      "id": "ii3-369-ephumeral",
+      "lemma": "ephumeral comes off without any much father",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "词形贴近 ephemeral 与 funeral，译作「朝生暮葬礼」。father 又近 farther，译文取继续义，父亲声见原文。",
+      "source_ids": [
+        "gordon-ii3b-353",
+        "jjda-ii3-l39mf-355"
+      ]
+    },
+    {
+      "id": "ii3-370-ear",
+      "lemma": "a hopes soon to ear, comprong?",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "耳朵 ear 抢了 hear 的字首，接书信盼早复语。comprong 可听作法语 comprends?，译文以「懂蓬」保留半截异语声。",
+      "source_ids": [
+        "gordon-ii3b-353",
+        "jjda-ii3-l39mf-355"
       ]
     }
   ],
