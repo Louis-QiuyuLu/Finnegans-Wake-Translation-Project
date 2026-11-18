@@ -950,6 +950,204 @@
         "gordon-iii1-405-ass-vision",
         "jjda-iii1-l39pa-403"
       ]
+    },
+    {
+      "id": "iii1-405-swell",
+      "lemma": "He was immense, topping swell",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Gordon 将三词也听成连声叫好。swell 兼膨胀与神气，中文保体态、赞语同出。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-405-publichouse",
+        "jjda-iii1-l39pa-403"
+      ]
+    },
+    {
+      "id": "iii1-405-maltsight",
+      "lemma": "a twentyfour hours every moment matters maltsight",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "二十四小时分分刻刻皆有事；moment、matters、maltsight 三起 m，麦芽接下句店名。1928校样未见这一截。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "jjda-iii1-pad11-403"
+      ]
+    },
+    {
+      "id": "iii1-405-porterhouse",
+      "lemma": "in a porterhouse, scutfrank",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Gordon 并读啤酒店和 porterhouse 牛排，scutfrank 听作 scot-free，在此可指不收费。中文保酒与肉胃口，暂不坐实店址。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-405-publichouse"
+      ]
+    },
+    {
+      "id": "iii1-405-lawzenge",
+      "lemma": "Saint Lawzenge of Toole's, the Wheel of Fortune",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "基督教会座堂史载都柏林大主教 Laurence O’Toole。Saint Lawzenge of Toole’s 改拆音名，又像 lozenge。1928校样已有前名，未见命运之轮。两招牌关系待考。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "jjda-iii1-pad11-403",
+        "christchurch-otoole-405"
+      ]
+    },
+    {
+      "id": "iii1-405-clubs",
+      "lemma": "leave your clubs in the hall and wait on yourself",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "是店规口吻，clubs 可指棍杖，也可在后文红心旁听作牌色。wait on yourself 指自己照料，不添服务员。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403"
+      ]
+    },
+    {
+      "id": "iii1-405-walnut",
+      "lemma": "no chucks for walnut ketchups, Lazenby's and Chutney graspis",
+      "kind": "culture",
+      "certainty": "proposal",
+      "text": "Beeton 1861年食谱第535–536条用胡桃或胡桃壳做 ketchup。1870年《The Examiner》广告证 Lazenby 家卖调味品，广告所列 Harvey’s Sauce 不等于此处胡桃汁。graspis 近 gratis 又似抓取，正文保白拿。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-405-publichouse",
+        "beeton-walnut-ketchup-405",
+        "examiner-lazenby-405"
+      ]
+    },
+    {
+      "id": "iii1-405-queen",
+      "lemma": "the once queen of Bristol and Balrothery twice admired",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "once／twice 一前一后，分别落在女王称号和赞许次数。正文复那个「一度／两度」，未指定历史女王。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-405-publichouse"
+      ]
+    },
+    {
+      "id": "iii1-405-frumped",
+      "lemma": "her frumped door looked up Dacent Street",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "门像衣旧相老的人，向上看体面街。Dacent 近 decent 的变音，译名保拟意。Gordon 联系女王形象，实际街址未定。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-405-publichouse"
+      ]
+    },
+    {
+      "id": "iii1-405-knives",
+      "lemma": "in the sighed of lovely eyes while his knives of hearts made havoc",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "sighed 与 sight 相响，knives 与红心侍从 knave 交叠。Gordon 并读《尤利西斯·卡吕普索》里布卢姆爱烤心，核见原段。中文留目光、叹息、刀和牌形，互文仍属近读。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-405-publichouse",
+        "ulysses-calypso-roast-heart-405"
+      ]
+    },
+    {
+      "id": "iii1-405-spadefuls",
+      "lemma": "meals of spadefuls of mounded food",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "食物堆起，再以铲为份。spade 也可响黑桃，承前红心。正文用满铲与堆食，牌义留注。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403"
+      ]
+    },
+    {
+      "id": "iii1-405-faste",
+      "lemma": "in anticipation of the faste of tablenapkins",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "faste 可近 fast、feast、fête。餐巾预备开餐，又像开斋、节日。底本有这截，校样暂无，中文合为「开斋节」。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "jjda-iii1-pad11-403"
+      ]
+    },
+    {
+      "id": "iii1-405-pranzipal",
+      "lemma": "threepartite pranzipal meals plus a collation",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "pranzipal 把正餐、进食声拧在 principal 里。collation 是另添小食。正文保三顿与一顿加餐，未擅定加餐时段。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-405-publichouse",
+        "jjda-iii1-pad11-403"
+      ]
+    },
+    {
+      "id": "iii1-405-orange",
+      "lemma": "a bless us O blood and thirsthy orange",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "开吃先听餐祷，O blood 又可听血型，血与橙也可合成血橙。thirsthy 带口渴，中文保「O 血渴橙」。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-405-publichouse"
+      ]
+    },
+    {
+      "id": "iii1-405-googs",
+      "lemma": "the half of a pint of becon with newled googs",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "量词偏用半品脱，becon 近 bacon，newled googs 听新下的蛋。煎法未交代，量词未改成重量。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "jjda-iii1-pad11-403",
+        "gordon-iii1-405-publichouse"
+      ]
+    },
+    {
+      "id": "iii1-405-padding",
+      "lemma": "a segment of riceplummy padding, met of sunder suigar",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "padding 近 pudding，保填垫余声。riceplummy 听米与梅干，suigar 近糖，具体糖种待考。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-405-publichouse",
+        "jjda-iii1-pad11-403"
+      ]
+    },
+    {
+      "id": "iii1-405-peat",
+      "lemma": "cold forsoaken steak peatrefired from the batblack night o'erflown",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "forsoaken 叠受冷落与浸泡，peatrefired 叠泥炭复烤与石化。Gordon 提醒 then 前可读停顿。正文在飞逝蝠黑之后换段，午餐另起。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-405-publichouse",
+        "jjda-iii1-pad11-403"
+      ]
     }
   ],
   "fw-iii1-408-01": [
