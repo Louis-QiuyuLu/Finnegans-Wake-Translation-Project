@@ -2824,6 +2824,196 @@
         "cork-museum-postboxes-411",
         "gordon-iii1-410-411-route"
       ]
+    },
+    {
+      "id": "iii1-412-murder",
+      "lemma": "O murder mere, how did you hear?",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "惊呼带 murder，mere 可听法语 mère（母亲）。Gordon 也循听觉联想童话问耳朵。译以「妈呀，谋杀啦」保留惊呼与母称。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-411-412-green"
+      ]
+    },
+    {
+      "id": "iii1-412-lampsleeve",
+      "lemma": "smoiling the ily way up his lampsleeve",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "笑与油、灯连在一处。Gordon 将 ily 联系灯油；up his sleeve 又有藏在袖中之感。译保留笑、油与灯袖。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-411-412-green"
+      ]
+    },
+    {
+      "id": "iii1-412-lamp",
+      "lemma": "The gloom hath rays, her lump is love.",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "幽暗句反而放光，lump 又近 lamp，顺接袖灯和提灯找人的狄奥根尼。译保留一团与灯。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-411-412-green"
+      ]
+    },
+    {
+      "id": "iii1-412-diogneses",
+      "lemma": "Your diogneses is anonest man's.",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "diogneses 叠 diagnosis 与 Diogenes，anonest 可听 an honest 又带 anonymous。Laertius 记狄奥根尼白昼点灯寻人；老实人的说法亦见 Baldwin 故事转述。译并无名及老实。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-411-412-green",
+        "laertius-diogenes-daylight-411",
+        "baldwin-diogenes-honest-411"
+      ]
+    },
+    {
+      "id": "iii1-412-troubadour",
+      "lemma": "Thrubedore I did! Inditty I did. All lay I did.",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "Gordon 从首两声听 troubadour 与 ditty，All lay 又可听 I’ll lay（我押注），lay 也有歌谣义。三次 I did 维持起伏，连后文《游吟诗人》。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-411-412-green"
+      ]
+    },
+    {
+      "id": "iii1-412-saozon",
+      "lemma": "Down with the Saozon ruze!",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Favereau 布列塔尼语词典可核 Saoz／Saozon，亦列 saoz ruz 例。Saozon 照英人，ruze 又近英语 ruse，红与诡计叠加。Mink 再联 Saxony。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "favereau-saoz-411",
+        "mink-grid-saxony-412"
+      ]
+    },
+    {
+      "id": "iii1-412-vampire",
+      "lemma": "striding on the vampire and blazing on the focoal",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "Gordon 对读威尔第《游吟诗人》内 Azucena 的 Stride la vampa。美国国会图书馆介绍 H. Millard 曲谱改编所用英文题 Forth stalks the vampire；可说明英词影子，乔伊斯所读谱本待核。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-411-412-green",
+        "loc-stride-vampa-411"
+      ]
+    },
+    {
+      "id": "iii1-412-focoal",
+      "lemma": "See! blazing on the focoal. As see! blazing upon the foe.",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "focoal 合火炉、煤与 foe 起声。两遍几乎相同，末处改成 foe。校样也留复唱。译以焦煤／仇敌保持同一动词及近声。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-411-412-green",
+        "jjda-iii1-pad11-403"
+      ]
+    },
+    {
+      "id": "iii1-412-redshank",
+      "lemma": "Like the regular redshank I am. Impregnable as the mule himself.",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "redshank 字面红腿，也可作鸟名。下一句换骡子。保留红腿和骡子，不预定是鸟、赤足者或阵营绰号。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403"
+      ]
+    },
+    {
+      "id": "iii1-412-freudful",
+      "lemma": "an aughter impression of I was wrong. No such a thing! You never made a more freudful mistake",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "校样可见 after 改 aughter，留事后及女儿一类近声。freudful 贴 dreadful，又带 Freud；译留弗洛伊德名。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-411-412-green",
+        "jjda-iii1-pad11-403"
+      ]
+    },
+    {
+      "id": "iii1-412-pork",
+      "lemma": "What's pork to you means meat to me while you behold how I be eld.",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "pork 到 meat，特指退回泛称。Gordon 兼读诺曼法语借词与古英语词的反差；eld 又近古老的 old。此句较第四套校样后来增入。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-411-412-green",
+        "jjda-iii1-pad11-403"
+      ]
+    },
+    {
+      "id": "iii1-412-new",
+      "lemma": "ways of thinking from the prophecies. New worlds for all!",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "Gordon 连《启示录》21.1–5 新天新地，也听 new words。正文只许人人有新世界，随后又说仅供绅士，保留张力。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-411-412-green",
+        "bible-revelation-21-usccb"
+      ]
+    },
+    {
+      "id": "iii1-412-scoto",
+      "lemma": "scotographically arranged for gentlemen only by a scripchewer in whofoundland who finds he is a relative",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Mink 从 scoto- 联苏格兰，Gordon 听近 scatography。scripchewer 合嚼稿与 scripture 读法，whofoundland 藏 Newfoundland，也让 who／find 复响。亲戚属发现者自认，未落实姓名。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-411-412-green",
+        "mink-grid-saxony-412"
+      ]
+    },
+    {
+      "id": "iii1-412-davy",
+      "lemma": "my extravert davy. Like glue. Be through.",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "davy 容宣誓短语 affy davy（affidavit）、戴维灯与人名；Gordon 连煤火、灯光。科学博物馆有戴维矿灯实物。译用出面宣誓和外照灯，粘住及完全的短句各留。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-411-412-green",
+        "sciencemuseum-davy-412"
+      ]
+    },
+    {
+      "id": "iii1-412-moyhard",
+      "lemma": "Moyhard's daynoight, tomthumb. Phwum!",
+      "kind": "sound",
+      "certainty": "uncertain",
+      "text": "Moyhard 可参 O’Hehir 检索摘文所联 Magh Ard，Logainm 地名表见 Maigh Ard／Moyard；地点仍存疑。Tom Thumb 见英格兰童话，译用拇指汤姆并留畸声收口。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "logainm-moyard-412",
+        "jacobs-tom-thumb-412"
+      ]
     }
   ],
   "fw-iii1-413-01": [
