@@ -1342,10 +1342,12 @@
       "id": "ii4-momonian",
       "lemma": "Momonian",
       "kind": "allusion",
-      "certainty": "uncertain",
-      "text": "此词修饰昔日岁月，后文各省名可互照。芒斯特拉丁旧称及马库斯代表南方的说法待外证。",
+      "certainty": "supported",
+      "text": "《德斯蒙德调查》并称 Momonia 与 Mounster，支持译为芒斯特旧日。此条证实地名对应，马库斯代表南方一说仍待核。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "celt-desmond-momonia-387"
       ]
     },
     {
@@ -1353,9 +1355,11 @@
       "lemma": "Cornyngwham",
       "kind": "allusion",
       "certainty": "uncertain",
-      "text": "原文称他为城堡退休官员，随后写溺亡。Cunningham 确指及《都柏林人》《尤利西斯》跨作关系待另核。",
+      "text": "保全 Merkin Cornyngwham 姓名。原句说出城堡领退休金，在爱琳群岛外淹死。Gordon 指出 merkin 的私处假毛义，正文留音。与其他作品里的 Cunningham 是否同指仍待核。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "gordon-ii4-383"
       ]
     },
     {
@@ -1538,6 +1542,234 @@
       "source_ids": [
         "joyce-fp",
         "jjda-ii4-l39nb-383"
+      ]
+    },
+    {
+      "id": "ii4-387-widowers",
+      "lemma": "what do you think of the four of us and there they were now, listening right enough, the four saltwater widowers",
+      "text": "发问用 us，随即转 they，再报四位咸水鳏夫。译文留人称跳转，同时接前文夫侣称呼。",
+      "certainty": "proposal",
+      "kind": "syntax",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383"
+      ]
+    },
+    {
+      "id": "ii4-387-drill",
+      "lemma": "all they could remembore, long long ago",
+      "text": "remembore 可听出 remember 与 bore 钻入，接384页同系列改拼。用「钻回去想」保往事越想越深。",
+      "certainty": "proposal",
+      "kind": "wordplay",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "gordon-ii4-383"
+      ]
+    },
+    {
+      "id": "ii4-387-princest",
+      "lemma": "throw darker hour sorrows, the princest day",
+      "text": "throw 近 through，听作穿过暗时愁苦。princest 用最高级形貌接 prince，正文以「最王子」照留错位。",
+      "certainty": "proposal",
+      "kind": "sound",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383"
+      ]
+    },
+    {
+      "id": "ii4-387-margaret",
+      "lemma": "Fair Margrate waited Swede Villem",
+      "text": "Child 第74首民谣有 Fair Margaret 与 Sweet William。原文将二名改拼，并把 Sweet 改得像 Swede；正文留瑞典与维勒姆声形。两场情节只可参照。",
+      "certainty": "proposal",
+      "kind": "allusion",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "child-74-margaret-387"
+      ]
+    },
+    {
+      "id": "ii4-387-rain",
+      "lemma": "Lally in the rain, with the blank prints, now extincts",
+      "text": "可直读雨中拉利与空白印片。prints 亦近 prince 的声形；这组人物、印件和现已绝迹的所指仍待核。",
+      "certainty": "uncertain",
+      "kind": "wordplay",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "gordon-ii4-383"
+      ]
+    },
+    {
+      "id": "ii4-387-noe",
+      "lemma": "the wreak of Wormans' Noe",
+      "text": "wreak 近 wreck，又可作发泄或造成灾难；Noe 可联想到诺亚。Wormans 与诺曼声形的关系仍待核，正文留虫人与遇灾。",
+      "certainty": "proposal",
+      "kind": "wordplay",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383"
+      ]
+    },
+    {
+      "id": "ii4-387-barmaid",
+      "lemma": "the barmaisigheds, when my heart knew no care",
+      "text": "合成词可听见酒吧女侍与叹声。Gordon 另转述康奈尔材料的句子，本批只见转述；中文留酒吧、叹声和第一人称无忧。",
+      "certainty": "proposal",
+      "kind": "wordplay",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "gordon-ii4-383"
+      ]
+    },
+    {
+      "id": "ii4-387-casemate",
+      "lemma": "the official landing of Lady Jales Casemate",
+      "text": "馆方纪念文件记罗杰·凯斯门特1916年从德国潜艇来到凯里班纳海滩。Gordon 另转引简·格雷夫人一读。小说合称仍译拟人名，年号照留洪水纪年。",
+      "certainty": "proposal",
+      "kind": "allusion",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "gordon-ii4-383",
+        "kilmainham-casement-387"
+      ]
+    },
+    {
+      "id": "ii4-387-sos",
+      "lemma": "the year of the flood 1132 S.O.S.",
+      "text": "求救缩写排在年份旁，像纪年后缀，又接沉溺。原样保留数字及点号。",
+      "certainty": "proposal",
+      "kind": "wordplay",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "gordon-ii4-383"
+      ]
+    },
+    {
+      "id": "ii4-387-baptism",
+      "lemma": "the christening of Queen Baltersby, the Fourth Buzzersbee",
+      "text": "受洗、女王、第四及两个近音名字逐项保留，还可听入上一页拍卖姐妹的名字。",
+      "certainty": "proposal",
+      "kind": "wordplay",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383"
+      ]
+    },
+    {
+      "id": "ii4-387-bishop",
+      "lemma": "Her Grace the bishop Senior, off the whate shape",
+      "text": "保主教与女性敬称的并置，校订层另见 alderwoman 及拟名，章稿为 Senior。Gordon 将 whate shape 联到1120年白船海难；大英图书馆支持史实。正文留「白形船」呈拟声。",
+      "certainty": "proposal",
+      "kind": "allusion",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "jjda-ii4-nbd13-383",
+        "gordon-ii4-383",
+        "bl-white-ship-387"
+      ]
+    },
+    {
+      "id": "ii4-387-pharaoh",
+      "lemma": "the drowning of Pharoah and all his pedestrians",
+      "text": "《出埃及记》14.23–28 写追兵、战车与骑兵入海，海水覆盖，追兵无一逃脱。小说改称 pedestrians，又写进法老本人，译作「法老和他的步行人」。",
+      "certainty": "supported",
+      "kind": "allusion",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "usccb-exodus14-387"
+      ]
+    },
+    {
+      "id": "ii4-387-suir",
+      "lemma": "at that time, suir knows, in the red sea",
+      "text": "校订转录大写 Suir，章稿小写，可同时近 sure knows 和拟水名。Gordon 另转引美人鱼一解，未直读其材料。中文让「舒尔」当知情者。",
+      "certainty": "proposal",
+      "kind": "wordplay",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "jjda-ii4-nbd13-383",
+        "gordon-ii4-383"
+      ]
+    },
+    {
+      "id": "ii4-387-saman",
+      "lemma": "thank God, as Saman said, there were no more of him",
+      "text": "将席前四老的「没旁人」缩到死者一人身上。Saman 所指未定，正文留人名，重复前文谢词。",
+      "certainty": "proposal",
+      "kind": "structure",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "gordon-ii4-383"
+      ]
+    },
+    {
+      "id": "ii4-387-deeps",
+      "lemma": "The arzurian deeps o'er his humbodumbones sweeps.",
+      "text": "arzurian 可近天蓝，拟词叠到人骨与童谣音形。中文用「阿祖蓝」「亨勃墩骨」，底下具体地名或诗句待核。",
+      "certainty": "proposal",
+      "kind": "sound",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "gordon-ii4-383"
+      ]
+    },
+    {
+      "id": "ii4-387-widow",
+      "lemma": "his widdy the giddy is wreathing her murmoirs",
+      "text": "遗孀和晕眩连押；wreathing 兼状编环，又像书写，murmoirs 混低语与回忆录。中文留编环与低语，接讣纸。",
+      "certainty": "proposal",
+      "kind": "wordplay",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "gordon-ii4-383"
+      ]
+    },
+    {
+      "id": "ii4-387-monthly",
+      "lemma": "the Grocery Trader's Manthly",
+      "text": "行话刊名近 monthly，同时露出 man。拟译「月男刊」留两层，现实刊物来源待核。",
+      "certainty": "proposal",
+      "kind": "wordplay",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383"
+      ]
+    },
+    {
+      "id": "ii4-387-rayburn",
+      "lemma": "Mind mand gunfree by Gladeys Rayburn!",
+      "text": "保三项声形及署名式 by。Gordon 将 gunfree 读作 Humphrey，正文先拟声。题名或人名待核。",
+      "certainty": "uncertain",
+      "kind": "wordplay",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "jjda-ii4-nbd13-383",
+        "gordon-ii4-383"
+      ]
+    },
+    {
+      "id": "ii4-387-presses",
+      "lemma": "Runtable's Reincorporated. The new world presses.",
+      "text": "拟公司名可听成圆桌，后缀回声与前一署名一同带出报刊。presses 可听出迫近和印刷，中文取迫近，注内保印刷。",
+      "certainty": "proposal",
+      "kind": "wordplay",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "jjda-ii4-nbd13-383"
       ]
     }
   ],
