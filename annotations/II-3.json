@@ -8416,10 +8416,11 @@
       "id": "ii3-chorney-choplain",
       "lemma": "Chorney Choplain",
       "kind": "wordplay",
-      "certainty": "uncertain",
-      "text": "Chorney Choplain可与Charlie Chaplin、chaplain及cherniy比较，紧接Woodbine Willie与烟。俄语词义和电影人物对应尚未外核，不称规范词源。",
+      "certainty": "proposal",
+      "text": "Choplain 贴近军中牧师 chaplain，也可套上卓别林姓氏。Chorney 兼听 Charlie 与斯拉夫语黑色声形，后者待词典逐字核。中文留「黑乔尼·卓牧师」。",
       "source_ids": [
-        "joyce-fp"
+        "jjda-ii3-l39md-338",
+        "nam-woodbine-351"
       ]
     },
     {
@@ -8427,8 +8428,9 @@
       "lemma": "Arcdesedo",
       "kind": "wordplay",
       "certainty": "uncertain",
-      "text": "字形可与archdiocese、archduke比较，原文只是一个呼号。确切称谓与人物职司未证，不当正式头衔。",
+      "text": "两声呼号开头近 archdiocese、rainbow、rumba 等，切分未定。正文留声音，不给它安上正式头衔。",
       "source_ids": [
+        "jjda-ii3-l39md-338",
         "joyce-fp"
       ]
     },
@@ -8436,30 +8438,35 @@
       "id": "ii3-woodbine-willie",
       "lemma": "Woodbine Willie",
       "kind": "allusion",
-      "certainty": "uncertain",
-      "text": "原文明列Woodbine Willie，并写香烟和blued the air。旧注人物全名、战争年代与分烟传记没有对应来源，现撤，待传记原页补证。",
+      "certainty": "supported",
+      "text": "英国国家陆军博物馆载 Geoffrey Studdert Kennedy 为军中牧师，给士兵分烟。帝国战争博物馆所录纪念牌署 Woodbine Willie，归入一战。小说沿诨名，不把其生平并入巴特所述年头。",
       "source_ids": [
-        "joyce-fp"
+        "nam-woodbine-351",
+        "iwm-woodbine-351",
+        "jjda-ii3-l39md-338"
       ]
     },
     {
       "id": "ii3-banzaine",
       "lemma": "Banzaine",
       "kind": "allusion",
-      "certainty": "uncertain",
-      "text": "Banzaine可与Bazaine、banzai比较，前后都是祝饮呼号。军衔、战争与日语欢呼沿用史尚未核，不据此指定事件。",
+      "certainty": "proposal",
+      "text": "字形可叠法国军人巴赞与日语 banzai「万岁」。前者曾参加克里米亚战争，后者见日方档案摘录的祝捷欢呼，两证分别支撑读法。",
       "source_ids": [
-        "joyce-fp"
+        "larousse-bazaine-351",
+        "jacar-banzai-351",
+        "jjda-ii3-l39md-338"
       ]
     },
     {
       "id": "ii3-bonhamme",
       "lemma": "Bonhamme",
       "kind": "wordplay",
-      "certainty": "uncertain",
-      "text": "Bonhamme近bonhomme，前有Paddy、后有vives。法语确切释义与姓名合成仍待词典，正文保留好汉欢呼的试读。",
+      "certainty": "proposal",
+      "text": "Bonhamme 近法语 bonhomme，可是寻常的「汉子」「家伙」。放在 Paddy 和 he vives 中间，像拟名，也像给自己人敬酒。",
       "source_ids": [
-        "joyce-fp"
+        "larousse-bonhomme-351",
+        "jjda-ii3-l39md-338"
       ]
     },
     {
@@ -8471,6 +8478,189 @@
       "source_ids": [
         "jjda-vic9-nowell-351",
         "jjda-ii3-l39md-338"
+      ]
+    },
+    {
+      "id": "n-ii3-351-hellscyown",
+      "lemma": "hellscyown days for our fellows, the loyal leibsters",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "hellscyown 可闻地狱与逍遥日 halcyon 互撞；leibsters 近 lobsters，也留忠诚同伍口气。",
+      "source_ids": [
+        "jjda-ii3-l39md-338"
+      ]
+    },
+    {
+      "id": "n-ii3-351-recruits",
+      "lemma": "the redugout rawrecruitioners",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "重挖壕与生手新兵同入战话。Miyahara 第95页又从 rawrecruitioners 读出玫瑰十字会，中文两层并留。",
+      "source_ids": [
+        "miyahara-buckley-350",
+        "jjda-ii3-l39md-338"
+      ]
+    },
+    {
+      "id": "n-ii3-351-praddies",
+      "lemma": "praddies three and prettish too",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "三人、俊俏仍在；praddies 同时近 Paddy 和 praties（土豆）。与上文伙计、龙虾共成吃食与人物名串。",
+      "source_ids": [
+        "jjda-ii3-l39md-338"
+      ]
+    },
+    {
+      "id": "n-ii3-351-islands",
+      "lemma": "a wheeze we has in our waynward islands, wee engrish, one long blue streak",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "wheeze 兼喘声与俏话，wee engrish 把英语说小也说歪；blue 可为颜色或粗话。中文选「青骂」。",
+      "source_ids": [
+        "jjda-ii3-l39md-338"
+      ]
+    },
+    {
+      "id": "n-ii3-351-homard",
+      "lemma": "Homard Kayenne",
+      "kind": "wordplay",
+      "certainty": "supported",
+      "text": "VI.C.12 16(f) 并列 Omar、Homard、Petin；Larousse 核 homard 为龙虾。Kayenne 又近辣椒 Cayenne，译成龙虾式人名。",
+      "source_ids": [
+        "jjda-vic12-homard-351",
+        "larousse-homard-351",
+        "jjda-ii3-l39md-338"
+      ]
+    },
+    {
+      "id": "n-ii3-351-woos",
+      "lemma": "our woos with the wenches went wined for a song",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "求欢走到葡萄酒，for a song 也可谓价钱极低。正文以一支歌换酒的语气保两层。",
+      "source_ids": [
+        "jjda-ii3-l39md-338"
+      ]
+    },
+    {
+      "id": "n-ii3-351-pivo",
+      "lemma": "S. Pivorandbowl",
+      "kind": "wordplay",
+      "certainty": "supported",
+      "text": "VI.B.46 37(j) 有 pivo 至351.14回链，编者作俄语啤酒解；捷克语同形亦见辞典。bowl 仍为饮器，译「啤沃一钵」。",
+      "source_ids": [
+        "jjda-vib46-pivo-351",
+        "ujc-pivo-351",
+        "jjda-ii3-l39md-338"
+      ]
+    },
+    {
+      "id": "n-ii3-351-tuned",
+      "lemma": "tuned in to hear the topmast noviality",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "调谐收听与桅顶海语相接，noviality 尚有新奇与欢娱声形。",
+      "source_ids": [
+        "jjda-ii3-l39md-338"
+      ]
+    },
+    {
+      "id": "n-ii3-351-almstips",
+      "lemma": "drown the rinks and almistips all round",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "溺场可反听饮酒，almistips 并施舍和小费，承祝饮场面。",
+      "source_ids": [
+        "jjda-ii3-l39md-338"
+      ]
+    },
+    {
+      "id": "n-ii3-351-brasshat",
+      "lemma": "Blowhole brasshat and boy with his boots off and the butch of our bunch",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "连发 b 音把喷孔、高阶军官、脱靴男孩与全伙屠头挤成清单。中文以「帽」「孩」「伙」略补。",
+      "source_ids": [
+        "jjda-ii3-l39md-338"
+      ]
+    },
+    {
+      "id": "n-ii3-351-bare",
+      "lemma": "a bare prive without my doglegs",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "prive 在军语近 private，bare 又可牵出赤身。doglegs 物象未定，译字面以保滑稽。",
+      "source_ids": [
+        "jjda-ii3-l39md-338"
+      ]
+    },
+    {
+      "id": "n-ii3-351-slavey",
+      "lemma": "slavey generales of Tanah Kornalls",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Miyahara 指出 generales 可让将军一职变成生殖暗语。Tanah Kornalls 的人地名边界未定。",
+      "source_ids": [
+        "miyahara-buckley-350",
+        "jjda-ii3-l39md-338"
+      ]
+    },
+    {
+      "id": "n-ii3-351-privates",
+      "lemma": "any feelings from my lifeprivates on their reptrograd leanins",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Miyahara 第94至95页据 lifeprivates 读军务与私生活。reptrograd 带倒退声，译留私命列兵及向后缩。",
+      "source_ids": [
+        "miyahara-buckley-350",
+        "jjda-ii3-l39md-338"
+      ]
+    },
+    {
+      "id": "n-ii3-351-celana",
+      "lemma": "the puttih Misses Celana Dalems",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Miyahara 将姓名读作马来语 chelana dalam。马来西亚语文出版局词典以 celana 释裤装，以 seluar dalam 指内裤，并载 putih 为白。译文保姓名与白色。",
+      "source_ids": [
+        "miyahara-buckley-350",
+        "dbp-dalam-351",
+        "dbp-putih-351",
+        "jjda-ii3-l39md-338"
+      ]
+    },
+    {
+      "id": "n-ii3-351-anger",
+      "lemma": "in vinting her angurr can belle the troth on her alliance",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "vinting her angurr 可并听泄愤与酿葡萄酒。DBP 词典 anggur 为葡萄，并载 air anggur 可指葡萄酒。belle 又近 bell，带出誓词响声。",
+      "source_ids": [
+        "dbp-anggur-351",
+        "jjda-ii3-l39md-338"
+      ]
+    },
+    {
+      "id": "n-ii3-351-aimees",
+      "lemma": "as the aimees of servation let me down",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "aimees 似法语爱友称谓，也接 Army of Salvation 的轮廓。译用救济军与女友并列，保不丢下我。",
+      "source_ids": [
+        "jjda-ii3-l39md-338",
+        "jjda-ii3-mdd8-350"
+      ]
+    },
+    {
+      "id": "n-ii3-351-pimpadoors",
+      "lemma": "Not on your bludger life, touters! No peeping, pimpadoors!",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "两声斥骂直接叫住拉客和窥看者。pimpadoors 兼老鸨与门口，不把说话者改成看门犬。",
+      "source_ids": [
+        "jjda-ii3-l39md-338",
+        "miyahara-buckley-350"
       ]
     }
   ],
