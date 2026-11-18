@@ -51,9 +51,11 @@
       "id": "iii1-anne-lynch",
       "lemma": "Anne Lynch",
       "kind": "culture",
-      "text": "人名与 Houseanna! Tea is the Highest! 连写，茶与颂赞声彼此牵连。茶商身分、商号与创立年未核，撤回旧注断言。",
+      "text": "Mink 在406.27 将此名与 Lynch, Anne, and Co. 相连。Gordon 进一步读作都柏林茶店；此处尚未查到营业档案。原文呼名后接 Houseanna 与茶颂。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "mink-gazetteer-406",
+        "gordon-iii1-406-menu"
       ],
       "certainty": "uncertain"
     },
@@ -1147,6 +1149,254 @@
         "jjda-iii1-l39pa-403",
         "gordon-iii1-405-publichouse",
         "jjda-iii1-pad11-403"
+      ]
+    },
+    {
+      "id": "iii1-406-prejuice",
+      "lemma": "without prejuice to evectuals",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "套 without prejudice to 的句式，prejuice 又显出 juice；evectuals 可按 victuals 读。紧接飞逝蝠夜，Gordon 建议 then 前留停顿。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-406-menu"
+      ]
+    },
+    {
+      "id": "iii1-406-round",
+      "lemma": "of a half a pound or round steak",
+      "kind": "syntax",
+      "certainty": "uncertain",
+      "text": "Faded Page 此处作 or，JJDA 所示1939年版和1928年第四套校样作 of。菜单语势仍容半磅牛后腿排，译用「呃」留下接缝。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "jjda-iii1-pad11-403"
+      ]
+    },
+    {
+      "id": "iii1-406-rice",
+      "lemma": "riceypeasy and Corkshire alla mellonge",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "rice 与 peas 跟着早餐米饭换菜，riceypeasy 还可听作 easy-peasy。Corkshire 将 Cork 与郡名词尾并写，mellonge 在杂烩上下文可听 mélangé。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "mink-gazetteer-406"
+      ]
+    },
+    {
+      "id": "iii1-406-roastery",
+      "lemma": "proprietoress of the roastery",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "字面是烤肉店女主人。Gordon 听出 prioress of the Rosary（玫瑰经修院院长）近音。具体修院待考。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-406-menu"
+      ]
+    },
+    {
+      "id": "iii1-406-pumper",
+      "lemma": "gaulusch gravy and pumpernickel to wolp up",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "gaulusch 近 goulash，pumpernickel 是深色粗黑麦面包。wolp 在进食语境听作 wolf 或 gulp，译作大嚼。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "mink-gazetteer-406"
+      ]
+    },
+    {
+      "id": "iii1-406-kitzy",
+      "lemma": "Appelredt's or Kitzy Braten's",
+      "kind": "culture",
+      "certainty": "uncertain",
+      "text": "Mink 在406.09 对 Appelredt 留疑，另将 Kitzy Braten 与瑞士德语 Gitzibraten（烤小山羊肉）相联系。拟店名中藏菜名，店址待考。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "mink-gazetteer-406"
+      ]
+    },
+    {
+      "id": "iii1-406-bother",
+      "lemma": "a Botherhim with her old phoenix portar",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "1928年第四套校样在此作 Botherham。正文用 Botherhim，可连听 bother him 与火腿夹，her 紧跟其后；Mink 将 phoenix portar 联系凤凰啤酒厂。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "jjda-iii1-pad11-403",
+        "mink-gazetteer-406"
+      ]
+    },
+    {
+      "id": "iii1-406-praties",
+      "lemma": "praties sweet and Irish too",
+      "kind": "translation",
+      "certainty": "proposal",
+      "text": "Gordon 分读甜薯与爱尔兰马铃薯。两种薯类并列，译文各列一项。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-406-menu"
+      ]
+    },
+    {
+      "id": "iii1-406-swp",
+      "lemma": "mock gurgle to whistle his way through for the swallying, swp by swp",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "Gordon 从 mock gurgle 听见假龟汤及喝汤咕噜，swp 抽去元音，吞咽声又急又短；译用两声「啜」。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-406-menu"
+      ]
+    },
+    {
+      "id": "iii1-406-boland",
+      "lemma": "Boland's broth broken into the bargain",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Mink 录 Boland’s Ltd。Gordon 由 broken 与德语 Brot（面包）读出掰面包入汤；译文采用此读，保留汤。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-406-menu",
+        "mink-gazetteer-406"
+      ]
+    },
+    {
+      "id": "iii1-406-bone",
+      "lemma": "pepper the diamond bone hotted up timmtomm",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "《都柏林人·死者》将钻石骨西冷、三先令茶和瓶装黑啤相连。这里亦见牛排、钻石骨、茶和啤酒。胡椒与骨名在此可有不同分读，译文列开。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-406-menu",
+        "joyce-dead-diamond-406"
+      ]
+    },
+    {
+      "id": "iii1-406-peas",
+      "lemma": "in their green free state a clister of peas, soppositorily petty, last.",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Mink 连爱尔兰自由邦；Gordon 听出 peas／pee、clister／clyster 与 soppositorily／suppository。译以「绿邦」「注」「豆塞」留政治及身体两层。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "mink-gazetteer-406",
+        "gordon-iii1-406-menu"
+      ]
+    },
+    {
+      "id": "iii1-406-finger",
+      "lemma": "a fingerhot of rheingenever",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Mink 将 fingerhot 与德语 Fingerhut（顶针）相连，也读出一顶针份净杜松酒。Gordon 重 hot 烧喉感。译并小盅与烧喉，保留莱茵一读。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "mink-gazetteer-406",
+        "gordon-iii1-406-menu"
+      ]
+    },
+    {
+      "id": "iii1-406-pax",
+      "lemma": "Pax cum Spiritututu. Drily thankful.",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "弥撒平安礼以 Pax 起句，应词有 Et cum spiritu tuo。原文把平安与应词揉合，吞吐三个 tu 音。Gordon 又将 Drily thankful 连到餐祷，dry 兼酒味。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "roman-missal-peace-406",
+        "gordon-iii1-406-menu"
+      ]
+    },
+    {
+      "id": "iii1-406-jugs",
+      "lemma": "loaves are aflowering and the nachtingale jugs",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Gordon 读 loaves 的面包并听见 leaves、loves，aflowering 连 flour 与 flower，nachtigall 是德语夜莺；jugs 还留酒壶。译取面粉、花、鸟声与壶。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-406-menu"
+      ]
+    },
+    {
+      "id": "iii1-406-daphne",
+      "lemma": "Mabhrodaphne, brown pride of our custard house quay",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "Mavrodaphne 意为黑月桂，是希腊酿酒葡萄名。Mink 将 custard house quay 读作都柏林 Custom House Quay。拟写在酒色和奶馅之间转声，译文保留两种名称的痕迹。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "visitgreece-mavrodaphne-406",
+        "mink-gazetteer-406"
+      ]
+    },
+    {
+      "id": "iii1-406-ever",
+      "lemma": "Ever of thee, Anne Lynch, he's deeply draiming!",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "Hall 作曲、Linley 作词的歌曲以 Ever of thee 起首，后接 dreaming。Gordon 又从 thee 听法语 thé（茶），从 draiming 读 dream 与 drain。译用梦深与饮尽两路。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "unt-ever-of-thee-406",
+        "gordon-iii1-406-menu"
+      ]
+    },
+    {
+      "id": "iii1-406-ayternitay",
+      "lemma": "For auld lang Ayternitay!",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "改《Auld Lang Syne》副歌，Ayternitay 添入 eternity，尾音又接前句 Tea。译用「旧日长久永恒茶」，让祝酒曲落回茶杯。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "glasgow-burns-auld-lang-syne"
+      ]
+    },
+    {
+      "id": "iii1-406-butter",
+      "lemma": "And better and better on butterand butter.",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "better 紧贴 butter，声音越念越肥。Faded Page 将首个 butter 与 and 连写，JJDA 1939 分写。译用黄油连黄油和两叠越吃越好。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-406-menu"
+      ]
+    },
+    {
+      "id": "iii1-406-vanhungrig",
+      "lemma": "Mesthress Vanhungrig",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Mesthress 近 mistress，hungrig 有饥饿一层。Mink 同列匈牙利及 Vanhomrigh 住宅两条线索；正文先取女掌柜招牌与饥饿声。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "mink-gazetteer-406"
       ]
     }
   ],
