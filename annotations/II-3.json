@@ -14391,6 +14391,287 @@
         "jjda-ii3-l39mg-371",
         "jjda-ii3-mgd7-371"
       ]
+    },
+    {
+      "id": "ii3-374-mead",
+      "lemma": "how your mead of, mard, is made of",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "mead 与 made 互顶，of 反复。插入 mard 可让人听见法语 merde 一类秽声，正文暂直留秽语与结巴。",
+      "source_ids": [
+        "jjda-ii3-l39mg-371",
+        "gordon-ii3b-353"
+      ]
+    },
+    {
+      "id": "ii3-374-dad",
+      "lemma": "Dadgerson's dodges one conning one's copying",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "Dadgerson 近 Dodgson，dodges 又回声。大英图书馆档案注明 Charles Lutwidge Dodgson 即 Lewis Carroll。紧接 wonderland，正文保老爹和道奇两层。",
+      "source_ids": [
+        "jjda-ii3-l39mg-371",
+        "bl-dodgson-374"
+      ]
+    },
+    {
+      "id": "ii3-374-wander",
+      "lemma": "wonderland's wanderlad'll flaunt to the fair",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "wonderland 与 wanderlad 交换元音和末尾字母。fair 先按集市读，来往也带公开显摆。",
+      "source_ids": [
+        "gordon-ii3b-353",
+        "jjda-ii3-l39mg-371",
+        "bl-dodgson-374"
+      ]
+    },
+    {
+      "id": "ii3-374-script",
+      "lemma": "A trancedone boyscript with tittivits by.",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Gordon 将 trancedone 与 traced-on、出神和 Boston Transcript 连读。boyscript 是童稿，tittivits 似点缀。此处留报纸读法待核。",
+      "source_ids": [
+        "gordon-ii3b-353",
+        "jjda-ii3-l39mg-371"
+      ]
+    },
+    {
+      "id": "ii3-374-curds",
+      "lemma": "tomorrow, marn, when the curds on the table",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "marn 兼明日早晨声。Gordon 又从 curds／cards 听出摊牌；正文用凝乳上桌，留早餐动作。",
+      "source_ids": [
+        "gordon-ii3b-353",
+        "jjda-ii3-l39mg-371",
+        "jjda-ii3-mgd7-371"
+      ]
+    },
+    {
+      "id": "ii3-374-throte",
+      "lemma": "A nigg for a nogg and a thrate for a throte.",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "两组以此抵彼的对拍。thrate／throte 让 threat 与 throat 呼应，Gordon 还听出绞索的威胁。译文用叩、脑与吓、喉带住口头声。",
+      "source_ids": [
+        "gordon-ii3b-353",
+        "jjda-ii3-l39mg-371"
+      ]
+    },
+    {
+      "id": "ii3-374-lencs",
+      "lemma": "Still pumping on Torkenwhite Radlumps, Lencs.",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "底本与 JJDA 定稿保 Torkenwhite Radlumps，校订页另见 Yorkenwhite 与 Radlump。正文留下泵送动词、拟名和兰郡候选，未指定所泵物。",
+      "source_ids": [
+        "jjda-ii3-l39mg-371",
+        "jjda-ii3-mgd7-371"
+      ]
+    },
+    {
+      "id": "ii3-374-palinode",
+      "lemma": "Anonymay's left hinted palinode",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "palinode 是收回前言一类诗文。Gordon 把 left hinted 连到含讽的左手诵回，Anonymay 保匿名和人名形。",
+      "source_ids": [
+        "gordon-ii3b-353",
+        "jjda-ii3-l39mg-371",
+        "jjda-ii3-mgd7-371"
+      ]
+    },
+    {
+      "id": "ii3-374-kin",
+      "lemma": "inspiterebbed by a sibspecious connexion",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "in spite 与 inspired 可从前词听出，后词叠 sib 亲缘与 suspicious 疑心。正文用亲缘与怨气应两层，具体牵连对象存疑。",
+      "source_ids": [
+        "gordon-ii3b-353",
+        "jjda-ii3-l39mg-371"
+      ]
+    },
+    {
+      "id": "ii3-374-admiration",
+      "lemma": "Note the notes of admiration! See the signs of suspicion!",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Gordon 以惊叹号读 notes of admiration，下句又造疑心记。两个动词都像叫读者盯看排印。",
+      "source_ids": [
+        "gordon-ii3b-353",
+        "jjda-ii3-l39mg-371"
+      ]
+    },
+    {
+      "id": "ii3-374-punct",
+      "lemma": "hemisemidemicolons! Screamer caps and invented gommas, quoites puntlost",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "hemi／semi／demi 三重缩半，挤进分号词。invented gommas 可听出倒置逗号的错写，quoites puntlost 可兼引号、无点与毫无意义。",
+      "source_ids": [
+        "gordon-ii3b-353",
+        "jjda-ii3-l39mg-371"
+      ]
+    },
+    {
+      "id": "ii3-374-glove",
+      "lemma": "aglove means in the Murdrus dueluct",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "先见丢手套挑起决斗，Gordon 另引爱尔兰语畏惧说作 Aglove 的候选。dueluct 将 duel 与两相扭打凑在一起。",
+      "source_ids": [
+        "gordon-ii3b-353",
+        "jjda-ii3-l39mg-371"
+      ]
+    },
+    {
+      "id": "ii3-374-culottes",
+      "lemma": "rompant culotticism, a fugle for the gleemen",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Gordon 从 culottes 听裤装，并以法国革命无套裤汉反读政治语气。后面接发号、合乐与坐下缝纫。",
+      "source_ids": [
+        "gordon-ii3b-353",
+        "jjda-ii3-l39mg-371"
+      ]
+    },
+    {
+      "id": "ii3-374-duck",
+      "lemma": "a pants outsizinned on the Doughertys' duckboard",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "肥大裤子同家中和平相接。Gordon 把 duckboard 与战壕踏板、Doughertys 与 doughboys 联读，正文先留家名和板。",
+      "source_ids": [
+        "gordon-ii3b-353",
+        "jjda-ii3-l39mg-371"
+      ]
+    },
+    {
+      "id": "ii3-374-law",
+      "lemma": "lawanorder on lovinardor",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "law and order 连成一串，紧接 loving ardor。中文「法与序」「爱与火」各以三拍相抵。",
+      "source_ids": [
+        "gordon-ii3b-353",
+        "jjda-ii3-l39mg-371"
+      ]
+    },
+    {
+      "id": "ii3-374-bishop",
+      "lemma": "Boy of Biskop reeling around your postoral lector",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "Gordon 从 Boy of Biskop 听童主教习俗，postoral 把邮递同 pastoral 牧函靠近，reeling 带卷展和朗诵近声。",
+      "source_ids": [
+        "gordon-ii3b-353",
+        "jjda-ii3-l39mg-371"
+      ]
+    },
+    {
+      "id": "ii3-374-epistle",
+      "lemma": "Epistlemadethemology for deep dorfy doubtlings",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "epistle、theology 一起缀进拟学科名，dorfy 职司乡村语感，doubtlings 声口轻蔑。正文保书信、神学和村人。",
+      "source_ids": [
+        "gordon-ii3b-353",
+        "jjda-ii3-l39mg-371"
+      ]
+    },
+    {
+      "id": "ii3-374-breach",
+      "lemma": "breach contact, the vendoror, the buylawyer",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "breach of contract 短了音，breach 又近 breeches。Gordon 把买卖两方同前文裤装、缝纫相联，中文以「破裤违约」并读。",
+      "source_ids": [
+        "gordon-ii3b-353",
+        "jjda-ii3-l39mg-371"
+      ]
+    },
+    {
+      "id": "ii3-374-goal",
+      "lemma": "One hyde, sack, hic! Two stick holst, Lucky! Finnish Make Goal!",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "本段留三次呐喊及其内部停顿。Finnish 近 finish，亦见 Finn 和国名形，Gordon 另听 ghoul。正文用芬兰、芬恩与射门。",
+      "source_ids": [
+        "gordon-ii3b-353",
+        "jjda-ii3-l39mg-371",
+        "jjda-ii3-mgd7-371"
+      ]
+    },
+    {
+      "id": "ii3-374-nomon",
+      "lemma": "Nomad, next you were Namar, now you're Numah and it's soon you'll be Nomon",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "依序保四个变名。Gordon 读 Numah 带 pneuma 气息，Nomon 兼 no man 与 gnomon。正文用无名、无其人并留四名字形。",
+      "source_ids": [
+        "gordon-ii3b-353",
+        "jjda-ii3-l39mg-371"
+      ]
+    },
+    {
+      "id": "ii3-374-ecclesiast",
+      "lemma": "Hence counsels Ecclesiast. There's every resumption.",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "《传道书》3.01–02 实有万事有时、生死有时。Gordon 只提议此句连到生死顺序。resumption 还可撞到 presumption，译文补推定声。",
+      "source_ids": [
+        "gordon-ii3b-353",
+        "jjda-ii3-l39mg-371",
+        "usccb-ecclesiastes-3-374"
+      ]
+    },
+    {
+      "id": "ii3-374-darby",
+      "lemma": "Darby's in the yard, planning it on you, plot and edgings",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Gordon 从 Darby 听出手铐 darbies；plot 兼密谋和小块土地，edgings 接修边。后句 peeler 是警差，illformation 像坏情报、歪供词。",
+      "source_ids": [
+        "gordon-ii3b-353",
+        "jjda-ii3-l39mg-371"
+      ]
+    },
+    {
+      "id": "ii3-374-cold",
+      "lemma": "a sovereign a skull",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "一颗脑袋一索弗林，按计件口气喊便宜。Gordon 比照《尤利西斯》刽子手报价；此处按原价与头骨译。",
+      "source_ids": [
+        "gordon-ii3b-353",
+        "jjda-ii3-l39mg-371"
+      ]
+    },
+    {
+      "id": "ii3-374-estchapel",
+      "lemma": "the Orange Book of Estchapel? Basil and the two other men from King's Avenance.",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "King’s Avenance 可听为 King’s Evidence，接案卷与作证。Gordon 从 Basil 和 Ascare winde 联想到王尔德小说与案件，书名及地名所指待核。",
+      "source_ids": [
+        "gordon-ii3b-353",
+        "jjda-ii3-l39mg-371"
+      ]
+    },
+    {
+      "id": "ii3-374-cain",
+      "lemma": "Cainfully! The sinus the curse. That's it.",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "《创世记》4.15 写上主给该隐记号，未说明盖在额头。此处额头承前冷印，sinus 又可挨 sin、sign 与后句 Sino 拟声，中文先留鼻窦与咒。",
+      "source_ids": [
+        "gordon-ii3b-353",
+        "jjda-ii3-l39mg-371",
+        "bible-genesis-4-usccb"
+      ]
     }
   ],
   "fw-ii3-376-01": [
