@@ -11768,6 +11768,17 @@
         "jjda-ii3-l39mf-355",
         "gordon-ii3b-353"
       ]
+    },
+    {
+      "id": "n-ii3-362-dulby-open",
+      "lemma": "And you, when you kept at Dulby, were you always (for that",
+      "kind": "syntax",
+      "certainty": "proposal",
+      "text": "印刷第362页末起盘问，括语未合。下一段第363页首才收 time only，再绕第二层括语。正文在两条稿段间接句，保 always 与 only 的相冲。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "jjda-ii3-mfd7-355"
+      ]
     }
   ],
   "fw-ii3-363-01": [
@@ -11829,6 +11840,201 @@
       "text": "tun、pother是可比较的组成；附近有prison和plotch。正文以桶与喧嚣试读，不能据此扩写酒客全套动作。",
       "source_ids": [
         "joyce-fp"
+      ]
+    },
+    {
+      "id": "n-ii3-363-dulby",
+      "lemma": "time only) what we knew how when we (from that point solely) were you know where?",
+      "kind": "syntax",
+      "certainty": "proposal",
+      "text": "括号横跨第362／363页，头一个限定时间，第二个又把时点缩窄。「你知道哪儿」仍像逼问，也仍可听成把地点含混过去。译文保主客人称交错。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "jjda-ii3-mfd7-355",
+        "gordon-ii3b-353"
+      ]
+    },
+    {
+      "id": "n-ii3-363-snap",
+      "lemma": "hitch a cock eye, he was snapped on the sly",
+      "kind": "structure",
+      "certainty": "proposal",
+      "text": "问句用你，随后忽转他。cock eye 同时让目光斜挑，snapped 可作快照。正文留偷偷拍摄与偷看两方的歧义，Gordon 把两人称都系于 HCE，仍是读法。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "gordon-ii3b-353"
+      ]
+    },
+    {
+      "id": "n-ii3-363-pearls",
+      "lemma": "upsadaisying coras pearls out of the pie",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "coras pearls 与十九世纪名伎 Cora Pearl 同声，国家肖像馆可核名号。掀馅饼又可能借六便士童谣中开饼鸟鸣。正文保上托动作与「科拉珠儿」双名。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "npg-cora-pearl-363",
+        "nypl-sixpence-pie-363",
+        "gordon-ii3b-353"
+      ]
+    },
+    {
+      "id": "n-ii3-363-press",
+      "lemma": "them newnesboys pearcin screaming off their armsworths",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "newnesboys 同时像 newsboys。Gordon 将 armsworths 连报业姓氏 Harmsworth。pearcin 仍带 piercing 的尖声，正文暂用拟姓名形维持叫卖串。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "gordon-ii3b-353"
+      ]
+    },
+    {
+      "id": "n-ii3-363-business",
+      "lemma": "made dovesandraves out of his bucknesst",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "鸽与鸦声包住 make ducks and drakes 一类挥霍说法，bucknesst 近 business，也可听出兽巢。正文把营生和鸟声同写。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "gordon-ii3b-353"
+      ]
+    },
+    {
+      "id": "n-ii3-363-chest",
+      "lemma": "disguides his voice, shetters behind hoax chestnote from exexive",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "胸音可压低乔装嗓音，chestnote 又可听 chestnut，hoax 可近 horse。第七稿写 shelters，可作躲藏证据；exexive 的数字或过度义存疑。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "jjda-ii3-mfd7-355",
+        "gordon-ii3b-353"
+      ]
+    },
+    {
+      "id": "n-ii3-363-rise",
+      "lemma": "Heat wives rasing. They jest keeps rosing. He jumps leaps rizing. Howlong!",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "wives／waves、rasing／rosing／rizing 从热浪转向升高或开花。末问 Howlong 也可逼问一个音能拉多久。译文连用短拍，保人称和末尾拖声。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "gordon-ii3b-353"
+      ]
+    },
+    {
+      "id": "n-ii3-363-banns",
+      "lemma": "Is their bann bothstiesed? Saddenly now. Has they bane reneemed? Soothinly low.",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "bann、bane 对举婚告与祸，bothstiesed 兼两人绑合与受洗。两答都改了副词声形，悲、突、诚和低声互相挤压。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "gordon-ii3b-353"
+      ]
+    },
+    {
+      "id": "n-ii3-363-paper",
+      "lemma": "buy the papelboy when he footles up their suit",
+      "kind": "wordplay",
+      "certainty": "uncertain",
+      "text": "papelboy 沿前文报童，可染外语纸张的读法；footles 像胡闹，又近笛声。suit 暂从诉状，衣套层也可能。正文用句中动词保两种语境。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "gordon-ii3b-353"
+      ]
+    },
+    {
+      "id": "n-ii3-363-meals",
+      "lemma": "He sprit in his phiz (baccon!). He salt to their bis (pudden!).",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "脸上啐与营生撒盐两拍之间插两种菜名。baccon 可含 bacon，也似 Bacchus；第二拍的 bis 还有生意和复喊声。正文在两处各留括语，不把布丁塞进叙事动作。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "jjda-ii3-mfd7-355",
+        "gordon-ii3b-353"
+      ]
+    },
+    {
+      "id": "n-ii3-363-culpa",
+      "lemma": "Guilty but fellows culpows!",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "culpows 近拉丁语 culpa，也把罪名变成同伴呼语。Gordon 对读礼拜认罪词；正文把认罪和招呼同说。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "jjda-ii3-mfd7-355",
+        "gordon-ii3b-353"
+      ]
+    },
+    {
+      "id": "n-ii3-363-world",
+      "lemma": "the wild whips, the wind ships, the wonderlost for world hips",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "鞭、船、臀逐拍换声。Gordon 连最后一拍到德莱顿 All for Love 副题 The World Well Lost，现存戏文可核题名；hip 在正文仍保身体声义。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "dryden-all-for-love-363",
+        "gordon-ii3b-353"
+      ]
+    },
+    {
+      "id": "n-ii3-363-surf",
+      "lemma": "when it turtled around seeking a thud of surf",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "turtled 可作龟动，也可指船翻腹；thud 明标闷响。后句仍以它作叙述中心，不补出新的说话人。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "gordon-ii3b-353"
+      ]
+    },
+    {
+      "id": "n-ii3-363-slops",
+      "lemma": "emptied a pan of backslop down drain by whiles of dodging a rere from the middenprivet",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "排水沟与后厕同现。midden 近垃圾粪堆，privet 兼篱与 privy；rere 有 rear 回声。正文保盆、倒、躲、排水四个动作和粪篱重声。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "gordon-ii3b-353"
+      ]
+    },
+    {
+      "id": "n-ii3-363-girls",
+      "lemma": "I am ever incalpable, where release of prisonals properly is concerned, of unlifting upfallen girls",
+      "kind": "syntax",
+      "certainty": "proposal",
+      "text": "incalpable 同时近无可指责、无能力，unlifting 和 upfallen 又逆施两个方向。正文保「无罪于没有抬救」的双否；Gordon 的道德辩词读法仍留在注。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "gordon-ii3b-353"
+      ]
+    },
+    {
+      "id": "n-ii3-363-barley",
+      "lemma": "It was merely my barely till their oh offs.",
+      "kind": "sound",
+      "certainty": "uncertain",
+      "text": "barely 可能只写勉勉强强；第七稿另连 barley。oh offs 又像惊叫和叫停。正文借麦声接前页酒馆，语义存疑。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "jjda-ii3-mfd7-355",
+        "gordon-ii3b-353"
+      ]
+    },
+    {
+      "id": "n-ii3-363-proof",
+      "lemma": "Meggy Guggy's giggag. The code's proof!",
+      "kind": "structure",
+      "certainty": "proposal",
+      "text": "拟名和 giggag 连成嬉笑声。The 落在第363页末，code’s proof! 次页才接完；正文先合读这一句，保法典与证词声。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "jjda-ii3-mfd7-355"
       ]
     }
   ],
