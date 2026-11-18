@@ -2613,6 +2613,192 @@
         "jjda-ii4-l39nb-383",
         "jjda-ii4-nbd13-383"
       ]
+    },
+    {
+      "id": "ii4-390-senders",
+      "lemma": "for the seek of Senders Newslaters",
+      "text": "seek 近 sake，拟刊名可听寄件人、迟新闻和通讯。Gordon 另联安娜的寄信人称谓，中文拟作《森德迟报》。",
+      "certainty": "proposal",
+      "kind": "wordplay",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "jjda-ii4-nbd13-383",
+        "gordon-ii4-383"
+      ]
+    },
+    {
+      "id": "ii4-390-brice",
+      "lemma": "the mossacre of Saint Brices",
+      "text": "编年史1002年条记圣布里斯节杀戮。mossacre 还把 massacre 改得近 moss，中文试合「苔杀」。",
+      "certainty": "proposal",
+      "kind": "allusion",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "asc-giles-brice-390"
+      ]
+    },
+    {
+      "id": "ii4-390-churn",
+      "lemma": "the burglar he shoved the wretch in churneroil",
+      "text": "入屋贼推人的动作带重复主语，末词近搅乳与油。中文保动作和拟物，容前后乳品声。",
+      "certainty": "proposal",
+      "kind": "wordplay",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "jjda-ii4-nbd13-383"
+      ]
+    },
+    {
+      "id": "ii4-390-ballest",
+      "lemma": "the ballest master of Gosterstown",
+      "text": "按 ballast 读压舱，Gordon 也听出 blest。校订层为 Goaterstown，可与爱尔兰地名库 Goatstown 比较；章稿 Gosterstown 保另一拼法。",
+      "certainty": "proposal",
+      "kind": "wordplay",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "jjda-ii4-nbd13-383",
+        "gordon-ii4-383",
+        "logainm-goatstown-390"
+      ]
+    },
+    {
+      "id": "ii4-390-lagener",
+      "lemma": "his old fellow, the Lagener, in the Locklane Lighthouse",
+      "text": "旧伙计、拉格纳、洛克巷和灯塔逐项保留。Gordon 以 Lochlann 及 Cock Lane 鬼故事对读，具体身世和地点仍待核。",
+      "certainty": "uncertain",
+      "kind": "allusion",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "gordon-ii4-383"
+      ]
+    },
+    {
+      "id": "ii4-390-wick",
+      "lemma": "earing his wick with a pierce of railing",
+      "text": "ear 与 wick 的接法不寻常；pierce 可近 piece，也有刺穿义。灯塔使灯芯读法可行，中文取截栏杆拨芯。",
+      "certainty": "proposal",
+      "kind": "wordplay",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "gordon-ii4-383"
+      ]
+    },
+    {
+      "id": "ii4-390-ladder",
+      "lemma": "liggen hig with his ladder up",
+      "text": "词面把高处、生活或躺卧都牵进来。正文用搭梯住得高留梯与高度。",
+      "certainty": "proposal",
+      "kind": "sound",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "gordon-ii4-383"
+      ]
+    },
+    {
+      "id": "ii4-390-cloudsing",
+      "lemma": "his sadderday erely cloudsing",
+      "text": "周六、悲意、早关门与合云挤在拟短语里。Gordon 亦想到星期六杂志，未定位刊期。",
+      "certainty": "proposal",
+      "kind": "wordplay",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "gordon-ii4-383"
+      ]
+    },
+    {
+      "id": "ii4-390-skelly",
+      "lemma": "Skelly, with the lether belly, full of neltts, full of keltts, full of lightweight beltts",
+      "text": "皮肚皮和三次 full of 排成串。前两项暂拟音，第三项保轻带，不把轻倒成重。",
+      "certainty": "proposal",
+      "kind": "sound",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "jjda-ii4-nbd13-383",
+        "gordon-ii4-383"
+      ]
+    },
+    {
+      "id": "ii4-390-lane",
+      "lemma": "in the bohereen, off Artsichekes Road",
+      "text": "可将 bohereen 读作爱尔兰小路，拟街名近 artichokes。暂按音译街名，保 off 指岔出道路。",
+      "certainty": "proposal",
+      "kind": "wordplay",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383"
+      ]
+    },
+    {
+      "id": "ii4-390-oran",
+      "lemma": "with Moels and Mahmullagh Mullarty, the man in the Oran mosque",
+      "text": "从并列保莫尔斯与马穆拉·穆拉蒂，后者接清真寺。校订层首名是 Molls；Gordon 另联 Oranmore，仍属地名推读。",
+      "certainty": "proposal",
+      "kind": "wordplay",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "jjda-ii4-nbd13-383",
+        "gordon-ii4-383"
+      ]
+    },
+    {
+      "id": "ii4-390-old-folks",
+      "lemma": "the old folks at home",
+      "text": "Gordon 识别曲名回声。史密森学会曲谱条目载 Foster 及1851年出版。正文仍可按家中老辈平读。",
+      "certainty": "proposal",
+      "kind": "allusion",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "gordon-ii4-383",
+        "smithsonian-foster-folks-390"
+      ]
+    },
+    {
+      "id": "ii4-390-wedding",
+      "lemma": "the grand confarreation",
+      "text": "词形近 confarreatio。盖尤斯1.112写此婚仪用麦饼祭献。中文用「麦饼婚礼」显出仪式与前后离婚呼应。",
+      "certainty": "proposal",
+      "kind": "allusion",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "gaius-confarreation-390"
+      ]
+    },
+    {
+      "id": "ii4-390-register",
+      "lemma": "the cabbangers richestore, of the filest archives",
+      "text": "cabbangers 近卷心菜卖者，richestore 近 register 或富藏，filest 又带卷宗。Gordon 转引 Coppinger 档册一读，本批未查实际档册。",
+      "certainty": "proposal",
+      "kind": "wordplay",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "gordon-ii4-383"
+      ]
+    },
+    {
+      "id": "ii4-390-angles",
+      "lemma": "all nangles, sangles, angles and wangles",
+      "text": "四次近音伴四位鳏夫。中文用四个「角」，末项取摇晃意味。",
+      "certainty": "proposal",
+      "kind": "sound",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "jjda-ii4-nbd13-383",
+        "gordon-ii4-383"
+      ]
     }
   ],
   "fw-ii4-391-01": [
