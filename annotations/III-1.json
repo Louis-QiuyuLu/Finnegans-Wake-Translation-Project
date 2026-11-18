@@ -2420,6 +2420,193 @@
         "jjda-iii1-l39pa-403",
         "gordon-iii1-409-answer"
       ]
+    },
+    {
+      "id": "iii1-410-order",
+      "lemma": "salve a tour, ambly andy, you possibly might be so by order?",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "salve 可作祝安问候，tour 与 ambly 带巡视、行走；Andy 接上文 Handy。Gordon 听 by order 兼命令与邮政汇票。《尤利西斯·食人族》布卢姆想给玛莎寄 postal order，供对读。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-410-orders",
+        "ulysses-lestrygonians-postal-410"
+      ]
+    },
+    {
+      "id": "iii1-410-strike",
+      "lemma": "not what I wants to do a strike of work",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "strike of work 听作 stroke of work（一番活计），也带停工罢工。上段刚提工场。两读拆入中文，保留肖恩推脱。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-410-orders"
+      ]
+    },
+    {
+      "id": "iii1-410-hireark",
+      "lemma": "condemned on me premitially by Hireark Books and Chiefoverseer Cooks",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "校样作 primatially，有首席教职一层；定稿 premitially 又可听预先。Hireark 贴近 hierarch 与 hire，Cooks 让上级名单换腔。正文留下先判与任官、厨房叠影。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "jjda-iii1-pad11-403",
+        "gordon-iii1-410-orders"
+      ]
+    },
+    {
+      "id": "iii1-410-homilies",
+      "lemma": "Eusebian Concordant Homilies",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "Eusebian 容 Eusebius 一读，Concordant Homilies 把讲道和协调／经文对读连缀。正文以拟书名译，具体对应哪套讲道未定。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "eusebius-v-20-florinus"
+      ]
+    },
+    {
+      "id": "iii1-410-breedings",
+      "lemma": "the book of breedings and so as it is becoming hairydittary I have of coerce",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "配种谱在此推出 hereditary（世袭），hairydittary 显 hair。of coerce 紧贴 of course，又露强迫。译作「带毛世袭，逼得我当然」。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-410-orders",
+        "jjda-iii1-pad11-403"
+      ]
+    },
+    {
+      "id": "iii1-410-swan",
+      "lemma": "Swann and beating the blindquarters out of my oldfellow's orologium oloss olorium",
+      "kind": "wordplay",
+      "certainty": "uncertain",
+      "text": "orologium 近 horologium（计时器），拉丁 olor 是天鹅，照应 Swann。译留钟、天鹅名与三截拟音；盲暗与后座并在，所揍的具体物件未定。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "logeion-clock-410",
+        "lewis-short-olor-410",
+        "gordon-iii1-410-orders"
+      ]
+    },
+    {
+      "id": "iii1-410-maggot",
+      "lemma": "A bad attack of maggot it feels like. 'Tis trope, custodian said.",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "maggot 令蛆与钻脑的怪念相碰。下一句看守插话，trope 叫作转义。正文保留两声部，蛆病的字面诊断撤掉。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-410-orders"
+      ]
+    },
+    {
+      "id": "iii1-410-fed",
+      "lemma": "while keeping out of crime, I am now becoming about fed up",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "fed up 同时承「受够了」与前段饱食。肖恩先说没犯事，再说兜圈厌倦。译「吃足受够」兼两层。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-410-orders"
+      ]
+    },
+    {
+      "id": "iii1-410-hikler",
+      "lemma": "new hikler's highways like them nameless souls, ercked and skorned and grizzild all over",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Gordon 先听 hiker。hik(l)er 字形又近 Hitler，荒林、兜路与无名魂容远足和政治层。译留希克勒与徒步，两读均不指定道路实址。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-410-orders"
+      ]
+    },
+    {
+      "id": "iii1-410-catchalot",
+      "lemma": "the catchalot trouth subsidity as away out",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Gordon 从 catchalot trouth 听多捞鳟鱼，另记 McHugh 的 Catholic Truth Society。subsidity 像 subsidy 与 society，away out 兼出路、离得远。译用「鳟理补助」保留声义重叠。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-410-orders"
+      ]
+    },
+    {
+      "id": "iii1-410-lumbage",
+      "lemma": "to isolate i from my multiple Mes on the spits of Lumbage Island",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "小写 i 对复数大写 Mes。Mink 将拟岛连到都柏林外的 Lambay，Fingal 郡资料可核岛名；拼形亦近 lumbago。译名留背字，保留尖滩和大小写之差。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "mink-gazetteer-406",
+        "fingal-lambay-410",
+        "gordon-iii1-410-orders"
+      ]
+    },
+    {
+      "id": "iii1-410-ponteen",
+      "lemma": "clogs, coolcellar and all, deep in my wineupon ponteen",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Gordon 连 coolcellar／coal cellar、wineupon／wide open、ponteen／poteen。译文不补酒泉，保留木屐、整座窖与私酿。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-410-orders"
+      ]
+    },
+    {
+      "id": "iii1-410-colt",
+      "lemma": "unless Morrissey's colt could help me or the gander maybe at 49 as it is a tithe fish so it is",
+      "kind": "culture",
+      "certainty": "uncertain",
+      "text": "马驹、雄鹅、数字与什一税鱼逐项保留。Halper 从鱼及猪肚另联圣帕特里克肉变鱼故事，未据此落实动物、编号或地址。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "halper-tithe-fish-410"
+      ]
+    },
+    {
+      "id": "iii1-410-umniverse",
+      "lemma": "where on dearth or in the miraculous meddle of this expending umniverse",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "dearth 使 earth 带匮乏；meddle 可听 middle 又带搅和；expending 将 expanding 换成耗费。译兼饥地、居中、搅局与开销。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-410-orders"
+      ]
+    },
+    {
+      "id": "iii1-410-offcourse",
+      "lemma": "since it came into my hands I am hopeless off course to be doing anything concerning.",
+      "kind": "syntax",
+      "certainty": "proposal",
+      "text": "off course 暂取迷路、偏航，也听成当然；it 在此悬着，Gordon 候下问才辨为信。译留「这事」并保留能力全失的口气。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-410-orders"
+      ]
     }
   ],
   "fw-iii1-413-01": [
