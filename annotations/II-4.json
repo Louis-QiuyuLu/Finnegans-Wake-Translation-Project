@@ -710,6 +710,196 @@
         "jjda-ii4-l39nb-383",
         "gordon-ii4-383"
       ]
+    },
+    {
+      "id": "ii4-385-fresh",
+      "lemma": "as fresh as of yore",
+      "text": "旧场景重现时仍和当年一样新鲜。中文用「如昔」保住相等关系。",
+      "certainty": "proposal",
+      "kind": "translation",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383"
+      ]
+    },
+    {
+      "id": "ii4-385-moves",
+      "lemma": "natural born lovers of nature, in all her moves and senses",
+      "text": "nature 重复，拟人代词 her 接动作和感官。正文并列「天生」「自然」「她」。",
+      "certainty": "proposal",
+      "kind": "wordplay",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383"
+      ]
+    },
+    {
+      "id": "ii4-385-mandibles",
+      "lemma": "that mouth of mandibles, vowed to pure beauty",
+      "text": "口与颚叠说，旋即发美学誓愿。译文保留怪异器官组合。",
+      "certainty": "proposal",
+      "kind": "wordplay",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383"
+      ]
+    },
+    {
+      "id": "ii4-385-firm-order",
+      "lemma": "gave her firm order, if he wouldn't please mind,",
+      "text": "她先咳，再压低声音发令，又问他肯不肯。顾全硬命令与软客套的并置。",
+      "certainty": "proposal",
+      "kind": "syntax",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "gordon-ii4-383"
+      ]
+    },
+    {
+      "id": "ii4-385-one-hope",
+      "lemma": "for a sings to one hope a dozen",
+      "text": "a sings 与 one hope 的关系不明。照留唱、盼和一打三项，大致顺原次序；不把十二减成六。",
+      "certainty": "uncertain",
+      "kind": "wordplay",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "jjda-ii4-nbd13-383"
+      ]
+    },
+    {
+      "id": "ii4-385-blooms",
+      "lemma": "lyrical national blooms in Luvillicit",
+      "text": "花可兼指歌，Luvillicit 写出 love 与 illicit 的拼合。Gordon 并提点歌与要花。正文「花曲」「私恋乡」让两层同现。",
+      "certainty": "proposal",
+      "kind": "wordplay",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "gordon-ii4-383"
+      ]
+    },
+    {
+      "id": "ii4-385-air",
+      "lemma": "drinking in draughts of purest air serene",
+      "text": "既大口吸气，又承前点歌，air 可听作曲调。中文正文保空气供大口喝的交叉感觉，曲调义留注。",
+      "certainty": "proposal",
+      "kind": "wordplay",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "gordon-ii4-383"
+      ]
+    },
+    {
+      "id": "ii4-385-spoon",
+      "lemma": "by she light of he moon, we longed to be spoon",
+      "text": "康涅狄格学院所录1909年歌谱歌词将月光、spoon 和蜜月连成韵句。原句把 she／he 塞进韵脚前，转成 we，并把求爱改作近似器物的 be spoon。译文保留代词错位与叠勺姿态。",
+      "certainty": "proposal",
+      "kind": "allusion",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "jjda-ii4-nbd13-383",
+        "conncoll-silvery-moon-385"
+      ]
+    },
+    {
+      "id": "ii4-385-honeyloom",
+      "lemma": "her honeyoldloom",
+      "text": "章稿末字 loom 可译织机，Joyce–Léon 校订转录末字作 loon。歌谱有 honey 和 honeymoon，一同补足这里的蜜月回声供比较。",
+      "certainty": "proposal",
+      "kind": "wordplay",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "jjda-ii4-nbd13-383",
+        "conncoll-silvery-moon-385"
+      ]
+    },
+    {
+      "id": "ii4-385-plaint",
+      "lemma": "the plaint effect being in point of fact",
+      "text": "plaint effect 和紧跟的 point of fact 报出相近声形，还可听出 plaint 的怨诉。中文暂取实情，诉怨留注。",
+      "certainty": "proposal",
+      "kind": "sound",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "gordon-ii4-383"
+      ]
+    },
+    {
+      "id": "ii4-385-seatuition",
+      "lemma": "a seatuition so shocking and scandalous",
+      "text": "situation 变形可听出 sea。译作「海情势」续接本章船戏。",
+      "certainty": "proposal",
+      "kind": "wordplay",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383"
+      ]
+    },
+    {
+      "id": "ii4-385-head",
+      "lemma": "the Moreigner bowed his crusted hoed",
+      "text": "Gordon 提出 foreigner／mariner 与有盔冠的 morion。译文用海来的异客，留壳与头的声音；具体物件未定。",
+      "certainty": "uncertain",
+      "kind": "wordplay",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "gordon-ii4-383"
+      ]
+    },
+    {
+      "id": "ii4-385-tugged",
+      "lemma": "Tilly the Tailor's Tugged a Tar in the Arctic Newses Dagsdogs number",
+      "text": "裁缝、水手、拖拽及刊期交织。Gordon 兼读寻得婚配与船被拖往港口。正文留拟标题，Dagsdogs 拟音，刊物身份待证。",
+      "certainty": "proposal",
+      "kind": "wordplay",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "gordon-ii4-383"
+      ]
+    },
+    {
+      "id": "ii4-385-foremasters",
+      "lemma": "like a foremasters in the rolls",
+      "text": "fore 可指船头，rolls 可指名册与船身摇滚，且跨词照应下句 roll。中文采用「名册」「翻滚」「前桅」，照应四人听声。",
+      "certainty": "proposal",
+      "kind": "wordplay",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "gordon-ii4-383"
+      ]
+    },
+    {
+      "id": "ii4-385-ossian",
+      "lemma": "Rolando's deepen darblun Ossian roll",
+      "text": "十八世纪麦克弗森刊本扉页以奥西安为诗作者，并宣称译自盖尔语。正文 darblun 可能兼压 dark 和 Dublin，roll 可指低沉滚唱。罗兰多的身份和对应诗篇均待核。",
+      "certainty": "proposal",
+      "kind": "allusion",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "nls-macpherson-fingal-385"
+      ]
+    },
+    {
+      "id": "ii4-385-cubbyhole",
+      "lemma": "all the horrid rudy noisies locked up in nasty cubbyhole",
+      "text": "括号内先赞色泽、艺术和礼数，再把粗声响关进小隔间。中文留住礼赞与丑声的并列；原文括注跨页闭合。",
+      "certainty": "proposal",
+      "kind": "translation",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "jjda-ii4-nbd13-383"
+      ]
     }
   ],
   "fw-ii4-387-01": [
