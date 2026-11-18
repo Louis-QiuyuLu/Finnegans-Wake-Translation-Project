@@ -6498,6 +6498,225 @@
         "joyce-fp",
         "gordon-ii4-397-398-codex"
       ]
+    },
+    {
+      "id": "ii4-398-nonpenal",
+      "lemma": "after nonpenal start, all repeating ourselves",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "底本是无罚开场，校订层改成 nonpenal death 后开始复说。Gordon 听见 nonpareil 与爱尔兰 Penal Days 两线。正文保底本起跑与复说。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "jjda-ii4-nbd13-383",
+        "gordon-ii4-398-future"
+      ]
+    },
+    {
+      "id": "ii4-398-loquos",
+      "lemma": "in medios loquos",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "形近 in medias res，末节却像拉丁语说话词族。正文以「话说半中腰」将叙事跳接挪进口头话。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383"
+      ]
+    },
+    {
+      "id": "ii4-398-touchline",
+      "lemma": "a useful arm busy on the touchline, due south of her western shoulder",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "边线、正南、西肩将球场与身体叠成方位图。Gordon 联到《尤利西斯·冥府》布卢姆忆莫莉邀触。对读原段见触与求欢同场，直接借句仍属推断。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii4-398-future",
+        "ulysses-hades-touch-398"
+      ]
+    },
+    {
+      "id": "ii4-398-tallow",
+      "lemma": "with an interesting tallow complexion",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "tallow 是油脂，也带蜡烛色泽。前页有复活节烛，此处将油蜡着到脸上，正文取蜡黄。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383"
+      ]
+    },
+    {
+      "id": "ii4-398-sansfamillias",
+      "lemma": "all now united, sansfamillias",
+      "kind": "structure",
+      "certainty": "proposal",
+      "text": "sansfamillias 以法语 sans 叠家族，回接395.15 enfamillias。此处一起而无家，正文保相撞。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383"
+      ]
+    },
+    {
+      "id": "ii4-398-home",
+      "lemma": "let us ran on to say oremus prayer and homeysweet homely",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "oremus 是拉丁祷词开头的「让我们祈祷」。homeysweet homely 近《Home, Sweet Home》曲名，美国国会图书馆藏谱封可核。Gordon 从 ran 听出爱尔兰歌体 rann。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii4-398-future",
+        "loc-home-sweet-home-398"
+      ]
+    },
+    {
+      "id": "ii4-398-evenements",
+      "lemma": "highly continental evenements",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "法语 événements 混在旅游式赞辞里。大陆口气与前句 homely 相接，正文用「十足欧陆的好事体」。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383"
+      ]
+    },
+    {
+      "id": "ii4-398-parents",
+      "lemma": "for meter and peter to temple an eslaap",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Gordon 听见 mater、pater，连到睡前为父母祈祷。meter 还可牵韵律，peter 可像人名。正文保拟音和爸妈义。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii4-398-future"
+      ]
+    },
+    {
+      "id": "ii4-398-peregrine",
+      "lemma": "Peregrine and Michael and Farfassa and Peregrine",
+      "kind": "structure",
+      "certainty": "proposal",
+      "text": "两次 Peregrine 把名单围合，随后 peregrinantibus 又响同根。此处保四次报人，暂不认作四个确指身份。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383"
+      ]
+    },
+    {
+      "id": "ii4-398-navigants",
+      "lemma": "for navigants et peregrinantibus",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "navigants 指航行者，peregrinantibus 可指远行或朝圣者，et 将两类人并列。正文保拉丁连接词与双列。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383"
+      ]
+    },
+    {
+      "id": "ii4-398-fionnachan",
+      "lemma": "the old imperial and Fionnachan sea",
+      "kind": "wordplay",
+      "certainty": "uncertain",
+      "text": "Gordon 转述 Ian MacArthur 将 Fionnachan 与古老义联系。底本亦可读作水域拟名，正文保音，地理与语言链待考。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii4-398-future"
+      ]
+    },
+    {
+      "id": "ii4-398-vogue",
+      "lemma": "for vogue awallow to a Miss Yiss, you fascinator, you",
+      "kind": "wordplay",
+      "certainty": "uncertain",
+      "text": "Gordon 从 vogue 联到法语 vague 浪，从 fascinator 听出女帽。底本此处先呼小姐，校订层把呼语挪至后面；正文保顺序。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii4-398-future",
+        "jjda-ii4-l39nb-383",
+        "jjda-ii4-nbd13-383"
+      ]
+    },
+    {
+      "id": "ii4-398-lovasteamadorion",
+      "lemma": "sing a lovasteamadorion to Ladyseyes",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "词形牵爱与蒸汽艇，回扣395.09 steamadories。Ladyseyes 面向眼儿，正文用蒸爱艇歌。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "gordon-ii4-398-future"
+      ]
+    },
+    {
+      "id": "ii4-398-tricks",
+      "lemma": "Tricks and Doelsy, delightfully ours, in her doaty ducky little blue and roll his hoop",
+      "kind": "syntax",
+      "certainty": "proposal",
+      "text": "Gordon 听成两名女孩，也容一人双名。底本先 her 后 his，正文保她的衣、他的环，不统一代词。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii4-398-future",
+        "jjda-ii4-l39nb-383"
+      ]
+    },
+    {
+      "id": "ii4-398-dimply",
+      "lemma": "when wit won free, the dimply blissed and awfully bucked",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "把机灵放跑，接上笑窝、福气和极乐的口语夸张。Gordon 将此串听成二十世纪二十年代时髦女郎话。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii4-398-future"
+      ]
+    },
+    {
+      "id": "ii4-398-luke",
+      "lemma": "old Luke with his kingly leer",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "kingly leer 是王者斜眼，也听得见 King Lear。正文保老卢克和斜眼，剧名作声形并读。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383"
+      ]
+    },
+    {
+      "id": "ii4-398-fulm",
+      "lemma": "the fulmfilming department",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "词形叠 fulfilling 与 filming。正文用「电影圆梦部」，同时承上大有指望。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383"
+      ]
+    },
+    {
+      "id": "ii4-398-lazarus",
+      "lemma": "for the lives of Lazarus and auld luke syne",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "《约翰福音》11.43–44记拉撒路从坟中出来。原作说 lives，并将老卢克塞进 Auld Lang Syne 的曲名声形。正文保多生多世和旧日。",
+      "source_ids": [
+        "joyce-fp",
+        "kjv-john-lazarus-398",
+        "nts-auld-lang-syne-397"
+      ]
+    },
+    {
+      "id": "ii4-398-kohinor",
+      "lemma": "she haihaihail her kobbor kohinor sehehet on the praze savohole shanghai.",
+      "kind": "allusion",
+      "certainty": "uncertain",
+      "text": "1851年万国工业博览会目录列 Koh-i-Noor 光之山。此处欢呼三拍，上海和奖台声形并置。展览只证钻名，kobbor、sehehet、savohole 所指待考。",
+      "source_ids": [
+        "joyce-fp",
+        "exhibition-catalog-kohinoor-398",
+        "jjda-ii4-l39nb-383"
+      ]
     }
   ]
 }
