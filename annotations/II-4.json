@@ -900,6 +900,182 @@
         "jjda-ii4-l39nb-383",
         "jjda-ii4-nbd13-383"
       ]
+    },
+    {
+      "id": "ii4-386-three-four",
+      "lemma": "the three jolly topers, with their mouths watering, all the four",
+      "text": "三个酒徒紧接四人齐到，照留数目折返。Joyce–Léon 校订转录在两组之间另有邀人递吻、阿门与换段，呼应384页席前祷辞；本稿沿付梓见证。",
+      "certainty": "proposal",
+      "kind": "structure",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "jjda-ii4-nbd13-383"
+      ]
+    },
+    {
+      "id": "ii4-386-connubial",
+      "lemma": "the old connubial men of the sea",
+      "text": "原文直称海上老男子又添夫妻语感，译成「海上老夫侣」，留下男性与配偶角色的叠合。",
+      "certainty": "proposal",
+      "kind": "wordplay",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383"
+      ]
+    },
+    {
+      "id": "ii4-386-pantometer",
+      "lemma": "yambing around with their old pantometer",
+      "text": "Gordon 从两词听出 iambic pentameter，即抑扬五步格。原词也像测量器。中文让走步、节拍和泛步仪共存；音步分析属读法。",
+      "certainty": "proposal",
+      "kind": "wordplay",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "gordon-ii4-383"
+      ]
+    },
+    {
+      "id": "ii4-386-duck",
+      "lemma": "in duckasaloppics",
+      "text": "Gordon 从合成词读出水手宽裤及水手白帆布。译文取 duck 布与衣物；音节数和外语成分仍可核。",
+      "certainty": "proposal",
+      "kind": "wordplay",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "gordon-ii4-383",
+        "baker-mens-wear-duck-drilling"
+      ]
+    },
+    {
+      "id": "ii4-386-wishening",
+      "lemma": "all wishening for anything at all of the bygone times",
+      "text": "wishening 与前后 listening 押近音，中文借「一想再想」接反复倾听。anything at all 留无论什么。",
+      "certainty": "proposal",
+      "kind": "sound",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383"
+      ]
+    },
+    {
+      "id": "ii4-386-time-rhyme",
+      "lemma": "the wald times and the fald times and the hempty times and the dempty times",
+      "text": "四项都落在 times。wald／fald 可听到墙与跌落的近音，hempty／dempty 更像童谣名字。中文保四次「年月」，末两项拟童谣声。",
+      "certainty": "proposal",
+      "kind": "sound",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "loc-humpty-dumpty-317"
+      ]
+    },
+    {
+      "id": "ii4-386-kindness",
+      "lemma": "a cup of kindness yet",
+      "text": "格拉斯哥大学彭斯项目所载副歌确有同一句式；接384页祷词末尾 auld lang syne。中文取「还饮一杯旧情」，让再饮与忆旧相接。",
+      "certainty": "supported",
+      "kind": "allusion",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "glasgow-burns-auld-lang-syne"
+      ]
+    },
+    {
+      "id": "ii4-386-squash",
+      "lemma": "four farback tumblerfuls of woman squash",
+      "text": "杯数和饮料同列，squash 可指调饮，亦可唤起挤压。Gordon 联系《青年艺术家的画像》第一章卖 lemon platt 的贝蒂；原文未指明同一饮品或人物。",
+      "certainty": "proposal",
+      "kind": "wordplay",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "gordon-ii4-383",
+        "joyce-portrait-lemon-platt-386"
+      ]
+    },
+    {
+      "id": "ii4-386-millennium",
+      "lemma": "listening and spraining their ears for the millennium",
+      "text": "扯伤耳朵照应384.18–19；流口水和四人也各重来。为等千禧而听，保留时长与来临两读。",
+      "certainty": "proposal",
+      "kind": "structure",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383"
+      ]
+    },
+    {
+      "id": "ii4-386-ups",
+      "lemma": "(up) and it so happened there was poor Matt Gregory (up), their pater familias, and (up) the others and now really and (up) truly",
+      "text": "四处括号打断短语，末次切开 really and truly。中文逐处留「起」，可当反复插声，发声者未定。",
+      "certainty": "proposal",
+      "kind": "sound",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "jjda-ii4-nbd13-383"
+      ]
+    },
+    {
+      "id": "ii4-386-heladies",
+      "lemma": "four dear old heladies",
+      "text": "he 与 ladies 同在一词。按男子与太太叠称，中文用「老男太太」，接上文「老夫侣」。",
+      "certainty": "proposal",
+      "kind": "wordplay",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "gordon-ii4-383"
+      ]
+    },
+    {
+      "id": "ii4-386-spectacles",
+      "lemma": "so nice and bespectable",
+      "text": "bespectable 近可敬与戴眼镜，接下来又拿测噚镜。译文留眼镜与体面两层。",
+      "certainty": "proposal",
+      "kind": "wordplay",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383"
+      ]
+    },
+    {
+      "id": "ii4-386-fathoms",
+      "lemma": "their fathomglasses to find out all the fathoms",
+      "text": "借海上量水深的长度单位 fathom 作拟器名，再重复单位；正文用两次「噚」。器物实指待核。",
+      "certainty": "proposal",
+      "kind": "wordplay",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383"
+      ]
+    },
+    {
+      "id": "ii4-386-pawerschoof",
+      "lemma": "the old Merquus of Pawerschoof",
+      "text": "爱尔兰国家图书馆家族档案说明所列现实爵号为 Viscount Powerscourt。Pawerschoof 近其音，Merquus 可听成侯爵，正文沿拟爵号，未据此指认某一代人。",
+      "certainty": "proposal",
+      "kind": "allusion",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "nli-powerscourt-papers-386"
+      ]
+    },
+    {
+      "id": "ii4-386-brage",
+      "lemma": "quiescents in brage!",
+      "text": "静歇和盛怒同时出现，中文保留矛盾。底本将括号内短语斜排。",
+      "certainty": "proposal",
+      "kind": "wordplay",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383"
+      ]
     }
   ],
   "fw-ii4-387-01": [
