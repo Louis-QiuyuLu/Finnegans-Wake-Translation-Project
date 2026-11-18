@@ -12688,6 +12688,229 @@
         "gordon-ii3b-353",
         "jjda-ii3-mfd7-355"
       ]
+    },
+    {
+      "id": "n-ii3-367-lokman",
+      "lemma": "Look at Lokman! Whatbetween the cupgirls and the platterboys.",
+      "kind": "allusion",
+      "certainty": "uncertain",
+      "text": "Look at 的视线又落人名。Lokman 可与《古兰经》31:12 的卢格曼比较；小说这一句明写端杯与托盘者，正文只保拟名，不把经中身份搬来。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "quran-luqman-367"
+      ]
+    },
+    {
+      "id": "n-ii3-367-remonstrance",
+      "lemma": "for all his grand remonstrance: and there you are.",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "Gordon 联及英国下议院1641年向查理一世所作 Grand Remonstrance。议会资料核其题名与年份。小说此处先作大谏言，也接眼前的口头抗辩。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "gordon-ii3b-353",
+        "ukparliament-remonstrance-367"
+      ]
+    },
+    {
+      "id": "n-ii3-367-cincinnatus",
+      "lemma": "Here endeth chinchinatibus with have speak finish.",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "拟名近辛辛纳图斯。李维3.29记其提早交还独裁官职，Gordon 将收场声与退位相参。have speak finish 保异语语序和话说完的含义。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "gordon-ii3b-353",
+        "livy-cincinnatus-367"
+      ]
+    },
+    {
+      "id": "n-ii3-367-pause",
+      "lemma": "With a haygue for a halt on a pouncefoot panse.",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "第七稿作 pause，底本与档案定稿作 panse，可听停步与思量两声。pounce 可指跳扑；Gordon 另提写完信时撒粉。正文留扬粉脚。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "gordon-ii3b-353",
+        "jjda-ii3-mfd7-355"
+      ]
+    },
+    {
+      "id": "n-ii3-367-pinks",
+      "lemma": "Pink, pleas pink, two pleas pink, how to pleas pink. Punk.",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "pink／pleas／please 反复挤一拍，最后另起 Punk，换元音也换场。Gordon 并读为信末刺点；译文保请求、次数与递变。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "gordon-ii3b-353",
+        "jjda-ii3-mfd7-355"
+      ]
+    },
+    {
+      "id": "n-ii3-367-masks",
+      "lemma": "Mask one. Mask two. Mask three. Mask four. Up.",
+      "kind": "structure",
+      "certainty": "proposal",
+      "text": "四副面具逐一唱名，Up 随即单列。后面四句各有破折号，Down 再单独收拢场面。中文保四次点数与起落。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355"
+      ]
+    },
+    {
+      "id": "n-ii3-367-names",
+      "lemma": "—Look about you, Tutty Comyn! —Remember and recall, Kullykeg!",
+      "kind": "sound",
+      "certainty": "uncertain",
+      "text": "两令分别看与记，Tutty Comyn 或可听作邀众进场；Kullykeg 在第七稿旁见 Killykeg。正文留拟名，两人身份仍待核。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "gordon-ii3b-353",
+        "jjda-ii3-mfd7-355"
+      ]
+    },
+    {
+      "id": "n-ii3-367-leary",
+      "lemma": "When visiting Dan Leary try the corner house for thee.",
+      "kind": "culture",
+      "certainty": "proposal",
+      "text": "爱尔兰官方文化项目以 Dun Leary、Kingstown、Dún Laoghaire 三名并列。Dan Leary 可当人名，也近港镇旧称；正文保小说名形和拐角房子。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "gordon-ii3b-353",
+        "creativeireland-dunleary-367"
+      ]
+    },
+    {
+      "id": "n-ii3-367-simmence",
+      "lemma": "I'll gie ye credit for simmence more if ye'll be lymphing.",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "第七稿为 sixmence，底本为 simmence。可兼六便士及前句拟声。lymphing 近离去，也可旁听跛行。正文用带儿尾的口语写六便士，原字的折口留在注内。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "gordon-ii3b-353",
+        "jjda-ii3-mfd7-355"
+      ]
+    },
+    {
+      "id": "n-ii3-367-uncles",
+      "lemma": "Our four avunculusts.",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "avuncular 的舅辈音压进 lust。底本此句换行但与赊账句同段，档案定稿另列，第七稿接在同一行。译文保为一句自称。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "gordon-ii3b-353",
+        "jjda-ii3-mfd7-355"
+      ]
+    },
+    {
+      "id": "n-ii3-367-stories",
+      "lemma": "threestory sorratelling was much too many",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "three story 同时像三层楼与三重故事，sorratelling 又带悲声。正文保数字与重叠。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355"
+      ]
+    },
+    {
+      "id": "n-ii3-367-jowl",
+      "lemma": "they maddened and they morgued and they lungd and they jowld. Synopticked on the word.",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "四次动作都带错拼；morgued 可近停尸房，lungd 连接扑身和肺。随后 synopticked 又使视读或综观整齐。正文保连声和一字合场。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "gordon-ii3b-353",
+        "jjda-ii3-mfd7-355"
+      ]
+    },
+    {
+      "id": "n-ii3-367-juke",
+      "lemma": "Till the Juke done it. Down. Like Jukoleon, the seagoer",
+      "kind": "structure",
+      "certainty": "proposal",
+      "text": "Juke 可近 Duke，Jukoleon 又带拿破仑式尾音。Gordon 以两敌合名解，未指定其做了何事。Down 单拍连接上一场与下海。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "gordon-ii3b-353",
+        "jjda-ii3-mfd7-355"
+      ]
+    },
+    {
+      "id": "n-ii3-367-feathers",
+      "lemma": "the fionnling and dubhlet, the dun and the fire",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "爱尔兰语词典可核 fionn 白、dubh 黑，后两项按灰褐与火色读。《创世记》8:6–9 从方舟先后放鸦与鸽，供此处放禽、洪水对读。正文保四声，物种未坐实。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "gordon-ii3b-353",
+        "teanglann-fionn-367",
+        "teanglann-dubh-367",
+        "usccb-genesis-8-dove-335"
+      ]
+    },
+    {
+      "id": "n-ii3-367-flood",
+      "lemma": "the residuance of a delugion",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "residuance 近残余，也近居处；delugion 让洪水与幻象同响。正文试用「洪幻」，不径判是哪次洪水。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "gordon-ii3b-353",
+        "jjda-ii3-mfd7-355"
+      ]
+    },
+    {
+      "id": "n-ii3-367-dimensions",
+      "lemma": "from severalled their fourdimmansions",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "四维与四宅同音叠成，dim 又可染暗光。Gordon 与《约翰福音》14:2 的许多住处相参，正文保四、维与幽宅。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "gordon-ii3b-353",
+        "kjv-john14-mansions-367",
+        "jjda-ii3-mfd7-355"
+      ]
+    },
+    {
+      "id": "n-ii3-367-bodies",
+      "lemma": "the bounds whereinbourne our solied bodies all attomed attaim arrest",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "bounds 与 bourne 一并设界。solied 可连 solid、soil，attomed／attaim 叠原子与到达。正文让躯身至界即停，污染与泥土旁音留注。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "gordon-ii3b-353"
+      ]
+    },
+    {
+      "id": "n-ii3-367-riddle",
+      "lemma": "Wringlings upon wronglings among incomputables about an uncomeoutable",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "争吵连续变音，人不可计，题不可解也似某物不肯出来。原文接四项问句，正文保连问，不替它们写出答案。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355"
+      ]
+    },
+    {
+      "id": "n-ii3-367-guns",
+      "lemma": "the boomomouths from their dupest dupes were in envery and anononously blowing great. Guns.",
+      "kind": "structure",
+      "certainty": "proposal",
+      "text": "boom 混在大嘴，吹声仍可出于夸口。大炮在第368页开头单列，译文把轰声延到空处，次段才下短促名词。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "gordon-ii3b-353",
+        "jjda-ii3-mfd7-355"
+      ]
     }
   ],
   "fw-ii3-369-01": [
