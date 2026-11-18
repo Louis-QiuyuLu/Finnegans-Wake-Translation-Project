@@ -209,6 +209,7 @@
 - 2026-11-17 定点修订 II.3 332.01至332.36，补18注、订正1条。续核333.01 Why, wonder of wenchalows，见 reports/reviews/2026-11-17-ii3-332-01-36.r0.md。
 - 2026-11-17 定点修订 II.3 333.01至333.36，补20注、修订5注。续核334.01 or a parrotsprate，见 reports/reviews/2026-11-17-ii3-333-01-36.r0.md。
 - 2026-11-18 定点修订 II.3 334.01至334.36，补16注。续核335.01 It tellyhows，见 reports/reviews/2026-11-18-ii3-334-01-36.r0.md。
+- 2026-11-18 定点修订 II.3 335.01至335.36，补18注。续核336.01 And it was cyclums cyclorums，见 reports/reviews/2026-11-18-ii3-335-01-36.r0.md。
 
 ## 下次如何继续
 
