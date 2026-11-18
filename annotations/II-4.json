@@ -3046,9 +3046,11 @@
       "lemma": "Erminia Reginia",
       "kind": "wordplay",
       "certainty": "uncertain",
-      "text": "字形可听 ermine、Erin 与 regina。具体人物是否伊索尔德尚待研究，正文只留王后式呼告。",
+      "text": "王后呼告紧随假发与胡须。Reginia 近拉丁语 regina（王后），Erminia 可听出 ermine（白鼬皮）及 Erin（爱尔兰）。具体人物待核。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "uk-judiciary-wig-390"
       ]
     },
     {
@@ -3056,9 +3058,136 @@
       "lemma": "clan of the Dougals",
       "kind": "allusion",
       "certainty": "uncertain",
-      "text": "原文明列道格尔族，并称 poor Scuitsman。四老与爱尔兰方向省份的对应待证，不并称康诺特与北方已定。",
+      "text": "此处约翰尼出自道格尔一族，Scuitsman 近 Scotsman；本章前文鱼前祷词直称老约翰尼·麦克道格尔。正文用「苏葛兰」稍留变形。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "jjda-ii4-l39nb-383"
+      ]
+    },
+    {
+      "id": "ii4-391-aring",
+      "lemma": "in or aring or around about",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "三个方位词绕着年代打转。aring 可听见 ring，也贴近 around；正文保「里／环里／左近」，婚戒只是此处婚姻语境所容联想。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383"
+      ]
+    },
+    {
+      "id": "ii4-391-buy-in-disgrace",
+      "lemma": "year of buy in disgrace 1132 or 1169 or 1768 Y.W.C.A.",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "拟纪年可听出 year of grace，夹进买卖与败名，接下文拍卖师法庭。Y.W.C.A. 通常指基督教女青年会，这里占纪年缩写的位置。三年份原样保留。校订层此处见 1798，底本和 JJDA 1939 均作 1768。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "jjda-ii4-nbd13-383"
+      ]
+    },
+    {
+      "id": "ii4-391-arrahnacuddle",
+      "lemma": "Arrahnacuddle",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "接前文布西科剧名 Arrah-na-Pogue，把剧名末尾换成拥抱（cuddle），又充作法庭地名。剧本第27至28页写女主以吻传信，因此得名。",
+      "source_ids": [
+        "joyce-fp",
+        "bouci-arrah-script-376",
+        "jjda-ii4-l39nb-383"
+      ]
+    },
+    {
+      "id": "ii4-391-hohannes",
+      "lemma": "Hohannes!",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Sandulescu 印页39 对读德语 Johannes。正文留「嗬」作呼声，「翰内斯」近人名，前文已喊约翰尼。",
+      "source_ids": [
+        "joyce-fp",
+        "sandulescu-german-391"
+      ]
+    },
+    {
+      "id": "ii4-391-attraxity",
+      "lemma": "her full bottom, (undullable attraxity!)",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "上一行组先有 fullbottom wig，这里拆开后可听成饱满臀部。括号中的 undullable 近「磨不钝」，attraxity 近 attraction；中文以「后臀」「吸劲」接住双关。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "uk-judiciary-wig-390"
+      ]
+    },
+    {
+      "id": "ii4-391-yearl",
+      "lemma": "the yearl of mercies",
+      "kind": "wordplay",
+      "certainty": "uncertain",
+      "text": "yearl 贴近 earl，又接上文 year；慈悲用复数。正文保拟爵号与压上身的动作，具体典故待核。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383"
+      ]
+    },
+    {
+      "id": "ii4-391-four-maasters",
+      "lemma": "the four maasters, in chors",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "Boldereff 释注在 391.07 指向爱尔兰《四大师编年史》。in chors 近 in chorus，四位又像此处齐声应答的四老。",
+      "source_ids": [
+        "joyce-fp",
+        "boldereff-ii4-391",
+        "ucc-celt-four-masters-a"
+      ]
+    },
+    {
+      "id": "ii4-391-hing",
+      "lemma": "a hing behangd them",
+      "kind": "wordplay",
+      "certainty": "uncertain",
+      "text": "hing 和 behangd 都让人听出悬挂，Sandulescu 将 hing 与德语同形词对读。正文保重复与背后方位，所吊何物待核。",
+      "source_ids": [
+        "joyce-fp",
+        "sandulescu-german-391"
+      ]
+    },
+    {
+      "id": "ii4-391-schoon",
+      "lemma": "borstel her schoon",
+      "kind": "translation",
+      "certainty": "proposal",
+      "text": "Sandulescu 印页39 列德语 Bürste（刷子）、Borste（硬毛）等。古苏格兰语辞典在 scho 条收录 schoon 等鞋的复数形式。正文取刷鞋，音形并列留在本注。",
+      "source_ids": [
+        "joyce-fp",
+        "sandulescu-german-391",
+        "dsl-scho-391"
+      ]
+    },
+    {
+      "id": "ii4-391-materfamilias",
+      "lemma": "backscratching her materfamilias proper",
+      "kind": "translation",
+      "certainty": "proposal",
+      "text": "backscratching 直读挠背，也可听作巴结。拉丁语 materfamilias 指一家主母。正文保身体动作与主母称谓。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383"
+      ]
+    },
+    {
+      "id": "ii4-391-interdict",
+      "lemma": "innasense interdict",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "可听 innocence，也有 in a sense 的切分；interdict 是禁令。正文暂并作「清白禁令」，让离婚判词与圣殿语域相撞。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383"
       ]
     },
     {
