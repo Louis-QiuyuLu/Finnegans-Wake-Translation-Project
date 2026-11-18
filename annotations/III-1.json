@@ -1607,6 +1607,131 @@
         "jjda-iii1-l39pa-403",
         "gordon-iii1-407-voice"
       ]
+    },
+    {
+      "id": "iii1-408-alo",
+      "lemma": "Alo, alass, aladdin, amobus!",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "哈喽、叹声、阿拉丁与阿莫布斯同押 a 起头。Gordon 从 amo 听见拉丁语初习变位。正文留拟名和试口节拍，阿莫布斯所指待考。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-407-408-rehearsal"
+      ]
+    },
+    {
+      "id": "iii1-408-solfa",
+      "lemma": "Does she lag soft fall means rest down?",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "Gordon 读出唱名；开头 Does she lag 可听 do–si–la，soft fall means 又露 sol–fa–mi 近音。保留开三个唱名与软落歇息问句。第四套校样措辞和句末标点均有异。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-407-408-rehearsal",
+        "jjda-iii1-pad11-403"
+      ]
+    },
+    {
+      "id": "iii1-408-address",
+      "lemma": "as his general address rehearsal",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "address 是演说，也是邮递所向的地址，rehearsal 指排练。Gordon 转述 address rehearsal／dress rehearsal 的双读；肖恩先呵欠试声。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-407-408-rehearsal"
+      ]
+    },
+    {
+      "id": "iii1-408-pie",
+      "lemma": "antepropreviousday's pigeons-in-a-pie with rough dough for the carrier",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "Gordon 将 antepropreviousday 读作大前天。多层时间词缀译作「大大前天」，并保留鸽肉馅派、粗面与信差。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-407-408-rehearsal"
+      ]
+    },
+    {
+      "id": "iii1-408-hash",
+      "lemma": "hash-say-ugh of overgestern",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "hash 带杂烩，结尾 ugh 带反胃声；overgestern 近德语 vorgestern（前天）。「前昨儿」及「哈咻呃」兼顾日期与试声。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-407-408-rehearsal"
+      ]
+    },
+    {
+      "id": "iii1-408-shampain",
+      "lemma": "'stuesday's shampain in his head",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "shampain 听作 champagne，也显出 sham；Gordon 又疑有法语 pain（面包）。正文取假香槟，’stuesday 的截断音未另译。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-407-408-rehearsal"
+      ]
+    },
+    {
+      "id": "iii1-408-hicnunc",
+      "lemma": "hicnuncs of the present embelliching",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "hic 与 nunc 可读「此地」「此刻」，hic 又像打嗝，embelliching 叠 embellishing 与 belch。中文让嗝声既缀饰曲子又打断它。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-407-408-rehearsal"
+      ]
+    },
+    {
+      "id": "iii1-408-miccheruni",
+      "lemma": "Miccheruni's band",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "ITMA 目录列歌词《Mickey Rooney’s Band》，署 Mitchell 与 Feeney；JJON 另考早期舞台歌曲及1913年拉格泰姆近题曲。译文保留改形人名，注出曲名线索，未定乔伊斯所用本。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "itma-mickey-rooney-407",
+        "jjon-mickey-rooney-407",
+        "gordon-iii1-407-408-rehearsal"
+      ]
+    },
+    {
+      "id": "iii1-408-stage",
+      "lemma": "the rag was up and of the briefs and billpasses, a houseful of deadheads",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "rag 可听作旗布或幕布；Gordon 比《尤利西斯》第九章开戏前剧场升旗。passes 与整屋白看戏的相应。票证上 bill 的广告、节目单或账单一层仍待考。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "ulysses-playhouse-flag-407",
+        "gordon-iii1-407-408-rehearsal"
+      ]
+    },
+    {
+      "id": "iii1-408-paddy",
+      "lemma": "to dye his paddycoats to morn his hesternmost",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Paddy 带爱尔兰人之称，paddycoats 又近 petticoats；dye／die 与 morn／mourn 同音。hesternmost 跨页接 408.01 earning，译文延后落句。原文无颜色，衣色不补。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-407-408-rehearsal",
+        "jjda-iii1-pad11-403"
+      ]
     }
   ],
   "fw-iii1-408-01": [
@@ -1669,6 +1794,68 @@
         "joyce-fp"
       ],
       "certainty": "uncertain"
+    },
+    {
+      "id": "iii1-408-swealth",
+      "lemma": "earning, his board in the swealth of his fate",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Faded Page 与 JJDA 1939 在 earning 后有逗号；1928年第四套校样无此逗号。earning 接上页 hesternmost，board 可指膳食；swealth 显出 sweat 与 wealth。译以工钱及饭钱相承，留下汗财叠义。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "jjda-iii1-pad11-403",
+        "gordon-iii1-407-408-rehearsal"
+      ]
+    },
+    {
+      "id": "iii1-408-manducators",
+      "lemma": "moistened his manducators upon the quiet",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "先偷偷润湿咀嚼器官，再用两根食指清理牙齿。校样作 mandibles（下颌），通行本文换成 manducators；中文取「润润嘴」，不另指定肌肉。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "jjda-iii1-pad11-403",
+        "gordon-iii1-407-408-rehearsal"
+      ]
+    },
+    {
+      "id": "iii1-408-resk",
+      "lemma": "he sank his hunk, dowanouet to resk at once",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "校样语势近 sank down to reszk。正文添 hunk 与拖腔，译用一身肉沉下和两声「歇」。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "jjda-iii1-pad11-403"
+      ]
+    },
+    {
+      "id": "iii1-408-iosals",
+      "lemma": "the combined weight of his tons of iosals was a hundred men's massed too much for him",
+      "kind": "syntax",
+      "certainty": "uncertain",
+      "text": "校样只说合重难负，正文加 tons、iosals 与百人体重。依合重逾百人修订译文，iosals 暂音译，未定它指自我、重量或所负之物。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "jjda-iii1-pad11-403"
+      ]
+    },
+    {
+      "id": "iii1-408-turf",
+      "lemma": "who who e'er trod sod of Erin could ever sleep off the turf!",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "Gordon 一读离开爱尔兰便睡不着，另一读睡也睡不掉草土或泥炭烟。译保留两声「谁」，以「离了草土睡」留第一层，第二层入注。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-407-408-rehearsal"
+      ]
     }
   ],
   "fw-iii1-413-01": [
