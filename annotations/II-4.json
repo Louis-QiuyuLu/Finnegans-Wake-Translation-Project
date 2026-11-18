@@ -5129,21 +5129,26 @@
     {
       "id": "ii4-lambeg-drum",
       "lemma": "Lambeg drum",
-      "text": "原文以四组近音并排鼓、簧管、风笛、铜号。Lambeg 鼓的尺寸、宗派游行用途与军鼓分类未外核，暂撤历史细节。",
-      "certainty": "uncertain",
+      "text": "Lambeg 鼓可查阿尔斯特民俗博物馆工艺说明，鼓框两侧蒙皮，须调至同音。Gordon 把开场鼓与随后的阿尔斯特声部相接。其余三个拟名见下一注。",
+      "certainty": "supported",
       "kind": "culture",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "jjda-ii4-l39nc-398",
+        "ulster-folk-museum-lambeg-398",
+        "gordon-ii4-398-399-close"
       ]
     },
     {
       "id": "ii4-cross-of-cong",
       "lemma": "cross of Cong",
-      "text": "原文确用此物名起誓。十字架年代、木材金属、订制者与圣物用途均须馆藏或史料证据，本轮未核，不保留材质断言。",
-      "certainty": "uncertain",
+      "text": "爱尔兰国家博物馆记孔格十字架于1123年由 Turlough O’Connor 订制，用来安奉真十字架圣物。小说以此起誓，接受难星期五与星期六暮色。",
+      "certainty": "supported",
       "kind": "allusion",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "jjda-ii4-l39nc-398",
+        "nmi-cross-of-cong-399"
       ]
     },
     {
@@ -6716,6 +6721,281 @@
         "joyce-fp",
         "exhibition-catalog-kohinoor-398",
         "jjda-ii4-l39nb-383"
+      ]
+    },
+    {
+      "id": "ii4-399-hear",
+      "lemma": "Hear, O hear, Iseult la belle! Tristan, sad hero, hear!",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "两次呼「听」，中置法语娇美称，再叫悲英雄。正文保两个点名和转向听觉的三呼。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nc-398"
+      ]
+    },
+    {
+      "id": "ii4-399-instruments",
+      "lemma": "the Lombog reed, the Lumbag fiferer, the Limibig brazenaze",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "三个拟名用变元音承 Lambeg。reed 留簧管，fiferer 可牵横笛与吹者，brazenaze 有铜质与铮响。旧稿风笛义未获本词支撑。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nc-398"
+      ]
+    },
+    {
+      "id": "ii4-399-anno",
+      "lemma": "Anno Domini nostri sancti Jesu Christi",
+      "kind": "culture",
+      "certainty": "supported",
+      "text": "拉丁语以主耶稣基督纪年，底本单列一行。正文单列纪年，随后另起报数。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nc-398"
+      ]
+    },
+    {
+      "id": "ii4-399-amount",
+      "lemma": "Nine hundred and ninetynine million pound sterling in the blueblack bowels of the bank of Ulster.",
+      "kind": "structure",
+      "certainty": "supported",
+      "text": "数为九亿九千九百万英镑，b 开头连续四响把蓝黑、肚肠、银行扣紧。正文保确数、货币和肚肠。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nc-398"
+      ]
+    },
+    {
+      "id": "ii4-399-bawbees",
+      "lemma": "Braw bawbees and good gold pounds",
+      "kind": "wordplay",
+      "certainty": "supported",
+      "text": "《苏格兰语词典》载 bawbee 为旧币名，面值随时代有异。此处和金镑并列，又以 b、g 双响叫好。正文用「好鲍比，好金镑」。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nc-398",
+        "dsl-bawbee-398"
+      ]
+    },
+    {
+      "id": "ii4-399-sunday",
+      "lemma": "my girleen, a Sunday'll prank thee finely.",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "girleen 为姑娘小称。Gordon 读 prank 作盛装，亦回听 I.1 的 prankquean。正文保星期日装束。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii4-398-399-close"
+      ]
+    },
+    {
+      "id": "ii4-399-loutll",
+      "lemma": "no damn loutll come courting thee or by the mother of the Holy Ghost there'll be murder!",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "loutll 将粗汉与 will 粘紧。以圣灵之母起誓，接急促威吓。Gordon 把这几行归入阿尔斯特声部，正文保其语气。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii4-398-399-close",
+        "jjda-ii4-l39nc-398"
+      ]
+    },
+    {
+      "id": "ii4-399-brinabride",
+      "lemma": "Brinabride queen from Sybil surfriding",
+      "kind": "wordplay",
+      "certainty": "uncertain",
+      "text": "Brinabride 中 bride 接女王，随后 brine 回响。Sybil 与踏浪的语法关系未定。正文保来处与冲浪，未定是哪位女先知。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nc-398"
+      ]
+    },
+    {
+      "id": "ii4-399-curragh",
+      "lemma": "her curragh of shells of daughter of pearl",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "爱尔兰国家博物馆船只类著录 currach 为传统蒙皮船。底本换成贝壳，又把 mother-of-pearl 改成 daughter of pearl。正文保舟种及珍珠女儿。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nc-398",
+        "nmi-currach-399"
+      ]
+    },
+    {
+      "id": "ii4-399-moon",
+      "lemma": "her silverymonnblue mantle round her",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "原词将银、变形月音及蓝捏成一串，再连披风。保银月蓝。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nc-398"
+      ]
+    },
+    {
+      "id": "ii4-399-jig",
+      "lemma": "brine on her brow, she'll dance them a jig and jilt them fairly.",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "brine／brow 与 jig／jilt 两对连击。跳舞后辞掉求爱者，正文留「跳」和「甩」，不改成赛跑。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nc-398"
+      ]
+    },
+    {
+      "id": "ii4-399-gander",
+      "lemma": "Sig Sloomysides or the grogram grey barnacle gander?",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "拟名贴阴沉语感，grogram 与 grey 贴衣料与灰，barnacle gander 可听白颊黑雁与藤壶。Gordon 又联到 Nora Barnacle；正文保雄性与藤壶余义。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nc-398",
+        "gordon-ii4-398-399-close"
+      ]
+    },
+    {
+      "id": "ii4-399-cold-hot",
+      "lemma": "his glut of cold meat and hot soldiering",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "两个宾语都受 glut 管领，冷肉与热兵役相撞。JJDA 1939 转录此处作 hos，工程底本作 hot。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nc-398"
+      ]
+    },
+    {
+      "id": "ii4-399-machree",
+      "lemma": "window machree, but snore sung in my old Balbriggan surtout",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "machree 可听爱尔兰语 mo chroí，作亲称。窗、冬与心挤在一处。Gordon 提出 sung 可能使人想到 snug，但底本作 sung，正文保歌鼾。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii4-398-399-close",
+        "teanglann-croi-399",
+        "jjda-ii4-l39nc-398"
+      ]
+    },
+    {
+      "id": "ii4-399-nurse",
+      "lemma": "for the balance of my days, for nothing (what?) as your own nursetender",
+      "kind": "syntax",
+      "certainty": "proposal",
+      "text": "说话人要对方收留自己，再自荐免费照护，what 插话须留。nursetender 可叠护理与体贴。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nc-398"
+      ]
+    },
+    {
+      "id": "ii4-399-acushla",
+      "lemma": "A power of highsteppers died game right enough—but who, acushla, 'll beg coppers for you?",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "died game 是死仍硬气，也牵斗禽余义。爱尔兰语 cuisle 有脉搏义，acushla 可作亲昵呼语。铜板回扣上一声部的金镑。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii4-398-399-close",
+        "teanglann-cuisle-399",
+        "jjda-ii4-l39nc-398"
+      ]
+    },
+    {
+      "id": "ii4-399-toss",
+      "lemma": "I tossed that one long before anyone.",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "toss 承前铜板可读掷币，也可泛指抛出话头。正文取掷，不补胜负。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nc-398"
+      ]
+    },
+    {
+      "id": "ii4-399-greasing",
+      "lemma": "Grand goosegreasing we had entirely with an allnight eiderdown bed picnic to follow.",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "鹅油先，绒鸭羽被中的野餐后，两种水鸟挨着。正文保先后，不将野餐移到室外。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nc-398"
+      ]
+    },
+    {
+      "id": "ii4-399-mick",
+      "lemma": "Mick, Nick the Maggot or whatever your name is",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "底本用连串候选名问称呼，Mick／Nick 只换首音。Benstock 将此处与章末约翰詹姆读作身份交叠。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nc-398",
+        "benstock-joyce-again-399"
+      ]
+    },
+    {
+      "id": "ii4-399-boher",
+      "lemma": "from the barony of Bohermore.",
+      "kind": "culture",
+      "certainty": "uncertain",
+      "text": "barony 是旧区划，底本把它接到拟地名 Bohermore。此处地名所指待考，正文保男爵区字面。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nc-398"
+      ]
+    },
+    {
+      "id": "ii4-399-heehew",
+      "lemma": "Mattheehew, Markeehew, Lukeehew, Johnheehewheehew!",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "Halliwell 1843年童谣集收依次呼马太、马可、路加、约翰的床边祷歌。此处各拖嘿呼，约翰拖两次，也可回听驴声与前页 M.M.L.J.。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nc-398",
+        "halliwell-bed-prayer-399"
+      ]
+    },
+    {
+      "id": "ii4-399-river",
+      "lemma": "And still a light moves long the river. And stiller the mermen ply their keg.",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "still／stiller 叠依旧与更静；long 让 along 少一音节。ply 可有来回操持之感，桶如何作舟仍属读法。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nc-398"
+      ]
+    },
+    {
+      "id": "ii4-399-pith",
+      "lemma": "Its pith is full. The way is free. Their lot is cast.",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "三句短拍，依次说内里、通途和签运。cast 可指掷签也可指结局定下，回接上文 tossed。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nc-398"
+      ]
+    },
+    {
+      "id": "ii4-399-john",
+      "lemma": "So, to john for a john, johnajeams, led it be!",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Benstock 合读 John 与 James，并听出 John a’Dream’s。led 近 let，也保领行之音。正文缀名同读，同时用「领着走」接通途。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nc-398",
+        "benstock-joyce-again-399"
       ]
     }
   ]
