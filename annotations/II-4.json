@@ -1318,10 +1318,12 @@
       "id": "ii4-curragh",
       "lemma": "Curragh",
       "kind": "allusion",
-      "certainty": "uncertain",
-      "text": "此地名承接上段赛马、军队与拍卖长列。基尔代尔地理、军营及赛马史未外核，正文先保留拟音。",
+      "certainty": "supported",
+      "text": "库拉赫为基尔代尔草地及赛马场，场方资料列1866年开跑的爱尔兰德比。from 续386页尾的马与猎马列举，句后又来到人群。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "curragh-racecourse-387"
       ]
     },
     {
@@ -1329,9 +1331,11 @@
       "lemma": "Strathlyffe",
       "kind": "wordplay",
       "certainty": "uncertain",
-      "text": "词尾近 Liffey，词首近 Strath。与 Strathclyde 的确切嵌合待地名资料或具名研究，不径改成另一地名。",
+      "text": "保留拟地名「斯特拉利菲」，词尾可让人想到利菲河，完整地理对应仍待核。章稿 Aylesburg 也比校订转录 Aylesbury 多一层改形，中文采用「艾尔斯堡」。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "jjda-ii4-nbd13-383"
       ]
     },
     {
@@ -1352,6 +1356,188 @@
       "text": "原文称他为城堡退休官员，随后写溺亡。Cunningham 确指及《都柏林人》《尤利西斯》跨作关系待另核。",
       "source_ids": [
         "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii4-387-crowd",
+      "lemma": "confusionaries and the authorities",
+      "text": "两队人以近音并列。译作「乱局人和当局人」，群体身份仍开放。",
+      "certainty": "proposal",
+      "kind": "sound",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383"
+      ]
+    },
+    {
+      "id": "ii4-387-cattleraiders",
+      "lemma": "Noord Amrikaans and Suid Aferican cattleraiders (so they say)",
+      "text": "Noord／Suid 带非英语拼形。中文用「诺尔德／苏伊德」保异音，保括号里的传闻口气。",
+      "certainty": "proposal",
+      "kind": "wordplay",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383"
+      ]
+    },
+    {
+      "id": "ii4-387-tiara",
+      "lemma": "like a tiara dullfuoco",
+      "text": "Gordon 听出 Tierra del Fuego，短语表面又有 tiara 冠形与火。正文留黯火与冠，同时接随后的半顶帽。",
+      "certainty": "proposal",
+      "kind": "wordplay",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "gordon-ii4-383"
+      ]
+    },
+    {
+      "id": "ii4-387-costume",
+      "lemma": "his amber necklace and his crimson harness and his leathern jib",
+      "text": "颈饰、马具与皮件逐一列出。jib 常指斜帆，此处也可听作 bib 围兜，Gordon 作此读。中文取衣襟，帆义留在注中。",
+      "certainty": "proposal",
+      "kind": "wordplay",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "gordon-ii4-383"
+      ]
+    },
+    {
+      "id": "ii4-387-hairshirt",
+      "lemma": "his cheapshein hairshirt and his scotobrit sash",
+      "text": "cheapshein 可听出廉价光泽，hairshirt 也指贴身苦衣。译文留鬃毛与亮光，再接苏格兰、不列颠合称。",
+      "certainty": "proposal",
+      "kind": "wordplay",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "gordon-ii4-383"
+      ]
+    },
+    {
+      "id": "ii4-387-gallowglasses",
+      "lemma": "his parapilagian gallowglasses",
+      "text": "科克大学研究项目的导言称 galloglass 为职业佣兵。Gordon 提出 glasses 也可作眼镜，接上页测噚镜。正文拟音并取佣兵读法；前词的海边义仍待核。",
+      "certainty": "proposal",
+      "kind": "allusion",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "jjda-ii4-nbd13-383",
+        "ucc-galloglass-387",
+        "gordon-ii4-383"
+      ]
+    },
+    {
+      "id": "ii4-387-elevato",
+      "lemma": "how do you do, jaypee, Elevato!",
+      "text": "jaypee 接前页 J.P.，Elevato 可听作抬高口令。两个括号先客气问好，后猛然赶人，中文照留。",
+      "certainty": "proposal",
+      "kind": "wordplay",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "jjda-ii4-nbd13-383"
+      ]
+    },
+    {
+      "id": "ii4-387-sequence",
+      "lemma": "to find out all the improper colleges",
+      "text": "章稿先交代来查学院，后列胡须和牙等。校订本倒置这两组，还添一句正人恰在正处；正文沿印本顺序。",
+      "certainty": "proposal",
+      "kind": "syntax",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "jjda-ii4-nbd13-383"
+      ]
+    },
+    {
+      "id": "ii4-387-dame",
+      "lemma": "Mr Dame James? Get out of my way!",
+      "text": "先生与 Dame 挤在同一称呼里，也可能照应前页戴姆街。中文不互换名字次序，保问候后喝道。",
+      "certainty": "proposal",
+      "kind": "wordplay",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "gordon-ii4-383"
+      ]
+    },
+    {
+      "id": "ii4-387-body",
+      "lemma": "forkbearded and bluetoothed and bellied and boneless",
+      "text": "四个身体词叠头音。中文用四个短语逐件报出，蓝牙与无骨各留一项。",
+      "certainty": "proposal",
+      "kind": "sound",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383"
+      ]
+    },
+    {
+      "id": "ii4-387-horsepower",
+      "lemma": "the whole yaghoodurt sweepstakings and all the horsepowers",
+      "text": "Gordon 并读斯威夫特的雅胡、慧骃与爱尔兰赛马彩票。斯威夫特第四部第三章可核两称同现，电影档案导言核彩票名。正文用「雅胡脏土」留拟词、用「扫赌彩」留彩票和席卷。",
+      "certainty": "proposal",
+      "kind": "allusion",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "gordon-ii4-383",
+        "uv-swift-yahoo-387",
+        "ifi-irish-sweep-387"
+      ]
+    },
+    {
+      "id": "ii4-387-hayastdanars",
+      "lemma": "talking of hayastdanars and wolkingology",
+      "text": "前一拟词留音。后一拟学名可听到火山学，并容漫游声形，正引入岛屿热变。所指学科未必单一。",
+      "certainty": "uncertain",
+      "kind": "wordplay",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "gordon-ii4-383"
+      ]
+    },
+    {
+      "id": "ii4-387-island",
+      "lemma": "how our seaborn isle came into exestuance",
+      "text": "生于海的岛偏用似 existence 的热词而出现。Gordon 从 ex- 与热读出冷却，中文偏取成形时的喷沸；两说均属词形解释。",
+      "certainty": "proposal",
+      "kind": "wordplay",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "gordon-ii4-383"
+      ]
+    },
+    {
+      "id": "ii4-387-rocks",
+      "lemma": "the explutor, his three andesiters and the two pantellarias",
+      "text": "先是爆者／勘探者，后数三与二。美国地质调查局核安山岩，史密森学会核潘泰莱里娅火山岛与同名岩类。中文让岩名地名像随行人物，身份与数目象征待核。",
+      "certainty": "proposal",
+      "kind": "wordplay",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "gordon-ii4-383",
+        "usgs-andesite-387",
+        "smithsonian-pantelleria-387"
+      ]
+    },
+    {
+      "id": "ii4-387-monasteries",
+      "lemma": "the manausteriums of the poor Marcus of Lyons and poor Johnny, the patrician",
+      "text": "拟词近 monasteries／monasterium，也可能把 austerity 夹入。中文写「修道院里事」，保两次可怜与末尾的贵族称号。",
+      "certainty": "proposal",
+      "kind": "wordplay",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383"
       ]
     }
   ],
