@@ -3544,6 +3544,188 @@
       ]
     },
     {
+      "id": "ii4-392-attempts",
+      "lemma": "well, he attempted (or so they say)",
+      "kind": "structure",
+      "certainty": "proposal",
+      "text": "接 391.25 未说完的 attempted to。这里又开头两次，从未说出的动作绕到动念与试探。正文重复「想要」，保转折和插话。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383"
+      ]
+    },
+    {
+      "id": "ii4-392-forget-forgive",
+      "lemma": "forget and forgive",
+      "kind": "syntax",
+      "certainty": "proposal",
+      "text": "两个动词是插话，次序先忘再饶。小括号向听者反问，不接上句「他想要」作宾语。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383"
+      ]
+    },
+    {
+      "id": "ii4-392-andrewmartins",
+      "lemma": "funning with his andrewmartins",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Skrabanek 收此爱尔兰英语作捣蛋、把戏。Sandulescu 的词表并列 392.03 与 393.05 的 Andrew Martin。正文取「他那套安德鲁·马丁把戏」，保俗语及下页人名的先声。",
+      "source_ids": [
+        "joyce-fp",
+        "skrabanek-andrewmartins-392",
+        "sandulescu-small-andrewmartins-392"
+      ]
+    },
+    {
+      "id": "ii4-392-connachy",
+      "lemma": "the Connachy",
+      "kind": "wordplay",
+      "certainty": "uncertain",
+      "text": "句中像突然添上一个称号，拼法近 Connacht。正文暂音译，人物究属谁待考。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383"
+      ]
+    },
+    {
+      "id": "ii4-392-hunnish",
+      "lemma": "some hunnish familiarities",
+      "kind": "translation",
+      "certainty": "proposal",
+      "text": "hunnish 字面牵到匈奴，也能指粗野。familiarities 放在试探亲热的动作里，中文兼留拟族称和亲昵。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383"
+      ]
+    },
+    {
+      "id": "ii4-392-carmp",
+      "lemma": "after eten a bad carmp",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Gordon 并读 cramp（抽筋）、carp（鲤鱼），并对读后面的坏蟹。校订转录作 bad cramp。正文以「坏抽筋鲤」配吃的动词，让两层同时出现。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii4-392-dion",
+        "jjda-ii4-nbd13-383"
+      ]
+    },
+    {
+      "id": "ii4-392-rude-ocean",
+      "lemma": "the rude ocean",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "Gordon 跨段读为红海，参本章 387.25–27 的溺水。《出埃及记》14 章有海水回落淹没追兵。正文以「莽红」叠合粗暴海面和红海谐音。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii4-392-dion",
+        "usccb-exodus14-387"
+      ]
+    },
+    {
+      "id": "ii4-392-hevantonoze",
+      "lemma": "hevantonoze sure",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "可听见 heaven knows 与加强语气的 sure，正文让「天晓得」与「准是」相接。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383"
+      ]
+    },
+    {
+      "id": "ii4-392-seasickabed",
+      "lemma": "dead seasickabed",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "把晕船和卧床塞在一起，dead 又可当程度副词。正文让他晕得瘫在床上，等死的回声留给下文养院。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "jjda-ii4-nbd13-383"
+      ]
+    },
+    {
+      "id": "ii4-392-housepays",
+      "lemma": "in the housepays for the daying",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Gordon 读作 hospice for the dying。housepays 和 daying 仍藏屋、花费和日子的声音。正文先译「临终养院里等死」。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii4-392-dion"
+      ]
+    },
+    {
+      "id": "ii4-392-maccawley",
+      "lemma": "the Martyr Mrs MacCawley's",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "Gordon 转引 McHugh，联系仁爱修女会创办人凯瑟琳·麦考利，并提醒 Martyr 可听作 Mother。修女会年表载她在都柏林霍乱医院护理。正文沿用太太与殉道称呼。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii4-392-dion",
+        "mercy-mcauley-392"
+      ]
+    },
+    {
+      "id": "ii4-392-taying",
+      "lemma": "he was taying and toying",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "Gordon 读 tay 为爱尔兰英语的 tea 音，和 toying 押声。正文让喝茶与耍玩并列。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii4-392-dion"
+      ]
+    },
+    {
+      "id": "ii4-392-nursetendered",
+      "lemma": "the nursetendered hand",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Gordon 同读护士递来一只手与手势柔和。正文保住递手动作，后面接数扣子和手。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii4-392-dion"
+      ]
+    },
+    {
+      "id": "ii4-392-count-hand",
+      "lemma": "count the buttons and her hand",
+      "kind": "translation",
+      "certainty": "proposal",
+      "text": "纽扣又现，接 391.34 马车里落下的扣子。原句将她的手也并入数的动作，正文照排。扣在手套还是衣上，文中未指明。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii4-392-dion"
+      ]
+    },
+    {
+      "id": "ii4-392-doying",
+      "lemma": "doying to remembore what doed they were byorn",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "几个词把濒死、努力回想、日子与出生绊成一团。Gordon 读出迟暮忘记生日，也提出 byorn 与 Byron 的字母互换。正文保疑问和临咽气的语气。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii4-392-dion"
+      ]
+    },
+    {
+      "id": "ii4-392-snore",
+      "lemma": "who made a who a snore",
+      "kind": "structure",
+      "certainty": "proposal",
+      "text": "Gordon 将 who made 接到 384.35 想谁造世界的问句，又听见打鼾。正文将「造」与「一声鼾」硬接，留问话走样。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii4-392-dion",
+        "jjda-ii4-l39nb-383"
+      ]
+    },
+    {
       "id": "ii4-matt-emeritus",
       "lemma": "Matt Emeritus",
       "kind": "wordplay",
