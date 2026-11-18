@@ -306,6 +306,63 @@
         "gordon-ii4-383",
         "jjda-ii4-l39nb-383"
       ]
+    },
+    {
+      "id": "ii4-384-bausnabeatha",
+      "lemma": "bausnabeatha",
+      "text": "夹在叙事与祷词之间，像一句咒语或口头插语。Faded Page 与 JJDA 均印作一词，先拟音，词源待核。",
+      "certainty": "uncertain",
+      "kind": "wordplay",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383"
+      ]
+    },
+    {
+      "id": "ii4-384-four-roll-call",
+      "lemma": "the other fellow and old Johnny MacDougall",
+      "text": "先念三名，声称只有四人，随后又说别漏掉「另一位，还有老约翰尼」。中文留连接词，既可听成补报第四名，也可听成又多算了一人。",
+      "certainty": "proposal",
+      "kind": "syntax",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383"
+      ]
+    },
+    {
+      "id": "ii4-384-pass-the-fish",
+      "lemma": "pass the fish for Christ sake, Amen",
+      "text": "席前祷词忽然开口催递鱼。「看在基督份上」既像催促，也顺接「阿门」。原文只说鱼，撤去旧译添出的盘。",
+      "certainty": "proposal",
+      "kind": "structure",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383"
+      ]
+    },
+    {
+      "id": "ii4-384-augusburgh-interims",
+      "lemma": "the interims of Augusburgh",
+      "text": "可联想到查理五世时期1548年《奥格斯堡临时敕令》。原文用复数 interims，并把地名写成 Augusburgh；中文保留反复暂议之意，具体指涉仍待核。",
+      "certainty": "proposal",
+      "kind": "allusion",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "dde-augsburg-interim-1548"
+      ]
+    },
+    {
+      "id": "ii4-384-auld-lang-syne",
+      "lemma": "auld lang syne",
+      "text": "苏格兰语短语承接旧日，亦与彭斯所录歌曲名相合。译文留下怀旧口气，是否有意让四老唱出歌声，待核。",
+      "certainty": "proposal",
+      "kind": "allusion",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "glasgow-burns-auld-lang-syne"
+      ]
     }
   ],
   "fw-ii4-387-01": [
