@@ -1299,9 +1299,11 @@
       "lemma": "Kram of Llawnroc",
       "kind": "wordplay",
       "certainty": "uncertain",
-      "text": "Kram 可倒读 Mark，Llawnroc 可倒读 Cornwall，字母关系可直接核算。亚瑟传奇与背叛的确定寓意仍待研究。",
+      "text": "Kram、Llawnroc 逐字倒排分别是 Mark、Cornwall。译文也倒排「马克」「康沃尔」，作「尔沃康的克马」，让名字登场时仍须掉头读。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "jjda-ii4-nbd13-383"
       ]
     },
     {
@@ -1309,9 +1311,12 @@
       "lemma": "natsirt",
       "kind": "wordplay",
       "certainty": "uncertain",
-      "text": "natsirt 倒写成 Tristan，可由字母逐项核算，与前句反写的名字相应。",
+      "text": "natsirt 倒读 Tristan。句中介词 in 也使拟词像一件衣衫，Gordon 辨出另一层政治制服的读法。正文取「坦斯里特衫」留倒名与衣物，制服指涉待核。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "jjda-ii4-nbd13-383",
+        "gordon-ii4-383"
       ]
     },
     {
@@ -1770,6 +1775,182 @@
         "joyce-fp",
         "jjda-ii4-l39nb-383",
         "jjda-ii4-nbd13-383"
+      ]
+    },
+    {
+      "id": "ii4-388-conk",
+      "lemma": "Where the old conk cruised now croons the yunk.",
+      "text": "跨页四个近音钩连老少与巡航／唱歌。conk 可读大鼻；Gordon 并举征服者读法，与前章 William the Conk 的拟称相接。",
+      "certainty": "proposal",
+      "kind": "sound",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "gordon-ii4-383"
+      ]
+    },
+    {
+      "id": "ii4-388-exeunc",
+      "lemma": "Exeunc throw a darras",
+      "text": "Exeunc 像舞台退场语，末尾可听出叔，下一句换成倒排外甥。throw a darras 又近 through the arras；Folger 版《哈姆雷特》在此语境有穿帷一剑，本文只写退场穿帷。",
+      "certainty": "proposal",
+      "kind": "wordplay",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "jjda-ii4-nbd13-383",
+        "gordon-ii4-383",
+        "folger-hamlet-arras-388"
+      ]
+    },
+    {
+      "id": "ii4-388-kirk",
+      "lemma": "ye gink guy, kirked into yord",
+      "text": "Gordon 从 gink 听出小鼻，也从 kirk 与 yord 联想到勒法努《教堂墓地旁的屋子》。正文取小鼻与教堂院，人物的动作及所涉具体章节仍可复核。",
+      "certainty": "proposal",
+      "kind": "allusion",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "gordon-ii4-383",
+        "lefanu-house-churchyard"
+      ]
+    },
+    {
+      "id": "ii4-388-wehpen",
+      "lemma": "Enterest attawonder Wehpen",
+      "text": "拟古登场口令呼应退场，Wehpen 倒排为 nepheW，也近 weapon 声形。中文用「甥外」承接反写。",
+      "certainty": "proposal",
+      "kind": "wordplay",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "jjda-ii4-nbd13-383",
+        "gordon-ii4-383"
+      ]
+    },
+    {
+      "id": "ii4-388-revol",
+      "lemma": "luftcat revol, fairescapading",
+      "text": "Gordon 读出德语空战与转轮枪残词。fairescapading 像冒险而逃，中文保空搏、轮转及出逃；细部拼合未定。",
+      "certainty": "proposal",
+      "kind": "wordplay",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "gordon-ii4-383"
+      ]
+    },
+    {
+      "id": "ii4-388-tuesy",
+      "lemma": "Tuesy tumbles",
+      "text": "Tuesy 可作人名或星期词变体，tumbles 既跌倒，也可落入情爱。正文留人名式声形及一跌倾心。",
+      "certainty": "proposal",
+      "kind": "wordplay",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "gordon-ii4-383"
+      ]
+    },
+    {
+      "id": "ii4-388-neese",
+      "lemma": "mild aunt Liza is as loose as her neese",
+      "text": "neese 可听为 knees 或 niece。原句押 Liza／loose／neese，中文展开膝、侄女两层，留松荡口气。",
+      "certainty": "proposal",
+      "kind": "sound",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "gordon-ii4-383"
+      ]
+    },
+    {
+      "id": "ii4-388-embrace",
+      "lemma": "Fulfest withim inbrace behent",
+      "text": "词形贴着 with him、embrace、behind，暂取身后满怀拥抱。Fulfest 也有节庆和盛满的声影，未定具体动作。",
+      "certainty": "uncertain",
+      "kind": "wordplay",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "jjda-ii4-nbd13-383"
+      ]
+    },
+    {
+      "id": "ii4-388-continent",
+      "lemma": "As gent would deem oncontinent",
+      "text": "Gordon 并听出 incontinence 与 on the Continent；译文让绅士以放纵来评大陆行为。",
+      "certainty": "proposal",
+      "kind": "wordplay",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "gordon-ii4-383"
+      ]
+    },
+    {
+      "id": "ii4-388-elsker",
+      "lemma": "So mulct per wenche is Elsker woed.",
+      "text": "mulct 可读罚款，per 与 wenche 并排得像计价。丹麦语词条引出爱人读法，Gordon 又听出 Oscar Wilde。中文保罚款问声和求爱／哀音。",
+      "certainty": "uncertain",
+      "kind": "wordplay",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "gordon-ii4-383",
+        "ddo-elsker-388"
+      ]
+    },
+    {
+      "id": "ii4-388-tryst",
+      "lemma": "Ne hath his thrysting. Fin.",
+      "text": "Ne 可按古否定词读；当前译作无约，thrysting 又近 tryst 与 thirst，幽约与焦渴有竞争。独立的 Fin 仍作幕终。",
+      "certainty": "uncertain",
+      "kind": "syntax",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "jjda-ii4-nbd13-383"
+      ]
+    },
+    {
+      "id": "ii4-388-royenne",
+      "lemma": "the newcasters in their old plyable of A Royenne Devours",
+      "text": "Gordon 以旧剧新演员对读 A Royal Divorce。当年《Punch》记威尔斯剧作写拿破仑与约瑟芬。章稿用 Devours，校订转录 Devows，译题取吞食声义，并留播报员与新班底的歧义。",
+      "certainty": "proposal",
+      "kind": "allusion",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "jjda-ii4-nbd13-383",
+        "gordon-ii4-383",
+        "punch-royal-divorce-388"
+      ]
+    },
+    {
+      "id": "ii4-388-jazz",
+      "lemma": "Jazzaphoney and Mirillovis and Nippy she nets best",
+      "text": "Jazzaphoney 可听到爵士、留声机器与冒牌声。人名拟音，句子在 nets 收拢网意；具体节目及帽名仍待核。",
+      "certainty": "proposal",
+      "kind": "wordplay",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "gordon-ii4-383"
+      ]
+    },
+    {
+      "id": "ii4-388-closing",
+      "lemma": "Fing. Ay, ay! Sobbos. And so he was. Sabbus.",
+      "text": "声点、两次应答、啜泣与萨布斯逐项保留。二词相近，Gordon 转述爱尔兰语死亡读法，下接马库斯发言。",
+      "certainty": "uncertain",
+      "kind": "sound",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "jjda-ii4-nbd13-383",
+        "gordon-ii4-383"
       ]
     }
   ],
