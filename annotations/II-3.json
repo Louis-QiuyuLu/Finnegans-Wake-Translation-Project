@@ -13383,6 +13383,240 @@
         "gordon-ii3b-353",
         "jjda-ii3-l39mf-355"
       ]
+    },
+    {
+      "id": "ii3-370-cake",
+      "lemma": "becakes the goatsman",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "because 可从句法读出，cakes 又应下文送礼。Gordon 把山羊牧人与送信的肖恩相联，并提到分寄婚糕的习俗。译文先留山羊、鸡和糕声。",
+      "source_ids": [
+        "gordon-ii3b-353",
+        "jjda-ii3-l39mf-355"
+      ]
+    },
+    {
+      "id": "ii3-370-scratch",
+      "lemma": "not up to scratch bekicks",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "not up to scratch 说本事还不够，bekicks 扭成 because 并带踢脚。下文 kiddings 也可听见小山羊 kids。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355"
+      ]
+    },
+    {
+      "id": "ii3-370-payne",
+      "lemma": "Payne Inge and Popper",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "第七稿把 Pagne 改作 Payne。译名沿底本，pain 的近声仍可听出，人名所指未定。",
+      "source_ids": [
+        "jjda-ii3-mfd7-355",
+        "jjda-ii3-l39mf-355"
+      ]
+    },
+    {
+      "id": "ii3-370-nirshe",
+      "lemma": "as a nirshe persent to his minstress",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Gordon 将此礼与 111.13–14 书信相连，又从 minstress 听出 minister 与 mistress。正文用「女长官」，暂不指定职衔。",
+      "source_ids": [
+        "gordon-ii3b-353",
+        "jjda-ii3-l39mf-355"
+      ]
+    },
+    {
+      "id": "ii3-370-caray",
+      "lemma": "devourced the pair of them Mather Caray's chucklings",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "devourced 把 devoured 的吞吃挤进 divorced 的离异形，chucklings 兼带幼禽与咯咯声。Gordon 将吞吃同后文 Dungbin 相接。",
+      "source_ids": [
+        "gordon-ii3b-353",
+        "jjda-ii3-l39mf-355"
+      ]
+    },
+    {
+      "id": "ii3-370-litters",
+      "lemma": "skittered his litters like the cavaliery man",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "把 letters 扭成 litters，书信兼作散落杂物。cavaliery 让骑士与漫不经心相挨。",
+      "source_ids": [
+        "gordon-ii3b-353",
+        "jjda-ii3-l39mf-355"
+      ]
+    },
+    {
+      "id": "ii3-370-names",
+      "lemma": "Jeremy Trouvas or Kepin O'Keepers",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "第七稿写 Jeremy Trouvers、Kefin O’Keepers，定稿转录及底本作 Trouvas、Kepin。Gordon 以找着便留下解释接信屑的人。",
+      "source_ids": [
+        "gordon-ii3b-353",
+        "jjda-ii3-mfd7-355",
+        "jjda-ii3-l39mf-355"
+      ]
+    },
+    {
+      "id": "ii3-370-postscrapped",
+      "lemma": "laddylike lassitude upon what he finally postscrapped",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "laddylike 可耳闻 lad 与 ladylike，lassitude 叠懒态。postscrapped 把书信附记与纸屑、废记相连，Gordon 指向 111.18 信末。",
+      "source_ids": [
+        "gordon-ii3b-353",
+        "jjda-ii3-l39mf-355"
+      ]
+    },
+    {
+      "id": "ii3-370-fourks",
+      "lemma": "introduced me to fourks",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "第七稿写 forks，底本与定稿转录加 u。中文留「四」与「叉」。Gordon 读出性双关，也回扣信纸的叉痕一说。",
+      "source_ids": [
+        "gordon-ii3b-353",
+        "jjda-ii3-mfd7-355",
+        "jjda-ii3-l39mf-355"
+      ]
+    },
+    {
+      "id": "ii3-370-fool",
+      "lemma": "Fool step! Aletheometry? Or just zoot doon floon?",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "首句近 full stop，草稿曾用 Fool, step!。量真仪依 aletheia 与测量形试译，末尾像往下冲，具体楼层与音源待核。",
+      "source_ids": [
+        "jjda-ii3-mfd7-355",
+        "jjda-ii3-l39mf-355"
+      ]
+    },
+    {
+      "id": "ii3-370-nut",
+      "lemma": "Nut it out, peeby eye!",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Gordon 释 nut it out 为想清、算清，并把 peeby eye 与 pebble 联读。原文的眼形与称呼一起保留，病理所指存疑。",
+      "source_ids": [
+        "gordon-ii3b-353",
+        "jjda-ii3-l39mf-355"
+      ]
+    },
+    {
+      "id": "ii3-370-top",
+      "lemma": "But. Top.",
+      "kind": "structure",
+      "certainty": "proposal",
+      "text": "两处单词各自断开。Gordon 听出信底 butt 回到顶端 top，也指出电报 stop 声；正文保留突兀短句。",
+      "source_ids": [
+        "gordon-ii3b-353",
+        "jjda-ii3-l39mf-355"
+      ]
+    },
+    {
+      "id": "ii3-370-boat",
+      "lemma": "Getobodoff or Treamplasurin",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "字串夹在同舟与甜奶之间。Gordon 比对就寝的口语声与后项 dream pleasure；中文暂保拟名的样子。",
+      "source_ids": [
+        "gordon-ii3b-353",
+        "jjda-ii3-l39mf-355"
+      ]
+    },
+    {
+      "id": "ii3-370-milk",
+      "lemma": "the most diliskious of milisk",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "delicious 与 milk 各挤进异音，紧接开花而未入喉的反差。另有甜美与欲望读法，见 Gordon。",
+      "source_ids": [
+        "gordon-ii3b-353",
+        "jjda-ii3-l39mf-355"
+      ]
+    },
+    {
+      "id": "ii3-370-odd",
+      "lemma": "Stunner of oddstodds on bluebleeding boarhorse!",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Gordon 读出 blueblooded、warhorse。拼写仍露出出血和野猪。译文用蓝血、猪战马维持撞音。",
+      "source_ids": [
+        "gordon-ii3b-353",
+        "jjda-ii3-l39mf-355"
+      ]
+    },
+    {
+      "id": "ii3-370-oak",
+      "lemma": "rumpumplikun oak",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "Gordon 听作童话 Rumpelstiltskin 的变形。译文先保隆普林与橡木，猜名情节留在注中。第七稿写 rumpumplikum。",
+      "source_ids": [
+        "gordon-ii3b-353",
+        "jjda-ii3-l39mf-355",
+        "jjda-ii3-mfd7-355"
+      ]
+    },
+    {
+      "id": "ii3-370-ship",
+      "lemma": "Lochlunn gonlannludder of the feof of the foef of forfummed Ship-le-Zoyd",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "两处封邑字样继续串接前面一叠 of。Gordon 从船名听出 Chapelizod，场面也从店面向船过渡。底本末尾保 forfummed 的烟熏近声。",
+      "source_ids": [
+        "gordon-ii3b-353",
+        "jjda-ii3-l39mf-355",
+        "jjda-ii3-mfd7-355"
+      ]
+    },
+    {
+      "id": "ii3-370-bouncer",
+      "lemma": "Boumce! It is polisignstunter.",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "Gordon 将出声者视作酒馆赶客人。拟声接近 bounce，polisign 同时露出警与标，正文保留登场喊声。",
+      "source_ids": [
+        "gordon-ii3b-353",
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii3-370-souse",
+      "lemma": "the fire of the lewd into those soulths of bauchees, havsousedovers",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Gordon 连到收店前抢喝火酒。lewd、soul 与 debauchery 带嘲骂，havsousedovers 又近 half seas over，兼含醉倒与船况。",
+      "source_ids": [
+        "gordon-ii3b-353",
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii3-370-shatten",
+      "lemma": "Shatten up ship!",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Gordon 读出关店及封舱两套命令，译文「关铺封船」并置。上文脏瓶仍属酒馆，poop 与 hull 已把口令移到船上。",
+      "source_ids": [
+        "gordon-ii3b-353",
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii3-370-ashore",
+      "lemma": "clandoilskins cheakinlevers! All ashored for Capolic Gizzards!",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "oilskins 指油布衣，后项有 chicken-livered 的胆小。上岸口令接教会谑音与鸡胗，词形可能还带 Clondalkin，正文暂存克兰声。",
+      "source_ids": [
+        "gordon-ii3b-353",
+        "joyce-fp"
+      ]
     }
   ],
   "fw-ii3-376-01": [
