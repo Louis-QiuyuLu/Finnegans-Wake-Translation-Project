@@ -10842,6 +10842,224 @@
         "jjda-ii3-l39mf-355",
         "gordon-ii3b-353"
       ]
+    },
+    {
+      "id": "n-ii3-359-360-ham",
+      "lemma": "You have jest (a ham) beamed listening through (a ham pig) his haulted excerpt",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "jest 与 just 同音，beamed 让收听兼指电波发送。两处括号可模拟清嗓，也把 ham 从蹩脚演员扯回火腿与猪。haulted 接节目停播和待续。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "gordon-ii3b-353"
+      ]
+    },
+    {
+      "id": "n-ii3-359-360-whiston",
+      "lemma": "John Whiston's fiveaxled production",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "第七稿这里写 Whitton，底本与档案定稿作 Whiston。fiveaxled 明写五轴；Gordon 又从 Axel 听出费尔森名字。凡尔赛宫资料列其全名。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "gordon-ii3b-353",
+        "jjda-ii3-mfd7-355",
+        "versailles-fersen-359"
+      ]
+    },
+    {
+      "id": "n-ii3-359-360-coach",
+      "lemma": "The Coach With The Six Insides",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "卡莱尔《法国大革命》第二卷第四编第三章写费尔森夜里驾车、六位车内乘客换车。小说报幕沿用 six insides 的说法，或借这段旧史重排方才六条评语。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "gordon-ii3b-353",
+        "carlyle-royal-flight-359"
+      ]
+    },
+    {
+      "id": "n-ii3-359-360-oreland",
+      "lemma": "a hofdking or a hoovthing or a pinginapoke in Oreland, all sould",
+      "kind": "wordplay",
+      "certainty": "uncertain",
+      "text": "三项叠写王、议事和袋中钱。hofd、hoov 的细出典仍待核。all sould 近 all sold，又藏 soul。正文用「票售罄／魂卖尽」写出两声。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "gordon-ii3b-353"
+      ]
+    },
+    {
+      "id": "n-ii3-359-360-serial",
+      "lemma": "Goes Tory by Eeric Whigs is To Become Tintinued in Fearson's Nightly",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Goes Tory 近 ghost story，Tory 与 Whigs 又成党名对举。Tintinued 同时像连载告示与丁丁之名。Gordon 将 Fearson 连回夜里驾车的费尔森。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "gordon-ii3b-353",
+        "carlyle-royal-flight-359"
+      ]
+    },
+    {
+      "id": "n-ii3-359-360-swallow",
+      "lemma": "Lhirondella, jaunty lhirondella! With tirra lirra rondinelles, atantivy we go!",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "拟形 lhirondella 近法语 hirondelle（燕子）。tirra lirra 唱出燕啼，tantivy 又催骑猎疾走。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "gordon-ii3b-353"
+      ]
+    },
+    {
+      "id": "n-ii3-359-360-stand",
+      "lemma": "Attention! Stand at!! Ease!!!",
+      "kind": "structure",
+      "certainty": "proposal",
+      "text": "常连读的 Stand at ease 从当中拆开，叹号逐级增加。正文保留分拍，作为马车节目和鸟歌之间的声场转折。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "gordon-ii3b-353"
+      ]
+    },
+    {
+      "id": "n-ii3-359-360-dew",
+      "lemma": "the dewfolded song of the naughtingels",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "dewfolded 合露水与双层；naughtingels 把夜莺、顽皮与天使挤作一声。Gordon 与《尤利西斯》〈塞壬〉乌鸫并音相参，已核该处确写两音缠在一起。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "gordon-ii3b-353",
+        "joyce-ulysses-sirens-359"
+      ]
+    },
+    {
+      "id": "n-ii3-359-360-alys",
+      "lemma": "Alys! Alysaloe!",
+      "kind": "sound",
+      "certainty": "uncertain",
+      "text": "第七稿尾声为 Alysaloa。Gordon 提出爱丽丝一名及呼应式鸟唱。译文留两次呼声，暂不坐实具体人物。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "gordon-ii3b-353",
+        "jjda-ii3-mfd7-355"
+      ]
+    },
+    {
+      "id": "n-ii3-359-360-dusk",
+      "lemma": "winged by duskfoil from Mooreparque, swift sanctuary seeking, after Sunsink gang",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "暮色、飞行与找避身处同句。swift 也指雨燕；Sunsink 又似落日，gang 可作一伙或行去。duskfoil 在第七稿作 duskfail，Gordon 所提滑铁卢暗线仍待核。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "gordon-ii3b-353",
+        "jjda-ii3-mfd7-355"
+      ]
+    },
+    {
+      "id": "n-ii3-359-360-morse",
+      "lemma": "Oiboe! Hitherzither! Almost dotty! I must dash!",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "呼号跨到第360页才闭合。dotty 与 dash 让发疯、赶路兼响点划，Gordon 据此联到莫尔斯码。Oiboe 拟戴胜叫声亦是他的猜想。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "gordon-ii3b-353"
+      ]
+    },
+    {
+      "id": "n-ii3-359-360-sweetish",
+      "lemma": "sweetishsad lightandgayle, twittwin twosingwoolow",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "Gordon 以雪莱《西风颂》第61行对读悲中带甜。后串把轻快、啁啾、双声与低鸣叠写；正文用两次「成双」续前文叠露。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "gordon-ii3b-353",
+        "shelley-west-wind-360"
+      ]
+    },
+    {
+      "id": "n-ii3-359-360-terce",
+      "lemma": "jemcrow, jackdaw, prime and secund with their terce",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "杰姆、杰克混在鸦类声名中。prime、secund、terce 排成一、二、三；首项和末项也近礼拜时辰名。正文先按合声次序译。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "gordon-ii3b-353"
+      ]
+    },
+    {
+      "id": "n-ii3-359-360-pedal",
+      "lemma": "now full theorbe, now dulcifair, and when we press of pedal (sof!) pick out and vowelise your name",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "theorbe 近 theorbo（大琉特琴），dulcifair 带甜音，也或响 dulcimer。sof! 提示压低；vowelise 明写元音，正文保留踏板与唱名。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "gordon-ii3b-353"
+      ]
+    },
+    {
+      "id": "n-ii3-359-360-mum",
+      "lemma": "A mum.",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "mum 可令人噤声，也可截短 a moment。此处后紧接父母点名，又添母亲之响。译作两拍，家称落在下句。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "gordon-ii3b-353"
+      ]
+    },
+    {
+      "id": "n-ii3-359-360-chords",
+      "lemma": "wheckfoolthenairyans with all your badchthumpered peanas",
+      "kind": "wordplay",
+      "certainty": "uncertain",
+      "text": "badchthumpered 听似坏脾气，Gordon 又循 McHugh 听到巴赫与调律。peanas 近 paeans（颂歌），另有盖尔语解读待核。正文以「巴赫颂」留一层戏拟。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "gordon-ii3b-353",
+        "jjda-ii3-mfd7-355"
+      ]
+    },
+    {
+      "id": "n-ii3-359-360-song",
+      "lemma": "the clinkars of our nocturnefield, night's sweetmoztheart, their Carmen Sylvae",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "clinkars 可听作铿锵声或弹错的音。nocturne 与夜场交叠；sweetmoztheart 缀入莫扎特音形。Carmen Sylvae 字面作林中之歌。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "gordon-ii3b-353"
+      ]
+    },
+    {
+      "id": "n-ii3-359-360-cool",
+      "lemma": "Lou must wail to cool me airly! Coil me curly, warbler dear!",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "Gordon 另听到等一等、早点叫我。字面哀啼、吹凉与卷曲都还在。呼语和三组近声连续，正文保较显眼的谐声。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "gordon-ii3b-353"
+      ]
+    },
+    {
+      "id": "n-ii3-359-360-hookup",
+      "lemma": "in the Nut, in the Nutsky) till thorush! Secret Hookup.",
+      "kind": "structure",
+      "certainty": "proposal",
+      "text": "Nut 可能叠坚果与夜；thorush 近 thrush（鸫），也续合唱的尾声。Hookup 接电台或电话线路，下一句换声。具体电台及政治影射仍待考。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "gordon-ii3b-353"
+      ]
     }
   ],
   "fw-ii3-363-01": [
