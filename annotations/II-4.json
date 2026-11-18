@@ -4512,11 +4512,12 @@
       "lemma": "their oerkussens under their armsaxters",
       "kind": "wordplay",
       "certainty": "proposal",
-      "text": "Sandulescu 从前词读 Ohr（耳）及吻，后词读 Achsel（腋）。耳枕也近荷兰语枕头构词。中文以「耳枕吻」让物件和声音相接。",
+      "text": "Van Hulle 对读 VI.B.22.183 与 VI.C.13.257，荷兰语 oorkussen（枕头）经 France Raphael 抄成 oerkussen，后来进入打字稿。正文用「原耳枕」保 oer 的原初义。Sandulescu 另听耳、吻及腋，德语层留注。",
       "source_ids": [
         "joyce-fp",
         "sandulescu-german-bells-393",
-        "jjda-ii4-l39nb-383"
+        "jjda-ii4-l39nb-383",
+        "van-hulle-morpheus-391"
       ]
     },
     {
@@ -4535,11 +4536,12 @@
       "lemma": "rusten, from playing their gastspiels",
       "kind": "wordplay",
       "certainty": "proposal",
-      "text": "Gordon 听休息、生锈及福音诵词。Sandulescu 以德语 Gastspiel（客演）对读。正文用「客串福音戏」保演与祷两层。",
+      "text": "Gordon 听休息、生锈及福音诵词。Sandulescu 以德语 Gastspiel（客演）对读。正文用「客串福音戏」保演与祷两层。 Van Hulle 查到荷兰语 rusten（歇息）进入该打字稿，同支笔记也有枕头。",
       "source_ids": [
         "joyce-fp",
         "gordon-ii4-393-bells",
-        "sandulescu-german-bells-393"
+        "sandulescu-german-bells-393",
+        "van-hulle-morpheus-391"
       ]
     },
     {
@@ -4551,6 +4553,170 @@
       "source_ids": [
         "joyce-fp",
         "gordon-ii4-393-bells"
+      ]
+    },
+    {
+      "id": "ii4-394-chair",
+      "lemma": "leaning out of the chair",
+      "kind": "translation",
+      "certainty": "proposal",
+      "text": "out 给探出方向。和门后站立、沙发套下跪坐并列。Gordon 把一串室内动作与猫态对读。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "gordon-ii4-394-dream"
+      ]
+    },
+    {
+      "id": "ii4-394-tureen",
+      "lemma": "setting on the souptureen",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "校订层作 sitting。按坐在汤盅上理解，保 on 的位置。汤盅照应前面的食单。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "jjda-ii4-nbd13-383"
+      ]
+    },
+    {
+      "id": "ii4-394-barbarous",
+      "lemma": "getting into their way something barbarous",
+      "kind": "syntax",
+      "certainty": "uncertain",
+      "text": "getting 句序倒卷，暂读有个蛮东西横进他们路上。蛮物所指仍空着。校订层在前面添 and then。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "jjda-ii4-nbd13-383"
+      ]
+    },
+    {
+      "id": "ii4-394-bed",
+      "lemma": "the one wet underdown convibrational bed",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "Van Hulle 由原笔记和抄本追出 vibrating bed 到 convibrating，再到颤床词形，又联系 Fraser-Harris 的睡眠论著。正文保湿、羽绒与「共颤」，笔记来源不抹掉拟词。",
+      "source_ids": [
+        "joyce-fp",
+        "van-hulle-morpheus-391"
+      ]
+    },
+    {
+      "id": "ii4-394-slumper",
+      "lemma": "or they used to slumper under",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "slumper 近 slumber，也带瘫倒感。床却罩在头顶。译文保「或者说」与盖在底下。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "jjda-ii4-nbd13-383"
+      ]
+    },
+    {
+      "id": "ii4-394-optics",
+      "lemma": "falling over all synopticals and a panegyric",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "synopticals 兼对观福音的开头与 optics 的尾部。panegyric 是颂词，Gordon 另提出止痛药名 paregoric 的近声。正文用对观光学与颂词，药名留注。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "gordon-ii4-394-dream"
+      ]
+    },
+    {
+      "id": "ii4-394-swallow",
+      "lemma": "like svvollovving",
+      "kind": "sound",
+      "certainty": "uncertain",
+      "text": "连写的 vv 像两个 w，近 swallowing，也听得见 swallow（燕）。译文叠音试留吞咽与燕影。校订层后添 stickers。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "jjda-ii4-nbd13-383"
+      ]
+    },
+    {
+      "id": "ii4-394-cook",
+      "lemma": "dadging the talkeycook that chased them",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "dadging 近 dodging。Gordon 同读饶舌厨娘与 turkeycock。正文保追赶、躲闪和两种称呼。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii4-394-dream"
+      ]
+    },
+    {
+      "id": "ii4-394-stool",
+      "lemma": "look look all round the stool, walk everywhere for a jool",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "look 重说，stool 与拟珠宝 jool 押近韵。正文保重复、凳子与找宝。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383"
+      ]
+    },
+    {
+      "id": "ii4-394-rancers",
+      "lemma": "to break fyre to all the rancers",
+      "kind": "wordplay",
+      "certainty": "uncertain",
+      "text": "fyre 近 fire，rancers 可听枪骑兵 lancers 一类人名音影，也可能另有所指。正文暂留兰瑟与火。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "jjda-ii4-nbd13-383"
+      ]
+    },
+    {
+      "id": "ii4-394-evelopment",
+      "lemma": "the rathure's evelopment",
+      "kind": "wordplay",
+      "certainty": "uncertain",
+      "text": "evelopment 像 development 与裹卷词形相缠。正文用「展裹」并存两向，rathure 暂照音。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383"
+      ]
+    },
+    {
+      "id": "ii4-394-thyme",
+      "lemma": "in spirits of time in all fathom of space",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Gordon 兼听百里香酊与时间。fathom 又是水深单位。正文用「时香酊」留近声，用「寻」接海上尺度。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii4-394-dream",
+        "jjda-ii4-l39nb-383"
+      ]
+    },
+    {
+      "id": "ii4-394-bawneen",
+      "lemma": "slooping around in a bawneen and bath slippers",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Gordon 在 slooping 听见游荡与单桅船。bawneen 近爱尔兰语 báinín（白色自纺羊毛短褂）。译文保船步、白褂和浴室拖鞋。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii4-394-dream",
+        "odonaill-bainin-394"
+      ]
+    },
+    {
+      "id": "ii4-394-walker",
+      "lemma": "to Oldpatrick and see a doctor Walker",
+      "kind": "wordplay",
+      "certainty": "uncertain",
+      "text": "Walker 近走路者，承接鞋步。Oldpatrick 暂按拟地名保留，Gordon 所述早期传教士线索待独立核对。正文作见一位医生。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii4-394-dream",
+        "jjda-ii4-l39nb-383"
       ]
     }
   ],
