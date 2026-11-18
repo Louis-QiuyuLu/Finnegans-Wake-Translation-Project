@@ -5357,6 +5357,150 @@
         "joyce-fp",
         "jjda-ii4-l39nb-383"
       ]
+    },
+    {
+      "id": "ii4-395-serious",
+      "lemma": "serious me, a lass spring as you fancy",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "Gordon 从头两词听出英语惊叹语。a lass 恰可连成 alas，spring 又可指春日、弹跳。正文拆作惊叹与春蹦。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii4-395-grace"
+      ]
+    },
+    {
+      "id": "ii4-395-sheets",
+      "lemma": "sheets far from the lad",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "下句点到毯子，故 sheets 有床单一层。Gordon 也听出帆。航海英语另指操帆索，正文将床单、帆索并置。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii4-395-grace"
+      ]
+    },
+    {
+      "id": "ii4-395-enfamillias",
+      "lemma": "enfamillias",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "词形近法语 en famille，意为一家人同处。后文 familiarities 又将熟稔转为亲昵。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383"
+      ]
+    },
+    {
+      "id": "ii4-395-mourning",
+      "lemma": "lovely mourning toilet",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "mourning 与 morning 同音。Gordon 指出 toilette 可指妆束，晨起梳妆也叫 morning toilet。正文取丧妆，晨妆余义留注。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii4-395-grace"
+      ]
+    },
+    {
+      "id": "ii4-395-rosecrumpler",
+      "lemma": "the rosecrumpler, the thrilldriver, the sighinspirer",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "三个动作名衔排比，依次揉花、驱动战栗、催人叹息。正文留三拍。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383"
+      ]
+    },
+    {
+      "id": "ii4-395-swayin",
+      "lemma": "swayin and thayin",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "并列两词同尾。thayin 可听成 saying 带齿音，正文用「摇呀，说呀」。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383"
+      ]
+    },
+    {
+      "id": "ii4-395-tiny-quote",
+      "lemma": "tiny quote, which sought of maid everythingling again so very much more delightafellay",
+      "kind": "wordplay",
+      "certainty": "uncertain",
+      "text": "以引语牵入 maid。everythingling 可听见 everything 和 tingling，delightafellay 近 delightfully，又似藏 fellow。引语所指与末词构形待考。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383"
+      ]
+    },
+    {
+      "id": "ii4-395-booty",
+      "lemma": "the perfidly suite of her, bootyfilly yours",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Gordon 将 suite 连回蜜月套房，此词也可指随从。bootyfilly 近 beautifully，内嵌 booty 与 filly，勾连战利品、小牝马与书信落款。正文借「美赃」接落款，牲口余义留注。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii4-395-grace"
+      ]
+    },
+    {
+      "id": "ii4-395-preventing-grace",
+      "lemma": "preventing grace, forgetting to say their grace",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "卫斯理第85讲第二节用 preventing grace 指先临于人的恩典。本句也可取 prevent 的阻拦义，恩典先到，谢恩祷词却没念。讲道支持旧用法，直接借文尚无证。",
+      "source_ids": [
+        "joyce-fp",
+        "wesley-sermon85-preventing-grace"
+      ]
+    },
+    {
+      "id": "ii4-395-chambadory",
+      "lemma": "chambadory, before going to boat",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Gordon 从前词读出就寝前便盥，又从后句听见 go to bed。正文留便盥、登船与就寝相叠。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii4-395-grace"
+      ]
+    },
+    {
+      "id": "ii4-395-opering",
+      "lemma": "the verges of the chaptel of the opering of the month of Nema Knatut",
+      "kind": "wordplay",
+      "certainty": "uncertain",
+      "text": "Gordon 从 verges 听见教堂司礼员与处女。chaptel 叠 chapel 和 chapter，opering 近 opening、opera。Nema 倒读即 Amen。Knatut 与图坦卡蒙名号相近，月名来历未定。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "gordon-ii4-395-grace"
+      ]
+    },
+    {
+      "id": "ii4-395-poghue",
+      "lemma": "pass the poghue for grace sake",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "呼应本章 383.04 传吻口令。布西考《吻信阿拉》婚礼场回说吻如何传话。句中 grace 从谢恩祷词转入传吻。",
+      "source_ids": [
+        "joyce-fp",
+        "bouci-arrah-script-376"
+      ]
+    },
+    {
+      "id": "ii4-395-shaking",
+      "lemma": "hee hee hee, quaking, so fright, and, shee shee, shaking. Aching. Ay, ay.",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "hee／shee 接回 395.12、15，叠人称与笑声。quaking、shaking、aching 逐拍递进，正文用「颤颤、摇摇、疼疼」保尾声。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii4-395-grace"
+      ]
     }
   ]
 }
