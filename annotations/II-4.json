@@ -2418,6 +2418,201 @@
         "jjda-ii4-nbd13-383",
         "upenn-vergil-opening-389"
       ]
+    },
+    {
+      "id": "ii4-389-dear",
+      "lemma": "Ah, dearo, dear!",
+      "text": "三个呼声由叹词到改拼再回 dear。中文以「啊，亲哟，亲」保呼声，后段再响。",
+      "certainty": "proposal",
+      "kind": "sound",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383"
+      ]
+    },
+    {
+      "id": "ii4-389-bower",
+      "lemma": "O weep for the hower when eve aleaves bower!",
+      "text": "摩尔〈伊芙琳的花亭〉开头 hour／bower 押韵，说领主来到花亭。小说保前半句和尾韵，改为 eve 离亭；另可联《创世记》第3章离园。译留夏娃与花亭。",
+      "certainty": "supported",
+      "kind": "allusion",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "moore-eveleen-bower-389",
+        "bible-genesis-3-usccb"
+      ]
+    },
+    {
+      "id": "ii4-389-eddy",
+      "lemma": "all come eddaying back to them",
+      "text": "回想从 eddy 旋涡里打转回来，可能还带 day。中文保回卷动作，不增添新的景物。",
+      "certainty": "proposal",
+      "kind": "wordplay",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383"
+      ]
+    },
+    {
+      "id": "ii4-389-stammer",
+      "lemma": "get gaze, gagagniagnian, to hear him there",
+      "text": "视线与听声相接，夹嘎嘎声及停顿。中文保瞧、嘎、听三项次序。",
+      "certainty": "proposal",
+      "kind": "sound",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "gordon-ii4-383"
+      ]
+    },
+    {
+      "id": "ii4-389-galahat",
+      "lemma": "after the gouty old galahat",
+      "text": "galahat 可听出圆桌骑士加拉哈德。马洛礼写其父为兰斯洛特；痛风与 after 的叙事含义仍可复核，正文保痛风及仿效这一读法。",
+      "certainty": "proposal",
+      "kind": "allusion",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "malory-galahad-389"
+      ]
+    },
+    {
+      "id": "ii4-389-pair-triad",
+      "lemma": "his peer of quinnyfears and his troad of thirstuns",
+      "text": "Gordon 从 peer 与 troad 听出一对和三件，拟人词又可能回响桂妮薇儿与特里斯坦。正文暂留惧、渴与数目；两组人物待核。",
+      "certainty": "proposal",
+      "kind": "wordplay",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "gordon-ii4-383",
+        "malory-galahad-389"
+      ]
+    },
+    {
+      "id": "ii4-389-measure",
+      "lemma": "one yard one handard and thartytwo lines",
+      "text": "依次保码、handard 与三十二线。handard 可能揉 hand 与 hundred，故译「掌百」。不把量串合并成一百三十二行。",
+      "certainty": "proposal",
+      "kind": "wordplay",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "jjda-ii4-nbd13-383",
+        "gordon-ii4-383"
+      ]
+    },
+    {
+      "id": "ii4-389-arms",
+      "lemma": "his Roman Catholic arms",
+      "text": "arms 随拥抱写双臂，又可听出纹章或兵器，接前页罗马兵器。译文保宗派加身体的突兀。",
+      "certainty": "proposal",
+      "kind": "wordplay",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383"
+      ]
+    },
+    {
+      "id": "ii4-389-gaze",
+      "lemma": "his deepseepeepers gazed and sazed and dazecrazemazed",
+      "text": "窥看与深海贴在同一词，随后凝望、恍惚连声。中文用「深海窥眼」「瞅呀、搜呀、痴呀、迷呀」铺回起伏。",
+      "certainty": "proposal",
+      "kind": "sound",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383"
+      ]
+    },
+    {
+      "id": "ii4-389-eyebowls",
+      "lemma": "her dullokbloon rodolling olosheen eyenbowls",
+      "text": "末词在眼与碗之间，前几词先保暗蓝、滚动与油亮作为声音印象；具体词源不能坐实。",
+      "certainty": "uncertain",
+      "kind": "wordplay",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "gordon-ii4-383"
+      ]
+    },
+    {
+      "id": "ii4-389-nepos",
+      "lemma": "the Cornelius Nepos, Mnepos. Anumque, umque.",
+      "text": "拉丁传记署名确有 Cornelius Nepos。小说继而变形重念，又用 -que 延续前页拟拉丁，中文保两截回声，暂不补成祷文。",
+      "certainty": "proposal",
+      "kind": "allusion",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "jjda-ii4-nbd13-383",
+        "gordon-ii4-383",
+        "latin-library-nepos-389"
+      ]
+    },
+    {
+      "id": "ii4-389-napoo",
+      "lemma": "Napoo.",
+      "text": "Sapper 的军中对话和脚注释为完了、没了。此处跟拟拉丁放在一行，译作「没啦」。",
+      "certainty": "supported",
+      "kind": "culture",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "sapper-napoo-389"
+      ]
+    },
+    {
+      "id": "ii4-389-questions",
+      "lemma": "Queh? Quos?",
+      "text": "两句独立成段，略带外语疑问声。中文拟音作「奎？阔斯？」，留双问号与停顿。",
+      "certainty": "proposal",
+      "kind": "sound",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "jjda-ii4-nbd13-383",
+        "gordon-ii4-383"
+      ]
+    },
+    {
+      "id": "ii4-389-gander",
+      "lemma": "Bozun braceth brythe hwen gooses gandered gamen",
+      "text": "似古语的串句有鹅、公鹅、配对与嬉戏。正文暂读水手长勒帆索，保另一组鹅的动作；brace 也可指一双或拥抱。",
+      "certainty": "proposal",
+      "kind": "wordplay",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "gordon-ii4-383"
+      ]
+    },
+    {
+      "id": "ii4-389-count",
+      "lemma": "all the whole twice two four of us, with their familiar, making the toten",
+      "text": "语气从咱四个转为他们那老相熟。保两两得四和全体。toten 暂从图腾读法，熟识者身份留待核。",
+      "certainty": "proposal",
+      "kind": "wordplay",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "jjda-ii4-nbd13-383",
+        "gordon-ii4-383"
+      ]
+    },
+    {
+      "id": "ii4-389-half-hat",
+      "lemma": "he lost part of his half a hat and all belongings to him",
+      "text": "丢的是半顶帽的一部分，再添全部家当，层层缩减帽子。随后斗篷、毛巾、抽绳裤逐件数，中文恢复部分一层。",
+      "certainty": "proposal",
+      "kind": "translation",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "jjda-ii4-nbd13-383"
+      ]
     }
   ],
   "fw-ii4-391-01": [
