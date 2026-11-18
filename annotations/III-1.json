@@ -40,11 +40,12 @@
       "id": "iii1-duke-humphrey",
       "lemma": "Duke Humphrey",
       "kind": "allusion",
-      "text": "此处先说 ne’er would nunch，随即列大吃大喝。暂按不肯挨饿理解；俗谚来源及墓道掌故待核。",
+      "text": "旧谚同汉弗莱公爵吃饭，意为没吃上饭。旧版《英国国家传记辞典》将俗语连到圣保罗座堂的步廊，并说明当地纪念碑误作公爵墓。Joyce 把 dine 改成 nunch，中文用「吃空午饭」。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "dnb-humphrey-405"
       ],
-      "certainty": "uncertain"
+      "certainty": "supported"
     },
     {
       "id": "iii1-anne-lynch",
@@ -769,6 +770,185 @@
         "joyce-fp",
         "jjda-iii1-l39pa-403",
         "jjda-iii1-pad11-403"
+      ]
+    },
+    {
+      "id": "iii1-405-wiseheads",
+      "lemma": "the concordant wiseheads of Messrs Gregory and Lyons alongside of Dr Tarpey's and I dorsay the reverend Mr Mac Dougall's",
+      "kind": "structure",
+      "certainty": "proposal",
+      "text": "四人轮列。concordant 带和声，先跟下句四声部相应。dorsay 像 daresay，插在第三、第四名之间，中文保「我敢说」。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-405-ass-vision"
+      ]
+    },
+    {
+      "id": "iii1-405-dunkey",
+      "lemma": "I, poor ass, am but as their fourpart tinckler's dunkey",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "Gordon 并读阿普列尤斯《金驴记》。第三卷末琉喀乌斯误变驴，仍自知其形。本段自嘲以驴随四声部，具体叮当声源待考。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-405-ass-vision",
+        "warburg-golden-ass-405",
+        "jjda-iii1-l39pa-403"
+      ]
+    },
+    {
+      "id": "iii1-405-messonger",
+      "lemma": "holy messonger angels be uninterruptedly nudging him among and along the winding ways of random ever!",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "Gordon 从驴、路与天使联到《民数记》22.21–33。经文先由驴看见拦路使者，再由巴兰看见。小说中使者推肖恩走，动作有别。messonger 兼可听信使与法语梦。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-405-ass-vision",
+        "kjv-numbers-balaam-405"
+      ]
+    },
+    {
+      "id": "iii1-405-double-shaun",
+      "lemma": "Shaun in proper person",
+      "kind": "structure",
+      "certainty": "proposal",
+      "text": "祷语把两次 Shaun 隔开，随后又夹星空祝词，最后才落到站在面前。正文保两唤与插话位置。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "jjda-iii1-pad11-403"
+      ]
+    },
+    {
+      "id": "iii1-405-timetable",
+      "lemma": "the blueblacksliding constellations continue to shape his changeable timetable!",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "蓝黑、滑动与群星连成变化的计时表，应卷首错时和肖恩邮差身份。Gordon 提到可用星象计时，正文保动态。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-405-ass-vision",
+        "jjda-iii1-l39pa-403"
+      ]
+    },
+    {
+      "id": "iii1-405-pledge",
+      "lemma": "I pledge you my agricultural word",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "正式担保词加农家声口，紧接眉眼又有视觉计数。正文取庄稼人作保证，省去旧稿二次起誓。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403"
+      ]
+    },
+    {
+      "id": "iii1-405-rods",
+      "lemma": "the hundred and sixty odds rods and cones of this even's vision",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "一百六十有零，odds 又撞上 even’s。even 也能指傍晚。Gordon 转述笔记作160,000，JJDA 直指 VI.B.20 的转录当前未公开。中文依底本保少量与夜视，数字不作生理测量。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-405-ass-vision"
+      ]
+    },
+    {
+      "id": "iii1-405-bel",
+      "lemma": "the Bel of Beaus' Walk, a prime card if ever was!",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Gordon 听出 beaux／belles 的角色互换，另听伦敦 Bow Bells。card 可夸人出色并带牌，正文用「美男巷一朵美人花」「头牌好牌」。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-405-ass-vision",
+        "jjda-iii1-l39pa-403"
+      ]
+    },
+    {
+      "id": "iii1-405-pep",
+      "lemma": "Pep? Now without deceit",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "先问劲头，立刻转诚实夸张语。Gordon 读作自问自答，不是人名。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-405-ass-vision",
+        "jjda-iii1-l39pa-403"
+      ]
+    },
+    {
+      "id": "iii1-405-fired",
+      "lemma": "so fired smart, in much more than his usual health",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "fired 与气色俏劲同现。Gordon 又联到熏烧酒桶，局部只见夸人，正文保火声。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-405-ass-vision",
+        "jjda-iii1-l39pa-403"
+      ]
+    },
+    {
+      "id": "iii1-405-beamish",
+      "lemma": "No mistaking that beamish brow!",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "beamish 和 brow 起首双响。额头接前夜光，正文以焕亮串回眼见。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403"
+      ]
+    },
+    {
+      "id": "iii1-405-aight",
+      "lemma": "aight through the months without a sign of an err in hem",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "aight 使 ate、eight 挨近，err 可读错与字母 R。Gordon 以吃牡蛎俗说联到八个带 R 的月份，原句偏说不见 R，正文保矛盾。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-405-ass-vision",
+        "jjda-iii1-l39pa-403"
+      ]
+    },
+    {
+      "id": "iii1-405-fourale",
+      "lemma": "otherwise rounding, fourale to the lees of Traroe.",
+      "kind": "wordplay",
+      "certainty": "uncertain",
+      "text": "rounding 可指转向也可指吃圆。Gordon 以 four 接八成十二，又听 fall to；ale 与 lees 给酒和酒脚。Traroe 指涉待考。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-405-ass-vision",
+        "jjda-iii1-l39pa-403"
+      ]
+    },
+    {
+      "id": "iii1-405-jehovial",
+      "lemma": "Those jehovial oyeglances!",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "jehovial 叠耶和华和欢快，oyeglances 又有眼光与眼镜。Gordon 由 Joyce 笔记线索指向弗洛伊德所引施雷伯；文章索引摘文见耶和华光线，尚未核到影印页。此处是否直接取文仍待考。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-405-ass-vision",
+        "freud-schreber-rays-405"
+      ]
+    },
+    {
+      "id": "iii1-405-rool",
+      "lemma": "The heart of the rool! And hit the hencoop.",
+      "kind": "wordplay",
+      "certainty": "uncertain",
+      "text": "rool 可听 roll 或 rule，Gordon 另提欧凯西台词，本轮未核剧本原句。后句可听鸡笼及制桶者音，正文保卷与鸡笼，留动作突转。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-405-ass-vision",
+        "jjda-iii1-l39pa-403"
       ]
     }
   ],
