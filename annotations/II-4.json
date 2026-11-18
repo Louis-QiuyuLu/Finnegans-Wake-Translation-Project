@@ -1952,6 +1952,228 @@
         "jjda-ii4-nbd13-383",
         "gordon-ii4-383"
       ]
+    },
+    {
+      "id": "ii4-388-armada",
+      "lemma": "the Flemish armada, all scattered, and all officially drowned",
+      "text": "Gordon 联到西班牙的佛兰德舰队，Stradling 的研究核该舰队编制背景。小说同时写全散、全淹和官方口气，正文不用「无敌舰队」代指定一役。",
+      "certainty": "proposal",
+      "kind": "allusion",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "gordon-ii4-383",
+        "stradling-flanders-armada-388"
+      ]
+    },
+    {
+      "id": "ii4-388-time",
+      "lemma": "after the universal flood, at about aleven thirty-two was it?",
+      "text": "把上一页洪水纪年1132改听成约十一点三十二分，再插一句「是吗」。中文「阿十一」补 aleven 改音。",
+      "certainty": "proposal",
+      "kind": "wordplay",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "jjda-ii4-nbd13-383"
+      ]
+    },
+    {
+      "id": "ii4-388-cominghome",
+      "lemma": "off the coast of Cominghome",
+      "text": "归乡动作充当海岸名称。保留「归乡海岸外」及 off 的方位。",
+      "certainty": "proposal",
+      "kind": "wordplay",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383"
+      ]
+    },
+    {
+      "id": "ii4-388-saints",
+      "lemma": "Saint Patrick, the anabaptist, and Saint Kevin, the lacustrian",
+      "text": "《自白》第50节写帕特里克施洗。再洗礼运动传统起于1525年，小说让两者错时相贴。格伦达洛与圣凯文、湖泊的关系有遗址资料支持。",
+      "certainty": "proposal",
+      "kind": "allusion",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "ria-confessio-baptism-388",
+        "mcusa-anabaptism-1525-388",
+        "heritage-ireland-kevin-388"
+      ]
+    },
+    {
+      "id": "ii4-388-tolls",
+      "lemma": "toomuch of tolls and lottance of beggars",
+      "text": "保税费过多、乞者众多，tolls 的收费与钟响两义中正文取前者。",
+      "certainty": "proposal",
+      "kind": "wordplay",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383"
+      ]
+    },
+    {
+      "id": "ii4-388-marents",
+      "lemma": "after converting Porterscout and Dona, our first marents",
+      "text": "保改宗动作、人名改形及 first。marents 可听作 parents，具体所指留待核。",
+      "certainty": "proposal",
+      "kind": "wordplay",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "gordon-ii4-383"
+      ]
+    },
+    {
+      "id": "ii4-388-hunover",
+      "lemma": "Lapoleon, the equestrian, on his whuite hourse of Hunover",
+      "text": "骑马场景连着 Lapoleon、whuite、hourse、Hunover 的改形。正文以拉波仑、胡诺弗白屋马保拿破仑、白马、房屋及汉诺威的可能叠声。",
+      "certainty": "proposal",
+      "kind": "wordplay",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "gordon-ii4-383"
+      ]
+    },
+    {
+      "id": "ii4-388-clunkthurf",
+      "lemma": "rising Clunkthurf over Cabinhogan",
+      "text": "Gordon 并联 Clontarf、哥本哈根和草皮小屋。原句依现有语序从 Cabinhogan 上方腾起，中文先保两个拟地名。",
+      "certainty": "proposal",
+      "kind": "wordplay",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "gordon-ii4-383",
+        "logainm-clontarf-353"
+      ]
+    },
+    {
+      "id": "ii4-388-floot",
+      "lemma": "the Frankish floot of Noahsdobahs, from Hedalgoland",
+      "text": "floot 可听出舰队与洪水。Hedalgoland 近 Helgoland；岛方资料只核历史海上地点。校订转录 Noahsdovahs 与本段 Noahsdobahs 异。",
+      "certainty": "proposal",
+      "kind": "wordplay",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "jjda-ii4-nbd13-383",
+        "helgoland-history-388"
+      ]
+    },
+    {
+      "id": "ii4-388-date",
+      "lemma": "the freebutter year of Notre Dame 1132 P.P.O.",
+      "text": "freebutter 近 freebooter，故译海盗年，并保可听出黄油的字形。校订转录末字母不同，正文从章稿 P.P.O.。",
+      "certainty": "proposal",
+      "kind": "wordplay",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "jjda-ii4-nbd13-383"
+      ]
+    },
+    {
+      "id": "ii4-388-general",
+      "lemma": "disumbunking from under Motham General Bonaboche",
+      "text": "有下船、走出铺位的声形。Bonaboche 接拉波仑／波拿巴回声，同时保将军改名与 from under。",
+      "certainty": "proposal",
+      "kind": "wordplay",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "gordon-ii4-383"
+      ]
+    },
+    {
+      "id": "ii4-388-poopery",
+      "lemma": "noo poopery!",
+      "text": "近宗派口号 no popery，也有船尾楼 poop。中文在括号里保教宗与船尾，声层仍可另读。",
+      "certainty": "proposal",
+      "kind": "wordplay",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "jjda-ii4-nbd13-383",
+        "gordon-ii4-383"
+      ]
+    },
+    {
+      "id": "ii4-388-alevoila",
+      "lemma": "alevoila come alevilla",
+      "text": "前后两拟词近声，可能混法语招呼与 come。中文重复来声，语源及原句所指仍待核。",
+      "certainty": "uncertain",
+      "kind": "sound",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "jjda-ii4-nbd13-383"
+      ]
+    },
+    {
+      "id": "ii4-388-scissor",
+      "lemma": "so terrestrial, like a Nailscissor",
+      "text": "物名近指甲剪。Gordon 另听出那耳喀索斯；正文留剪与地面。校订转录作 Nailscissos。",
+      "certainty": "proposal",
+      "kind": "wordplay",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "jjda-ii4-nbd13-383",
+        "gordon-ii4-383"
+      ]
+    },
+    {
+      "id": "ii4-388-tree-kiss",
+      "lemma": "poghuing her scandalous and very wrong, the maid, in single combat, under the sycamores",
+      "text": "吻、女仆、单挑和树荫同时出现；poghuing 接布西考剧题，sycamores 沿本章译作槭树。校订转录在吻前多拥抱。",
+      "certainty": "proposal",
+      "kind": "allusion",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "jjda-ii4-nbd13-383",
+        "bouci-arrah-script-376"
+      ]
+    },
+    {
+      "id": "ii4-388-boom",
+      "lemma": "the bludderings from the boom and all the gallowsbirds in Arrah-naPoghue",
+      "text": "boom 可作桁杆、轰声或横挡。绞架与鸟接舞台与船；中文留桁杆响声及拟剧名。",
+      "certainty": "proposal",
+      "kind": "wordplay",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "jjda-ii4-nbd13-383"
+      ]
+    },
+    {
+      "id": "ii4-388-bride",
+      "lemma": "in 1132 Brian or Bride street, behind the century man on the door",
+      "text": "保年份、二选一街名与门房。1811年都柏林指南记 Bride-street。Gordon 又听出 brine 与 bride；门房的百年与哨兵意味均可读。",
+      "certainty": "proposal",
+      "kind": "wordplay",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "gordon-ii4-383",
+        "dublin-picture-bride-388"
+      ]
+    },
+    {
+      "id": "ii4-388-lectures",
+      "lemma": "gloriaspanquost universal howldmoutherhibbert lectures on anarxaquy out of doxarchology",
+      "text": "壮观讲席胶合荣光、西班牙声影、老母与爱尔兰地名。后半可听出无政府与正统学话音；中文留矛盾的课名，不坐实制度沿革。",
+      "certainty": "proposal",
+      "kind": "wordplay",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383"
+      ]
     }
   ],
   "fw-ii4-391-01": [
