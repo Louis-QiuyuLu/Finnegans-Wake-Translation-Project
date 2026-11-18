@@ -4718,6 +4718,184 @@
         "gordon-ii4-394-dream",
         "jjda-ii4-l39nb-383"
       ]
+    },
+    {
+      "id": "ii4-394-night-tentacles",
+      "lemma": "their night tentacles",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Gordon 并读触角、眼镜和猫的夜视。正文用「夜触镜」，照应本章先前的望镜，猫眼读法留注。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii4-394-flap"
+      ]
+    },
+    {
+      "id": "ii4-394-flapping",
+      "lemma": "flapping and cycling",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "扑翼与转圈连写。cycling 同时让人想到蹬车，接后面轮胎声。正文照动作次序。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii4-394-flap",
+        "jjda-ii4-l39nb-383"
+      ]
+    },
+    {
+      "id": "ii4-394-doonloop",
+      "lemma": "a dooing a doonloop, panementically",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Gordon 读作飞行翻圈。doonloop 另近 Dunlop，panementically 可听 pneumatic 的变奏。苏格兰国家博物馆藏其充气轮胎。正文取圈和气，词形仍存疑。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii4-394-flap",
+        "nms-dunlop-394",
+        "jjda-ii4-l39nb-383"
+      ]
+    },
+    {
+      "id": "ii4-394-foehn",
+      "lemma": "in the wake of their good old Foehn again",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "英国气象局释 Foehn 为山背风侧的暖干风。Gordon 听出书名的回声，正文保风和尾流，两者也牵动前面船腰。",
+      "source_ids": [
+        "joyce-fp",
+        "metoffice-foehn-394",
+        "gordon-ii4-394-flap"
+      ]
+    },
+    {
+      "id": "ii4-394-tyred",
+      "lemma": "as tyred as they were",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "tyred 既像 tired，又近 tyre，承接 cycling 和 doonloop。中文借瘪胎说疲惫。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "nms-dunlop-394"
+      ]
+    },
+    {
+      "id": "ii4-394-wind-wave",
+      "lemma": "at their windswidths in the waveslength",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "词形让风占宽，浪占长，并打乱通常的所有格。校订层作 wavelengths。正文按底本保长宽错搭。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "jjda-ii4-nbd13-383"
+      ]
+    },
+    {
+      "id": "ii4-394-five-four",
+      "lemma": "the clipperbuilt and the five fourmasters",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "clipperbuilt 有快帆式造法之意。five fourmasters 以五、四相撞，也可听回本章的人物群。正文留五艘四桅与造法。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii4-394-flap",
+        "jjda-ii4-l39nb-383"
+      ]
+    },
+    {
+      "id": "ii4-394-lally-roe",
+      "lemma": "Lally of the cleftoft bagoderts and Roe of the fair cheats",
+      "kind": "wordplay",
+      "certainty": "uncertain",
+      "text": "Gordon 提出 Lily／Rose，以及 fair cheats 与漂亮脸颊的近声。bagoderts 所指待核，正文保巴戈德茨、裂口及罗伊的俏与骗。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii4-394-flap",
+        "jjda-ii4-l39nb-383"
+      ]
+    },
+    {
+      "id": "ii4-394-arthropod",
+      "lemma": "exchanging fleas from host to host, with arthroposophia",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "跳蚤是节肢动物。arthroposophia 同时近 anthroposophy（人智学），差异落在 arthro-。取「节肢智学」保跳蚤和拟学问的照应。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii4-394-flap"
+      ]
+    },
+    {
+      "id": "ii4-394-selling",
+      "lemma": "he selling him before he forgot, issle issle",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Gordon 听 selling 兼 telling，后续才列故事。正文保推销与讲述，留住遗忘前的时序，重复呼声暂音译。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii4-394-flap",
+        "jjda-ii4-l39nb-383"
+      ]
+    },
+    {
+      "id": "ii4-394-throat-frogs",
+      "lemma": "prealably dephlegmatised his gutterful of throatyfrogs",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "prealably 递出先后，后面是清痰与一沟槽的喉蛙，亦可听出喉里有蛙的惯语。正文保沟槽、蛙、痰。Gordon 并联系本段前面的百里香酊。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii4-394-flap",
+        "jjda-ii4-l39nb-383"
+      ]
+    },
+    {
+      "id": "ii4-394-ear-mouth",
+      "lemma": "a lungible fong in his suckmouth ear",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Gordon 在 lungible fong 听肺气与歌。suckmouth 把会吮的嘴形套在耳上。正文保唱声及耳嘴混搭。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii4-394-flap"
+      ]
+    },
+    {
+      "id": "ii4-394-coolun",
+      "lemma": "the dear invoked to the coolun dare",
+      "kind": "syntax",
+      "certainty": "uncertain",
+      "text": "Gordon 读祈唤与恋人相求，另提出对神的称呼。中文保亲亲和祈唤，coolun dare 暂音译，具体人称待考。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii4-394-flap",
+        "jjda-ii4-l39nb-383"
+      ]
+    },
+    {
+      "id": "ii4-394-brow",
+      "lemma": "by a palpabrows lift left no doubt in his minder",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "抬眉本是动作，palpabrows 又像 palpably 与 brows 的拼合。校订层作 palpebrows。正文用明摆着的眉梢接无疑虑。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii4-394-flap",
+        "jjda-ii4-l39nb-383",
+        "jjda-ii4-nbd13-383"
+      ]
+    },
+    {
+      "id": "ii4-394-sister-brother",
+      "lemma": "till he was instant and he was trustin, sister soul in brother hand",
+      "kind": "structure",
+      "certainty": "proposal",
+      "text": "对举两次 he was，继之以妹魂与兄手。正文重说「一个劲儿」，保肢体和亲属称谓。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383"
+      ]
     }
   ],
   "fw-ii4-395-01": [
