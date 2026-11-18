@@ -309,6 +309,223 @@
         "gordon-iii1-opening-403",
         "jjda-iii1-pad11-403"
       ]
+    },
+    {
+      "id": "iii1-404-nonland",
+      "lemma": "somepart in nonland of where's please",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "somepart 只给某处，nonland 随即撤地点，where’s please 又用问话。正文保某处、无地和劳驾。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-403-404-midnight"
+      ]
+    },
+    {
+      "id": "iii1-404-we",
+      "lemma": "and it was when you and they were we",
+      "kind": "syntax",
+      "certainty": "proposal",
+      "text": "你与彼等是咱，换人称在同一刹那。1928年第四套校样本段没有这个括句，底本有，保括语。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "jjda-iii1-pad11-403"
+      ]
+    },
+    {
+      "id": "iii1-404-zero",
+      "lemma": "at zero hour as 'twere the peal of vixen's laughter",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "peal 可用于笑声或钟声，两处合响。Gordon 把零点接回卷首错数，正文保零时与雌狐笑的并闻。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-403-404-midnight"
+      ]
+    },
+    {
+      "id": "iii1-404-chimes",
+      "lemma": "midnight's chimes from out the belfry",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "Gordon 连读《亨利四世》下篇第三幕第二场。福斯塔夫对夏洛说从前听过半夜钟声，原场接叙旧。此处保半夜与钟楼，直接用典仍属推断。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-403-404-midnight",
+        "folger-henry-iv-midnight-403"
+      ]
+    },
+    {
+      "id": "iii1-404-goodmantrue",
+      "lemma": "tolling so faint a goodmantrue",
+      "kind": "sound",
+      "certainty": "uncertain",
+      "text": "goodmantrue 紧跟敲钟，暂把好人、真听成钟的拟语。无实证坐定钟名或敲钟人的身份。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "jjda-iii1-pad11-403"
+      ]
+    },
+    {
+      "id": "iii1-404-violet",
+      "lemma": "nighthood's unseen violet rendered all animated greatbritish and Irish objects nonviewable",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "unseen violet 可听紫外余义。Gordon 另读英国红与爱尔兰绿，正文不替夜里不可见诸物逐一定色。animated 取有生气，objects 保诸物。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-403-404-midnight"
+      ]
+    },
+    {
+      "id": "iii1-404-flowandflow",
+      "lemma": "some glistery gleam darkling adown surface of affluvial flowandflow",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "glistery gleam 与 darkling 让闪光暗下去，flowandflow 继续涌流。Gordon 从 affluvial 听出 effluent，正文保汇流与复流。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-403-404-midnight"
+      ]
+    },
+    {
+      "id": "iii1-404-laundry",
+      "lemma": "garments of laundry reposing a leasward close at hand in full expectation",
+      "kind": "structure",
+      "certainty": "proposal",
+      "text": "Gordon 以衣物接回 I.8 河岸，又从 leasward 听出 leeward。lea 还可带草地。正文留歇衣、下风与期待，未把此处女子或河名写死。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-403-404-midnight"
+      ]
+    },
+    {
+      "id": "iii1-404-dawdling",
+      "lemma": "jogging along in a dream as dozing I was dawdling, arrah",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "梦中挪动与打盹磨蹭交叠，尾有语助 arrah。正文用颠走、盹与磨保速差。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403"
+      ]
+    },
+    {
+      "id": "iii1-404-flivvers",
+      "lemma": "the creepers and the gliders and flivvers of the earth breath",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "依次爬、滑、突突奔。flivver 可牵旧式廉价汽车，正文留跑响。earth breath 将所列归到地息，避免都写成动物。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "jjda-iii1-pad11-403"
+      ]
+    },
+    {
+      "id": "iii1-404-woodfires",
+      "lemma": "the dancetongues of the woodfires and the hummers in their ground",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "火舌在跳，地底另有嗡响。Gordon 并读《画像》第二章斯蒂芬忆病房火光跳舞；对读仅证意象相近。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-403-404-midnight",
+        "joyce-portrait-firelight-404"
+      ]
+    },
+    {
+      "id": "iii1-404-post",
+      "lemma": "vociferated echoating: Shaun! Shaun! Post the post!",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "echoating 让齐呼又回荡。Post the post 重用一个字，兼动作与邮物。正文两次叫投邮，未另添邮差称号。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403"
+      ]
+    },
+    {
+      "id": "iii1-404-high",
+      "lemma": "the higher on high the deeper and low, I heard him so!",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "高上再高，低处又深。him 单数从齐呼转向肖恩，正文留第一人称听他的声。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-403-404-midnight"
+      ]
+    },
+    {
+      "id": "iii1-404-murk",
+      "lemma": "mescemed somewhat came of the noise and somewho might amove allmurk",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "somewhat 转到 somewho。1928校样作 meseemed 与 among allmurk，底本作 mescemed，缺 among。正文保声中似出某物、某人动暗；不把显影坐成确定动作。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "jjda-iii1-pad11-403",
+        "gordon-iii1-403-404-midnight"
+      ]
+    },
+    {
+      "id": "iii1-404-flasher",
+      "lemma": "Now, 'twas as clump, now mayhap. When look, was light and now'twas as flasher, now moren as the glaow.",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "物先是团块，后看见光，闪后续辉。Gordon 兼听航标闪灯。校样尚作 more as the glow，中文留加亮和怪声，不提前点定光源。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "jjda-iii1-pad11-403",
+        "gordon-iii1-403-404-midnight"
+      ]
+    },
+    {
+      "id": "iii1-404-lamp",
+      "lemma": "in unlitness 'twas in very similitude, bless me, 'twas his belted lamp!",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "unlitness 可听不亮，也可如 Gordon 提出，听作小。similitude 承前似状，到 belted lamp 才辨腰灯。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-403-404-midnight"
+      ]
+    },
+    {
+      "id": "iii1-404-laddo",
+      "lemma": "Whom we dreamt was a shaddo, sure, he's lightseyes, the laddo!",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "shaddo／laddo 同尾，lightseyes 又近 life-size。Gordon 据此读出物影渐成人身，正文保影、亮眼与等身。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-403-404-midnight"
+      ]
+    },
+    {
+      "id": "iii1-404-romence",
+      "lemma": "Blessed momence, O romence, he's growing to stay!",
+      "kind": "sound",
+      "certainty": "uncertain",
+      "text": "momence／romence 同拍，可听时刻、传奇，也如 Gordon 所指可听 moments、O Romans。正文保增长与留下，未断定呼罗马人。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-403-404-midnight"
+      ]
     }
   ],
   "fw-iii1-408-01": [
