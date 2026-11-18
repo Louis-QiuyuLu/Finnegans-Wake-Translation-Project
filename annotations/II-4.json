@@ -3194,10 +3194,170 @@
       "id": "ii4-marcus-bowandcoat",
       "lemma": "Marcus Bowandcoat",
       "kind": "wordplay",
-      "certainty": "uncertain",
-      "text": "名中 bow、coat 字形可见，正文保留马库斯与躬身衣装语感。与芒斯特省的确定对应待外证。",
+      "certainty": "proposal",
+      "text": "Bowandcoat 可读作 bow and coat，屈身与衣装一起拼成姓。正文以拟姓「躬身大衣」接住两层。这里又叫 Mark 与 Marcus，续前文鱼前祷告的老马库斯。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "jjda-ii4-l39nb-383"
+      ]
+    },
+    {
+      "id": "ii4-391-stout",
+      "lemma": "too bad and stout entirely",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "stout 可指结实，也指黑啤；bad 后又叠 stout，与太糟的抱怨挤在一起。正文取黑啤的苦感补双关，责任和原因随下句展开。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383"
+      ]
+    },
+    {
+      "id": "ii4-391-missoccurs",
+      "lemma": "all the missoccurs",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "将 miss 与 occurs 相接，像把一桩桩差错造作可数之物。Gordon 读作 misoccurrences，并联系后面的失禁场面。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii4-391-mark"
+      ]
+    },
+    {
+      "id": "ii4-391-brownesberrow",
+      "lemma": "brownesberrow in nolandsland",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "拟地名里可听见 brown、barrow 与 no man’s land 的变奏，正文留棕冢与无主地。具体地点待核。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383"
+      ]
+    },
+    {
+      "id": "ii4-391-chronometer",
+      "lemma": "the poor old chronometer",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "马库斯成了老时计。正文依下文风水与摇桨译作航海钟。poor 连续呼应前一位约翰尼。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383"
+      ]
+    },
+    {
+      "id": "ii4-391-ally-croaker",
+      "lemma": "ally croaker",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "《Calliope》印页158 存同名曲谱，副歌向艾莉求婚。这里求婚歌名落进离婚判词，croaker 又像呱叫者。正文以「艾莉·呱客」留姓名和声音。",
+      "source_ids": [
+        "joyce-fp",
+        "nls-calliope-ally-croaker-391"
+      ]
+    },
+    {
+      "id": "ii4-391-decree-absolute",
+      "lemma": "by decree absolute, through Herrinsilde",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "终判呼应 390.33。Sandulescu 把后面的拟名拆读成德语 Herrin（女主人）与 Insel（岛）。正文将赫林西尔德音译，所指待考。",
+      "source_ids": [
+        "joyce-fp",
+        "uk-decree-absolute-historical-390",
+        "sandulescu-german-391"
+      ]
+    },
+    {
+      "id": "ii4-391-wind-water",
+      "lemma": "he forgot himself, making wind and water",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "风水既是船行所遇，也可听成放屁与撒尿。Gordon 指出 make water 的排尿义。正文留「放风又放水」，用「忘了形」接动作。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii4-391-mark"
+      ]
+    },
+    {
+      "id": "ii4-391-neptune",
+      "lemma": "a Neptune's mess of all of himself",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "把自己弄得彻底狼狈，连狼狈相也带上海神名号。正文重叠两次「一团」，留住海神名号与狼狈相。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383"
+      ]
+    },
+    {
+      "id": "ii4-391-giamond",
+      "lemma": "sculling over the giamond's courseway",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "划桨越过的拟地名近 Giant’s Causeway，实地在北爱尔兰安特里姆海岸。Sandulescu 另从 giamond 拆出德语 Mond（月）。正文暂作「巨月堤道」。",
+      "source_ids": [
+        "joyce-fp",
+        "unesco-giants-causeway-343",
+        "sandulescu-german-391"
+      ]
+    },
+    {
+      "id": "ii4-391-proxy",
+      "lemma": "forgot to remember to sign an old morning proxy paper",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "forgot to remember 刻意绕口。Gordon 同读晨报与委托书。正文拼作「晨间委托报」，保留签字动作。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii4-391-mark"
+      ]
+    },
+    {
+      "id": "ii4-391-hersute",
+      "lemma": "to hersute herself",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Gordon 读 suit herself，即任她自便。词形又近 hirsute（多毛），接下文剃刀人名的可能性留作推测。中文「自去称身」保留合身与随自己之意，毛发层留注。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii4-391-mark",
+        "gillette-razor-patent-391"
+      ]
+    },
+    {
+      "id": "ii4-391-bronnanoleum",
+      "lemma": "stamped bronnanoleum",
+      "kind": "wordplay",
+      "certainty": "uncertain",
+      "text": "尾部近 linoleum（油毡）。Sandulescu 释前半为德语 Bronn（泉或井）。Joyce–Léon 校订转录作 brownanoleum。正文只取拟名、油毡与盖印，材质来历仍待考。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-nbd13-383",
+        "sandulescu-german-391"
+      ]
+    },
+    {
+      "id": "ii4-391-roneo",
+      "lemma": "from Roneo to Giliette",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "带出写信两端，也可连着文书与毛发读。英国科学博物馆藏 Roneo 滚筒油印机，Giliette 近 Gillette，其安全剃刀专利公布于1904年。品牌互文只作解读，底本拼法照录。",
+      "source_ids": [
+        "joyce-fp",
+        "smg-roneo-rotary-391",
+        "gillette-razor-patent-391"
+      ]
+    },
+    {
+      "id": "ii4-391-before-fish",
+      "lemma": "his grace before fish",
+      "kind": "structure",
+      "certainty": "proposal",
+      "text": "接本章前文四老的鱼前谢饭祷告。祷告以前原须签字，接着叙述打叠「那时，那地，又还有」转向下一位。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383"
       ]
     },
     {
