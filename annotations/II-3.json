@@ -10413,6 +10413,189 @@
         "burton-shahryar-357",
         "gordon-ii3b-353"
       ]
+    },
+    {
+      "id": "n-ii3-358-sliding",
+      "lemma": "when I doot my sliding panel and I hear cawcaw",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "听鸦声，也动一扇滑板。doot 动作未定，中文用拨，末音保嘎嘎。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "gordon-ii3b-353"
+      ]
+    },
+    {
+      "id": "n-ii3-358-pages",
+      "lemma": "idylly turmbing over the loose looves leaflefts",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "第七稿由 turnbing 改 turmbing，翻页掺入 thumb 声。looves 与 leaflefts 把爱、叶及散页相挤。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "jjda-ii3-mfd7-355"
+      ]
+    },
+    {
+      "id": "n-ii3-358-lamatory",
+      "lemma": "jaggled casuallty on the lamatory",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "jaggled 使纸页错杂，lamatory 近 lavatory，也带悲叹声。承接前页空座。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "gordon-ii3b-353"
+      ]
+    },
+    {
+      "id": "n-ii3-358-fruit",
+      "lemma": "a stone his throw's fruit's fall!",
+      "kind": "syntax",
+      "certainty": "uncertain",
+      "text": "投石与落果共度一小段距离，前文否定重叠，中文留错层。具体指物未定。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "gordon-ii3b-353"
+      ]
+    },
+    {
+      "id": "n-ii3-358-trousers",
+      "lemma": "this informal leading down of illexpressibles",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "illexpressibles 兼难以启齿及旧称 inexpressibles（裤子）声形，leading down 亦有放下。中文合为「褪下这难言裤」。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "jjda-ii3-mfd7-355",
+        "gordon-ii3b-353"
+      ]
+    },
+    {
+      "id": "n-ii3-358-nature",
+      "lemma": "the Author of Nature by the natural sins liggen gobelimned theirs before me",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "自然作者与天然罪状同句，gobelimned 可同时听挂毯名与描画。身体所见和图版可叠读。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "gordon-ii3b-353"
+      ]
+    },
+    {
+      "id": "n-ii3-358-golf",
+      "lemma": "of a general golf stature, assasserted",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "《守灵夜》保 general golf；Gordon 联 General Gough 身量和塑像，正文用「高尔夫将军」，人物联系留试读。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "gordon-ii3b-353"
+      ]
+    },
+    {
+      "id": "n-ii3-358-eye",
+      "lemma": "wiz my naked I, for relieving purposes",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "I 与 eye 同音，肉眼、自我和如厕一同出现。中文用「眼我」作声义补偿。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "gordon-ii3b-353"
+      ]
+    },
+    {
+      "id": "n-ii3-358-shell",
+      "lemma": "with some shock (shell I so render it?)",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "shell 替 shall 的同时接 shock。跨页的 it? 和紧随的主句 have 都保留。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "jjda-ii3-mfd7-355",
+        "gordon-ii3b-353"
+      ]
+    },
+    {
+      "id": "n-ii3-358-snap",
+      "lemma": "a notion quiet involuptary of that I am cadging hapsnots",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "involuptary 兼 involuntary 与 voluptuary，hapsnots 像偶得快照，也可听没有拍到。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "gordon-ii3b-353"
+      ]
+    },
+    {
+      "id": "n-ii3-358-earthwork",
+      "lemma": "from ficsimilar phases or dugouts in the behindscenes of our earthwork",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "ficsimilar phases 让摹本、脸、阶段叠读，后半把舞台幕后与军事壕洞叠在一起。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "gordon-ii3b-353"
+      ]
+    },
+    {
+      "id": "n-ii3-358-insect",
+      "lemma": "my gay giftname of insectarian",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "giftname 有赠名声。Gordon 以第一卷绰号段释虫教徒和 Earwicker。此处仍保自贬。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "jjda-ii3-mfd7-355",
+        "gordon-ii3b-353"
+      ]
+    },
+    {
+      "id": "n-ii3-358-pelaged",
+      "lemma": "I am highly pelaged and deeply gluttened",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "高兴、饱食与毛皮叠声。Gordon 另听伯拉纠派，证据只到词音和随后自夸。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "gordon-ii3b-353"
+      ]
+    },
+    {
+      "id": "n-ii3-358-three",
+      "lemma": "from my threespawn bottery parts (shsh!)",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "尸身式三段又能对照昆虫身段，响报过后短嘘。三段具体对应留待进一步校核。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "jjda-ii3-mfd7-355",
+        "gordon-ii3b-353"
+      ]
+    },
+    {
+      "id": "n-ii3-358-birds",
+      "lemma": "colombophile and corvinophobe alike",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "爱鸽及怕鸦前后对称，回响此前阴影与线条以及嘎嘎、咕咕。校样写 columbophile，正文沿现行拼式。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "jjda-ii3-mfd7-355",
+        "gordon-ii3b-353"
+      ]
+    },
+    {
+      "id": "n-ii3-358-clouds",
+      "lemma": "when I have remassed me, my travellingself, as from Magellanic clouds",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "麦哲伦云是天体名称，NASA 资料核大、小两座邻近星系。remassed 把聚合自身写成还乡，也呼应前一页的碎片。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "jjda-ii3-mfd7-355",
+        "gordon-ii3b-353",
+        "nasa-magellanic-clouds-358"
+      ]
     }
   ],
   "fw-ii3-363-01": [
