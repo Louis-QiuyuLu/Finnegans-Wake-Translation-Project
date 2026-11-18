@@ -15499,6 +15499,281 @@
         "jjda-ii3-l39mg-371",
         "jjda-ii3-mgd7-371"
       ]
+    },
+    {
+      "id": "ii3-377-angus",
+      "lemma": "Angus! Angus! Angus!",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "三声同形接复活节贺语。Gordon 从 Angus 听出拉丁语 agnus，即羔羊，中文保名字与三喊。",
+      "source_ids": [
+        "gordon-ii3b-353",
+        "jjda-ii3-l39mg-371"
+      ]
+    },
+    {
+      "id": "ii3-377-doors",
+      "lemma": "the keys of the seven doors of the dreamadoory",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "原文七扇门，keys 受前词 keykeeper 回响。dreamadoory 带梦、门与戏声，中文保门数和层层接词。",
+      "source_ids": [
+        "jjda-ii3-l39mg-371"
+      ]
+    },
+    {
+      "id": "ii3-377-whitmore",
+      "lemma": "Whitmore, whatmore?",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "拟名紧接 what more，中文用两问声相迎。Whitmore 的具体所指存疑。",
+      "source_ids": [
+        "jjda-ii3-l39mg-371"
+      ]
+    },
+    {
+      "id": "ii3-377-head",
+      "lemma": "Head of a helo, chesth of champgnon, eye of a gull!",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "依 Gordon 可兼 hero／helot、champion／champignon、海鸥／傻人。校订转录作 a champgnon 和 goll，章稿保当前词形。",
+      "source_ids": [
+        "gordon-ii3b-353",
+        "jjda-ii3-l39mg-371",
+        "jjda-ii3-mgd7-371"
+      ]
+    },
+    {
+      "id": "ii3-377-gun",
+      "lemma": "What you'd if he'd. The groom is in the greenhouse, gattling out his. Gun!",
+      "kind": "syntax",
+      "certainty": "proposal",
+      "text": "短条件句及 his 后都断开，再单呼 Gun。gattling 带 Gatling 机枪声，Gordon 另提 greenhouse 的便所读法，中文留断口。",
+      "source_ids": [
+        "gordon-ii3b-353",
+        "jjda-ii3-l39mg-371"
+      ]
+    },
+    {
+      "id": "ii3-377-lanigan",
+      "lemma": "That lad's the style for. Lannigan's ball!",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "底本在 for 后点断，校订转录把舞会接成一气。莱维乐谱库收 1863 年 Lanigan’s Ball，题名一个 n，章稿的双写仍依底本。",
+      "source_ids": [
+        "gordon-ii3b-353",
+        "jjda-ii3-l39mg-371",
+        "jjda-ii3-mgd7-371",
+        "levy-lanigan-377"
+      ]
+    },
+    {
+      "id": "ii3-377-naval",
+      "lemma": "Now a drive on the naval! The Shallburn Shock.",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "naval 可耳闻 navel，接球场一击，也像海军口令。Shallburn 在正文存音，地名联系未定。",
+      "source_ids": [
+        "jjda-ii3-l39mg-371"
+      ]
+    },
+    {
+      "id": "ii3-377-collar",
+      "lemma": "Slip on your ropen collar and draw the noosebag on your head.",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "原文绳领、袋上头颅，Gordon 还从 noosebag 听鼻袋、婚姻和刑场。正文保绞袋。",
+      "source_ids": [
+        "gordon-ii3b-353",
+        "jjda-ii3-l39mg-371"
+      ]
+    },
+    {
+      "id": "ii3-377-postumus",
+      "lemma": "Nobody will know or heed you, Postumus",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "Postumus 仍作呼名，另近 posthumous。后段换水手装，从背后绕前去讨，动作依序保留。",
+      "source_ids": [
+        "jjda-ii3-l39mg-371"
+      ]
+    },
+    {
+      "id": "ii3-377-three",
+      "lemma": "Three climbs threequickenthrees in the garb of nine.",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "三与九叠，threequickenthrees 是中间连写响。正文以「三攀，三快三」保密集数字。",
+      "source_ids": [
+        "gordon-ii3b-353",
+        "jjda-ii3-l39mg-371"
+      ]
+    },
+    {
+      "id": "ii3-377-chess",
+      "lemma": "Now piawn to bishop's forthe! Moove.",
+      "kind": "culture",
+      "certainty": "proposal",
+      "text": "用旧式棋谱可读兵到象第四格，单看这一手无法指定某路开局。底本 Moove 后句号，校订转录改叹号。",
+      "source_ids": [
+        "gordon-ii3b-353",
+        "jjda-ii3-l39mg-371",
+        "jjda-ii3-mgd7-371"
+      ]
+    },
+    {
+      "id": "ii3-377-horn",
+      "lemma": "cranking up to the hornemoonium",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Gordon 并 harmonium、honeymoon，又听见性兴奋的 horny。正文用「蜜月号风琴」。",
+      "source_ids": [
+        "gordon-ii3b-353",
+        "jjda-ii3-l39mg-371"
+      ]
+    },
+    {
+      "id": "ii3-377-knut",
+      "lemma": "when the knot's knutted on. Now's your never!",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "knot 可系婚姻也可绞索，now 与 never 贴成催促。中文留二义切换。",
+      "source_ids": [
+        "gordon-ii3b-353",
+        "jjda-ii3-l39mg-371"
+      ]
+    },
+    {
+      "id": "ii3-377-diamond",
+      "lemma": "Peena and Queena are duetting a giggle-for-giggle and the brideen Alannah is lost in her diamindwaiting",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "咯咯声一来一往。Gordon 从 diamindwaiting 同听钻戒候人和钻石婚，后者待证，正文先落在出神等钻石。",
+      "source_ids": [
+        "gordon-ii3b-353",
+        "jjda-ii3-l39mg-371"
+      ]
+    },
+    {
+      "id": "ii3-377-gallus",
+      "lemma": "this gallus day. Clean and easy, be the hooker! And a free for croaks after.",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "gallus 可听绞架，hooker 仍容球场位置。Gordon 串读 hook／crook，free 可像任意球。正文兼留呱声。",
+      "source_ids": [
+        "gordon-ii3b-353",
+        "jjda-ii3-l39mg-371"
+      ]
+    },
+    {
+      "id": "ii3-377-lots",
+      "lemma": "the interprovincial crucifixioners throwing lots inside to know whose to be their gosson",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "实核《约翰福音》19.23–24，行刑士兵分衣并为整衣拈阄。此处改为拈阄择干儿子，连着灵车，不把两事当同一事件。",
+      "source_ids": [
+        "gordon-ii3b-353",
+        "jjda-ii3-l39mg-371",
+        "usccb-john19-377"
+      ]
+    },
+    {
+      "id": "ii3-377-mother",
+      "lemma": "whereas to brake the news to morhor",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "break the news 与 brake 相邻，灵车继续。Gordon 读 morhor 作 mother，中文用「煞给他娘」保车声。",
+      "source_ids": [
+        "gordon-ii3b-353",
+        "jjda-ii3-l39mg-371"
+      ]
+    },
+    {
+      "id": "ii3-377-builder",
+      "lemma": "How our myterbilder his fullen aslip.",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "Gordon 比易卜生《建筑师》坠落与沉睡说。校订页写 mysterbilder，底本 myterbilder。相关戏剧仅作候选。",
+      "source_ids": [
+        "gordon-ii3b-353",
+        "jjda-ii3-l39mg-371",
+        "jjda-ii3-mgd7-371"
+      ]
+    },
+    {
+      "id": "ii3-377-skin",
+      "lemma": "sobsconcious inklings shadowed on soulskin",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "sobsconcious 贴近 subconscious 并纳抽泣，inklings 又带些许念头与墨迹。中文保泣、墨、魂皮。",
+      "source_ids": [
+        "gordon-ii3b-353",
+        "jjda-ii3-l39mg-371"
+      ]
+    },
+    {
+      "id": "ii3-377-signet",
+      "lemma": "Its segnet yores, the strake of a hin. Nup.",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Gordon 从 segnet yores 听签印、你的，以及七年。下一短句带母鸡划痕。Nup 单独断开。",
+      "source_ids": [
+        "gordon-ii3b-353",
+        "jjda-ii3-l39mg-371"
+      ]
+    },
+    {
+      "id": "ii3-377-grace",
+      "lemma": "And thanking the fish, in core of them. To pass the grace for Gard sake! Ahmohn.",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "铺桌后谢鱼，与饭前祷、God’s sake、Amen 相叠。Gordon 另联鱼的基督象征。译文保次序及拟声。",
+      "source_ids": [
+        "gordon-ii3b-353",
+        "jjda-ii3-l39mg-371"
+      ]
+    },
+    {
+      "id": "ii3-377-justician",
+      "lemma": "Mr Justician Matthews and Mr Justician Marks and Mr Justician Luk de Luc and Mr Justinian Johnston-Johnson.",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "三回 Justician 后换 Justinian，四名依次带马太、马可、路加、约翰的近音。正文逐名留出，混合的司法身份仍属读法。",
+      "source_ids": [
+        "jjda-ii3-l39mg-371"
+      ]
+    },
+    {
+      "id": "ii3-377-cart",
+      "lemma": "And the aaskart, see, behind!",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "cart 明在末尾，前音可连 ass。Gordon 另听北欧 Asgard，中文并阿斯卡特与驴车。",
+      "source_ids": [
+        "gordon-ii3b-353",
+        "jjda-ii3-l39mg-371"
+      ]
+    },
+    {
+      "id": "ii3-377-dathe",
+      "lemma": "They've got a dathe with a swimminpull.",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "dathe 把 death 与 bath 挤近，swimminpull 又像 swimming pool 并留 pull。正文用死浴、游水与牵力叠拍。",
+      "source_ids": [
+        "jjda-ii3-l39mg-371"
+      ]
+    },
+    {
+      "id": "ii3-377-bell",
+      "lemma": "Dang! Ding! Dong! Dung! Dinnin.",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "四响元音逐次换，末接一拍闹声。正文四声后留闹哄哄，后面摇荡句越页才结束。",
+      "source_ids": [
+        "jjda-ii3-l39mg-371",
+        "jjda-ii3-mgd7-371"
+      ]
     }
   ]
 }
