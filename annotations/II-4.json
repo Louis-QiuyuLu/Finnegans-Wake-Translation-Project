@@ -5117,11 +5117,13 @@
     {
       "id": "ii4-senchus-mor",
       "lemma": "Senchus Mor",
-      "text": "原文把此名同旧抄本、除夕、诵读列在一起。法典名称、编纂史及 Brehon 法的具体地位待外证，正文暂保留书名试译。",
-      "certainty": "uncertain",
+      "text": "Senchas Már，意为「大传统」，汇编早期爱尔兰法律论著。TCD MS 1316 藏有一部分。正文沿用《伟大法典》，1132年单页书属于小说场景，不能据以给真实法书断代。",
+      "certainty": "supported",
       "kind": "allusion",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "isos-senchus-mor-397",
+        "qiu-irish-law-books-397"
       ]
     },
     {
@@ -6290,6 +6292,211 @@
       "source_ids": [
         "joyce-fp",
         "gordon-ii4-397-supper"
+      ]
+    },
+    {
+      "id": "ii4-398-letter",
+      "lemma": "read a letter or two every night",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Gordon 由后文大写字形读出字母，也保留信件。正文并列两种单位。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii4-397-398-codex"
+      ]
+    },
+    {
+      "id": "ii4-398-dodo",
+      "lemma": "going to dodo sleep atrance",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "dodo 重声贴近哄睡儿语。Gordon 同时听出即刻入睡和昏沉状态。正文保嘟嘟和昏过去。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii4-397-398-codex"
+      ]
+    },
+    {
+      "id": "ii4-398-catkins",
+      "lemma": "with their catkins coifs",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "catkins 是柔荑花序，未指明树种。coifs 是贴头帽。Gordon 所提毛料与猫皮联想仍待考。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii4-397-398-codex"
+      ]
+    },
+    {
+      "id": "ii4-398-capitaletter",
+      "lemma": "a capitaletter, for further auspices",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "capital 既可标大写，也可赞好。letter 又在字母与信之间。随后再求吉兆，正文保叠词。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii4-397-398-codex"
+      ]
+    },
+    {
+      "id": "ii4-398-eve",
+      "lemma": "one page codex book of old year's eve 1132, M.M.L.J. old style",
+      "kind": "structure",
+      "certainty": "proposal",
+      "text": "除夕承接同页举杯歌。M.M.L.J. 可接马太、马可、路加、约翰四名首字，old style 贴历法写法。1132 年份来历待考。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "nts-auld-lang-syne-397"
+      ]
+    },
+    {
+      "id": "ii4-398-shemans",
+      "lemma": "his fellow girl, the Mrs Shemans",
+      "kind": "allusion",
+      "certainty": "uncertain",
+      "text": "姓前有 she，内可见 Hemans。Gordon 转述 McHugh 提到诗人 Felicia Hemans。正文保拟姓，未落实特定诗篇。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii4-397-398-codex"
+      ]
+    },
+    {
+      "id": "ii4-398-summerseal",
+      "lemma": "summer seal houseonsample",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "summer seal 可近 summer sale，连下文羔皮也可听海豹皮。校订层分合字不同。正文兼留夏售、样衣和海豹皮。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii4-397-398-codex",
+        "jjda-ii4-nbd13-383"
+      ]
+    },
+    {
+      "id": "ii4-398-broadtail",
+      "lemma": "the caracul broadtail, her totam in tutu",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Gordon 将 broadtail 释为羔皮。caracul 给皮料加品名，tutu 近芭蕾短裙，totam 像表全体的拉丁词形。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii4-397-398-codex"
+      ]
+    },
+    {
+      "id": "ii4-398-edition",
+      "lemma": "final buff noonmeal edition, in the regatta covers, uptenable from the orther",
+      "kind": "wordplay",
+      "certainty": "uncertain",
+      "text": "午饭、版本和封套连排，buff 可牵浅黄和赤裸。orther 可听出 author，uptenable 近 obtainable。Gordon 问是否遥指《尤利西斯》，此处仍待考。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii4-397-398-codex"
+      ]
+    },
+    {
+      "id": "ii4-398-reves",
+      "lemma": "to regul their reves by incubation",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "reves 近法语 rêves。incubation 兼有孵化及卧睡求梦。正文用睡中求梦接管梦。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383"
+      ]
+    },
+    {
+      "id": "ii4-398-spentacles",
+      "lemma": "through their gangrene spentacles",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "gangrene 是坏疽，末节也近绿。spentacles 让 spectacles 听出耗旧。Gordon 牵回395.07绿眼，青光眼与猫眼属其读法。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii4-397-398-codex"
+      ]
+    },
+    {
+      "id": "ii4-398-good-or",
+      "lemma": "all the good or they did in their time, the rigorists",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "Gordon 联系《一个青年艺术家的画像》第二章。原场景是约翰尼答西蒙，随后三人举杯忆旧。此处多出 or，正文借「或什么事儿」保迟疑。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii4-397-398-codex",
+        "joyce-portrait-good-397"
+      ]
+    },
+    {
+      "id": "ii4-398-roe",
+      "lemma": "for Roe and O'Mulcnory",
+      "kind": "allusion",
+      "certainty": "uncertain",
+      "text": "O’Mulcnory 与校订层 O’Mulconry 字序有异。Roe 和拟姓在此的身份及所指抄本待考。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "jjda-ii4-nbd13-383"
+      ]
+    },
+    {
+      "id": "ii4-398-ap",
+      "lemma": "Conry ap Mul or Lap ap Morion and Buffler ap Matty Mac Gregory",
+      "kind": "culture",
+      "certainty": "proposal",
+      "text": "威尔士传记辞典凡例，ap 可作父名之前的「某之子」。本串连用 ap，又添爱尔兰式 Mac，Gordon 转引 O Hehir 称拟威尔士名。正文保音与交错。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii4-397-398-codex",
+        "nlw-welsh-ap-398"
+      ]
+    },
+    {
+      "id": "ii4-398-podex",
+      "lemma": "for Marcus on Podex by Daddy de Wyer",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Podex 近 codex，另有臀部语感。前页是一页旧册，此处译作屁股册。正文不添刻写工艺。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383"
+      ]
+    },
+    {
+      "id": "ii4-398-severally",
+      "lemma": "old bagabroth, beeves and scullogues, churls and vassals, in same, sept and severally and one by one",
+      "kind": "syntax",
+      "certainty": "proposal",
+      "text": "汤、牲口、佃户与封臣并列。sept 取宗支义，severally 与一一相接。校订层另作 severalty。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "jjda-ii4-nbd13-383"
+      ]
+    },
+    {
+      "id": "ii4-398-brace",
+      "lemma": "the heroest champion of Eren and his braceoelanders",
+      "kind": "allusion",
+      "certainty": "uncertain",
+      "text": "Eren 近 Erin，heroest 套最高级。brace 可带成双；Gordon 又提出布列塔尼传说地名 Brocéliande，校订层作 braceoleanders。正文留音与成双。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii4-397-398-codex",
+        "jjda-ii4-nbd13-383"
+      ]
+    },
+    {
+      "id": "ii4-398-gonne",
+      "lemma": "Gowan, Gawin and Gonne.",
+      "kind": "sound",
+      "certainty": "uncertain",
+      "text": "三名同起 G，同列于献辞末。Gordon 从 Gonne 联想到 Maud Gonne，正文保三名和首音回环。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii4-397-398-codex"
       ]
     }
   ]
