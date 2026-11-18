@@ -4881,6 +4881,187 @@
         "gordon-ii3-333",
         "marienbad-spa-333"
       ]
+    },
+    {
+      "id": "ii3-334-parrot",
+      "lemma": "a parrotsprate's cure for ensevelised lethurgies",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Gordon 听见鹦鹉絮语与堂区牧师。lethurgies 又近 lethargies、liturgies，故译「埋埋没没的昏沉礼事」，保疗病与礼仪两腔。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii3-334"
+      ]
+    },
+    {
+      "id": "ii3-334-copodium",
+      "lemma": "the chamber's ensallycopodium",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Gordon 在拼合词里辨出 lycopodium。译「寝室撒石松粉」，留寝室、粉末与前页疗养话的接续；具体施用和药效仍存疑。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii3-334"
+      ]
+    },
+    {
+      "id": "ii3-334-zid",
+      "lemma": "Panny Kostello from X.Y. Zid",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "信尾缩写突然插入口信，Zid 近 Z 的字母名。中文保寄收人及「齐德」变声，绞架词串不另定人物。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii3-l39mb-332"
+      ]
+    },
+    {
+      "id": "ii3-334-tubble",
+      "lemma": "time for my tubble",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "形近浴盆 tub，Gordon 又听成饮酒 tipple。译「泡我的澡盆酒」，并让收费亭与同章前段 tall hat 读法遥接。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii3-334"
+      ]
+    },
+    {
+      "id": "ii3-334-natecup",
+      "lemma": "under the natecup",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Gordon 兼读夜帽和睡前一杯。紧接烟、再燃与蘸，译「扣一顶净夜杯」，保顶上器物和喝酒两义。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii3-334"
+      ]
+    },
+    {
+      "id": "ii3-334-defender",
+      "lemma": "defender of defeater of defaulter of deformer",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "同构词四叠。改回「改形者的赖账者的击败者的保卫者」的嵌套次序，避免四头衔平列。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii3-l39mb-332"
+      ]
+    },
+    {
+      "id": "ii3-334-hoarse",
+      "lemma": "And thisens his speak quite hoarse. Dip.",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "Gordon 将 hoarse 与 horse 对听，前有 willingtoned 的骑将声。译「嘶嘶如马」，沿用第333页「蘸一下」；镜头俯仰或入酒仍可并听。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii3-334",
+        "jjda-ii3-l39mb-332"
+      ]
+    },
+    {
+      "id": "ii3-334-goff",
+      "lemma": "her midgetsy the lady of the comeallyous as madgestoo our own one's goff stature",
+      "kind": "wordplay",
+      "certainty": "uncertain",
+      "text": "midgetsy 与 madgestoo 各混陛下语气，又有小身量对高身量。Gordon 联系维多利亚与戈夫骑像；相关原页和物证本轮未读，正文只留拟名、身量和唱腔。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii3-334"
+      ]
+    },
+    {
+      "id": "ii3-334-prosit",
+      "lemma": "Prosim, prosit, to the krk n yr nck!",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "请与祝酒近声相碰，末端塞进挤喉的辅音。译「请呀，干呀，酒碰得咯一声，直下你喉咙」，接后段配酒。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii3-l39mb-332"
+      ]
+    },
+    {
+      "id": "ii3-334-punch",
+      "lemma": "pickles up the punchey and the jude",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Gordon 读出 rum punch，原词又可听潘趣与朱迪一对。译「潘趣和朱迪一块儿腌透」，让酒浸及配酒联想并存。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii3-334"
+      ]
+    },
+    {
+      "id": "ii3-334-mizzatint",
+      "lemma": "On the mizzatint wall. With its chromo for all",
+      "kind": "culture",
+      "certainty": "proposal",
+      "text": "大都会博物馆解 mezzotint 为以细密明暗成像的凹版法。mizzatint 歪拼，后接 chromo 彩画。译「美柔版画墙」与「彩印」，未据此画定实际工艺。",
+      "source_ids": [
+        "joyce-fp",
+        "met-mezzotint-334"
+      ]
+    },
+    {
+      "id": "ii3-334-asses",
+      "lemma": "holdmenag's asses sat by Allmeneck's men",
+      "kind": "syntax",
+      "certainty": "proposal",
+      "text": "Gordon 将 sat by 解作骑乘。依随后猎犬与路段，将「围坐」改为骑驴，保两拟名，马会所指仍存疑。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii3-334"
+      ]
+    },
+    {
+      "id": "ii3-334-duras",
+      "lemma": "duft the. Duras.",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Ó Dónaill 词典例 deoch an dorais 指临行酒。Gordon 听见该短语，又转述关门一读。正文保「杜拉斯」句断和临行、关门余响；未将句子整个换成爱尔兰语。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii3-334",
+        "teanglann-doras-334"
+      ]
+    },
+    {
+      "id": "ii3-334-silents",
+      "lemma": "(Silents)",
+      "kind": "structure",
+      "certainty": "proposal",
+      "text": "两见证均独立排此标记。译「（无声）」保 silence 与无声片可并听；随后的看图、招呼和广告口气不强立单一媒介。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii3-l39mb-332",
+        "gordon-ii3-334"
+      ]
+    },
+    {
+      "id": "ii3-334-yule",
+      "lemma": "from Finndlader's Yule to the day",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "Gordon 以 Findlater’s 与墙上假日印画联读《尤利西斯·瑙西卡》。后者实写格蒂把杂货商坦尼送的圣诞历钉上墙，历画为窗前献花。本页换成归途猎犬，中文保「芬德莱德的尤尔节」。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii3-334",
+        "ulysses-nausicaa-almanac-334"
+      ]
+    },
+    {
+      "id": "ii3-334-spring",
+      "lemma": "Izd-la-Chapelle taste the lipe of the waters from Carlowman's Cup",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "Izd-la-Chapelle 可听 Aix-la-Chapelle，亚琛市史实有温泉供人饮用；lipe 又近 lip。译「伊兹拉沙佩勒」「把唇凑向卡洛曼杯」，留招徕口吻，杯的所指待查。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii3-334",
+        "aachen-thermal-334"
+      ]
     }
   ],
   "fw-ii3-339-01": [
