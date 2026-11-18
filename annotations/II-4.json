@@ -5904,6 +5904,176 @@
         "joyce-fp",
         "gordon-ii4-396-portrait"
       ]
+    },
+    {
+      "id": "ii4-397-spark",
+      "lemma": "the spark that plugged spared the chokee he gripped",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "spark 与 plugged 拼出火花塞，chokee 又像发动机阻风门，句中 gripped 仍牵出手扼与喘息。Gordon 另标 spark 的男子俚义。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "gordon-ii4-396-397-recall"
+      ]
+    },
+    {
+      "id": "ii4-397-lunguings",
+      "lemma": "volatile volupty, how brieved are thy lunguings!",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "Gordon 兼读气喘与前冲。lunguings 牵肺、渴望与突进，brieved 可听 brief 和呼吸。正文用「短吁」接气短与欲短。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii4-396-397-recall"
+      ]
+    },
+    {
+      "id": "ii4-397-lisp",
+      "lemma": "they could and they could hear like of a lisp lapsing",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "they could 折回一次才接 hear。lisp 与 lapsing 叠舌音，也留下声音近似而难辨的口气。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383"
+      ]
+    },
+    {
+      "id": "ii4-397-truths-thong",
+      "lemma": "her knight of the truths thong plipping out",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Gordon 从 thong 听见 tongue。词组也有骑士称号与皮条余义。正文取「真理骑士」「舌带」，保留退出的湿滑短响。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii4-396-397-recall"
+      ]
+    },
+    {
+      "id": "ii4-397-chapellledeosy",
+      "lemma": "her chapellledeosy",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Gordon 读出 chapel of ease，并指出可转指便所。正文并列便所与礼拜堂的反差，具体身体部位仍留歧义。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii4-396-397-recall"
+      ]
+    },
+    {
+      "id": "ii4-397-polped",
+      "lemma": "polped the questioned",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "句形近 pop the question，即开口求婚。第二词也可听出受盘问者。St Andrews 收录 Beckman 论婚姻的一小段，含此处；本轮只核摘录。正文保「问婚」并借「噗」接下行。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "st-andrews-beckman-396"
+      ]
+    },
+    {
+      "id": "ii4-397-plop",
+      "lemma": "Plop.",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "底本另行，只有一声。保独立短句，不补声源。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383"
+      ]
+    },
+    {
+      "id": "ii4-397-lubejubes",
+      "lemma": "tootwoly torrific, the mummurrlubejubes!",
+      "kind": "sound",
+      "certainty": "uncertain",
+      "text": "tootwoly 像 two／totally 叠音，torrific 在 terrific 与惊吓间晃。Gordon 从后词听出咕哝、润滑与软糖余响。各层关系待考。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii4-396-397-recall"
+      ]
+    },
+    {
+      "id": "ii4-397-motherpeributts",
+      "lemma": "counting motherpeributts (up one up four)",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Gordon 读作珠母纽扣。括注两次数量，中间无二、三，正文照留。butts 余义未入正文。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii4-396-397-recall"
+      ]
+    },
+    {
+      "id": "ii4-397-mouldern",
+      "lemma": "to membore her beaufu mouldern maiden name",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "membore 近 remember，mouldern 把霉与摩登缀在一起。maiden name 指婚前的姓，词组跨页才收全。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii4-396-397-recall"
+      ]
+    },
+    {
+      "id": "ii4-397-owneirist",
+      "lemma": "for overflauwing, by the dream of woman the owneirist, in forty lands",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "Gordon 将梦中女子联到丁尼生《梦见美人》。1833年刊文第八、九节两见 In every land，且写美人与悲苦相伴。此处仍按四十国译。owneirist 与梦者所指待考。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii4-396-397-recall",
+        "tennyson-fair-women-397"
+      ]
+    },
+    {
+      "id": "ii4-397-greg-and-doug",
+      "lemma": "From Greg and Doug on poor Greg and Mat and Mar and Lu and Jo, now happily buried, our four!",
+      "kind": "structure",
+      "certainty": "proposal",
+      "text": "Gordon 认为记忆把 Gregory、McDougal 一类姓片与名片搅混。点名逾四，末尾仍呼四位。正文保复现的格雷格和错数感。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii4-396-397-recall"
+      ]
+    },
+    {
+      "id": "ii4-397-bawn-asthore",
+      "lemma": "the girleen bawn asthore",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "girleen 给女孩添亲昵小称。爱尔兰语 bán 可指白皙；stór 作呼语可唤心肝。正文保小姑娘、白与呼唤。",
+      "source_ids": [
+        "joyce-fp",
+        "teanglann-ban-397",
+        "teanglann-stor-397"
+      ]
+    },
+    {
+      "id": "ii4-397-planxty",
+      "lemma": "as for days galore, of planxty Gregory. Egory.",
+      "kind": "allusion",
+      "certainty": "uncertain",
+      "text": "planxty 可见于爱尔兰曲题。ITMA 一份该式曲名下记曲与受赠人，足供曲名构造对照。此处格雷戈里究指谁、是否实指某曲，待考。Egory 接姓末回声。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "itma-planxty-397"
+      ]
+    },
+    {
+      "id": "ii4-397-orwin",
+      "lemma": "O bunket not Orwin! Ay, ay.",
+      "kind": "sound",
+      "certainty": "uncertain",
+      "text": "bunket 可听 bunk 与命令口气，随后唱叹两声。正文暂保床铺与奥尔温音，人物和命令缘由待考。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383"
+      ]
     }
   ]
 }
