@@ -222,6 +222,7 @@
 - 2026-11-18 定点修订 II.3 345.04至345.34，补18注。续核345.35 The other foregotthened，见 reports/reviews/2026-11-18-ii3-345-04-34.r0.md。
 - 2026-11-18 定点修订 II.3 345.35至346.35前段，补18注。续核346.35后段 Hittit was，见 reports/reviews/2026-11-18-ii3-345-35-346-35.r0.md。
 - 2026-11-18 定点修订 II.3 346.35后段至348.02，补18注。续核348.03 butt (in his difficoltous，见 reports/reviews/2026-11-18-ii3-346-35-348-02.r0.md。
+- 2026-11-18 定点修订 II.3 348.03至349.05，补18注。续核349.06 In the heliotropical，见 reports/reviews/2026-11-18-ii3-348-03-349-05.r0.md。
 
 ## 下次如何继续
 
