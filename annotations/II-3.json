@@ -5921,6 +5921,211 @@
         "gordon-ii3-338",
         "jjda-ii3-l39md-338"
       ]
+    },
+    {
+      "id": "ii3-339-sayonara",
+      "lemma": "Sehyoh narar, pokehole sann",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "前半听近さようなら，末音 sann 近称谓さん。原文歪转，正文写「塞哟纳拉、波克霍尔桑」，不把后一声定成持烟斗者。",
+      "source_ids": [
+        "gordon-ii3-339",
+        "jjda-ii3-l39md-338"
+      ]
+    },
+    {
+      "id": "ii3-339-eggs",
+      "lemma": "old Dolldy Icon when he cooked up his iggs in bicon",
+      "kind": "sound",
+      "certainty": "uncertain",
+      "text": "鸡蛋与培根保常义，两个词的写法又与拟名 Icon 连声。人名所指未定，不坐实神像。",
+      "source_ids": [
+        "jjda-ii3-l39md-338"
+      ]
+    },
+    {
+      "id": "ii3-339-food",
+      "lemma": "He gatovit and me gotafit",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "相近节奏把 get it 与 get a fit 并摆，上句饭食接下句异样身体反应。译「他吃到了，我犯了阵病」。",
+      "source_ids": [
+        "jjda-ii3-l39md-338"
+      ]
+    },
+    {
+      "id": "ii3-339-russian",
+      "lemma": "Povar old pitschobed",
+      "kind": "sound",
+      "certainty": "uncertain",
+      "text": "Povar 可听俄语 повар（厨师），也近 poor。Gordon 释后半为 pissabed。译「可怜老尿床鬼」，厨师音留注。",
+      "source_ids": [
+        "gordon-ii3-339",
+        "jjda-ii3-l39md-338"
+      ]
+    },
+    {
+      "id": "ii3-339-meat",
+      "lemma": "Molodeztious of metchennacht belaburt that pentschmyaso",
+      "kind": "wordplay",
+      "certainty": "uncertain",
+      "text": "半夜、捶打与混入口的肉音先保留；myaso 近俄语 мясо。整串尚无单一可回译句，中文不指定牛肉或英雄。",
+      "source_ids": [
+        "jjda-ii3-l39md-338"
+      ]
+    },
+    {
+      "id": "ii3-339-limber",
+      "lemma": "Limbers affront of him, lumbers behund",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "limber 可作炮车前架，lumber 可听笨重物或木料。前后同重音，接克里米亚装束。",
+      "source_ids": [
+        "gordon-ii3-339",
+        "jjda-ii3-l39md-338"
+      ]
+    },
+    {
+      "id": "ii3-339-crimea",
+      "lemma": "Chromean fastion",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Crimean fashion 和 chrome 色调同响，fastion 又可听 fustian 浮夸腔。英国国家陆军博物馆资料核拉格伦、卡迪根曾参战，不据此逐件指认。",
+      "source_ids": [
+        "gordon-ii3-339",
+        "nam-crimea-339"
+      ]
+    },
+    {
+      "id": "ii3-339-forest",
+      "lemma": "treecoloured camiflag",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "树色、camouflage、flag 连起，并可能响三色旗。正文「树色迷彩旗」，不硬数颜色。",
+      "source_ids": [
+        "gordon-ii3-339",
+        "jjda-ii3-l39md-338"
+      ]
+    },
+    {
+      "id": "ii3-339-tailor",
+      "lemma": "Karrs and Polikoff's, the men's confessioners",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "男士服装商 clothier 的兜售语境挤进听忏悔的 confessioners。「衣匠兼听忏悔」保两层；店号仍拟名。",
+      "source_ids": [
+        "jjda-ii3-l39md-338"
+      ]
+    },
+    {
+      "id": "ii3-339-installment",
+      "lemma": "Seval shimars pleasant time payings",
+      "kind": "translation",
+      "certainty": "proposal",
+      "text": "Gordon 读出可分期付款，临近男装广告。并未核到以塞瓦斯托波尔招徕的店铺。",
+      "source_ids": [
+        "gordon-ii3-339",
+        "jjda-ii3-l39md-338"
+      ]
+    },
+    {
+      "id": "ii3-339-blots",
+      "lemma": "full of eyes, full of balls, full of holes, full of buttons, full of stains, full of medals, full of blickblackblobs",
+      "kind": "structure",
+      "certainty": "proposal",
+      "text": "七项满列一一保留。眼中灯斑与装束上的章扣可相互照映，Gordon 的余像读法留作拟解。",
+      "source_ids": [
+        "gordon-ii3-339",
+        "jjda-ii3-l39md-338"
+      ]
+    },
+    {
+      "id": "ii3-339-photo",
+      "lemma": "Say mangraphique, may say nay por daguerre",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "整句既似拟法语，也点出 Daguerre，por daguerre 还可联 de guerre 的战争语境，未定法语语法。博物馆文献核银版照相使用镀银铜板，未认定现场真有相机。",
+      "source_ids": [
+        "jjda-ii3-l39md-338",
+        "met-daguerre-339"
+      ]
+    },
+    {
+      "id": "ii3-339-fish",
+      "lemma": "his spent fish's livid smile",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "spent fish 还近 spendthrift，笑容亦带耗竭、发青之感。译「败家鱼一脸青白笑」。",
+      "source_ids": [
+        "gordon-ii3-339",
+        "jjda-ii3-l39md-338"
+      ]
+    },
+    {
+      "id": "ii3-339-calves",
+      "lemma": "jupes of Wymmingtown that graze the calves of Man",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "裙、擦掠、腿肚和牛犊互叠，Man 又可听岛名。兼置两种 calves，未定 Wymmingtown 所指地名。",
+      "source_ids": [
+        "jjda-ii3-l39md-338"
+      ]
+    },
+    {
+      "id": "ii3-339-bear",
+      "lemma": "A bear raigning in his heavenspawn consomation robes",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "raigning 让雨落与登基同响；熊、天穹、星座及加冕衣互叠。Gordon 连到大熊星座与俄熊，正文保两路。 下列 Rent 与 outraged 可听 red 与 orange，译「红裂、橙怒」保破衣及色声，其余色序暂存疑。",
+      "source_ids": [
+        "gordon-ii3-339",
+        "jjda-ii3-l39md-338"
+      ]
+    },
+    {
+      "id": "ii3-339-steps",
+      "lemma": "First he s s st steppes. Then he st stoo stoopt.",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "steppes 同响 steps 与草原，继而 stoopt 俯身。让口吃和两次动作落在不同句。",
+      "source_ids": [
+        "gordon-ii3-339",
+        "jjda-ii3-l39md-338"
+      ]
+    },
+    {
+      "id": "ii3-339-inka",
+      "lemma": "strungled Attahilloupa",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "近 Atahualpa，史密森尼国家美洲印第安人博物馆年代记记皮萨罗下令勒死阿塔瓦尔帕。本文串名混成，译保拟音，并不据此替下一位改写死因。",
+      "source_ids": [
+        "gordon-ii3-339",
+        "jjda-ii3-l39md-338",
+        "nmai-atahualpa-339"
+      ]
+    },
+    {
+      "id": "ii3-339-vat",
+      "lemma": "in the minkst of the Krumlin befodt he was popsoused into the monkst of the vatercan",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "克鲁姆林与克里姆林、水貂与中间、梵蒂冈与水罐互撞。保浸入与僧侣，不定说话人身世。",
+      "source_ids": [
+        "gordon-ii3-339",
+        "jjda-ii3-l39md-338"
+      ]
+    },
+    {
+      "id": "ii3-339-gold",
+      "lemma": "Scutterer of guld",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Gordon 听出撒金与上帝之鞭的近声，又连339页末 Attahilloupa 可能所含 Attila。译「撒金灾鞭」，保推测层级。",
+      "source_ids": [
+        "gordon-ii3-339",
+        "jjda-ii3-l39md-338"
+      ]
     }
   ],
   "fw-ii3-345-01": [
