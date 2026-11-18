@@ -6074,6 +6074,223 @@
         "joyce-fp",
         "jjda-ii4-l39nb-383"
       ]
+    },
+    {
+      "id": "ii4-397-tellmastory",
+      "lemma": "like another tellmastory repeating yourself",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "Gordon 听作 tell me a story。repeating yourself 直接招呼听者，又把叙事转回四老复说。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii4-397-supper"
+      ]
+    },
+    {
+      "id": "ii4-397-lethargy",
+      "lemma": "in lethargy's love",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "昏沉和爱缀在一起，前段热闹落入晚年回忆。正文压成「昏昏爱」。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383"
+      ]
+    },
+    {
+      "id": "ii4-397-mousework",
+      "lemma": "doing the mousework and making it up",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "mousework 换去 housework 词首。making it up 可指和好，也可编造或补齐。原文只写鼠务，正文不添捕鼠动作。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383"
+      ]
+    },
+    {
+      "id": "ii4-397-voicebox",
+      "lemma": "their community singing (up) the top loft of the voicebox",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "Gordon 将顶楼听作声区抬高。底本 (up) 三次插入敷陈，正文保每次「起」。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii4-397-supper"
+      ]
+    },
+    {
+      "id": "ii4-397-machree",
+      "lemma": "Mamalujo like the senior follies at murther magrees",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "Gordon 将 Mamalujo 听成四人合唱，将 murther magrees 连到《Mother Machree》。美国国会图书馆藏歌谱广告印该曲名与词曲署名。正文保妈妈歌与谋杀怨声，未落实某场演出。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii4-397-supper",
+        "loc-mother-machree-397"
+      ]
+    },
+    {
+      "id": "ii4-397-coswarn",
+      "lemma": "Caxons the Coswarn",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Joyce–Léon 校订层作 Caxon, the Coxswain，艇上职分是舵手；底本姓名和职称都变形。正文取职分，姓名随底本音。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "jjda-ii4-nbd13-383"
+      ]
+    },
+    {
+      "id": "ii4-397-air-register",
+      "lemma": "up the wet air register in Old Man's House, Millenium Road",
+      "kind": "culture",
+      "certainty": "proposal",
+      "text": "register 可指风口。Gordon 转述笔记里围着暖风口坐的线索；本轮打开 JJDA 指向的原笔记，仅见未公开提示。正文按底本保湿风口。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "gordon-ii4-397-supper"
+      ]
+    },
+    {
+      "id": "ii4-397-quad",
+      "lemma": "their poor (up) quad rupeds, ovasleep",
+      "kind": "wordplay",
+      "certainty": "uncertain",
+      "text": "quad 与 rupeds 分写，可牵出四足动物，也可如 Gordon 所说，指两两成组的四只脚。底本未点名哪头驴。ovasleep 近 oversleep 与 asleep。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii4-397-supper"
+      ]
+    },
+    {
+      "id": "ii4-397-materny",
+      "lemma": "their blankets and materny mufflers and plimsoles",
+      "kind": "culture",
+      "certainty": "proposal",
+      "text": "毯、围巾、胶底鞋连列。materny 有母亲余响，与方才妈妈歌相接。plimsoles 近 plimsolls，Gordon 释为胶底鞋。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii4-397-supper"
+      ]
+    },
+    {
+      "id": "ii4-397-boterham",
+      "lemma": "brown shackle and milky and boterham clots",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "荷兰语 boterham 指一片面包，也可指夹料的面包。餐食顺列褐汤、奶和面包块，shackle 所指何汤仍待考。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "anw-boterham-397"
+      ]
+    },
+    {
+      "id": "ii4-397-potion",
+      "lemma": "a potion a peace, a piece aportion",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "可拆作每人一份，也可听 potion 和 peace。Gordon 又联到21页的 porterpease。中文保分食及剂、平、份换拍。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii4-397-supper"
+      ]
+    },
+    {
+      "id": "ii4-397-lepel",
+      "lemma": "a lepel alip, alup a lap",
+      "kind": "wordplay",
+      "certainty": "supported",
+      "text": "JJDA VI.C.13第255页(g)列法语 cuillers 与荷兰语 lepels，并标397.19。lepel 为勺，后接唇与舐声，正文用贴唇、呷噜。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-vic13-397-supper",
+        "gordon-ii4-397-supper"
+      ]
+    },
+    {
+      "id": "ii4-397-kindest",
+      "lemma": "a cup of kindest yet, with hold take hand",
+      "kind": "allusion",
+      "certainty": "supported",
+      "text": "对照《友谊地久天长》的举杯副歌和最后一段伸手。正文保故人、饮杯、挽手几层，kindest 不改原形。",
+      "source_ids": [
+        "joyce-fp",
+        "nts-auld-lang-syne-397"
+      ]
+    },
+    {
+      "id": "ii4-397-munkybown",
+      "lemma": "a lovely munkybown and for xmell and wait the pinch",
+      "kind": "wordplay",
+      "certainty": "uncertain",
+      "text": "munkybown 可听 monkey 与 bun，xmell 近 smell。Gordon 联系挨饿的刺痛。正文暂取猴包、闻香与饥掐。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii4-397-supper"
+      ]
+    },
+    {
+      "id": "ii4-397-skillet",
+      "lemma": "not beheeding the skillet on for the live of ghosses",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "底本文字先听见锅与鬼。JJDA VI.C.13第51页(b)另记被斩首的骨架与无鬼，转录条目标397.22。煎锅句旁保骨架读法，正文取可连餐食一层。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-vic13-397-supper",
+        "gordon-ii4-397-supper"
+      ]
+    },
+    {
+      "id": "ii4-397-pass-teeth",
+      "lemma": "to pass the teeth for choke sake, Amensch",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "Gordon 读牙作传用假牙。choke 明说防噎。Amensch 拟祷词 Amen，同时多一声尾擦音。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii4-397-supper"
+      ]
+    },
+    {
+      "id": "ii4-397-sycamore",
+      "lemma": "they were all sycamore and by the world forgot",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "sycamore 是树名，亦近 sick-amore／sicker more 的病与爱声形。校订层作 sicamore。世界遗忘又遥应旧友忘却。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "jjda-ii4-nbd13-383",
+        "nts-auld-lang-syne-397"
+      ]
+    },
+    {
+      "id": "ii4-397-johnny",
+      "lemma": "the phlegmish hoopicough, for all a possabled, after ete a bad cramp and johnny magories",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "phlegmish 混痰与 Flemish，hoopicough 近 whooping cough。Gordon 引起头便收尾的 Johnny MacGorey 童谣。cramp 仍在吃食句框内，故留吞吃病痛的怪处。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii4-397-supper"
+      ]
+    },
+    {
+      "id": "ii4-397-farthing",
+      "lemma": "the farthing dip, their caschal pandle of magnegnousioum",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Gordon 对读低价蘸烛、复活节蜡烛与镁。farthing 为四分之一便士。caschal pandle 交换 Paschal candle 起音，magnegnousioum 的恶心药味仍属其读法。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii4-397-supper"
+      ]
     }
   ]
 }
