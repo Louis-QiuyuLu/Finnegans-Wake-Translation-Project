@@ -9784,6 +9784,219 @@
         "jjda-ii3-mfd7-355",
         "gordon-ii3b-353"
       ]
+    },
+    {
+      "id": "n-ii3-355-356-stammer",
+      "lemma": "That is too tootrue",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "双 too 压成 tootrue，英语里同时拉长了保证真话的腔。Gordon 视为 HCE 的结巴信号，正文保「太、太真」。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "jjda-ii3-mfd7-355",
+        "gordon-ii3b-353"
+      ]
+    },
+    {
+      "id": "n-ii3-355-356-solidan",
+      "lemma": "in Solidan's Island as in Moltern Giaourmany",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Solidan 可同听所罗门、苏丹。第七稿作 Islamd，成稿作 Island。Moltern 叠 modern／molten，Giaourmany 同时近 Germany，正文保岛与熔化声。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "jjda-ii3-mfd7-355",
+        "gordon-ii3b-353"
+      ]
+    },
+    {
+      "id": "n-ii3-355-356-amalek",
+      "lemma": "from the Amelakins off to date back to land of engined Egypsians",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "第七稿作 Amalekins，成稿 Amelakins，可兼听美国人与《出埃及记》17的亚玛力人。结尾把机器接上埃及，又留 Egypsians 的变音。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "jjda-ii3-mfd7-355",
+        "gordon-ii3b-353",
+        "usccb-amalek-355"
+      ]
+    },
+    {
+      "id": "n-ii3-355-356-opening",
+      "lemma": "assented from his opening before his inlookers",
+      "kind": "syntax",
+      "certainty": "proposal",
+      "text": "assented 是上面答话人的应允。Gordon 读 opening 为门口，inlookers 仍向内看；中文「点头称是」使应允和门口同见。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "gordon-ii3b-353"
+      ]
+    },
+    {
+      "id": "n-ii3-355-356-tongue",
+      "lemma": "an oxmanstongue stalled stabled the wellnourished one",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Gordon 比牛舌菜、牛车车辕与圈中肥牛。舌或牛在栏、饱食者也在句里，译留食客与所食交错。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "jjda-ii3-mfd7-355",
+        "gordon-ii3b-353"
+      ]
+    },
+    {
+      "id": "n-ii3-355-356-sats",
+      "lemma": "lord of the seven days, overlord of sats and suns",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "七日后连 sats 和 suns，可听 Saturday／Sunday 与 Saturn／Sun，suns 再近 sons。NASA 核星期六和土星同神名；赫西俄德写克洛诺斯吞子，Gordon 据饱食读出诸子层。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "gordon-ii3b-353",
+        "nasa-saturn-saturday-355",
+        "hesiod-cronus-355"
+      ]
+    },
+    {
+      "id": "n-ii3-355-356-ring",
+      "lemma": "the sat of all the suns which are in the ring of his system of the sats of his sun",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "环内再套环，sat、sats、sun、suns 轮换。译让「萨」保持可反复变位的音节，正文保太阳环与神主层。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "gordon-ii3b-353",
+        "nasa-saturn-saturday-355"
+      ]
+    },
+    {
+      "id": "n-ii3-355-356-felon",
+      "lemma": "god of the scuffeldfallen skillfilledfelon",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "同音近形两串，跌落、扭打、技巧、罪犯依次相扣。中文让动作连到一名罪犯，留前一 god。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "jjda-ii3-mfd7-355"
+      ]
+    },
+    {
+      "id": "n-ii3-355-356-hangsters",
+      "lemma": "who (he contaimns) hangsters, who (he constrains) hersirrs",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "原句两次 who、分置括号，contaimns 可响蔑视或包容，hangsters 把绞绳和匪徒缠住。hersirrs 先译领主，词形未定。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "gordon-ii3b-353"
+      ]
+    },
+    {
+      "id": "n-ii3-355-356-mintage",
+      "lemma": "a gain changful, a mintage vaster, heavy on shirts, lucky with shifts",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "gain 也是 again 的拆音，零钱与铸造一起，末组 shirts／shifts 只换一声。shifts 可指换班或衣物，中文留两头。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "jjda-ii3-mfd7-355",
+        "gordon-ii3b-353"
+      ]
+    },
+    {
+      "id": "n-ii3-355-356-shadow",
+      "lemma": "the topside humpup stummock atween his showdows fellah",
+      "kind": "wordplay",
+      "certainty": "uncertain",
+      "text": "上部拱背、肚腹与 fellah 同现。Gordon 从 showdows 听影子及帆船 dhows，又设想另一身影。人名尚不能据此锁定。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "gordon-ii3b-353"
+      ]
+    },
+    {
+      "id": "n-ii3-355-356-spillit",
+      "lemma": "Misto Teewiley Spillitshops, who keepeth watch in Khummer-Phett",
+      "kind": "wordplay",
+      "certainty": "uncertain",
+      "text": "先按拟荣衔、拟姓和守望地读，Spillitshops 又可听出倾洒与商铺。库默—费特所指未核。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "jjda-ii3-mfd7-355",
+        "gordon-ii3b-353"
+      ]
+    },
+    {
+      "id": "n-ii3-355-356-lyphe",
+      "lemma": "whose spouse is An-Lyph, the dog's bladder, warmer of his couch in fore",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "爱尔兰语 An Life 对利菲河，An-Lyph 近似该名，也可照安娜·利维娅的音头。后两项接配偶，狗膀胱与暖床并写，正文保并置。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "gordon-ii3b-353",
+        "logainm-liffey-355"
+      ]
+    },
+    {
+      "id": "n-ii3-355-356-childerness",
+      "lemma": "for whole men is lepers, have been nobbut wonterers in that chill childerness",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "麻风说法在两逗号间，wonterers 混游荡与过冬，childerness 混冷、孩子和荒野。三个层次各保一词。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "jjda-ii3-mfd7-355",
+        "gordon-ii3b-353"
+      ]
+    },
+    {
+      "id": "n-ii3-355-356-allfaulters",
+      "lemma": "which is our true name after the allfaulters (mug's luck to em!)",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Gordon 听出 Our Father 的变声，all 与 fault 又让众人都带罪来。括号保带讥笑的祝愿，mug 可近呆瓜或脸。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "gordon-ii3b-353"
+      ]
+    },
+    {
+      "id": "n-ii3-355-356-lie",
+      "lemma": "bespeaking of love and lie detectors in venuvarities, whateither the drugs truth of it",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "爱情、测谎器及吐真药词义并在。venuvarities 近 Venus、varieties 等，译用情场百态。疑问要跨到356页才落定。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "jjda-ii3-mfd7-355",
+        "gordon-ii3b-353"
+      ]
+    },
+    {
+      "id": "n-ii3-355-356-iota",
+      "lemma": "an iota of from the faust to the lost",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "第七稿有 iota omicrone，成稿留 iota，亦可比《马太福音》5:18的最小字母。faust／lost 听得出 first／last 的骨架和浮士德、失落的别声。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "jjda-ii3-mfd7-355",
+        "gordon-ii3b-353",
+        "usccb-iota-356"
+      ]
+    },
+    {
+      "id": "n-ii3-355-356-pot",
+      "lemma": "before Gow, gentlemen, so true as this are my kopfinpot astrode on these is my boardsoldereds",
+      "kind": "wordplay",
+      "certainty": "uncertain",
+      "text": "Gordon 将 kopfinpot 读作头上锅状盔，并指出 coffin 和肩章声。原句用 this are、these is 搅乱单复数，读法留棺、头锅与木板肩章。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "gordon-ii3b-353"
+      ]
     }
   ],
   "fw-ii3-357-01": [
