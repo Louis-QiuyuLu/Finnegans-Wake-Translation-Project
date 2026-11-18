@@ -1763,11 +1763,12 @@
       "id": "iii1-pantokreator",
       "lemma": "Pantokreator",
       "kind": "wordplay",
-      "text": "它是肖恩宣誓所向，邻近 Geity、fleshfettered、apossels 等词。全能者与肉食的语源叠合待核，不把胃口神学当已证解释。",
+      "text": "句中称神并按使徒书鞭宣誓；词形可听 Pantokrator（全能者）、creator（造主）及肉食语感。译作「全能肉造主」。Gordon 读邻句宣誓为身体戏语，复合词成分仍属推测。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "gordon-iii1-410-411-route"
       ],
-      "certainty": "uncertain"
+      "certainty": "proposal"
     },
     {
       "id": "iii1-buccinate-in-emenia",
@@ -2606,6 +2607,222 @@
         "joyce-fp",
         "jjda-iii1-l39pa-403",
         "gordon-iii1-410-orders"
+      ]
+    },
+    {
+      "id": "iii1-411-franking",
+      "lemma": "from franking machines, limricked",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "franking machines 是邮资盖印机。limricked 既显 Limerick 地名，又听 limerick 打油诗。消息从器械传来，译保留拟诗调。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-410-411-route"
+      ]
+    },
+    {
+      "id": "iii1-411-emailia",
+      "lemma": "Speak to us of Emailia.",
+      "kind": "wordplay",
+      "certainty": "uncertain",
+      "text": "原文大写形似人名或地名，又夹 mail。译音保留疑形，未证具体指称。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403"
+      ]
+    },
+    {
+      "id": "iii1-411-dampers",
+      "lemma": "with tootlepick tact too and a down of his dampers",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "tootlepick 同时露出轻吹和牙签，Gordon 听后半贴 tic-tac-toe。damper 可以压低琴弦响声，译留器件和声量。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-410-411-route"
+      ]
+    },
+    {
+      "id": "iii1-411-barbe",
+      "lemma": "the gumpower and, by the benison of Barbe",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "gumpower 容 gum（牙龈）、gunpowder 与力气。法国陆军炮兵资料称 Barbe 或 Barbara 为守护圣人，Gordon 也连此义。译并牙龈与火力。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "french-artillery-barbe-410",
+        "gordon-iii1-410-411-route"
+      ]
+    },
+    {
+      "id": "iii1-411-miles",
+      "lemma": "sixty odd eilish mires a week between three masses a morn and two chaplets at eve",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "保留六十余里、三台弥撒及两次串珠祈祷。eilish 近 Irish 或 Éilís，mires 兼里数与泥地，译用「爱尔兰泥里」。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-410-411-route"
+      ]
+    },
+    {
+      "id": "iii1-411-top",
+      "lemma": "my answerers, Top, Sid and Hucky",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "Twain《汤姆·索亚历险记》有汤姆、锡德与哈克。此处 Top、Sid、Hucky 可连读；只作互文，保留原有诨形。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "twain-tom-sid-huck-410"
+      ]
+    },
+    {
+      "id": "iii1-411-rescension",
+      "lemma": "it is a veriest throth as the thieves' rescension",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "throth 贴 truth／troth，rescension 可听 recension（修本）。以盗贼修本印证真话，令保证自带反讽。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403"
+      ]
+    },
+    {
+      "id": "iii1-411-brevet",
+      "lemma": "forstold for me by brevet for my vacation in life",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Gordon 从 forstold 听预告、先说、预先阻止。brevet 带任命，vacation 与 vocation 相撞。一处任职，另一处免差。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-410-411-route"
+      ]
+    },
+    {
+      "id": "iii1-411-disbar",
+      "lemma": "disbarred after holy orders from unnecessary servile work",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "领圣职后可免杂役，也可读成禁止从事。正文以「禁我再服」同时留禁与免。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-410-411-route"
+      ]
+    },
+    {
+      "id": "iii1-411-stop",
+      "lemma": "Weak stop work stop walk stop whoak.",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "三次 stop 可读动作，也像电报句号。前三项换元音，末尾 whoak 像喝令站住。正文复现三个停字。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403"
+      ]
+    },
+    {
+      "id": "iii1-411-nightmaze",
+      "lemma": "two housesleep there, then catch one nightmaze, then home to dearies",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "一宿、两宿各有屋子。nightmaze 叠夜路和梦魇；dearies 又可听 Derry。译文留夜班陷入迷路的声形。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-410-411-route"
+      ]
+    },
+    {
+      "id": "iii1-411-pfife",
+      "lemma": "never get stuck to another man's pfife",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Gordon 从 pfife 听 fife（短笛）与 wife。该句和女人、朋友、敌手诸戒相连，译合「笛妻」。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-410-411-route"
+      ]
+    },
+    {
+      "id": "iii1-411-will",
+      "lemma": "Amen, ptah! His hungry will be done! On the continent as in Eironesia.",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "《马太福音》6.10 有奉行旨意、地如天。原句换成他的饥饿旨意、大陆如爱尔群岛，并在 Amen 后接 ptah 的啐声；译以呸塔兼拟音。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "bible-matthew-6-usccb",
+        "gordon-iii1-410-411-route"
+      ]
+    },
+    {
+      "id": "iii1-411-epizzles",
+      "lemma": "with my fleshfettered palms on the epizzles of the apossels",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "epizzles of the apossels 叠使徒书信与 pizzle 粗语。译「书鞭」，保留身体宣誓与写本同场。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-410-411-route"
+      ]
+    },
+    {
+      "id": "iii1-411-grocery",
+      "lemma": "recite my grocery beans",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "grocery beans 显杂货豆，又贴 rosary beads。后有 genuflections enclosed，把宗教屈膝礼写作随信附上。译用豆珠并留函件节拍。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-410-411-route"
+      ]
+    },
+    {
+      "id": "iii1-411-domov",
+      "lemma": "Hek domov muy",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "捷克政府资料录国歌题 Kde domov můj，意为「我家何处」。Hek 与 muy 有改写，译以「嘿」保留起声，问家紧接下句土墩。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "czech-anthem-domov-411"
+      ]
+    },
+    {
+      "id": "iii1-411-greedo",
+      "lemma": "Greedo! Her's me hongue!",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Gordon 以 Greedo 连 Credo（信经），其中又有 greed；hongue 可听舌头与蜂蜜或亲称。译「信贪」并保留伸舌语。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-410-411-route"
+      ]
+    },
+    {
+      "id": "iii1-411-green",
+      "lemma": "painted our town a wearing greenridinghued",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "Gordon 对读 paint the town red。科克公共博物馆藏邮筒并记自由邦将旧红邮筒刷绿。小说字面仍刷全城，邮筒史放入注；骑行绿保留 riding。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "cork-museum-postboxes-411",
+        "gordon-iii1-410-411-route"
       ]
     }
   ],
