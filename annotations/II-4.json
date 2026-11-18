@@ -3942,23 +3942,197 @@
       ]
     },
     {
+      "id": "ii4-392-hailword",
+      "lemma": "kalospintheochromatokreening",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "Gordon 从上文冰雹响声读拟声。中部 chromato- 近颜色语素，末段近 keening（哀号）。「噼彩喀啼哀」兼留声、色与哭，完整构词待考。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii4-392-393-close"
+      ]
+    },
+    {
+      "id": "ii4-392-ivy",
+      "lemma": "her ivyclad hood",
+      "kind": "translation",
+      "certainty": "proposal",
+      "text": "hood 是兜帽。常春藤覆在帽上，像覆住旧墙。正文保她的物主关系。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383"
+      ]
+    },
+    {
+      "id": "ii4-392-ocannell",
+      "lemma": "Mrs Duna O'Cannell",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "JJDA 第九稿列 Dana O’Connell 到 Duna O’Cannell 的修订。正文照底本音译，身份待考。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-draft9-392"
+      ]
+    },
+    {
+      "id": "ii4-392-tongs",
+      "lemma": "to blow his brains with",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "with 回指前面的卷发钳。头发工具突然接上开枪惯语，中文保工具和离奇用途。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383"
+      ]
+    },
+    {
+      "id": "ii4-392-newhigherland",
+      "lemma": "the heights of Newhigherland",
+      "kind": "wordplay",
+      "certainty": "uncertain",
+      "text": "higher 与 heights 重叠，拟地名也近 New Ireland。Gordon 提出不止一处地望。正文取「新高地的山头」。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii4-392-393-close"
+      ]
+    },
+    {
+      "id": "ii4-392-bristolhut",
+      "lemma": "heard the Bristolhut",
+      "kind": "allusion",
+      "certainty": "uncertain",
+      "text": "第九稿及 Joyce–Léon 校订层作 Bristolshut。Sandulescu 另读德语 Hut（帽）。《尤利西斯·冥府》葬礼路上也提到 Fun on the Bristol。正文暂作「布里斯托尔帽屋」。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "jjda-ii4-nbd13-383",
+        "sandulescu-bristolhut-392",
+        "ulysses-hades-bristol-392"
+      ]
+    },
+    {
+      "id": "ii4-392-alfred",
+      "lemma": "a purse of alfred cakes from Anne Lynch",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "Glasheen 索引将此处列入阿尔弗雷德大王条，饼可联民间烤饼故事。正文补给饼者和一袋之量，安妮·林奇身份待考。",
+      "source_ids": [
+        "joyce-fp",
+        "glasheen-alfred-392"
+      ]
+    },
+    {
+      "id": "ii4-392-shackleton",
+      "lemma": "two cuts of Shackleton's brown loaf",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "爱尔兰国家图书馆藏信函目录核到沙克尔顿家在卢肯附近经营利菲河面粉厂。此处面包可能借该姓，正文照译两片。",
+      "source_ids": [
+        "joyce-fp",
+        "nli-shackleton-mill-392"
+      ]
+    },
+    {
+      "id": "ii4-392-dilisk",
+      "lemma": "and dilisk",
+      "kind": "translation",
+      "certainty": "supported",
+      "text": "《简明阿尔斯特词典》收 dillisk 等异拼，释可食用掌状红藻。正文补入这道食物。",
+      "source_ids": [
+        "joyce-fp",
+        "nmn-ulster-dillisk-392"
+      ]
+    },
+    {
       "id": "ii4-gordon-heighland",
       "lemma": "Gordon Heighland",
       "kind": "allusion",
-      "certainty": "uncertain",
-      "text": "字形近 Gordon Highland，邻近有受难与军事语气。苏格兰步兵团的确切对应与方言词源未外核。",
+      "certainty": "proposal",
+      "text": "Gordon Heighland 近 Gordon Highlanders 军团名，又像对一位高地人喊话。上文刚喊新高地，正文作「戈登高地人」。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "jjda-ii4-l39nb-383"
+      ]
+    },
+    {
+      "id": "ii4-392-merthe",
+      "lemma": "The merthe dirther!",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Gordon 从前词听 mirth，从后词听 dearth 或削减欢笑者。正文作「乐都刹没了」，留呼声。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii4-392-393-close"
+      ]
+    },
+    {
+      "id": "ii4-392-laudabiliter",
+      "lemma": "laudabiliter",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "拉丁语副词可译「可嘉地」。词形也和惯称 Laudabiliter 的教皇文书重合。正文跟在吞吃动作后，文书互文待核。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383"
+      ]
+    },
+    {
+      "id": "ii4-392-squelch",
+      "lemma": "of woman squelch",
+      "kind": "wordplay",
+      "certainty": "uncertain",
+      "text": "与390页短句 Woman. Squash. 近声。squelch 带湿软挤压声。原句句法悬着，正文暂把湿浆接到吞吃对象。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383"
+      ]
+    },
+    {
+      "id": "ii4-393-shakeletin",
+      "lemma": "the smell of Shakeletin and scratchman",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Shakeletin 似是上页 Shackleton 的变体，也可听出 skeleton。scratchman 带抓挠动作。正文分别拟作沙刻勒汀和抓挠汉。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "nli-shackleton-mill-392"
+      ]
+    },
+    {
+      "id": "ii4-393-alkolic",
+      "lemma": "acid and alkolic",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "acid 带酸味，与 alkali 构成酸碱对读。Gordon 从 alkolic 听出 alcoholic。正文保「酒碱气」。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii4-392-393-close"
+      ]
+    },
+    {
+      "id": "ii4-393-loaf",
+      "lemma": "signs on the salt, and so now pass the loaf",
+      "kind": "structure",
+      "certainty": "proposal",
+      "text": "盐和面包接食单，传面包照应本章四老饭前传鱼。Skrabanek 另录 signs on 的爱尔兰英语用法。正文保迹象和盐的拼接。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "skrabanek-andrewmartins-392"
       ]
     },
     {
       "id": "ii4-andrew-martin-cunningham",
       "lemma": "Andrew Martin Cunningham",
       "kind": "allusion",
-      "certainty": "uncertain",
-      "text": "原文列复合人名并说可怜。与 Martin Cunningham、《尤利西斯》送葬群体的对应未外核，不当人物同一性证明。",
+      "certainty": "proposal",
+      "text": "Andrew Martin 回响 392.03 的把戏。《尤利西斯·冥府》马丁·坎宁安讲救落水者，也和布里斯托尔剧目同见该章。这里喊姓名后便叫喘气，可能还有落水一层。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "skrabanek-andrewmartins-392",
+        "ulysses-hades-bristol-392",
+        "gordon-ii4-392-393-close"
       ]
     }
   ],
