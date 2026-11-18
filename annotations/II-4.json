@@ -5501,6 +5501,185 @@
         "joyce-fp",
         "gordon-ii4-395-grace"
       ]
+    },
+    {
+      "id": "ii4-396-diversion",
+      "lemma": "a pretty thing happened of pure diversion mayhap",
+      "kind": "syntax",
+      "certainty": "proposal",
+      "text": "mayhap 给「纯为消遣」留余地。下文转入厨事、亲昵与球赛，正文留「兴许」。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383"
+      ]
+    },
+    {
+      "id": "ii4-396-flattering-hend",
+      "lemma": "his flattering hend",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Gordon 从 flattering 听出 fluttering，正文兼留讨好和颤动。Faded Page 与 JJDA 1939 作 his，Joyce–Léon 校订层作 her。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "jjda-ii4-nbd13-383",
+        "gordon-ii4-395-396-game"
+      ]
+    },
+    {
+      "id": "ii4-396-cook-porage",
+      "lemma": "some cook of corage might clip the lad on a poot of porage",
+      "kind": "wordplay",
+      "certainty": "uncertain",
+      "text": "corage 近 courage，poot 与 porage 牵出一锅粥。Gordon 听见 cook／cock，并将整个动作比作锅上扣盖。lad 可听成 lid，也保留小伙一义。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii4-395-396-game"
+      ]
+    },
+    {
+      "id": "ii4-396-duckhouse",
+      "lemma": "handshut his duckhouse",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Gordon 将 duckhouse 读作嘴，将阖口手势接到前句锅盖。正文保鸭舍与嘴相叠。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii4-395-396-game"
+      ]
+    },
+    {
+      "id": "ii4-396-joysis",
+      "lemma": "a queeleetlecree of joysis crisis",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "queeleetlecree 将细小叫声挤作一词，末尾回响 little cry。joysis 与 crisis 拍合。正文保短叫与欢喜关头。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383"
+      ]
+    },
+    {
+      "id": "ii4-396-renulited",
+      "lemma": "renulited their disunited",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "Gordon 读作《会饮》阿里斯托芬所讲两半求合，往前牵回 394.36–395.01 重合之我。Jowett 英译可核神话情节，互文仍属推断。",
+      "source_ids": [
+        "joyce-fp",
+        "plato-symposium-jowett-395",
+        "gordon-ii4-395-396-game"
+      ]
+    },
+    {
+      "id": "ii4-396-ripy-lepes",
+      "lemma": "with ripy lepes to ropy lopes",
+      "kind": "sound",
+      "certainty": "uncertain",
+      "text": "lepes／lopes 近 leaps／lopes，ripy／ropy 换元音递响。正文造「熟跳跳，绳纵纵」，具体动作待考。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383"
+      ]
+    },
+    {
+      "id": "ii4-396-aloofer",
+      "lemma": "the golden importunity of aloofer's leavetime",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "aloof 带疏离，leavetime 可读作离去之时，importunity 是再三央求。「金」与临别恳求并留。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383"
+      ]
+    },
+    {
+      "id": "ii4-396-amoricas",
+      "lemma": "as quick, is greased pigskin, Amoricas Champius",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Gordon 以 pigskin 引美国式足球，Amoricas 又近 America，词首可听见爱意。正文用「爱美利加冠军」。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii4-395-396-game"
+      ]
+    },
+    {
+      "id": "ii4-396-virilvigtoury",
+      "lemma": "aragan throust, druve the massive of virilvigtoury flshpst",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "throust、druve、flshpst 连催冲刺。virilvigtoury 似缀男子气概与胜利，正文以「阳刚凯躯」接冲刺和擦过声。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383"
+      ]
+    },
+    {
+      "id": "ii4-396-gullet",
+      "lemma": "both lines of forwards (Eburnea's down, boys!) rightjingbangshot into the goal of her gullet.",
+      "kind": "structure",
+      "certainty": "proposal",
+      "text": "Gordon 以 forwards 联系英式足球，与前页 pigskin 所唤美式足球并列。倒地呼喊与喉头球门把亲昵放进赛况。Eburnea 所指未定。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii4-395-396-game"
+      ]
+    },
+    {
+      "id": "ii4-396-alris",
+      "lemma": "Alris!",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "Gordon 从短呼听见 All rise，与次行 upright 互应。正文取「全起立」。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii4-395-396-game"
+      ]
+    },
+    {
+      "id": "ii4-396-upright",
+      "lemma": "upright and add them! And plays be honest!",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "upright 是站直，也可指球门立柱。add 可引向合计分数。正文把诚实与公平比赛合在口令里。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii4-395-396-game"
+      ]
+    },
+    {
+      "id": "ii4-396-manowoman",
+      "lemma": "as on manowoman do another",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Gordon 读到男人、女人和军舰 man-of-war 叠合。正文用「男船女船」，互相收拢的动作留在前句。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii4-395-396-game"
+      ]
+    },
+    {
+      "id": "ii4-396-amot",
+      "lemma": "A mot for amot.",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "法语 mot 是词，Gordon 也从英语口语听出女子意味。正文用「一词换一妞」交叉保留。此说据 Gordon，本轮未落实他所指《尤利西斯》位置。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii4-395-396-game"
+      ]
+    },
+    {
+      "id": "ii4-396-comong",
+      "lemma": "Comong, meng, and douh!",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "句子可听成催伙计动手，也可喊给球员。前音拉长，尾音骤止。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii4-395-396-game"
+      ]
     }
   ]
 }
