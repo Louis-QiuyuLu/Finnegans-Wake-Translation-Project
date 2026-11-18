@@ -9598,6 +9598,192 @@
         "jjda-ii3-l39me-354",
         "gordon-ii3b-353"
       ]
+    },
+    {
+      "id": "n-ii3-355-pingers",
+      "lemma": "The pump and pipe pingers are ideally reconstituted.",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "泵与管先响起 p 音，pingers 又像 fingers。理想状态或适当复原，先保器件重装与手指叮声。",
+      "source_ids": [
+        "jjda-ii3-l39me-354",
+        "gordon-ii3b-353"
+      ]
+    },
+    {
+      "id": "n-ii3-355-peterpacked",
+      "lemma": "The putther and bowls are peterpacked up.",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "putther 近 pother（嘈嚷），碗钵确实收起。Gordon 提到彼得·派珀绕口令，但其引词 peterpecked 有异，本项目与 JJDA 1939 均作 peterpacked。",
+      "source_ids": [
+        "jjda-ii3-l39me-354",
+        "gordon-ii3b-353",
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "n-ii3-355-presents",
+      "lemma": "All the presents are determining as regards for the future the howabouts of their past absences",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "presents 对 absences，倒接 future 和 past。人今日在场，旧事仍问何地、如何。中文用「在场诸位」兼留现在。",
+      "source_ids": [
+        "jjda-ii3-l39me-354",
+        "gordon-ii3b-353"
+      ]
+    },
+    {
+      "id": "n-ii3-355-senses",
+      "lemma": "which they might see on at hearing could they once smell of tastes from touch.",
+      "kind": "syntax",
+      "certainty": "proposal",
+      "text": "倒装表条件。原句让看从听出，让闻味从触出，中文沿顺序保持交叉，保 might 的「兴许」。",
+      "source_ids": [
+        "jjda-ii3-l39me-354",
+        "gordon-ii3b-353"
+      ]
+    },
+    {
+      "id": "n-ii3-355-values",
+      "lemma": "To ought find a values for. The must overlistingness.",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "语法故意残缺，ought 既像应当又可近 nought，values 像解数值或求价值。listing 同时挨着列举和 listening，译作并列短句。",
+      "source_ids": [
+        "jjda-ii3-l39me-354",
+        "gordon-ii3b-353"
+      ]
+    },
+    {
+      "id": "n-ii3-355-exad",
+      "lemma": "When ex what is ungiven. As ad where. Stillhead. Blunk.",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "ex、ad 拉开从何而出与往何而去。末两词可近静止头部、空白或暗掉；译文保急停及钝音。",
+      "source_ids": [
+        "jjda-ii3-l39me-354",
+        "gordon-ii3b-353"
+      ]
+    },
+    {
+      "id": "n-ii3-355-bud",
+      "lemma": "Shutmup. And bud did down well right.",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "bud 接354页嫩芽与巴特叠写。第七稿作 doom，1939作 down。原句把 down／well／right 接在短拍里，译字保往下及判断。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "jjda-ii3-mfd7-355"
+      ]
+    },
+    {
+      "id": "n-ii3-355-glass",
+      "lemma": "if he sung dumb in his glass darkly speech lit face to face on allaround",
+      "kind": "allusion",
+      "certainty": "supported",
+      "text": "英王钦定本《哥林多前书》13:12 先说暗中看镜像，后说面对面。小说在两端插入哑唱与话亮，glass 亦可借前场酒杯读。本译保杯、镜及脸照脸。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "bible-kjv-1cor13-355",
+        "gordon-ii3b-353"
+      ]
+    },
+    {
+      "id": "n-ii3-355-voices",
+      "lemma": "Vociferagitant. Viceversounding.",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "呼叫与鼓动挤作一个动势，反方向与响声再合成另一词。两句仍各自收断。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "jjda-ii3-mfd7-355"
+      ]
+    },
+    {
+      "id": "n-ii3-355-french",
+      "lemma": "Abdul Abulbul Amir or Ivan Slavansky Slavar",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "歌名见 Percy French 曲目，底本用 or 并列阿卜杜勒与伊万。译文保该处 Slavansky Slavar 的拟姓，曲中不同名字不混进正文。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "loc-percy-french-355",
+        "jjda-ii3-mfd7-355"
+      ]
+    },
+    {
+      "id": "n-ii3-355-confusalem",
+      "lemma": "In alldconfusalem.",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "confusion 缠上 Jerusalem，既满场混乱又近城名。中文试用「混撒冷」。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "gordon-ii3b-353"
+      ]
+    },
+    {
+      "id": "n-ii3-355-guilt",
+      "lemma": "the major guiltfeather pertained it was Hercushiccups' care to educe",
+      "kind": "wordplay",
+      "certainty": "supported",
+      "text": "第七稿可见 Hegesippus 改为 Hercushiccups。guiltfeather 让罪、父亲与羽毛纠缠，末动词有抽出之意。正文保拟名打嗝声。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "jjda-ii3-mfd7-355",
+        "gordon-ii3b-353"
+      ]
+    },
+    {
+      "id": "n-ii3-355-beauty",
+      "lemma": "Beauty's bath she's bound to bind beholders",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "《撒母耳记下》11章大卫看见拔示巴沐浴。Beauty’s bath 与 she 连声可听出人名，后边又重复 bound、bind。译保浴、音名和绊住。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "usccb-bathsheba-355",
+        "gordon-ii3b-353"
+      ]
+    },
+    {
+      "id": "n-ii3-355-pride",
+      "lemma": "pride, his purge, has place appoint in penance and the law's own libel lifts and lames the low with the lofty",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "第七稿仍作大写 Pride，英国议会档案可核1648年普赖德清洗。此前沐浴之后还有拿单与大卫的罪罚，同见《撒母耳记下》12章。两路均保为上下文读法。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "jjda-ii3-mfd7-355",
+        "parliament-pride-purge-355",
+        "usccb-nathan-355",
+        "gordon-ii3b-353"
+      ]
+    },
+    {
+      "id": "n-ii3-355-hunt",
+      "lemma": "the Hersy Hunt they harrow the hill",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Hersy 可闻 heresy，也像 horsey，打猎带出宗教审查。三个 from 都许人去问从哪里赶开；中文重复「从里头」。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "jjda-ii3-mfd7-355",
+        "gordon-ii3b-353"
+      ]
+    },
+    {
+      "id": "n-ii3-355-bosom",
+      "lemma": "Nightclothesed, arooned, the conquerods sway. After their battle thy fair bosom.",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "夜衣、战后和怀抱转成短拍，conquerods 保征服、棒杖和摇荡。Gordon 将 arooned 并爱尔兰语爱称读，正文暂保音。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "jjda-ii3-mfd7-355",
+        "gordon-ii3b-353"
+      ]
     }
   ],
   "fw-ii3-357-01": [
