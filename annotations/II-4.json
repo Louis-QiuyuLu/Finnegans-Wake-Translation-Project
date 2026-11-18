@@ -4351,6 +4351,207 @@
         "joyce-fp",
         "jjda-ii4-l39nb-383"
       ]
+    },
+    {
+      "id": "ii4-393-beautfour",
+      "lemma": "soldpowder and all, the beautfour sisters",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "beautfour 交揉 beautiful 与 four，接上文四位姊妹先生。正文作四美姐妹。soldpowder 可听卖粉与妆粉，暂并写。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "gordon-ii4-393-bells"
+      ]
+    },
+    {
+      "id": "ii4-393-mudhen",
+      "lemma": "her mudhen republican name",
+      "kind": "wordplay",
+      "certainty": "uncertain",
+      "text": "mudhen 有水鸟之意，与 republican 拼出国名般的称号。正文保水鸡与共和国，具体人名未定。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383"
+      ]
+    },
+    {
+      "id": "ii4-393-alum",
+      "lemma": "from alum and oves",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "alum 有明矾义，oves 也可听卵与羊。Gordon 从字首另听见 alpha 与 omega。正文保明矾与卵羊，字母读法留注。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii4-393-bells",
+        "jjda-ii4-l39nb-383"
+      ]
+    },
+    {
+      "id": "ii4-393-under",
+      "lemma": "getting up from under",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "正文先保从下方起来。Gordon 结合后面的笑翠鸟，听出澳大利亚别名 Down Under 的回声。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii4-393-bells",
+        "australian-museum-kookaburra-393"
+      ]
+    },
+    {
+      "id": "ii4-393-garlands",
+      "lemma": "with all the worries awake in their hair",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "人还未起定，发间忧愁已醒。Gordon 又把前面的花环连到拳赛荣誉。正文保花环与醒来的忧愁。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "gordon-ii4-393-bells"
+      ]
+    },
+    {
+      "id": "ii4-393-birdbell",
+      "lemma": "the kookaburra bell ringring all wrong inside of them",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "笑翠鸟叫声像笑。Gordon 另听拳赛开场铃及挨拳后耳内作响。中文用「叮铃铃」保重复和身体内的错响。",
+      "source_ids": [
+        "joyce-fp",
+        "australian-museum-kookaburra-393",
+        "gordon-ii4-393-bells"
+      ]
+    },
+    {
+      "id": "ii4-393-loafs",
+      "lemma": "you lazy loafs!",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "loafs 叫懒人，也近 loaf（面包），承接 393.02–04 传面包。正文用「懒面包」喊人。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383"
+      ]
+    },
+    {
+      "id": "ii4-393-shandon",
+      "lemma": "their poor old Shandon bellbox",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "科克圣安妮教堂以尚登钟著称。bellbox 既可唤起钟楼，也可接上一句在身体内响，故留「钟匣」。",
+      "source_ids": [
+        "joyce-fp",
+        "cork-shandon-bells",
+        "mink-grid-bells-393",
+        "gordon-ii4-393-bells"
+      ]
+    },
+    {
+      "id": "ii4-393-dthclang",
+      "lemma": "the dthclangavore",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "clang 像金属撞击。Gordon 还听出 dth 所带死意。正文写「死当啷」，接几处乱铃和惊惧。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii4-393-bells"
+      ]
+    },
+    {
+      "id": "ii4-393-fisterman",
+      "lemma": "knockneeghs bumpsed by the fisterman's straights",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "可听见碰响的膝盖、奈湖和渔夫。Gordon 又听 fist 与直拳。Moore 诗里，奈湖渔人看见水下的圆塔。正文把膝响、拳手和渔夫揉在一起。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii4-393-bells",
+        "mink-grid-bells-393",
+        "moore-let-erin-393"
+      ]
+    },
+    {
+      "id": "ii4-393-ys",
+      "lemma": "(ys! ys!)",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "Mink 指向布列塔尼沉城伊斯。传说中城沉后犹有钟声。正文保两声呼叫，或也近 yes，后者留待考。",
+      "source_ids": [
+        "joyce-fp",
+        "mink-grid-bells-393",
+        "nga-city-of-ys-393"
+      ]
+    },
+    {
+      "id": "ii4-393-mistletoes",
+      "lemma": "on their mistletoes",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "on their toes 有踮脚、警觉的读法，词内还叠 mistletoe（槲寄生）。中文保两层。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii4-393-bells",
+        "jjda-ii4-l39nb-383"
+      ]
+    },
+    {
+      "id": "ii4-393-transton",
+      "lemma": "the Transton Postscript",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "Mink 联到 Boston Transcript，Gordon 又读作信件附言与跨海投递。正文用「附记报」并写报纸与附言，所指是否专名待考。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii4-393-bells",
+        "mink-grid-bells-393"
+      ]
+    },
+    {
+      "id": "ii4-393-ear-pillow",
+      "lemma": "their oerkussens under their armsaxters",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Sandulescu 从前词读 Ohr（耳）及吻，后词读 Achsel（腋）。耳枕也近荷兰语枕头构词。中文以「耳枕吻」让物件和声音相接。",
+      "source_ids": [
+        "joyce-fp",
+        "sandulescu-german-bells-393",
+        "jjda-ii4-l39nb-383"
+      ]
+    },
+    {
+      "id": "ii4-393-schooler",
+      "lemma": "all puddled and mythified, the way the wind wheeled the schooler round",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "puddled 有泥水，mythified 又把人写进神话。schooler 兼有学校语感，近 schooner（帆船）。正文暂写学童帆船。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383"
+      ]
+    },
+    {
+      "id": "ii4-393-gastspiels",
+      "lemma": "rusten, from playing their gastspiels",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Gordon 听休息、生锈及福音诵词。Sandulescu 以德语 Gastspiel（客演）对读。正文用「客串福音戏」保演与祷两层。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii4-393-bells",
+        "sandulescu-german-bells-393"
+      ]
+    },
+    {
+      "id": "ii4-393-sleep-crossing",
+      "lemma": "crossing their sleep by the shocking silence",
+      "kind": "syntax",
+      "certainty": "proposal",
+      "text": "Gordon 联想到祷告后画十字。正文先保穿过睡梦和会惊人的静。祷告含意留在注里。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii4-393-bells"
+      ]
     }
   ],
   "fw-ii4-395-01": [
