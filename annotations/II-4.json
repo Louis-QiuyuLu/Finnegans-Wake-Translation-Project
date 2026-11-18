@@ -4896,6 +4896,191 @@
         "joyce-fp",
         "jjda-ii4-l39nb-383"
       ]
+    },
+    {
+      "id": "ii4-394-passion",
+      "lemma": "the subjects being their passion grand",
+      "kind": "syntax",
+      "certainty": "proposal",
+      "text": "subjects 引出两则叙事及公园恶作剧，grand 倒置，带一层夸口的热烈。译文先列主题，再照原序铺开。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383"
+      ]
+    },
+    {
+      "id": "ii4-394-cow",
+      "lemma": "that one fresh from the cow",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Gordon 同听鲜奶与新鲜传闻，又听成从马嘴亲闻的俗语变体。正文用「从母牛嘴里挤出来」保两路。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii4-394-passion"
+      ]
+    },
+    {
+      "id": "ii4-394-aithne",
+      "lemma": "Aithne Meithne married a mailde",
+      "kind": "wordplay",
+      "certainty": "uncertain",
+      "text": "校订转录作 Eithne Meithne。mailde 近 maid，也留 mail 的拼法，正文取「少邮女」保这道岔。哪则婚事待考。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "jjda-ii4-nbd13-383"
+      ]
+    },
+    {
+      "id": "ii4-394-saga",
+      "lemma": "Engrvakon saga abooth a gooth a gev a gotheny egg",
+      "kind": "wordplay",
+      "certainty": "uncertain",
+      "text": "底本 Engrvakon 对校订层 Engrvakar。abooth、gooth、gev 近 about、goose、gave。正文循拼音保篇名和连声，鹅给蛋，不替换成某部已知萨迦。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "jjda-ii4-nbd13-383"
+      ]
+    },
+    {
+      "id": "ii4-394-park",
+      "lemma": "the parkside pranks of quality queens",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "park 与 pranks 起声呼应，quality 接贵族身份。正文保公园边、恶作剧与多位女王。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383"
+      ]
+    },
+    {
+      "id": "ii4-394-cat",
+      "lemma": "katte efter kinne",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "Atherton 线索可核到《皆大欢喜》三幕二场，试金石仿作把猫循其性和罗莎琳并排。正文取猫依猫性，也接本段猫贪牛乳的读法。",
+      "source_ids": [
+        "joyce-fp",
+        "folger-as-you-like-it-cat-394",
+        "gordon-ii4-394-passion"
+      ]
+    },
+    {
+      "id": "ii4-394-earl",
+      "lemma": "Earl Hoovedsoon's choosing",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "Mink 分行索引将拟伯爵名与 Howth 并列。正文保音和挑选动作，具体人物待考。",
+      "source_ids": [
+        "joyce-fp",
+        "mink-grid-bells-393",
+        "boldereff-ii4-huber-394"
+      ]
+    },
+    {
+      "id": "ii4-394-huber",
+      "lemma": "Huber and Harman",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "Boldereff 词注联系传说人物 Heber 与 Heremon。正文保留两个拟名，人物对应仍待考。",
+      "source_ids": [
+        "joyce-fp",
+        "boldereff-ii4-huber-394"
+      ]
+    },
+    {
+      "id": "ii4-394-orhowwhen",
+      "lemma": "orhowwhen theeuponthus (chchch!)",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "或、怎样、何时、于是、如此挤在一起，括号再打入三声。正文保黏连和打断。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383"
+      ]
+    },
+    {
+      "id": "ii4-394-eyesolt",
+      "lemma": "eysolt of binnoculises",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "eysolt 近伊索尔德又有 eye，binnoculises 近 binoculars。中文「伊眸索尔德」夹眼在名里，接双目镜。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383"
+      ]
+    },
+    {
+      "id": "ii4-394-egotum",
+      "lemma": "memostinmust egotum",
+      "kind": "wordplay",
+      "certainty": "uncertain",
+      "text": "me、most、inmost、must 和 ego 的自我与极距叠响。中文保最里头及非我不可。拟拉丁尾音留在原文。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383"
+      ]
+    },
+    {
+      "id": "ii4-394-deprofundity",
+      "lemma": "sabcunsciously senses upers the deprofundity of multimathematical immaterialities",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "sabcunsciously 近 subconsciously，upers 与深底叠纵向，deprofundity 近 de profundis。中文用潜下、感上和深底，存多重数理与非物质。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383"
+      ]
+    },
+    {
+      "id": "ii4-394-allimmanence",
+      "lemma": "the allimmanence of that which Itself is Itself Alone",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "all 与 immanence 拼在一起。Gordon 读为形而上学命题，并提出神学联想。正文重复它与自身，保内在与外显之间的关系。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii4-394-passion",
+        "jjda-ii4-l39nb-383"
+      ]
+    },
+    {
+      "id": "ii4-394-caller",
+      "lemma": "(hear, O hear, Caller Errin!)",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "Gordon 听见无线电呼号。Caller Errin 又近苏格兰曲名 Caller Herrin’，馆藏歌集保存卖鱼呼声及钟乐线索。正文取呼叫爱尔兰。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii4-394-passion",
+        "nls-caller-herrin-394",
+        "boldereff-ii4-huber-394"
+      ]
+    },
+    {
+      "id": "ii4-394-bodies",
+      "lemma": "disunited solod, likeward and gushious bodies",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Gordon 兼听 solid 与凝乳，在喷涌后接下页乳清。正文保分散、凝团和喷溅，相向为拟词 likeward 的暂读。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii4-394-passion",
+        "jjda-ii4-l39nb-383"
+      ]
+    },
+    {
+      "id": "ii4-394-intuitions",
+      "lemma": "perilwhitened passionpanting pugnoplangent intuitions of reunited",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "三串 p 音叠出危险、惨白、情喘和带拳击声的哀鸣。原句在 reunited 后翻页，所接名词在 395.01。中文保跨页定语。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii4-394-passion",
+        "jjda-ii4-l39nb-383"
+      ]
     }
   ],
   "fw-ii4-395-01": [
