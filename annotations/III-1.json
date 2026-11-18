@@ -1750,11 +1750,14 @@
       "id": "iii1-solvitur-palumballando",
       "lemma": "Solvitur palumballando",
       "kind": "wordplay",
-      "text": "词形可使人想到 solvitur、行走与鸽子的声音。旧注引拉丁格言并断定复合语源，尚缺外证；译文只保留行走解难这一试读。",
+      "text": "Carroll 1895年《乌龟对阿基里斯说了什么》见格言 solvitur ambulando。Lewis 与 Short 释 ambulo 为行走、palumbes 为林鸽。拟词可把鸽脚移入行走解题，亦回照鸽派和科伦巴。译作「鸽步而解」，尚无证据确定乔伊斯经由 Carroll 取此格言。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "carroll-solvitur-409",
+        "lewis-short-palumbes-409",
+        "lewis-short-ambulo-409"
       ],
-      "certainty": "uncertain"
+      "certainty": "proposal"
     },
     {
       "id": "iii1-pantokreator",
@@ -2235,6 +2238,187 @@
         "joyce-fp",
         "jjda-iii1-l39pa-403",
         "gordon-iii1-408-409-threshold"
+      ]
+    },
+    {
+      "id": "iii1-409-churchmode",
+      "lemma": "with a voice pure as a churchmode, in echo rightdainty",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "教会调式与回音先定音色。1928年第四套校样只有回音一层；定稿才添教会调式。译文分开音质与回响。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "jjda-iii1-pad11-403"
+      ]
+    },
+    {
+      "id": "iii1-409-catlick",
+      "lemma": "catlick tug at his cocomoss candylock",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "catlick 兼听 cat lick 与 Catholic，扯鬈发动作也有舔理意味。译取猫舐，教会调式已经邻接宗教音。椰苔糖鬈暂依词形。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-409-answer"
+      ]
+    },
+    {
+      "id": "iii1-409-curlyflower",
+      "lemma": "his cabbageous brain's curlyflower",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "cabbageous 给脑袋添甘蓝，curlyflower 兼鬈发、花与 cauliflower；译用鬈花菜延续卷发与甘蓝。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403"
+      ]
+    },
+    {
+      "id": "iii1-409-vocalise",
+      "lemma": "Athiacaro! Comb his tar odd gee sing your mower O meeow? Greet thee Good?",
+      "kind": "sound",
+      "certainty": "uncertain",
+      "text": "Gordon 将长问读作逐渐升高的练声。译保留前半试口音，以及 mower／meeow 的呼唤与猫声；Athiacaro 的地名、语言叠音暂待核。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-409-answer"
+      ]
+    },
+    {
+      "id": "iii1-409-columbuses",
+      "lemma": "How are them columbuses! Lard have mustard on them!",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Gordon 一读鸽派与猪油芥末，一读脚茧与芥末浴；Lord have mercy 的祷句也粘连 lard／mustard。鸽伦布保留 Columbus 的字形痕，脚茧一读入注。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-409-answer"
+      ]
+    },
+    {
+      "id": "iii1-409-knees",
+      "lemma": "Hobos hornknees and the corveeture of my spine. Poumeerme!",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "硬膝与脊梁弯接疲倦，corveeture 在 curvature 之外似叠法语 corvée（苦役）；Poumeerme 又近 poor me。译以又弯又苦接自怜。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-409-answer"
+      ]
+    },
+    {
+      "id": "iii1-409-dairy",
+      "lemma": "My heaviest crux and dairy lot it is",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "crux 是十字与难处；dairy 把跑邮差和清早送奶并照。Gordon 同时听见担十字架，未定这些动作逐一对应苦路。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-409-answer"
+      ]
+    },
+    {
+      "id": "iii1-409-board",
+      "lemma": "with a bed as hard as the thinkamuddles of the Greeks and a board as bare as a Roman altar",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "bed／board 连食宿，board 又能看成饭桌。thinkamuddles 把思辨搅成结。译保留床硬、桌空及希腊与罗马的对称。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-409-answer"
+      ]
+    },
+    {
+      "id": "iii1-409-relief",
+      "lemma": "rabbited kitchens and relief porridgers",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "rabbited 见兔，porridgers 近 porridge 与 porringer。Gordon 连教区济贫供粥，译留厨房与救济粥碗，份量未定。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-409-answer"
+      ]
+    },
+    {
+      "id": "iii1-409-dam",
+      "lemma": "a very few fortnichts since I was meeting on the Thinker's Dam",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "fortnichts 近 fortnights，是以两周为单位。Thinker’s Dam 还可听 tinker’s dam 或 tinker’s damn。译用「双星期」「思想匠坝」。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403"
+      ]
+    },
+    {
+      "id": "iii1-409-mac",
+      "lemma": "MacBlacks—I think their names is MacBlakes—from the Headfire Clump",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "保留一名错记再改。Gordon 将 MacBlakes 联想到 William Blake，又将 Headfire Clump 连到 Hellfire Club。都柏林山上确有该遗址，材料未证书中人物身分。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-409-answer",
+        "planning-hellfire-club-409"
+      ]
+    },
+    {
+      "id": "iii1-409-grace",
+      "lemma": "no five hour factory life with insufficient emollient and industrial disabled for them that day o'gratises.",
+      "kind": "syntax",
+      "certainty": "uncertain",
+      "text": "见证作 five hour，无 week。保留否定、五小时、润剂不足、工伤残废与白给一天。Gordon 听出 days of grace；各项辖属不稳，译用短节并列，未替原句补定工时制度。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-409-answer"
+      ]
+    },
+    {
+      "id": "iii1-409-prophet",
+      "lemma": "Hagios Colleenkiller's prophecies",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "Adomnán《圣科伦巴传》卷一记诸预言。Whetstone 在论文第153页将拟名与 Colmcille 相连；校样写 Columbkiller。正文留 colleen（姑娘）与 killer 的刺耳改形。未核定这句灾候见于哪条预言。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "jjda-iii1-pad11-403",
+        "whetstone-shaun-prophecy-409",
+        "celt-columba-prophecies-409"
+      ]
+    },
+    {
+      "id": "iii1-409-sabotag",
+      "lemma": "After suns and moons, dews and wettings, thunders and fires, comes sabotag.",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "按两两列项可依次听一周的 Sun、Mon、Tues、Wed、Thurs、Fri；sabotag 同时近 sabotage 与 Samstag 的周六尾声。正文按天象列词，末尾译「破坏日」；星期读法仍属推测。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-409-answer"
+      ]
+    },
+    {
+      "id": "iii1-409-adie",
+      "lemma": "Tilvido! Adie!",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "Gordon 将前声读作「直到再见你」，后声近告别的 adieu 并叠 die。译「待见！阿地哀！」保留回头与哀音。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-409-answer"
       ]
     }
   ],
