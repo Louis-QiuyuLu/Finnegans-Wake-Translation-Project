@@ -6901,6 +6901,214 @@
         "jjda-ii3-l39md-338",
         "duke-milton-paradise-lost-343"
       ]
+    },
+    {
+      "id": "ii3-344-soldier",
+      "lemma": "with a pique at his cue and a tyr in his eye and a bond of his back and a croak in his cry",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "矛尖、提示、眼泪、背箍、嘶哭排成四组，pique 和 cue 同音字母 P、Q。正文以动作和声响接清。",
+      "source_ids": [
+        "gordon-ii3-344",
+        "jjda-ii3-l39md-338"
+      ]
+    },
+    {
+      "id": "ii3-344-sorrows",
+      "lemma": "song of sorrowmon",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "Gordon 从拟语听到《以赛亚书》53:3 多忧多苦之人，也可听所罗门。译「苦人所罗门的歌」让两声互见。",
+      "source_ids": [
+        "gordon-ii3-344",
+        "kjv-isaiah-sorrows-344"
+      ]
+    },
+    {
+      "id": "ii3-344-sheep",
+      "lemma": "goatheye and sheepskeer",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "Gordon 听见分辨山羊绵羊的套语。《马太福音》25:32 有分羊比喻，小说另造眼和惊声。",
+      "source_ids": [
+        "gordon-ii3-344",
+        "kjv-matthew-sheep-344"
+      ]
+    },
+    {
+      "id": "ii3-344-raid",
+      "lemma": "the cawraidd's blow",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "cow raid 与 coward 可同时听到，译「抢牛怯汉」，呼应后面 cowruads。",
+      "source_ids": [
+        "gordon-ii3-344",
+        "jjda-ii3-l39md-338"
+      ]
+    },
+    {
+      "id": "ii3-344-knuckles",
+      "lemma": "scimmianised twinge in acknuckledownedgment",
+      "kind": "wordplay",
+      "certainty": "uncertain",
+      "text": "前词可近猿 simian 与暹罗连体双生；后词将关节、屈服揉进承认。读为抽动及屈曲，仍不指定身体成因。",
+      "source_ids": [
+        "gordon-ii3-344",
+        "jjda-ii3-l39md-338"
+      ]
+    },
+    {
+      "id": "ii3-344-uniform",
+      "lemma": "he changecors induniforms",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "改道与换制服两义同在。颜色按原序保绿脸、灰白发、蓝眼变褐；衣物层次及礼服、盥洗语的叠义仍待核。",
+      "source_ids": [
+        "gordon-ii3-344",
+        "jjda-ii3-l39md-338"
+      ]
+    },
+    {
+      "id": "ii3-344-ship",
+      "lemma": "in his oneship fetch along within hail that tourrible tall",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "oneship 与呼船范围相应，tall 又可听 tail，身长和长尾并存，未将此人与先前船长等同。",
+      "source_ids": [
+        "gordon-ii3-344",
+        "jjda-ii3-l39md-338"
+      ]
+    },
+    {
+      "id": "ii3-344-pelts",
+      "lemma": "lugging up and laiding down his livepelts",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "提放是反复动作，pelt 可作皮、旧衣，Gordon 也听裤腰语境。译「活皮活裤」，未认定衣物形制。",
+      "source_ids": [
+        "gordon-ii3-344",
+        "jjda-ii3-l39md-338"
+      ]
+    },
+    {
+      "id": "ii3-344-manure",
+      "lemma": "by manurevring in open ordure to renewmurature",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "maneuver 与 manure 重叠，又入排泄、再肥与报酬近声。中文用「屎驶、屎肥」写动作和污物的重叠。",
+      "source_ids": [
+        "gordon-ii3-344",
+        "jjda-ii3-l39md-338"
+      ]
+    },
+    {
+      "id": "ii3-344-lead",
+      "lemma": "the prize if from lead or alimoney",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "lead 近铅子，alimoney 挨 alimony，又露钱声。两种可能奖赏维持对举。",
+      "source_ids": [
+        "gordon-ii3-344",
+        "jjda-ii3-l39md-338"
+      ]
+    },
+    {
+      "id": "ii3-344-clouds",
+      "lemma": "the veereyed lights of the stormtrooping clouds",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "云层与冲锋队交叠，闪电像眼光偏转。领起下文斧光与盾阵。",
+      "source_ids": [
+        "gordon-ii3-344",
+        "jjda-ii3-l39md-338"
+      ]
+    },
+    {
+      "id": "ii3-344-axes",
+      "lemma": "the sheenflare of the battleaxes of the heroim",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "Gordon 指向拜伦《西拿基立的毁灭》开篇兵器映光；彼诗写枪矛如海上星，本段仍是战斧。",
+      "source_ids": [
+        "gordon-ii3-344",
+        "toronto-byron-sennacherib-344"
+      ]
+    },
+    {
+      "id": "ii3-344-seraphim",
+      "lemma": "the bitteraccents of the sorafim",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "炽天使 seraphim 被 sorrow 或 suffering 声染暗，承接战争悲鸣。正文留「苦炽天使」，暂不指固定经句。",
+      "source_ids": [
+        "gordon-ii3-344",
+        "jjda-ii3-l39md-338"
+      ]
+    },
+    {
+      "id": "ii3-344-peter",
+      "lemma": "like Peder the Greste",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "拟名近 Peter the Great，又带醉腔与臭气邻词。译「格烈斯特彼得」，不替其补一项历史行动。",
+      "source_ids": [
+        "jjda-ii3-l39md-338"
+      ]
+    },
+    {
+      "id": "ii3-344-feet",
+      "lemma": "me marrues me shkewers me gnaas me fiet, tob tob tob",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "由胳膊、肩、膝到脚渐次落下，尾声三步。让四处称呼紧接三次足音。",
+      "source_ids": [
+        "gordon-ii3-344",
+        "jjda-ii3-l39md-338"
+      ]
+    },
+    {
+      "id": "ii3-344-mercy",
+      "lemma": "Clummensy if ever misused, must used you's now",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "clumsy 与 clemency 近贴，还在呼唤脚步。译「笨脚慈悲」，保心软与使用双脚的连贯。",
+      "source_ids": [
+        "gordon-ii3-344",
+        "jjda-ii3-l39md-338"
+      ]
+    },
+    {
+      "id": "ii3-344-deer",
+      "lemma": "our Deer Dirouchy",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Deer 兼 dear 与鹿，Gordon 听到亲爱、脏、都柏林三层。译「亲亲脏都柏鹿」，保爱称、地点声与动物。",
+      "source_ids": [
+        "gordon-ii3-344",
+        "jjda-ii3-l39md-338"
+      ]
+    },
+    {
+      "id": "ii3-344-saur",
+      "lemma": "the Saur of all the Haurousians",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "沙皇套衔改为拟蜥蜴声，与前段长尾和兽名连响。译「全俄罗兽人的沙蜥」，未定一种怪物身份。",
+      "source_ids": [
+        "gordon-ii3-344",
+        "jjda-ii3-l39md-338"
+      ]
+    },
+    {
+      "id": "ii3-344-boss",
+      "lemma": "rueckenased the fates of a bosser",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "拟词近认出命数，bosser 可听主儿或盾心凸饰。译把两样都摆出，未裁定人物与自己同一。",
+      "source_ids": [
+        "gordon-ii3-344",
+        "jjda-ii3-l39md-338"
+      ]
     }
   ],
   "fw-ii3-345-01": [
@@ -6962,6 +7170,17 @@
       "text": "该呼号在酒杯、饮用之前，可提议进餐祝辞与Boniface的回声。意大利语原句和语法本轮未核，正文先留祝饮语气。",
       "source_ids": [
         "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii3-344-prayers",
+      "lemma": "my Irmenial hairmaierians ammongled his Gospolis fomiliours",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "Gordon 听前者为万福玛利亚，后者近俄语求主垂怜式祷语。后者未核礼仪来源，译留戈斯波利祷声，结尾只保做不下去的断句。",
+      "source_ids": [
+        "gordon-ii3-344",
+        "jjda-ii3-l39md-338"
       ]
     }
   ],
