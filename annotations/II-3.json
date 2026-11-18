@@ -11807,9 +11807,11 @@
       "lemma": "Kinahaun",
       "kind": "allusion",
       "certainty": "uncertain",
-      "text": "原文说be asservent to Kinahaun，译文保留人名。都柏林威士忌商的家族、品牌及厂址均未外核，暂撤确定商史。",
+      "text": "1870年《经济学人》原刊广告可核 Kinahan’s LL Whisky 品名。Kinahaun 可指向该姓或酒名；asservent 仍带服侍或断言两声。正文保人名，具体商家指涉存疑。",
       "source_ids": [
-        "joyce-fp"
+        "jjda-ii3-l39mf-355",
+        "economist-kinahan-364",
+        "gordon-ii3b-353"
       ]
     },
     {
@@ -11817,9 +11819,10 @@
       "lemma": "Registower",
       "kind": "wordplay",
       "certainty": "uncertain",
-      "text": "Registower近Registrar、tower，旁有tribute、city与hall。可留登记与塔的声形，不确定是哪座都柏林官署。",
+      "text": "Registower 混同登记官与塔，旁有征税、市厅；正文作「掌征税的登籍塔」。具体官署和 Analbe 所指均待核。",
       "source_ids": [
-        "joyce-fp"
+        "jjda-ii3-l39mf-355",
+        "gordon-ii3b-353"
       ]
     },
     {
@@ -11837,9 +11840,11 @@
       "lemma": "Tunpother",
       "kind": "wordplay",
       "certainty": "uncertain",
-      "text": "tun、pother是可比较的组成；附近有prison和plotch。正文以桶与喧嚣试读，不能据此扩写酒客全套动作。",
+      "text": "tun 可作大桶，pother 是闹声。第七稿作 Punpother；plotch 又似闷响或 plot，正文留桶、牢、响声，具体语源待查。",
       "source_ids": [
-        "joyce-fp"
+        "jjda-ii3-l39mf-355",
+        "jjda-ii3-mfd7-355",
+        "gordon-ii3b-353"
       ]
     },
     {
@@ -12035,6 +12040,217 @@
       "source_ids": [
         "jjda-ii3-l39mf-355",
         "jjda-ii3-mfd7-355"
+      ]
+    },
+    {
+      "id": "n-ii3-364-witness",
+      "lemma": "The rebald danger with they who would bare whiteness against me",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "bare whiteness 与 bear witness 互响，露白与作证同句。rebald 也近 ribald。正文保粗鄙、露白及作证，不增具体案情。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "gordon-ii3b-353"
+      ]
+    },
+    {
+      "id": "n-ii3-364-maligns",
+      "lemma": "He can tell such as story to the Twelfth Maligns",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "Gordon 听 Tell it to the Marines，回话表示不信；Maligns 又有毁谤。正文以兵团留口头语的兵种影子。数字十二似陪审人数，仍属读法。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "gordon-ii3b-353"
+      ]
+    },
+    {
+      "id": "n-ii3-364-nurse",
+      "lemma": "my first was a nurssmaid and her fellower's a willbe perambulatrix",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "nurssmaid 是保姆声形。perambulatrix 兼走来走去与童车 perambulator 的联想，和 fellower 的跟从相连。正文保两人及将来时。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "gordon-ii3b-353"
+      ]
+    },
+    {
+      "id": "n-ii3-364-mail",
+      "lemma": "twingty to twangty too thews and leathermail coatschemes",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "数词先拧后锵，近二十到二十二；也可读作其他数字串。thews 是筋力，mail 同响锁甲和邮递，下句明有 post。正文不把这些确定为外套数。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "gordon-ii3b-353"
+      ]
+    },
+    {
+      "id": "n-ii3-364-parcel",
+      "lemma": "the post puzzles deparkment with larch parchels' of presents for future branch offercings",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "deparkment 有 department 与 park，larch／large、parchels／parcels 让树木从大包件伸出枝梢。第七稿附近有 past，现行正文用 post。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "jjda-ii3-mfd7-355"
+      ]
+    },
+    {
+      "id": "n-ii3-364-grove",
+      "lemma": "Shaum Baum's bode he is amustering in the groves while his shool comes merging along!",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "bode 留团体或身体影子；amustering、merging 连聚队，shool 则近 school。Gordon 提到林篱学校。正文保队伍与学童两读，不锁定某校。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "gordon-ii3b-353"
+      ]
+    },
+    {
+      "id": "n-ii3-364-kirtle",
+      "lemma": "Want I put myself in their kirtlies I were ayearn to leap with them and show me too bisextine.",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "kirtle 可作裙衫，ayearn to leap 倒过来让 leap year 出声。bisextine 又近闰日 bissextile 及双性声形，正文并排双性与闰，词尾仍有损失。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "gordon-ii3b-353"
+      ]
+    },
+    {
+      "id": "n-ii3-364-attention",
+      "lemma": "Attemption!",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "Attention 口令叠 temptation。下一口令 Attonsure 又叠 tonsure。译文分别保呼喊和诱／剃动作。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "gordon-ii3b-353"
+      ]
+    },
+    {
+      "id": "n-ii3-364-yawn",
+      "lemma": "for every dime he yawpens that momouth you could park your ford in it",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "yawpens 同时张口与喊叫，Gordon 拿惠特曼〈自我之歌〉第52节的 yawp 对读。正文保角币、大嘴和福特车三个显词，不由拟声确定美国人身份。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "whitman-yawp-364",
+        "gordon-ii3b-353"
+      ]
+    },
+    {
+      "id": "n-ii3-364-parchment",
+      "lemma": "papertreated him into captivities with his inside man by a hocksheat of starvision for an avragetopeace of parchment",
+      "kind": "wordplay",
+      "certainty": "uncertain",
+      "text": "纸上办理与囚禁交织；inside man 明指内应。Gordon 引当单读 hocksheat。avragetopeace 拆为寻常一片，也带和平声，卷轴用途仍待考。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "gordon-ii3b-353"
+      ]
+    },
+    {
+      "id": "n-ii3-364-lenses",
+      "lemma": "cooking up his lenses to be my apoclogypst, the recreuter of conscraptions",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "煮造镜片后接启示兼道歉的拟名，征募又跳到纸屑。Gordon 提 Cooke 镜头线索；正文留动作和叠义，厂牌待查。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "gordon-ii3b-353"
+      ]
+    },
+    {
+      "id": "n-ii3-364-peace",
+      "lemma": "peace peace perfectpeace!",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "比克斯特斯圣歌首句将 peace 与 perfect peace 并用。小说多一次 peace，保三拍，然后回到洗身与呈验。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "bickersteth-peace-364"
+      ]
+    },
+    {
+      "id": "n-ii3-364-reed",
+      "lemma": "my reeds intectis",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "reeds 是芦管，也可指笔管；intectis 近 intact，Gordon 又听 testis 与证词相关的回声。正文暂写完好芦管。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "gordon-ii3b-353"
+      ]
+    },
+    {
+      "id": "n-ii3-364-funeral",
+      "lemma": "merryaunt and hworsoever gravesobbers",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "merry 与 grave 对着来，姑姨配坟头哭客，也可听出凿墓声。译文保欢乐／哀哭两端。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "gordon-ii3b-353"
+      ]
+    },
+    {
+      "id": "n-ii3-364-night",
+      "lemma": "the whole mad knightmayers' nest!",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "knightmayers 合骑士与噩梦，Gordon 又听 mare’s nest（错把纷乱当发现）。正文先铺窝巢，不落实任何阴谋。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "gordon-ii3b-353"
+      ]
+    },
+    {
+      "id": "n-ii3-364-debt",
+      "lemma": "If Y shoulden somewhat, well, I am able to owe it",
+      "kind": "syntax",
+      "certainty": "proposal",
+      "text": "第七稿 If I，现稿 If Y。shoulden 存正负岔口，owe 明写欠债。译为「欠得起」，保答辩者只认欠账的古怪逻辑。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "jjda-ii3-mfd7-355"
+      ]
+    },
+    {
+      "id": "n-ii3-364-litigimate",
+      "lemma": "my litigimate",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "legitimate 与 litigious 可叠读。随后 wrenn、cackling 使正室又带诉讼、鸟叫，译文保称谓和好诉。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "gordon-ii3b-353"
+      ]
+    },
+    {
+      "id": "n-ii3-364-lyre",
+      "lemma": "my first among my lost of lyrars",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "first 与 lost／last 互响。Gordon 将它与《马太福音》20:16 首尾对换和呼召相参。lyrars 又近弹琴人，正文留首位与失落。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "kjv-matthew-20-364",
+        "gordon-ii3b-353"
+      ]
+    },
+    {
+      "id": "n-ii3-364-boston",
+      "lemma": "gay at ninety!) and well shoving off a boastonmess like lots wives",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "九十还俏，也近 Gay Nineties 的时代称呼。boastonmess 把波士顿、吹嘘与乱局挤在一起；lots wives 又可听成圣经罗得之妻。句尾继续到第365页。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "gordon-ii3b-353"
       ]
     }
   ],
