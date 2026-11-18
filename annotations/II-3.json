@@ -11060,6 +11060,212 @@
         "jjda-ii3-l39mf-355",
         "gordon-ii3b-353"
       ]
+    },
+    {
+      "id": "n-ii3-360-361-rogue",
+      "lemma": "Roguenaar Loudbrags, that soddy old samph",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "拟姓露出 rogue 与吹嘘之声。档案抄本 VI.C.6 209(i) 已见 the old samph。译文用混名加骂口，暂留 soddy 的醉态读法。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "jjda-vic6-360"
+      ]
+    },
+    {
+      "id": "n-ii3-360-361-vuile",
+      "lemma": "How high is vuile, var?",
+      "kind": "sound",
+      "certainty": "uncertain",
+      "text": "第七稿作 How hijh is vuile, vat?。拟词仍存疑。正文保留 high 的问法，用「污」试写 vuile 的浊声，保留 var 作呼语的可能。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "jjda-ii3-mfd7-355"
+      ]
+    },
+    {
+      "id": "n-ii3-360-361-capt",
+      "lemma": "To which yes he did, capt, that was the answer.",
+      "kind": "syntax",
+      "certainty": "proposal",
+      "text": "capt 夹在两组逗点之间，可读成对船长的称呼。VI.C.6 208(e) 有较早的「我干了」答语；这里保留现稿第三人称和拖尾句。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "jjda-vic6-360"
+      ]
+    },
+    {
+      "id": "n-ii3-360-361-short",
+      "lemma": "shartshort trooping its colours! We knows his ventruquulence",
+      "kind": "wordplay",
+      "certainty": "uncertain",
+      "text": "trooping its colours 唤出军旗列队。shartshort 叠短衣、走气等粗音。ventruquulence 近肚语与凶横，保「肚里凶话」试译。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355"
+      ]
+    },
+    {
+      "id": "n-ii3-360-361-ring",
+      "lemma": "Which that that rang ripprippripplying.",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "Gordon 听作酒馆电话铃。rang 指响起，紧接前一段问答转声。正文保留三次重复；第七稿用 tuat tuat。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "jjda-ii3-mfd7-355",
+        "gordon-ii3b-353"
+      ]
+    },
+    {
+      "id": "n-ii3-360-361-bulbul",
+      "lemma": "Bulbul, bulbulone!",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "bulbul 可指鹎类，也有夜莺的诗歌用法。后串加 one，正文让一声独啼衔接对话，也隔空呼应本章早先军歌拟名。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "gordon-ii3b-353"
+      ]
+    },
+    {
+      "id": "n-ii3-360-361-mesmer",
+      "lemma": "I will shally. Thou shalt willy. You wouldnt should as youd remesmer. I hypnot.",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "will、shall、would、should 相互调位。remesmer 连记取与催眠，hypnot 也能听作截断的否定。译文保将愿与必然的错接。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "gordon-ii3b-353"
+      ]
+    },
+    {
+      "id": "n-ii3-360-361-sickle",
+      "lemma": "'Tis golden sickle's hour.",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "老普林尼《博物志》16.249–251 记月龄第六日的仪式，祭司身穿白衣，以金镰割槲寄生。小说紧接月与槲寄生；史料这几节未写午夜。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "pliny-nh16-mistletoe-360",
+        "gordon-ii3b-353"
+      ]
+    },
+    {
+      "id": "n-ii3-360-361-moon",
+      "lemma": "Holy moon priestess, we'd love our grappes of mistellose!",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "叶芝〈猫与月〉写黑猫 Minnaloushe 仰望圣月，猫瞳亦在圆与弯月形之间变换。Gordon 将猫名连到 mistellose。译文让「槲」与猫名同在，保 grappes 的串形。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "yeats-cat-and-moon-360",
+        "gordon-ii3b-353"
+      ]
+    },
+    {
+      "id": "n-ii3-360-361-tabarin",
+      "lemma": "Moths the matter? Pschtt! Tabarins comes. To fell our fairest.",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Moths 使「怎么了」混进夜蛾。马扎然图书馆资料可核塔巴兰是巴黎滑稽戏艺人；第七稿却写 Tabarius。正文循底本拟名，保来场、砍伐两拍。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "mazarine-tabarin-360",
+        "jjda-ii3-mfd7-355"
+      ]
+    },
+    {
+      "id": "n-ii3-360-361-salutes",
+      "lemma": "O gui, O gui! Salam, salms, salaum! Carolus!",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "法语 gui 指槲寄生，连前句砍伐。Salam、salms、salaum 又把见礼声与 psalms（诗篇）叠成三拍；Carolus 仍留拟名声。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "gordon-ii3b-353"
+      ]
+    },
+    {
+      "id": "n-ii3-360-361-peach",
+      "lemma": "I soared from the peach and Missmolly showed her pear too, onto three and away.",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "穆尔《爱尔兰旋律》有 I Saw From the Beach，档案将它配曲 Miss Molly。正文一同变出从桃飞起及莫莉与梨。保起飞、数拍与果树意象。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "itma-moore-melodies-360",
+        "moore-beach-360"
+      ]
+    },
+    {
+      "id": "n-ii3-360-361-bee",
+      "lemma": "Whet the bee as to deflowret greendy grassies yellowhorse.",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "穆尔歌词 What the Bee Is to the Floweret 配曲 The Yellow Horse。greendy grassies 可与彭斯绿灯芯草副歌相参。正文留下蜂、采花及黄马调，采花又近夺贞。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "itma-moore-melodies-360",
+        "moore-bee-360",
+        "burns-rashes-360",
+        "gordon-ii3b-353"
+      ]
+    },
+    {
+      "id": "n-ii3-360-361-ardours",
+      "lemma": "Kematitis, cele our erdours!",
+      "kind": "wordplay",
+      "certainty": "uncertain",
+      "text": "第七稿作 Hematitis。底本 Kematitis 或近 Clematis（铁线莲），也似病名。cele 或近 conceal 一类遮掩义，erdours 再压出 ardours 的热。正文保留异名。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "jjda-ii3-mfd7-355"
+      ]
+    },
+    {
+      "id": "n-ii3-360-361-eyes",
+      "lemma": "Did you aye, did you eye, did you everysee suchaway, suchawhy, eeriewhigg airywhugger?",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "aye、eye 与 I 同音，后续接 see，way 与 why 再绕同一拍。airywhugger 可听作 earwigger；Gordon 另提 Erewhon，正文暂留蠼螋来声。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "gordon-ii3b-353"
+      ]
+    },
+    {
+      "id": "n-ii3-360-361-little",
+      "lemma": "The enormanous his, our littlest little! Wee wee, that long alancey one!",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "enormanous 拆进 man。wee 兼小、尿声，也近法语 oui。alancey 形近 a lance；尺度夸张与叠声照应，暗示保留在双关里。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "gordon-ii3b-353"
+      ]
+    },
+    {
+      "id": "n-ii3-360-361-supper",
+      "lemma": "before our groatsupper serves to us Panchomaster",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "groat 既指谷粒，也指旧币。Gordon 听出只值一枚格罗特的便饭，正文取麦粒，人物暂按拟名。潘乔师傅像报幕人，又可能近哑剧班主。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "gordon-ii3b-353"
+      ]
+    },
+    {
+      "id": "n-ii3-360-361-harlequin",
+      "lemma": "harleqwind play peeptomine up all our colombinations!",
+      "kind": "structure",
+      "certainty": "proposal",
+      "text": "句子在 harleqwind 后跨页。harlequin 与 wind 融成一角，peep 混入 pantomime；colombinations 叠出组合与鸽声，也可旁听丑角搭档 Colombina。正文留花衣、风、偷瞧与哑剧。",
+      "source_ids": [
+        "jjda-ii3-l39mf-355",
+        "jjda-ii3-mfd7-355",
+        "gordon-ii3b-353"
+      ]
     }
   ],
   "fw-ii3-363-01": [
