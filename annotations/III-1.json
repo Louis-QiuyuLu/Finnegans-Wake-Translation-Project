@@ -1774,11 +1774,15 @@
       "id": "iii1-buccinate-in-emenia",
       "lemma": "Buccinate in Emenia",
       "kind": "allusion",
-      "text": "这里插入拉丁语状的吹号呼喊。旧注援引《诗篇》精确节次，但未附该处见证，暂撤节次，典故待核。",
+      "text": "《武加大》诗篇80.4（通行编号81）以 Buccinate in neomenia tuba 开头，接节期。Emenia 可连 Emain Macha；volumnitatis 又把节期字形挪向卷帙、声量。Gordon 同时想到 Purcell，Purcell 的 Blow up the trumpet in Sion 曲谱用的是另一句经文。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "vulgate-psalm80-412",
+        "navan-emain-macha-412",
+        "gordon-iii1-412-post",
+        "purcell-score-sion-412"
       ],
-      "certainty": "uncertain"
+      "certainty": "proposal"
     },
     {
       "id": "iii1-nolaner-and-browno",
@@ -3014,6 +3018,191 @@
         "logainm-moyard-412",
         "jacobs-tom-thumb-412"
       ]
+    },
+    {
+      "id": "iii1-412-chant",
+      "lemma": "How mielodorous is thy bel chant",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "miel 是蜜，bel chant 是美歌，又可回听 belch；Gordon 并听 malodorous，故前一声赞美还带饭后气味。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-412-post"
+      ]
+    },
+    {
+      "id": "iii1-412-draught",
+      "lemma": "exqueezit thine after draught",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "exqueezit 近 exquisite 又露 squeeze；draught 容饮、气流与船迹。译取余饮与挤，接下文酸汁；余气及船迹留注。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-412-post"
+      ]
+    },
+    {
+      "id": "iii1-412-places",
+      "lemma": "O phausdheen phewn, from Pontoffbellek till the Kisslemerched our ledan triz will be?",
+      "kind": "allusion",
+      "certainty": "uncertain",
+      "text": "O’Hehir 第229页将 phausdheen phewn 释作金发孩子，并把 Pontoffbellek 连到弗马纳 Belleek。Kisslemerched 所指未定；ledan triz 暂取宽树，主句保持问而未完。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "ohehir-gaelic-412",
+        "gordon-iii1-412-post"
+      ]
+    },
+    {
+      "id": "iii1-412-varnish",
+      "lemma": "whether furniture would or verdure varnish?",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "would／wood、varnish／vanish 交错，furniture／verdure 将家具与青草木并置。Gordon 联砍树取木，正文保留问句，青绿上漆及消退并列。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-412-post"
+      ]
+    },
+    {
+      "id": "iii1-412-pepper",
+      "lemma": "naturally incensed, as he shook the red pepper out of his auricles",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "incensed 带发怒，也容焚香；耳中红胡椒落进火与食物一串意象。原动作从耳朵甩出，译按原次序。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-412-post"
+      ]
+    },
+    {
+      "id": "iii1-412-furnace",
+      "lemma": "the physiog of this furnaced planet would I be doing besides your verjuice?",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "physiog 近 physiognomy。furnaced 接上一问 furniture，verjuice 接 verdure，并保留酸葡萄汁。译留脸、炉和汁，句尾仍突兀。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-412-post"
+      ]
+    },
+    {
+      "id": "iii1-412-teom",
+      "lemma": "for the teom bihan",
+      "kind": "wordplay",
+      "certainty": "uncertain",
+      "text": "像 for the time being；O’Hehir 分别列 teom 和 bihan 一读，后者可连 Behan。译仅取时间短，姓名与词源未定。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "ohehir-gaelic-412"
+      ]
+    },
+    {
+      "id": "iii1-412-purcell",
+      "lemma": "under the past purcell's office",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "听作 past 与 parcel，另露 Purcell 姓。此处接邮局分拣员；上文号角可与 Purcell 曲目对读，尤需区分不同经文。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-412-post",
+        "purcell-score-sion-412"
+      ]
+    },
+    {
+      "id": "iii1-412-enders",
+      "lemma": "Miss Enders, poachmistress and gay receiver",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "poachmistress 近 postmistress，又留偷取。receiver 可指收件人，也属职务用语；Gordon 另听 gay deceiver。伊名保留，不坐实生平。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-412-post"
+      ]
+    },
+    {
+      "id": "iii1-412-cow",
+      "lemma": "the Scotic Poor Men's Thousand Gallon Cow Society",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "Gordon 对读《尤利西斯·伊萨卡》苏格兰寡妇保险社，后者确见保单清单。拟会名另换穷汉、千加仑奶牛；取消将公司名当实在单位的读法。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-412-post",
+        "ulysses-ithaca-widows-412"
+      ]
+    },
+    {
+      "id": "iii1-412-sorters",
+      "lemma": "twentytwo thousand sorters out of a biggest poss of twentytwo thousand, mine's won",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "同数两次，mine’s won 兼 one／won。后接 too much，又能连成一、二。译保留上限、人数及说话人一号。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-412-post"
+      ]
+    },
+    {
+      "id": "iii1-412-stationery",
+      "lemma": "privet stationery and safty quipu was ate up larchly",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "privet 兼女贞和 private；quipu 字面结绳，safty 近 safety。larchly 则将 largely 染成落叶松，延续木材、信纸与啃食。正文保留女贞、结绳，落叶松入注。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-412-post"
+      ]
+    },
+    {
+      "id": "iii1-412-becco",
+      "lemma": "Colpa di Becco, buon apartita!",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "colpa 明说过错，becco 容公山羊义，又近喙；apartita 有离去声，也像拟名。译留归咎与告别，未认定专名。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-412-post"
+      ]
+    },
+    {
+      "id": "iii1-412-savings",
+      "lemma": "a verdigrease savingsbook in the form of a pair of capri sheep boxing gloves",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "verdigrease 合 verdigris（铜绿）和 grease（油）。capri 可作地名，又跟山羊词形相关。以簿和拳套连写，保留油、兽皮、账簿与外形。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-412-post"
+      ]
+    },
+    {
+      "id": "iii1-412-buck",
+      "lemma": "their sindybuck that saved a city",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "可听德语 Sündenbock（替罪羊）；Duden 连《利未记》16.21–22。救城是原句另加，正文同时译明。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "duden-sundenbock-412",
+        "leviticus-kjv-goat-329",
+        "gordon-iii1-412-post"
+      ]
     }
   ],
   "fw-iii1-413-01": [
@@ -3076,6 +3265,18 @@
         "joyce-fp"
       ],
       "certainty": "uncertain"
+    },
+    {
+      "id": "iii1-412-paykelt",
+      "lemma": "my selary as a paykelt is propaired, and there is a peg under me and there is a tum till me.",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "paykelt 近 packet、pay、Celt，selary 近 salary，propaired 有预备与先付。peg 与 tum 保留栓位和肚腹。跨段接上 so long as，保留只要句式。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-412-post"
+      ]
     }
   ],
   "fw-iii1-417-01": [
