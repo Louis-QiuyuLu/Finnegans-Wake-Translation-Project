@@ -8407,9 +8407,11 @@
       "lemma": "Knout Knittrick Kinkypeard",
       "kind": "allusion",
       "certainty": "uncertain",
-      "text": "Knout Knittrick Kinkypeard连续敲击k音，可比较knout、Knut、Sitric与beard。历史人物、名号和语言词义均待定点文献。",
+      "text": "第四稿可见 Kittrick，仓库存本与 JJDA 1939 作 Knittrick。三项连续敲击 k 音，可比较 knout（鞭）、Knut、Sitric 与 beard。中文先保鞭、拟名与卷髯，人物仍存疑。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "jjda-ii3-l39md-338",
+        "jjda-ii3-mdd4-352"
       ]
     },
     {
@@ -9080,6 +9082,259 @@
       "source_ids": [
         "jjda-ii3-l39md-338",
         "farrell-whetstone-352"
+      ]
+    },
+    {
+      "id": "n-ii3-353-scraper",
+      "lemma": "apoxyomenously deturbaned",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "apoxyomenously 可与 Apoxyomenos 运动员刮身像并读。梵蒂冈馆藏说明核刮去涂油的动作；deturbaned 仍写去头巾，正文两项保留。",
+      "source_ids": [
+        "jjda-ii3-l39md-338",
+        "vatican-apoxyomenos-353"
+      ]
+    },
+    {
+      "id": "n-ii3-353-bones",
+      "lemma": "bleachin banes will be after making a bashman's haloday",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "泛白骨头兼有祸害声，狂汉、假日及圣日同起。紧接圣洁、卫生、犬儒的错层和戴冕动作。",
+      "source_ids": [
+        "jjda-ii3-l39md-338",
+        "jjda-ii3-mdd4-352",
+        "miyahara-buckley-350"
+      ]
+    },
+    {
+      "id": "n-ii3-353-tsar",
+      "lemma": "Yastsar! In sabre tooth and sobre saviles! Senonnevero!",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "yes 和 tsar 可并读，sabre、sobre 两音相照；末呼号保音，衣料或地名细义待考。",
+      "source_ids": [
+        "jjda-ii3-l39md-338",
+        "jjda-ii3-mdd4-352"
+      ]
+    },
+    {
+      "id": "n-ii3-353-grave",
+      "lemma": "That he leaves nyet is my grafe.",
+      "kind": "wordplay",
+      "certainty": "uncertain",
+      "text": "nyet 嵌否定，grafe 可并听 grave 和称号 Graf；接自夸之句也可理解为归功自己，译作「功／坟」错声。",
+      "source_ids": [
+        "jjda-ii3-l39md-338",
+        "jjda-ii3-mdd4-352"
+      ]
+    },
+    {
+      "id": "n-ii3-353-dared",
+      "lemma": "He deared me to it and he dared me do it",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "两次同句，deared 与 dared 只换一声。中文留亲昵与激将两语。",
+      "source_ids": [
+        "jjda-ii3-l39md-338",
+        "jjda-ii3-mdd4-352"
+      ]
+    },
+    {
+      "id": "n-ii3-353-bull",
+      "lemma": "As bold and as madhouse a bull in a meadows.",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "Farrell 第141页读公牛草甸为克朗塔夫地名回声，并联第一卷 Mutt 与 Jute。爱尔兰地名库可核 Cluain Tarbh 与 Clontarf 为同地。",
+      "source_ids": [
+        "jjda-ii3-l39md-338",
+        "farrell-whetstone-352",
+        "logainm-clontarf-353"
+      ]
+    },
+    {
+      "id": "n-ii3-353-clock",
+      "lemma": "tolfoklokken rolland allover ourloud's lande",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "斯堪的纳维亚语形的钟声在全境滚动；重复 l、r、o。与方括号末时标叠读，给十二和滚动。",
+      "source_ids": [
+        "jjda-ii3-l39md-338",
+        "jjda-ii3-mdd4-352"
+      ]
+    },
+    {
+      "id": "n-ii3-353-turf",
+      "lemma": "that sob of tunf for to claimhis, for to wollpimsolff, puddywhuck",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "sob of tunf 同时像 sod of turf（一块泥炭草皮）与啜泣。Miyahara 和 Farrell 均将后半读作清理和擦身。",
+      "source_ids": [
+        "jjda-ii3-l39md-338",
+        "miyahara-buckley-350",
+        "farrell-whetstone-352"
+      ]
+    },
+    {
+      "id": "n-ii3-353-deoj",
+      "lemma": "in an exitous erseroyal Deo Jupto",
+      "kind": "wordplay",
+      "certainty": "uncertain",
+      "text": "退场、臀和皇家声叠成短句，拉丁祈语外形与裤子滑稽动作并列。保音写 Deo Jupto，尚无定解。",
+      "source_ids": [
+        "jjda-ii3-l39md-338",
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "n-ii3-353-instullt",
+      "lemma": "At that instullt to Igorladns!",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "instant 与 insult 同形改缀，Igor 与 Ireland 可同听。把紧接的瞬间和对爱尔兰的侮辱压成一拍。",
+      "source_ids": [
+        "jjda-ii3-l39md-338",
+        "jjda-ii3-mdd4-352"
+      ]
+    },
+    {
+      "id": "n-ii3-353-cries",
+      "lemma": "Prronto!",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "三呼号依次 Prronto、Mirrdo、Sparro。Miyahara 指中项可谐法语 merde；字面还可回听快、射、鸟等声。本译先保表演中的三拍。",
+      "source_ids": [
+        "jjda-ii3-l39md-338",
+        "jjda-ii3-mdd4-352",
+        "miyahara-buckley-350"
+      ]
+    },
+    {
+      "id": "n-ii3-353-notch",
+      "lemma": "I gave one dobblenotch and I ups with my crozzier.",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "one 修饰整个双槽动作，crozzier 像教牧曲杖。Gordon 另提军官 Frank Percy Crozier；本轮仅核 Gordon 所述，未核军官书页。",
+      "source_ids": [
+        "jjda-ii3-l39md-338",
+        "jjda-ii3-mdd4-352",
+        "gordon-ii3b-353"
+      ]
+    },
+    {
+      "id": "n-ii3-353-how",
+      "lemma": "With my how on armer and hits leg an arrow cockshock rockrogn.",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "第四稿作 bow，成稿作 how。保弓、嚎变声与箭中腿，末端爆破音继续拖到第三声。",
+      "source_ids": [
+        "jjda-ii3-l39md-338",
+        "jjda-ii3-mdd4-352"
+      ]
+    },
+    {
+      "id": "n-ii3-353-abnihil",
+      "lemma": "abnihilisation of the etym",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "ab nihilo 有从无中出来的方向，annihilation 指归无。etym 又夹词源单位与 atom。Gordon 与 Violaris 从不同角度谈双读，译用「词原子自无而湮」。",
+      "source_ids": [
+        "jjda-ii3-l39md-338",
+        "gordon-ii3b-353",
+        "violaris-etym-353"
+      ]
+    },
+    {
+      "id": "n-ii3-353-rutherford",
+      "lemma": "the first lord of Hurtreford",
+      "kind": "allusion",
+      "certainty": "supported",
+      "text": "Hurtreford 可回响 Rutherford。Trinity 记卢瑟福研究原子核，并指1932年受其指导、实施受控分裂实验的是 Cockcroft 与 Walton。句中称号与炸裂属于小说叠写。",
+      "source_ids": [
+        "jjda-ii3-l39md-338",
+        "trinity-rutherford-353",
+        "violaris-etym-353"
+      ]
+    },
+    {
+      "id": "n-ii3-353-grinder",
+      "lemma": "the grisning of the grosning of the grinder of the grunder",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "四个 gr 词挤作层层研磨声。Gordon 另提睡中磨牙。本译留底磨、磨盘和反复咯碾。",
+      "source_ids": [
+        "jjda-ii3-l39md-338",
+        "jjda-ii3-mdd4-352",
+        "gordon-ii3b-353"
+      ]
+    },
+    {
+      "id": "n-ii3-353-confussion",
+      "lemma": "general uttermosts confussion",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "general 是全体也是将军，confussion 同近混乱、震荡及告解。Gordon 比总告解，与349至350页的堂牧插播相照。",
+      "source_ids": [
+        "jjda-ii3-l39md-338",
+        "gordon-ii3b-353"
+      ]
+    },
+    {
+      "id": "n-ii3-353-molecules",
+      "lemma": "moletons skaping with mulicules",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "微粒、分子及逃逸互缠，第四稿从 muleheels 转为 mulicules，留驴骡层。留作小说拟词。",
+      "source_ids": [
+        "jjda-ii3-l39md-338",
+        "jjda-ii3-mdd4-352",
+        "violaris-etym-353"
+      ]
+    },
+    {
+      "id": "n-ii3-353-landau",
+      "lemma": "coventry plumpkins fairlygosmotherthemselves in the Landaunelegants of Pinkadindy",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Gordon 提到考文垂格迪瓦和灰姑娘南瓜马车两路。原句仍写胖坯、窒闷、兰道车，译字保地名变形。",
+      "source_ids": [
+        "jjda-ii3-l39md-338",
+        "gordon-ii3b-353"
+      ]
+    },
+    {
+      "id": "n-ii3-353-projection",
+      "lemma": "Similar scenatas are projectilised from Hullulullu, Bawlawayo, empyreal Raum and mordern Atems.",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "projectilised 并投影与飞弹，轮播来源既像城市，也缠吵闹、空间和原子声。局部专名仍保拟声。",
+      "source_ids": [
+        "jjda-ii3-l39md-338",
+        "jjda-ii3-mdd4-352",
+        "gordon-ii3b-353"
+      ]
+    },
+    {
+      "id": "n-ii3-353-noon",
+      "lemma": "the twelves of clocks, noon minutes, none seconds",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "时刻又把 noon、none 变成相邻的声节。译为十二点、午分、无秒，保报时异响。",
+      "source_ids": [
+        "jjda-ii3-l39md-338",
+        "gordon-ii3b-353"
+      ]
+    },
+    {
+      "id": "n-ii3-353-dawn",
+      "lemma": "At someseat of Oldanelang's Konguerrig, by dawnybreak in Aira.",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "someseat 可听夕照或某座，Oldanelang 近 Danelaw，Aira 近 Éire。Gordon 对读丹法之暮与爱尔兰之曙；中文留座位、落日及破晓。",
+      "source_ids": [
+        "jjda-ii3-l39md-338",
+        "jjda-ii3-mdd4-352",
+        "gordon-ii3b-353"
       ]
     }
   ],
