@@ -13617,6 +13617,265 @@
         "gordon-ii3b-353",
         "joyce-fp"
       ]
+    },
+    {
+      "id": "ii3-371-porter",
+      "lemma": "Porterfillyers and spirituous suncksters",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Gordon 同时听出灌黑啤、吮烈酒与父老、小子两组称呼。烈酒 spirits 还捎带宗教讥刺。章稿在 suncksters 后用逗号，让两声呜鸣接着来。",
+      "source_ids": [
+        "gordon-ii3b-353",
+        "jjda-ii3-l39mg-371",
+        "jjda-ii3-mgd7-371"
+      ]
+    },
+    {
+      "id": "ii3-371-petard",
+      "lemma": "these vitupetards in his boasum",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "词形把骂詈 vituperation 与炸药 petard 挤在一起。「骂炮」兼两声。Gordon 另提出苏黎世焚放爆竹的关联，仪式所指待核。",
+      "source_ids": [
+        "gordon-ii3b-353",
+        "jjda-ii3-l39mg-371"
+      ]
+    },
+    {
+      "id": "ii3-371-body",
+      "lemma": "bushbrows, nobblynape, swinglyswanglers, sunkentrunk",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "从眉到颈再到肢体、躯干，连续四个缀词。Gordon 按眉丛、颈瘤、摇臂与胸凹读，译文保住逐项落点。",
+      "source_ids": [
+        "gordon-ii3b-353",
+        "jjda-ii3-l39mg-371"
+      ]
+    },
+    {
+      "id": "ii3-371-bottles",
+      "lemma": "tin of this clucken hadded runced slapottleslup",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "tin 与 clucken 既像十点的钟，又带鸡鸣。Gordon 从末词听出酒器 pottle 及涮瓶水声，译成「哗啦哧溜」。",
+      "source_ids": [
+        "gordon-ii3b-353",
+        "jjda-ii3-l39mg-371"
+      ]
+    },
+    {
+      "id": "ii3-371-pipe",
+      "lemma": "from fard a piping. As? Of?",
+      "kind": "syntax",
+      "certainty": "proposal",
+      "text": "fard 带 far 声，piping 可兼笛与船上哨令。两个短问仍独立，未指定声音来源。",
+      "source_ids": [
+        "gordon-ii3b-353",
+        "jjda-ii3-l39mg-371"
+      ]
+    },
+    {
+      "id": "ii3-371-gull",
+      "lemma": "Dour douchy was a sieguldson",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "首字兼语气，douchy 近 Dutch 与 Douchy。sieguldson 以 seagull 与 son 入译，保留听如姓氏的一层。",
+      "source_ids": [
+        "gordon-ii3b-353",
+        "jjda-ii3-l39mg-371",
+        "jjda-ii3-mgd7-371"
+      ]
+    },
+    {
+      "id": "ii3-371-arne",
+      "lemma": "Like wather parted from the say",
+      "kind": "allusion",
+      "certainty": "supported",
+      "text": "阿恩歌剧第三幕第一场，阿尔巴切斯获释后咏叹水离海、涨河潮，四处流转再寻故乡。Joyce 改水与海的拼写，本页先后三次用此歌句收声。",
+      "source_ids": [
+        "arne-artaxerxes-libretto-371",
+        "jjda-ii3-l39mg-371"
+      ]
+    },
+    {
+      "id": "ii3-371-ostia",
+      "lemma": "Ostia, lift it! Lift at it, Ostia!",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "Gordon 从 Ostia 听出弥撒举圣体。呼名和催举各喊两次，译文保呼语，免把动作说成掀浪。",
+      "source_ids": [
+        "gordon-ii3b-353",
+        "jjda-ii3-l39mg-371"
+      ]
+    },
+    {
+      "id": "ii3-371-him",
+      "lemma": "Himhim. Himhim.",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "Gordon 提出祭坛铃、店门铃两种声源。下句 himmed 又可听为哼唱或赞歌，正文保持闭口鼻音。",
+      "source_ids": [
+        "gordon-ii3b-353",
+        "jjda-ii3-l39mg-371"
+      ]
+    },
+    {
+      "id": "ii3-371-mem",
+      "lemma": "Hearhasting he, himmed, reromembered",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "前两词抢叠听、急、哼，reromembered 结结巴巴回想。随即清点错投物与五处同首音地点。",
+      "source_ids": [
+        "gordon-ii3b-353",
+        "jjda-ii3-l39mg-371"
+      ]
+    },
+    {
+      "id": "ii3-371-pucks",
+      "lemma": "chuckinpucks and chayney chimebells",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Gordon 前词听作 chicken pox，后词联系 213.05 的瓷器读法。译文留鸡、痘与瓷铃。",
+      "source_ids": [
+        "gordon-ii3b-353",
+        "joyce-fp"
+      ]
+    },
+    {
+      "id": "ii3-371-cup",
+      "lemma": "cupturing the last dropes of summour down through their grooves of blarneying",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "cupturing 将 cup 塞进 capture，喉槽既吞酒又出甜言。summour 近 summer，保留夏声与饮酒动作。",
+      "source_ids": [
+        "gordon-ii3b-353",
+        "jjda-ii3-l39mg-371"
+      ]
+    },
+    {
+      "id": "ii3-371-door",
+      "lemma": "shuttinshure. And lave them to sture.",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "shuttinshure 连掩门、关紧声，Gordon 并及窗板。sture 近 stare 或 stir，译文暂用「干瞪眼」。",
+      "source_ids": [
+        "gordon-ii3b-353",
+        "jjda-ii3-l39mg-371"
+      ]
+    },
+    {
+      "id": "ii3-371-verses",
+      "lemma": "youth bedower'd to charm the night Whilst age is dumped to mind the day",
+      "kind": "structure",
+      "certainty": "proposal",
+      "text": "少壮有赏，年老打发去管白天，前半以 right／night 押声，后半接 day／say。正文分行托住变调。",
+      "source_ids": [
+        "jjda-ii3-l39mg-371"
+      ]
+    },
+    {
+      "id": "ii3-371-benefice",
+      "lemma": "Fingool MacKishgmard Obesume Burgearse Benefice",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "校订转录一度写 MacKishguard、Burgeurse，此处沿 Faded Page 原形。Gordon 从 Burgearse 听出市民 burgess 与肥臀，照此试译。",
+      "source_ids": [
+        "gordon-ii3b-353",
+        "jjda-ii3-l39mg-371",
+        "jjda-ii3-mgd7-371"
+      ]
+    },
+    {
+      "id": "ii3-371-citizens",
+      "lemma": "probenopubblicoes clamatising for an extinsion",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Gordon 连到 368.01 酒客自称合乎营业规则。extinsion 把延时 extension 与熄灭 extinction 挤近，正文先取酒客求再开一会。",
+      "source_ids": [
+        "gordon-ii3b-353",
+        "jjda-ii3-l39mg-371"
+      ]
+    },
+    {
+      "id": "ii3-371-hostillery",
+      "lemma": "his hostillery With his chargehand bombing their eres",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Gordon 所说 distillery 回声可同《痛苦的事件》开头对读，达菲住在查珀利佐德，看得见废酒厂。此处 bombing 同时逼近炮兵与敌意。",
+      "source_ids": [
+        "gordon-ii3b-353",
+        "joyce-painful-case-371",
+        "jjda-ii3-l39mg-371"
+      ]
+    },
+    {
+      "id": "ii3-371-shebeen",
+      "lemma": "she been goin shoother off almaynoother onawares",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "she been 连读近 shebeen，酒馆藏在船身代词里。紧接离岸与乘客点名，正文用「小酒船」试并两面。",
+      "source_ids": [
+        "gordon-ii3b-353",
+        "jjda-ii3-l39mg-371",
+        "jjda-ii3-mgd7-371"
+      ]
+    },
+    {
+      "id": "ii3-371-roster",
+      "lemma": "farwellens rouster? Ashiffle ashuffle",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "rouster 近 roster，点名也催动客人。两次 sh 声接浪摆，译文保「沙沙，唰唰」。",
+      "source_ids": [
+        "gordon-ii3b-353",
+        "jjda-ii3-l39mg-371"
+      ]
+    },
+    {
+      "id": "ii3-371-crown",
+      "lemma": "filch a crown To mull their sack and brew their tay",
+      "kind": "culture",
+      "certainty": "proposal",
+      "text": "a crown 是一克朗。mull 在此指加热香料酒一类动作，sack 为酒名，tay 是 tea 的拟声。旧稿把数额译成半克朗。",
+      "source_ids": [
+        "gordon-ii3b-353",
+        "jjda-ii3-l39mg-371"
+      ]
+    },
+    {
+      "id": "ii3-371-route",
+      "lemma": "Rochelle Lane and liberties those Mullinguard minstrelsers are marshalsing",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "队列、行进与歌手相叠。Gordon 从 marshalsing 听出行军唱歌，并提示《马赛曲》声，地点归属存疑。",
+      "source_ids": [
+        "gordon-ii3b-353",
+        "jjda-ii3-l39mg-371"
+      ]
+    },
+    {
+      "id": "ii3-371-dock",
+      "lemma": "good Dock Wellington, hugon come errindwards",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "底本用 Dock，JJDA 初版及校订转录均列 Dook。人名贴近 Duke of Wellington，中文保「船公」提示码头声。",
+      "source_ids": [
+        "gordon-ii3b-353",
+        "jjda-ii3-l39mg-371",
+        "jjda-ii3-mgd7-371"
+      ]
+    },
+    {
+      "id": "ii3-371-mauser",
+      "lemma": "had hircomed to the belles bows and been cutattrapped by the mausers",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Gordon 从 belles bows 听鲍街钟声，从 mausers 听捕鼠与枪名。校订页写 belles’ bows、catattrapped，底本保 cutattrapped，此句在 372.02 前半行收束。",
+      "source_ids": [
+        "gordon-ii3b-353",
+        "jjda-ii3-l39mg-371",
+        "jjda-ii3-mgd7-371"
+      ]
     }
   ],
   "fw-ii3-376-01": [
