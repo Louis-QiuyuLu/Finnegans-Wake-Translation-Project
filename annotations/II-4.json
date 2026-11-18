@@ -5680,6 +5680,230 @@
         "joyce-fp",
         "gordon-ii4-395-396-game"
       ]
+    },
+    {
+      "id": "ii4-396-prisscess",
+      "lemma": "a strapping modern old ancient Irish prisscess",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "prisscess 在 princess 中添咬嘴音，词形也近 priss，带矜持劲。摩登和两重古旧同在。校订层另有 fine young，正文从底本。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "jjda-ii4-nbd13-383"
+      ]
+    },
+    {
+      "id": "ii4-396-hands",
+      "lemma": "so and so hands high, such and such paddock weight",
+      "kind": "culture",
+      "certainty": "proposal",
+      "text": "以手掌单位量高，接马栏称重。Gordon 指出下文沿用相马口吻。原句只给两个虚数，正文也留空称。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii4-396-portrait"
+      ]
+    },
+    {
+      "id": "ii4-396-madapolam",
+      "lemma": "madapolam smock",
+      "kind": "culture",
+      "certainty": "supported",
+      "text": "荷兰国立博物馆将约1880年一件女用内衣的材质著录为 madapolam 棉织物。这里保布名和罩衫，藏品仅证用料。",
+      "source_ids": [
+        "joyce-fp",
+        "rijksmuseum-madapolam-396"
+      ]
+    },
+    {
+      "id": "ii4-396-ivory",
+      "lemma": "nothing under her hat but red hair and solid ivory",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "帽下红发与硬象牙并列，only 的排他口气来自 nothing … but。可兼听美人肖像与以硬物讥其脑袋。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383"
+      ]
+    },
+    {
+      "id": "ii4-396-blue",
+      "lemma": "a firstclass pair of bedroom eyes, of most unhomy blue",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "bedroom eyes 带亲昵挑逗。底本 unhomy 可听见 home，校订层用 unholy。正文取不安家，保留蓝色与双眼。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "jjda-ii4-nbd13-383"
+      ]
+    },
+    {
+      "id": "ii4-396-cold",
+      "lemma": "psocoldlogical moment",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "可听出 psychological moment，中腰又冷。译作「一刹心理发冷」，不添冷酷之意。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383"
+      ]
+    },
+    {
+      "id": "ii4-396-ewe",
+      "lemma": "What would Ewe do?",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Ewe 与 you 同音，下句即来一头老公羊。Gordon 又由大写联想 Eve。正文保你、母羊两层。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii4-396-portrait"
+      ]
+    },
+    {
+      "id": "ii4-396-peck",
+      "lemma": "duty peck and his bronchial tubes",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "表层是例行啄吻和支气管。Gordon 从 peck 联想到 pecker，从管子联想到输精管。正文留表层词义。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii4-396-portrait"
+      ]
+    },
+    {
+      "id": "ii4-396-beaver",
+      "lemma": "hairyg orangogran beaver",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "orang 可牵出猩猩，后节令 Gordon 听到祖父，beaver 又添海狸。连缀成老汉讥名。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii4-396-portrait"
+      ]
+    },
+    {
+      "id": "ii4-396-sheopards",
+      "lemma": "twennysixandsixpenny sheopards plods drowsers",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "价钱是二十六先令六便士。Gordon 将 sheopards 读作拖鞋，plods 兼有 plus 与拖步声。drowsers 近 trousers 又似犯困。正文补回鞋、裤两件。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii4-396-portrait"
+      ]
+    },
+    {
+      "id": "ii4-396-tails",
+      "lemma": "thirtybobandninepenny tails plus toop",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "bob 指先令。Gordon 读 tails 为燕尾服，toop 在高帽与假发间打转。正文保三十先令九便士和假发，帽义留注。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii4-396-portrait"
+      ]
+    },
+    {
+      "id": "ii4-396-hag",
+      "lemma": "Hagakhroustioun!",
+      "kind": "sound",
+      "certainty": "uncertain",
+      "text": "保作呵斥声。词首可听 hag，St Andrews 索引摘录 Ian McArthur 提到德语 haga，所指短语及全词构形仍待核。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383",
+        "st-andrews-macarthur-edem-396"
+      ]
+    },
+    {
+      "id": "ii4-396-hinge",
+      "lemma": "sulk an oldivirdual a pinge of hinge hit",
+      "kind": "wordplay",
+      "certainty": "uncertain",
+      "text": "sulk 可叠进 such，oldivirdual 有 old、vir 和 individual 的影子。Gordon 试读末语为亲族誓约。正文以铰亲示 hinge 声形连亲缘，具体所献之物待考。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii4-396-portrait"
+      ]
+    },
+    {
+      "id": "ii4-396-edem",
+      "lemma": "Since Edem was in the boags noavy.",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "Ian MacArthur 索引摘录联系蛇身女子 Edem。《驳斥一切异端》第五卷第21章记尤斯丁所说 Edem 与 Elohim 结合，并另列 Eden。正文保人名埃德姆，boags noavy 暂听作泥沼海军。",
+      "source_ids": [
+        "joyce-fp",
+        "st-andrews-macarthur-edem-396",
+        "hippolytus-refutation-edem-396"
+      ]
+    },
+    {
+      "id": "ii4-396-stale",
+      "lemma": "the whole stole stale mis betold",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "stole、stale 在一处换元音，似将旧事和偷窃缀作一团，mis 又让重述走样。正文以「偷陈旧事」保留错口。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383"
+      ]
+    },
+    {
+      "id": "ii4-396-pulpous",
+      "lemma": "whoever the gulpable, and whatever the pulpous was",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "gulpable 叠吞咽与 culpable，pulpous 近 pulp 和 purpose。译作「谁吞罪」「何等浆情」，让口腹词承接罪责与事由。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383"
+      ]
+    },
+    {
+      "id": "ii4-396-twooned",
+      "lemma": "the twooned togethered",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "two 和 one 在一词拼合。Gordon 并读合体与二重唱。正文用「两下合一同了调」接下文叠唱。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii4-396-portrait"
+      ]
+    },
+    {
+      "id": "ii4-396-wheathers",
+      "lemma": "the mhost phassionable wheathers",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "phassionable 可叠 fashionable 与 passion，wheathers 近 weathers，也令 Gordon 听到阉公羊 wether，回接396.15。正文并置时髦、热情与羊天气。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii4-396-portrait"
+      ]
+    },
+    {
+      "id": "ii4-396-lally",
+      "lemma": "a lally a lolly a dither a duther one lelly two dather three lilly four dother",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "先无数目轮转，后添一到四。正文先唱后数，保 l／d 轮替的大致拍子。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-ii4-l39nb-383"
+      ]
+    },
+    {
+      "id": "ii4-396-fiveful",
+      "lemma": "a fiveful moment for the poor old timetetters, ticktacking, in tenk the count",
+      "kind": "structure",
+      "certainty": "proposal",
+      "text": "Gordon 由 fiveful 与 tenk 联想到拳赛或摔跤的十下读秒。紧接前四拍，又添老计时员滴答，正文保数到五。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-ii4-396-portrait"
+      ]
     }
   ]
 }
