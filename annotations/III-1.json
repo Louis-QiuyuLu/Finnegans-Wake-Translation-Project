@@ -4,19 +4,23 @@
       "id": "iii1-tegmine-sub-fagi",
       "lemma": "Tegmine-sub-Fagi",
       "kind": "allusion",
-      "text": "此名紧接 Gascon Titubante。旧注指向维吉尔《牧歌》开篇，但这里只列原著，未列诗篇见证；典故待核，不据此添「漫步」。",
+      "text": "核维吉尔《牧歌》第一首第1行：提提鲁斯在榉树下斜倚。Joyce 倒置 sub，组为拟地名。正文译榉荫乡，Titubante 保拟名，可另听蹒跚。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "perseus-virgil-eclogue1-403",
+        "gordon-iii1-opening-403"
       ],
-      "certainty": "uncertain"
+      "certainty": "supported"
     },
     {
       "id": "iii1-anastashie",
       "lemma": "Anastashie",
       "kind": "wordplay",
-      "text": "原文称她为 his Anastashie，随后另述祷语。旧注所列俄语、希腊语及爱尔兰语词源链尚无词典证据，暂不采作事实。",
+      "text": "紧接「下一件展品」，又是 his Anastashie，展陈口气和亲近关系并列。中文保阿纳斯塔希音，不落实先前提出的各语词源。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "jjda-iii1-l39pa-403"
       ],
       "certainty": "uncertain"
     },
@@ -24,9 +28,11 @@
       "id": "iii1-apagemonite",
       "lemma": "Apagemonite",
       "kind": "wordplay",
-      "text": "后接 Come not nere! Black! Switch out!，可听作驱斥呼喊。具体教派名与驱魔祷语待核；原文不足以坐实反帕奈尔政治指涉。",
+      "text": "此词为驱斥呼声。Gordon 提出 Agapemones 线索，随后有勿近、黑、熄灯。教派与驱魔词如何压在一起未定，正文保原音。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-opening-403"
       ],
       "certainty": "uncertain"
     },
@@ -59,6 +65,250 @@
         "joyce-fp"
       ],
       "certainty": "uncertain"
+    },
+    {
+      "id": "iii1-403-hark",
+      "lemma": "Hark! Tolv",
+      "kind": "structure",
+      "certainty": "proposal",
+      "text": "此呼承399.29–30四名拖声与 Haw。Gordon 也连读两卷。卷首 Hark、Hork 各独行，保两次叫听。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-opening-403"
+      ]
+    },
+    {
+      "id": "iii1-403-tolv",
+      "lemma": "Tolv two elf kater ten (it can't be) sax.",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "丹麦语 tolv 为十二，elf 可读十一，kater 近四的外语词形，sax 可听 six。译文夹音译和明数，保英语旁白，读秒次序不归一。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-opening-403",
+        "ddo-tolv-403"
+      ]
+    },
+    {
+      "id": "iii1-403-pedwar",
+      "lemma": "Pedwar pemp foify tray (it must be) twelve.",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "威尔士语 pedwar 为四，tri 为三；布列塔尼语 pemp 为五。foify 可听 five 或 forty 的变音，tray 近 tri。Gordon 兼读两方向的计数，本轮保错听，不重排。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-opening-403",
+        "hwb-welsh-numbers-403",
+        "meurgorf-pemp-403"
+      ]
+    },
+    {
+      "id": "iii1-403-beats",
+      "lemma": "And low stole o'er the stillness the heartbeats of sleep.",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "主语心跳置于低声偷过静寂之后。Gordon 听作钟歇后显出的心音。中文先亮主语，保低声偷过。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-opening-403"
+      ]
+    },
+    {
+      "id": "iii1-403-fogbow",
+      "lemma": "White fogbow spans. The arch embattled.",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "雾虹颜色本淡，英国气象局说明小水滴会使色带散开。Gordon 还并读《尤利西斯·喀耳刻》开场稀灯与淡虹。embattled 可带城垛和列阵感。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "met-office-fogbow-403",
+        "gordon-iii1-opening-403",
+        "ulysses-circe-rainbow-403"
+      ]
+    },
+    {
+      "id": "iii1-403-capsules",
+      "lemma": "Mark as capsules.",
+      "kind": "wordplay",
+      "certainty": "uncertain",
+      "text": "可听作让人记下囊壳状物，Mark 也可能尚带上卷王名。1928年校样此处有 Mark has 和 captures 向 capsules 改的痕迹。所指器物待考。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "jjda-iii1-pad11-403"
+      ]
+    },
+    {
+      "id": "iii1-403-nasoes",
+      "lemma": "The nose of the man who was nought like the nasoes.",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "nose、nought、nasoes 连响。Gordon 听出奥维德的姓 Naso；本句先留近音和不像的判断。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-opening-403",
+        "jjda-iii1-l39pa-403"
+      ]
+    },
+    {
+      "id": "iii1-403-ruddled",
+      "lemma": "selftinted, wrinkling, ruddled.",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "三词接鼻与脸的色、褶、赭红。Gordon 联想酒红鼻。译文保「自染」，不写饮酒因果。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-opening-403",
+        "jjda-iii1-l39pa-403"
+      ]
+    },
+    {
+      "id": "iii1-403-kep",
+      "lemma": "His kep is a gorsecone.",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "kep 可听 cap，gorsecone 赋金雀花以锥状。Gordon 取尖帽；军衔无直接词证。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-opening-403",
+        "jjda-iii1-l39pa-403"
+      ]
+    },
+    {
+      "id": "iii1-403-wobiling",
+      "lemma": "whose fixtures are mobiling so wobiling befear my remembrandts.",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "fixtures 本是固定物，却 mobiling、wobiling。Gordon 从 remembrandts 听见回忆与伦勃朗，正文缀作「伦勃忆」。befear 将面前与害怕并置。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-opening-403",
+        "jjda-iii1-l39pa-403"
+      ]
+    },
+    {
+      "id": "iii1-403-lowdelph",
+      "lemma": "She has prayings in lowdelph.",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Gordon 在 lowdelph 听见低地荷兰语，也想到代尔夫特画派。正文兼保低、地名声形与念祷，具体礼仪待考。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-opening-403"
+      ]
+    },
+    {
+      "id": "iii1-403-eggbrooms",
+      "lemma": "Zeehere green eggbrooms.",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Zeehere 近 see here。Gordon 将 eggbrooms 读作 eyebrows；仍有卵、帚形。正文把绿眉、卵和帚捏在一处。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-opening-403"
+      ]
+    },
+    {
+      "id": "iii1-403-blautooth",
+      "lemma": "What named blautoothdmand is yon who stares?",
+      "kind": "wordplay",
+      "certainty": "uncertain",
+      "text": "可从变形词读出蓝牙与男人。此处同时问名，是否用丹麦王哈拉尔蓝牙的称号，待考。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403"
+      ]
+    },
+    {
+      "id": "iii1-403-gugurtha",
+      "lemma": "Gugurtha! Gugurtha!",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "近撒路斯特所写努米底亚王 Jugurtha，保首音改形和重名声。底本紧接喙和角皮，不能以历史传记代替这张脸。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "sallust-bellum-jugurthinum-403"
+      ]
+    },
+    {
+      "id": "iii1-403-becco",
+      "lemma": "becco of wild hindigan. Ho, he hath hornhide!",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "becco 可读作喙；Gordon 从 hindigan 同听 Hindu 与旧称 Indian，未落实单一地域。hornhide 叠角和皮，正文留形。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-opening-403"
+      ]
+    },
+    {
+      "id": "iii1-403-hvis",
+      "lemma": "And hvis now is for you.",
+      "kind": "wordplay",
+      "certainty": "uncertain",
+      "text": "hvis 可听条件词，也可在北欧语形里读所有格疑问。眼下归谁之语意不定，正文保问声与对你，删旧稿所加轻语。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403"
+      ]
+    },
+    {
+      "id": "iii1-403-pensee",
+      "lemma": "Pensée!",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "法语词可指念头和三色堇。Gordon 并读《哈姆雷特》第四幕第五场奥菲莉娅以花说思想，正文造「潘思花」，保读音与花、思。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-opening-403",
+        "folger-hamlet-pansies-403"
+      ]
+    },
+    {
+      "id": "iii1-403-veilchen",
+      "lemma": "of the veilch veilchen veilde.",
+      "kind": "sound",
+      "certainty": "uncertain",
+      "text": "三次 veil 起声，可联面纱；德语 Veilchen 指紫罗兰。Gordon 兼听野地与 wild west。正文作帷、帷花、帷野，保三连。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-opening-403"
+      ]
+    },
+    {
+      "id": "iii1-403-luppas",
+      "lemma": "She would kidds to my voult of my palace, with obscidian luppas, her aal in her dhove's suckling.",
+      "kind": "wordplay",
+      "certainty": "uncertain",
+      "text": "kidds 近吻，也可留幼物音。voult、obscidian、luppas 把穹窖、黑石、猥亵与口唇拧在一起。Gordon 连读396.31。aal 与 dhove 从鳗和鸽试读，句法仍待考。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-opening-403",
+        "jjda-iii1-pad11-403"
+      ]
+    },
+    {
+      "id": "iii1-403-switch",
+      "lemma": "Come not nere! Black! Switch out!",
+      "kind": "structure",
+      "certainty": "proposal",
+      "text": "三次短令，和展品、画色同场，Gordon 读作舞台黑场。1928校样此处止于 Black，1939版多一声熄灯。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-opening-403",
+        "jjda-iii1-pad11-403"
+      ]
     }
   ],
   "fw-iii1-408-01": [
