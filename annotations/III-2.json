@@ -8895,29 +8895,36 @@
       "id": "fw-iii2-450-01-n01",
       "lemma": "Gillaroo",
       "kind": "culture",
-      "text": "原文同 redfellows 连用，置于水族长列。具体鱼种、盖尔语释义与胃壁特征待核，暂不作动物学说明。",
+      "text": "爱尔兰内陆渔业局报告用 gillaroo 指 Melvin 湖一类鳟鱼。原句再说 redfellows，译作「红郎吉拉鲁」。鱼名可核，出游地点及小说所采分类未定。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "ifi-gillaroo-melvin-450",
+        "gordon-iii2-450-fishing"
       ],
-      "certainty": "uncertain"
+      "certainty": "proposal"
     },
     {
       "id": "fw-iii2-450-01-n02",
       "lemma": "L'Alouette's Tower",
       "kind": "wordplay",
-      "text": "名称中 alouette 可试听云雀，邻近吹笛与鸟唱。法语儿歌及爱尔兰圆塔的连线待核。",
+      "text": "法语 alouette 指云雀，正接鸟唱与吹奏。abower 并入 bower，译作云雀塔内结亭。具体塔址、儿歌不定。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "gordon-iii2-450-fishing",
+        "jjda-iii2-l39qa-429"
       ],
-      "certainty": "uncertain"
+      "certainty": "proposal"
     },
     {
       "id": "fw-iii2-450-01-n03",
       "lemma": "Adelaide's naughtingerls",
       "kind": "wordplay",
-      "text": "字形近 naughty girls 与 nightingales，juckjucking 又写其鸣叫。译文兼留俏姑娘与鸟声，南丁格尔护士对应未证。",
+      "text": "naughtingerls 叠坏丫头与夜莺。MacArthur 与 Braslasu 对读同页稿层的 Adelaide 与夜啼，提及贝多芬歌曲。刊句可同时唤地名与歌名，不落实为专名考据。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "gjs-pipette-night-mail-449",
+        "gordon-iii2-450-fishing",
+        "jjda-iii2-qad15-429"
       ],
       "certainty": "proposal"
     },
@@ -8961,6 +8968,241 @@
         "jjda-iii2-l39qa-429",
         "gordon-iii2-449-450-night",
         "jjda-iii2-qad15-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-450-poach",
+      "lemma": "What wouldn't I poach—the rent in my riverside",
+      "kind": "wordplay",
+      "text": "poach 说偷捕，也可指水煮，后接鱼宴。rent 兼租子与裂处，反问夸张，不把所列物都落实成猎物。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "gordon-iii2-450-fishing"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-450-otther",
+      "lemma": "my otther shoes, my beavery, honest!",
+      "kind": "wordplay",
+      "text": "otther 同闻 other 与 otter，beavery 又近 beaver。鞋、拟狸衣或帽都不必确指制料。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "gordon-iii2-450-fishing"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-450-melt",
+      "lemma": "melt my belt for a dace feast of grannom",
+      "kind": "sound",
+      "text": "melt／belt 紧押，belt 可读腰带或金属箍。dace 牵雅罗鱼，grannom 保拟音。Gordon 另提 grunion，未定鱼饵或主菜。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "gordon-iii2-450-fishing"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-450-greppies",
+      "lemma": "those happy greppies in their minnowahaw",
+      "kind": "wordplay",
+      "text": "第15层作 guppies。刊文 greppies 与 minnow 并响，后词像水名，不能落实为一处清泉。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "gordon-iii2-450-fishing",
+        "jjda-iii2-qad15-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-450-swansway",
+      "lemma": "flashing down the swansway",
+      "kind": "sound",
+      "text": "闪动沿天鹅水道疾走。Gordon 将其与以鸟道称海路的诗语相连，正文保原路名。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "gordon-iii2-450-fishing"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-450-eels",
+      "lemma": "the swift MacEels",
+      "kind": "wordplay",
+      "text": "Mac 与 eels 使鳗鱼带氏族姓。第15层 Swift 大写，底本小写，速度与人名两读可以并存。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "gordon-iii2-450-fishing",
+        "jjda-iii2-qad15-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-450-carpers",
+      "lemma": "the pursewinded carpers, rearin antis rood perches",
+      "kind": "wordplay",
+      "text": "carpers 兼鲤和挑剔话，pursewinded 近喘促与钱袋，perches 列鲈、栖木或长度单位。句法仍缠拧。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "gordon-iii2-450-fishing"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-450-orange",
+      "lemma": "with the help of a norange and bear",
+      "kind": "sound",
+      "text": "a norange 重切 an orange，bear 又可听 beer，与独处、拟兽说法并响。中文留橙、熊、啤。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "gordon-iii2-450-fishing"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-450-lasher",
+      "lemma": "to be reclined by the lasher on my logansome",
+      "kind": "wordplay",
+      "text": "靠 lasher 可读泄水处。logansome 合独处、木头一类声影。第15层互换两个方位短语。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "gordon-iii2-450-fishing",
+        "jjda-iii2-qad15-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-450-gbd",
+      "lemma": "my g.b.d. in my f.a.c.e.",
+      "kind": "wordplay",
+      "text": "Wilson 馆藏可核 GBD 烟斗厂牌。f.a.c.e. 是脸也恰成高音谱表四个间的音名，缩写使烟与乐谱相接。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "gordon-iii2-450-fishing",
+        "wilson-gbd-pipe-450"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-450-solfa",
+      "lemma": "solfanelly in my shellyholders",
+      "kind": "wordplay",
+      "text": "solfa 唱名连着 Nelly，shellyholders 兼壳、肩与托架。中文保存拟声，不以硫黄火柴定解。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "gordon-iii2-450-fishing"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-450-latakia",
+      "lemma": "lov'd latakia, the benuvolent, for my nosethrills",
+      "kind": "wordplay",
+      "text": "烟名接拟仁慈人称，nosethrills 使闻香带震颤。未指定品牌产地或烟斗材质。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "gordon-iii2-450-fishing"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-450-jealous",
+      "lemma": "the jealosomines wilting away to their heart's deelight",
+      "kind": "wordplay",
+      "text": "jealosomines 可听 jealous 与 jasmine，deelight 伸长 delight。Gordon 另联想到菊芋，本文未定物种。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "gordon-iii2-450-fishing"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-450-saptimber",
+      "lemma": "the king of saptimber letting down his humely odours for my consternation",
+      "kind": "wordplay",
+      "text": "sap、timber 让 September 变树木时令，humely 同闻 homely、humus。consternation 仍有惊愕，宜保。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "gordon-iii2-450-fishing"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-450-dapping",
+      "lemma": "dapping my griffeen, burning water in the spearlight",
+      "kind": "wordplay",
+      "text": "dapping 是轻点水，griffeen 保拟钓具名，spearlight 可闻矛与光。未擅定该光必出鱼叉。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "gordon-iii2-450-fishing"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-450-sturgeone",
+      "lemma": "the king's royal college of sturgeone by the armful",
+      "kind": "wordplay",
+      "text": "鲟鱼与皇家学院、外科医的音义擦接。第15层作 sturgeons，底本 sturgeone，正文保学院戏语。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "gordon-iii2-450-fishing",
+        "jjda-iii2-qad15-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-450-pikepie",
+      "lemma": "for to bake pike and pie",
+      "kind": "allusion",
+      "text": "狗鱼与派各保一字。Gordon 以派、黑鸫和王串读《唱支六便士歌》，童谣文本可核，原句未说是同一只派。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "gordon-iii2-450-fishing",
+        "londonmuseum-sixpence-450"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-450-gamut",
+      "lemma": "I'd gamut my twittynice Dorian blackbudds chthonic solphia",
+      "kind": "wordplay",
+      "text": "gamut 作动词，Dorian 引调式。twittynice 兼啁啾与 twenty-nine，blackbudds 又拧黑鸫、黑芽。solphia 接唱名与智慧。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "gordon-iii2-450-fishing"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-450-piccolo",
+      "lemma": "off my singasongapiccolo to pipe musicall airs on numberous fairyaciodes.",
+      "kind": "wordplay",
+      "text": "开头连上唱支歌与短笛，musicall、numberous、fairyaciodes 让乐曲与拟仙界曲目相缀。童谣呼应见同段烤派注。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "gordon-iii2-450-fishing",
+        "londonmuseum-sixpence-450"
       ],
       "certainty": "proposal"
     }
