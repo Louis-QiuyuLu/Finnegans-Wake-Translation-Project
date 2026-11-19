@@ -6239,6 +6239,272 @@
         "gordon-iii2-443-444-threat"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "iii2-444-knuckle",
+      "lemma": "a knuckle or an elbow",
+      "kind": "structure",
+      "text": "可用指节打，也可用胳膊肘把人顶开。两种动作接上页威吓。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-444-games"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-444-tiprun",
+      "lemma": "tip and run and touch and flow for every whack",
+      "kind": "sound",
+      "text": "四个短动词挤成口令，仿佛轻击即跑、触身即走。whack 仍说打击，未指定哪项运动。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-444-games"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-444-stopes",
+      "lemma": "Marie stopes Phil fluther's game to go",
+      "kind": "wordplay",
+      "text": "stopes 可作「叫停」，也把前一词拼成 Marie Stopes。Wellcome 藏本可核其节育著作。另一边接吹笛菲尔歌名，起来跳舞也带性话。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-444-games",
+        "wellcome-stopes-444",
+        "french-fluter-444"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-444-dance",
+      "lemma": "Arms arome, side aside, face into the wall.",
+      "kind": "allusion",
+      "text": "Percy French 副歌有手臂绕动、交步到墙。乔伊斯改成脸贴墙，Gordon 还听出死亡惯语。",
+      "source_ids": [
+        "joyce-fp",
+        "french-fluter-444",
+        "gordon-iii2-444-games"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-444-tot",
+      "lemma": "To the tumble of the toss tot the trouble of the swaddled, O.",
+      "kind": "sound",
+      "text": "连缀 t 音，tot 既可听成计数动作，也可听成幼儿。颠翻之乐转到养娃麻烦，末尾仍唱 O。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-444-games",
+        "french-fluter-444"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-444-misconception",
+      "lemma": "lest there be no misconception",
+      "kind": "wordplay",
+      "text": "misconception 通常是误解，其中 conception 又说受孕。双重否定语气拧绕，正文用两重「别」。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-444-games"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-444-forstowelsy",
+      "lemma": "Miss Forstowelsy",
+      "kind": "wordplay",
+      "text": "女姓可听见 towels，另有强迫的声影待核。保称呼与拟名，暂不硬译成毛巾外号。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-444-plight",
+      "lemma": "fasten the plightforlifer on",
+      "kind": "wordplay",
+      "text": "plight 可作婚誓，也可作困境，for life 再把两义锁住。fasten 带扣牢意味。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-444-games"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-444-rue",
+      "lemma": "threehundred and thirty three to one on Rue the Day!",
+      "kind": "allusion",
+      "text": "赔率 333 比 1，Rue the Day 也像给下注对象取名。MacArthur 与 Braslasu 据笔记 VI.B.10.088 及稿层追到 Gaskill 案所报 331 天；转稿数字改为 333，刊文又改成赔率。",
+      "source_ids": [
+        "joyce-fp",
+        "gjs-444-gestation",
+        "gordon-iii2-444-games"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-444-crydle",
+      "lemma": "the nice little smellar squalls in his crydle",
+      "kind": "wordplay",
+      "text": "smellar 可带 smell 与 smiler，crydle 把哭声嵌进 cradle。正文对举香与臭，再用「啼篮」。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-444-games"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-444-coughin",
+      "lemma": "what the dirty old bigger'll be squealing through his coughin",
+      "kind": "wordplay",
+      "text": "what 让小娃号出的内容与老者尖叫相连。coughin 叠咳、棺材及 Gordon 所说的法语 couffin（摇篮），不拆成两个独立时间从句。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-444-games",
+        "jjda-iii2-qad15-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-444-vokseburst",
+      "lemma": "gunbarrel straight around vokseburst",
+      "kind": "wordplay",
+      "text": "straight as a gunbarrel 说笔直。around 接拟地名又折了方向，vokseburst 所指待核。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-444-games",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-444-praying",
+      "lemma": "as I recommence you to",
+      "kind": "wordplay",
+      "text": "recommence 替换 recommend 听法，规劝仿佛从头启动。后接祷词与骂话。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-444-gash",
+      "lemma": "or, Gash, without butthering my head to assortail",
+      "kind": "wordplay",
+      "text": "第15层标 Gosh 转为 Gash，Gordon 另听粗俗的身体隐语。butthering 和 assortail 串起费神、辨来由与尾音。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-444-games"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-444-strokes",
+      "lemma": "whose stroke forced or which struck backly",
+      "kind": "structure",
+      "text": "前后两击间有先动手与还击的区分，句法故意参差。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-444-games",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-444-straphanger",
+      "lemma": "I'll be all over you myselx horizontally, as the straphanger said",
+      "kind": "wordplay",
+      "text": "横扑与吊环乘客相接，有姿势错置。myselx 字尾异写保留在英文，中文以「亲自」留反身。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-444-gavel",
+      "lemma": "yourself and your babybag down at such a greet sacrifice with a rap of the gavel",
+      "kind": "wordplay",
+      "text": "knock down 配落槌说拍卖，也让人听见打倒。babybag 指胎袋或子宫，greet 在第15层作 great。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-444-games",
+        "jjda-iii2-qad15-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-444-dirt",
+      "lemma": "as cheap as the niggerd's dirt (for sale!)",
+      "kind": "wordplay",
+      "text": "niggerd’s 将种族蔑称挤进 niggard（吝啬鬼），后面套廉价如泥的惯语。译文以引号标蔑称，保吝啬双关，不加奴隶身份。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-444-games"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-444-jujube",
+      "lemma": "fruitflavoured jujube lips well for you, so I will well for you",
+      "kind": "sound",
+      "text": "jujube 在此兼有软糖质感，紧接掌掴。重复 well for you 使威胁装成施惠。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-444-pigeon",
+      "lemma": "keep a civil tongue in your pigeonhouse",
+      "kind": "wordplay",
+      "text": "把「说话有礼」套进鸽舍，pigeon 也带咕哝声；中文让舌头留在鸽笼。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-444-plaisir",
+      "lemma": "The pleasures of love lasts but a fleeting",
+      "kind": "allusion",
+      "text": "法国国家图书馆所录 Florian、Martini 歌曲首句也说情欢只片刻。底本 pleasures 与 lasts 数不配，译文保陡短节奏。",
+      "source_ids": [
+        "joyce-fp",
+        "bnf-plaisir-444",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-444-lieftime",
+      "lemma": "the pledges of life outlusts a lieftime.",
+      "kind": "wordplay",
+      "text": "outlusts 扭出 outlasts、lust，lieftime 让 lifetime 听来近 lie。pledges 也可指子嗣，贴合先前胎袋。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-444-games",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-444-threat",
+      "lemma": "I'll have it in for you.",
+      "kind": "structure",
+      "text": "have it in for 指存心跟某人为难。歌声忽折回报复，与下句训斥接榫。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iii2-446-01": [
