@@ -1819,6 +1819,286 @@
         "gordon-iii2-434-fashion"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "iii2-435-algy",
+      "lemma": "Autist Algy",
+      "kind": "wordplay",
+      "text": "Autist 与 artist 差一声，又绕回自我。Gordon 按画家与模特场景读其装扮。正文用「自艺家」保声形，人物原型存疑。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-434-435-gallery"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-435-performer",
+      "lemma": "the pulcherman and would-do performer",
+      "kind": "wordplay",
+      "text": "Gordon 从 pulcherman 听拉丁 pulchra 与 man；would-do 像想出演，也像说凑合能行。译保俊相与想登台。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-434-435-gallery"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-435-smuth",
+      "lemma": "oleas Mr Smuth",
+      "kind": "wordplay",
+      "text": "oleas 近 alias，Smuth 同时近 Smith 和 smut。正文用「史秽斯」藏污秽声，未坐实真名。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-434-435-gallery"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-435-crusaders",
+      "lemma": "stated by the vice crusaders to be well known to all the dallytaunties",
+      "kind": "syntax",
+      "text": "「人人认得」出自打击风化犯者的转述；dally 撞 taunt，有调情与逗弄。Gordon 又联《遭遇》的 totties，定为旁听。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-434-435-gallery"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-435-arias",
+      "lemma": "ciudad of Buellas Arias",
+      "kind": "wordplay",
+      "text": "西语 ciudad 明说城。拟名使 Buenos Aires 擦上 bellas arias 的美曲声，正文留拟音。Gordon 另联《伊芙琳》，此处人物联系待定。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-434-435-gallery"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-435-playgue",
+      "lemma": "the playguehouse to see the Smirching of Venus",
+      "kind": "wordplay",
+      "text": "playhouse 与 plague 同处，Smirching 污损神名。第15层作 Smirchings，底本单数。眼前篇名未定对应哪件作品。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-434-435-gallery",
+        "jjda-iii2-qad15-429",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-435-bearded",
+      "lemma": "whispered offers in a very low bearded voice",
+      "kind": "wordplay",
+      "text": "胡须挂在 voice 上，旧译另给人蓄须并开价，缩窄 offers。保低声邀约与胡须嗓。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-435-tony",
+      "lemma": "with a nice little tiny manner and in a very nice little tony way",
+      "kind": "sound",
+      "text": "两句叠 nice little，tiny 换 tony，娇小又装上流。「小小巧巧」「小巧又上流」保回声。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-435-moral",
+      "lemma": "an artist's moral and pose in your nudies as a local esthetic",
+      "kind": "wordplay",
+      "text": "moral 与 model、local esthetic 与 local anesthetic 相擦。话里披道德与审美外衣，仍叫人裸身摆姿。局麻声留注。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-434-435-gallery",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-435-roll-call",
+      "lemma": "introducing you, left to right the party comprises, to hogarths",
+      "kind": "syntax",
+      "text": "由左到右像合照点名，句子也像插进一张图说。第15层提前引见，底本放在邀作裸体模特之后。霍加斯馆藏有道德题材画组，hogarths 用复数。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-qad15-429",
+        "jjda-iii2-l39qa-429",
+        "ng-hogarth-435"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-435-bottisilly",
+      "lemma": "Bottisilly",
+      "kind": "wordplay",
+      "text": "对照 Botticelli，结尾换成 silly 声，正文保波提一截与「傻」。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "ng-botticelli-435"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-435-titteretto",
+      "lemma": "Titteretto",
+      "kind": "wordplay",
+      "text": "对照 Tintoretto，又可听 titter 的忍笑。正文把笑塞回名字。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "ng-tintoretto-435"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-435-vergognese",
+      "lemma": "Vergognese",
+      "kind": "wordplay",
+      "text": "对照 Veronese，插字近意大利语 vergogna 的羞耻，试译「羞罗内塞」。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "ng-veronese-435"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-435-coraggio",
+      "lemma": "Coraggio",
+      "kind": "wordplay",
+      "text": "Correggio 的真名同意大利语 coraggio（勇气）相邻，以「勇」嵌回拟名。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "ng-correggio-435"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-435-mazzaccio",
+      "lemma": "their extrahand Mazzaccio",
+      "kind": "wordplay",
+      "text": "Masaccio 换进 zz；extrahand 是多一手，也像额外帮手。以「恶」承接其别名贬声，词源待核。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "ng-masaccio-435"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-435-bilker",
+      "lemma": "the usual bilker's dozen of dowdycameramen",
+      "kind": "wordplay",
+      "text": "baker’s dozen（十三）变成骗子一打。照例还有摄影师，dowdy 与 cameramen 连写，旧译少算一人。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-435-volses",
+      "lemma": "the volses of lewd Buylan, for innocence!",
+      "kind": "wordplay",
+      "text": "Gordon 在 volses 并听声、华尔兹及《尤利西斯》的博伊兰。「好个纯真」可听作反讽；指谁的纯真仍悬着。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-434-435-gallery"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-435-phyllis",
+      "lemma": "the phyllisophies of Bussup Bulkeley",
+      "kind": "wordplay",
+      "text": "Gordon 将 Phyllis 与 philosophy 并听，并指出主教贝克莱。正文让拟名与乡歌人名都留痕，不替叙述者判哪条主张为伪。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-434-435-gallery",
+        "cuhk-berkeley-analyst-423"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-435-giddies",
+      "lemma": "the frecklessness of the giddies nouveautays",
+      "kind": "wordplay",
+      "text": "frecklessness 叠 freckle 与 recklessness，没雀斑与没分寸撞在一起。第15层 nouveau tays 分写，底本连写。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-435-equator",
+      "lemma": "icepolled globetopper is haunted by the hottest spot under his equator",
+      "kind": "wordplay",
+      "text": "Gordon 并读冰顶与白头、地球与礼帽、赤道与腰下。第15层作 globetapper；正文不钉死为极地探险。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-434-435-gallery",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-435-ramrod",
+      "lemma": "Ramrod, the meaty hunter, always jaeger for a thrust",
+      "kind": "wordplay",
+      "text": "Ramrod 可听推弹杆，jaeger 同时近 Jäger（猎手）和 eager。将打猎、挺直和急切并在一拍。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-435-undraped",
+      "lemma": "The back beautiful, the undraped divine!",
+      "kind": "sound",
+      "text": "两句像画室标语，形容词落在句尾。正文重复「多」，保背与裸体成对。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-435-danuboyes",
+      "lemma": "Suzy's Moedl's with their Blue Danuboyes",
+      "kind": "allusion",
+      "text": "Gordon 将拟词并读盖恩斯伯勒《蓝衣少年》与小约翰·施特劳斯《蓝色多瑙河》。馆藏和曲目可核两项名物，彼此叠合仍属解释。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-434-435-gallery",
+        "huntington-blue-boy-435",
+        "vienna-blue-danube-435"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-435-viper",
+      "lemma": "All blah! Viper's vapid vilest!",
+      "kind": "sound",
+      "text": "viper、vapid、vilest 连喷 v 音，中文以「呸、蝮、乏」换气，接上下文忽捧忽骂。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iii2-438-01": [
