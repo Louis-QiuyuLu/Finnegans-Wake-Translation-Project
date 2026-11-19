@@ -13674,6 +13674,292 @@
         "jjda-iii2-qad15-429"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "iii2-460-dargle-01",
+      "lemma": "The Dargle shall run dry the sooner I you deny.",
+      "kind": "syntax",
+      "text": "the sooner 让河先干、否认在后，通常是一句忠贞反誓。译保先后和反常语序余味；达格尔河至布雷入海。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "wicklow-dargle-bray-460"
+      ],
+      "certainty": "supported"
+    },
+    {
+      "id": "iii2-460-dargle-02",
+      "lemma": "Whoevery heard of such a think?",
+      "kind": "wordplay",
+      "text": "Whoevery 扭合问人和曾经，think 挨近 thing，又保思量。正文「听想」留两者。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-460-dargle-03",
+      "lemma": "the ulmost of all elmoes shall stele our harts asthone",
+      "kind": "structure",
+      "text": "ulmost 与 elmoes 把榆推到极限；stele 可叠石碑、钢与偷取，asthone 可近 as one 与 stone。Gordon 连到 I.8 末榆与石。译用「偷合成一块石」，心合一与心化石同在。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-460-dargle-salmon"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-460-dargle-04",
+      "lemma": "Mrs A'Mara makes it up and befriends with Mrs O'Morum!",
+      "kind": "syntax",
+      "text": "makes it up 在此接重新交好，也可听见编造。第15层将此句置于听想问句之前，底本序列如现文。关系只译和好，两名之具体指涉仍待考。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-460-dargle-05",
+      "lemma": "my gold pen and ink",
+      "kind": "translation",
+      "text": "gold 可只修饰 pen，也可牵及 ink。Gordon 另提金墨读法；「金笔墨」维持辖域歧义。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-460-dargle-salmon"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-460-dargle-06",
+      "lemma": "m'm'ry's leaves are falling deeply on my Jungfraud's Messongebook",
+      "kind": "wordplay",
+      "text": "leaves 同时是叶与书页；Jungfraud 可听 Jung、Freud 及德语 Jungfrau，Messongebook 可接梦、歌册与信簿。译用 叶、荣弗、梦讯簿 拼出主串，未把它指成实际书名。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-460-dargle-salmon"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-460-dargle-07",
+      "lemma": "dream telepath posts dulcets",
+      "kind": "sound",
+      "text": "梦、心传、邮递叠为一动作，dulcets 带甘甜与悦耳。译用「梦递甜信」，与下文心波呼应。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-460-dargle-salmon"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-460-dargle-08",
+      "lemma": "this isinglass stream",
+      "kind": "wordplay",
+      "text": "isinglass 可指明胶，也可指旧式透明云母片；Gordon 侧重窗片与镜面反照。译让胶与照镜共现，河面材质不定。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-460-dargle-salmon"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii2-460-dargle-09",
+      "lemma": "under the libans and the sickamours, the cyprissis and babilonias",
+      "kind": "allusion",
+      "text": "黎巴嫩、病恋梧桐、柏／塞浦路斯和巴比伦叠进树列。Gordon 连到《诗篇》137 水边与巴比伦，诗篇亦写柳树和不忘誓辞。正文写「巴比伦树」，保树列与地名。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-460-dargle-salmon",
+        "coe-psalm137-460"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-460-dargle-10",
+      "lemma": "the frondoak rushes to the ask",
+      "kind": "wordplay",
+      "text": "叶状枝橡扑向 ask。第15层明写 ashside，可确认早稿有白蜡树声形；底本问声仍在，「白蜡问树」试留两面。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-460-dargle-11",
+      "lemma": "the yewleaves too kisskiss themselves",
+      "kind": "sound",
+      "text": "吻重叠，受吻者回到树自身；水面倒影可让反身动作成形。译保「吻吻自己」。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-460-dargle-salmon"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-460-dargle-12",
+      "lemma": "my hearz'waves my still waters reflections in words",
+      "kind": "wordplay",
+      "text": "hearz'waves 夹在 heart、hear 与波的联想之间。reflections 兼倒影与反思，旧词形省所有格符号。译留心听、波与静水文字。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-460-dargle-salmon"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-460-dargle-13",
+      "lemma": "Margrate von Hungaria, her Quaidy ways and her Flavin hair",
+      "kind": "allusion",
+      "text": "Hungaria 明指匈牙利。Gordon 听见英国海滨 Margate，又以 Flavin 连 flaming。Quaidy、Flavin 暂按姓氏口吻译，具体人物、发色待考。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-460-dargle-salmon",
+        "mink-gazetteer-460"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii2-460-dargle-14",
+      "lemma": "Jack, ahoy, beyond the boysforus.",
+      "kind": "allusion",
+      "text": "Mink 将 boysforus 对到 Bosporus；词里还有 boys for us。Gordon 从随后的水声读出利安得渡海；奥维德第18封所写海峡是赫勒斯滂，地理与小说词形各存。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-460-dargle-salmon",
+        "mink-gazetteer-460",
+        "ovid-heroides18-460"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-460-dargle-15",
+      "lemma": "Splesh of hiss splash springs your salmon.",
+      "kind": "sound",
+      "text": "嘶声和两重泼水声引出鲑鱼蹿跃。译留嘶、泼、溅与蹿的连续动作；Gordon 另听作游水声。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-460-dargle-salmon"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-460-dargle-16",
+      "lemma": "Twick twick, twinkle twings my twilight",
+      "kind": "sound",
+      "text": "四处 tw 起音连珠，先短促再闪动；「嗒嗒」「扯响」保连音与由水到暮光的转换。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-460-dargle-17",
+      "lemma": "Sarterday afternoon lex leap",
+      "kind": "wordplay",
+      "text": "星期六和 leap 同现，可牵出闰时。Mink 对 lex leap 提 Leixlip 地名，前接鲑鱼一跃。译保日期声形及跳跃，地名入注。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "mink-gazetteer-460"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-460-dargle-18",
+      "lemma": "fourinhanced twelvemonthsmind",
+      "kind": "wordplay",
+      "text": "four、增强与十二个月的追念挤在一起。译保四重和周年；与闰年的关系待考，未改算具体日数。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii2-460-dargle-19",
+      "lemma": "till Thingavalla",
+      "kind": "culture",
+      "text": "Mink 对读冰岛 Thingvellir。底本保 Thingavalla，句中既有等到何时的口吻，也可听成等至某地。正文保音。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "mink-gazetteer-460"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii2-460-dargle-20",
+      "lemma": "do be careful teacakes, more stuesser flavoured than Vanilla and blackcurrant there's a cure in",
+      "kind": "wordplay",
+      "text": "提醒语嵌入茶点名，stuesser 像德语更甜。Gordon 并列茶点和调味茶；第15层把提醒语大写。正文用「当心点」茶点，保口头断口。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-460-dargle-salmon"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-460-dargle-21",
+      "lemma": "all the time you're awhile way",
+      "kind": "sound",
+      "text": "awhile 和 a while／away 挨得近，时间、远离与路同叠。译保在远处所过的那段路。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-460-dargle-22",
+      "lemma": "I swear to you, I will, by Candlemas!",
+      "kind": "allusion",
+      "text": "圣烛节在 2 月 2 日，与 Joyce 生日同日。Gordon 提及此对应；此处仍是说话人誓言。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-460-dargle-salmon",
+        "coe-candlemas-460",
+        "nli-joyce-papers-birth-460"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iii2-465-01": [
