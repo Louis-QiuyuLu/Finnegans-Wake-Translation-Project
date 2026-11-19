@@ -13285,6 +13285,168 @@
         "jjda-iii2-qad15-429"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "iii2-460-letter-gate-01",
+      "lemma": "O bother, I must tell the trouth!",
+      "kind": "wordplay",
+      "text": "bother 接上听不懂的怨声，Gordon 另听见 brother。trouth 叠 truth 与 troth，承上文守真、守贞、背真，译用「誓实话」。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-459-460-letter-gate"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-460-letter-gate-02",
+      "lemma": "My latest lad's loveliletter I am sore I done something with.",
+      "kind": "syntax",
+      "text": "sore 近 sure，也带痛意；句中没有明说信如何处置，译用「准是把它怎么着了」。loveliletter 叠恋爱与重音，译作「情情信」。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-460-letter-gate-03",
+      "lemma": "Pity bonhom. Pip pet.",
+      "kind": "sound",
+      "text": "Gordon 将 bonhom 连到法语 petit bonhomme，并提出情色小称；Pip 可听成短促讯号。译保两个独立短句，词中所指仍待考。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-459-460-letter-gate"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii2-460-letter-gate-04",
+      "lemma": "unletched his cordon gate. Ope, Jack, and atem!",
+      "kind": "wordplay",
+      "text": "unletched 可听作开闩，也带 letch；gate 和 Jack 的弹开动作容许情色读法。Gordon 另以 atem 连埃及神名；正文留开闩与催促。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-459-460-letter-gate"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii2-460-letter-gate-05",
+      "lemma": "Obealbe myodorers",
+      "kind": "sound",
+      "text": "第15层分写 Obeathe my odours；JJDA 1939 与 Faded Page 同作连缀词形。正文暂借稿层「吸我的香」保存呼吸与气味，词头定释待考。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii2-460-letter-gate-06",
+      "lemma": "my lips, for my lisp, for my lewd speaker",
+      "kind": "sound",
+      "text": "lips、lisp 换位，接 lewd speaker 的说话者与发声器两义。译保唇、咬舌音和话匣，放浪口吻落在「浪话」。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-460-letter-gate-07",
+      "lemma": "his manhood, his do you mind?",
+      "kind": "syntax",
+      "text": "his 后无名词，直撞问话；第15层在此有破折号，见证无。译用破折号标出口中急停，未补身体名词。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-460-letter-gate-08",
+      "lemma": "There can be no candle to hold to it",
+      "kind": "wordplay",
+      "text": "hold a candle to 兼有比得上与举烛近照。Gordon 又连回前面情色动作；译文保实际烛火和比较。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-459-460-letter-gate"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-460-letter-gate-09",
+      "lemma": "though I change thy name though not the letter",
+      "kind": "wordplay",
+      "text": "the letter 可指字母，也可指信，呼应前面的情信。正文写字母，信件义入注；后接 never，否定管下文交出。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-460-letter-gate-10",
+      "lemma": "my first horsepower, masterthief of hearts",
+      "kind": "wordplay",
+      "text": "一马力兼马、功率和恋人夸辞，后接偷心。Gordon 将马力与前面烛火的计量联读；译保量词与马。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-459-460-letter-gate"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-460-letter-gate-11",
+      "lemma": "your lovely face of mine away, my boyish bob",
+      "kind": "wordplay",
+      "text": "脸是你的，又属我。boyish bob 可指男孩样短发，也可能是昵称。正文「小子头」保发式与呼人两听。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-459-460-letter-gate"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-460-letter-gate-12",
+      "lemma": "my second mate, with the twirlers the engineer of the passioflower",
+      "kind": "wordplay",
+      "text": "mate 可指伴侣也可指船员，engineer 接职业，twirlers 只点卷转。第15层写带一朵花，底本用 of；译保花与机师所属关系。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-460-letter-gate-13",
+      "lemma": "whot a tell! that he has bought",
+      "kind": "syntax",
+      "text": "bought 跨页接 me in his wellingtons。中文续同一括号，暂把 me 作受惠者；「买下我」的宾语读法也可成立。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iii2-460-01": [
@@ -13347,6 +13509,171 @@
         "joyce-fp"
       ],
       "certainty": "uncertain"
+    },
+    {
+      "id": "iii2-460-letter-gate-14",
+      "lemma": "me in his wellingtons what you haven't got!)",
+      "kind": "syntax",
+      "text": "what you haven't got 紧随长靴，译接「你可没有的」修饰靴。括号从上页开，合于此；不把此句另译成一次购买。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-460-letter-gate-15",
+      "lemma": "pure clean lupstucks of yours thankfully",
+      "kind": "wordplay",
+      "text": "lupstucks 可叠 lip、stuck、lipsticks。Gordon 偏读双唇相粘，并以 yours thankfully 作信尾口吻；译留黏唇和致谢。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-459-460-letter-gate"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-460-letter-gate-16",
+      "lemma": "Arrah of the passkeys",
+      "kind": "allusion",
+      "text": "Gordon 回指 008.07 持通钥的凯特，另想到 Arrah-na-Pogue 故事。阿拉也可听作感叹或呼语，正文保音，身份待考。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-459-460-letter-gate"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii2-460-letter-gate-17",
+      "lemma": "Lock my mearest next myself.",
+      "kind": "wordplay",
+      "text": "见证 mearest 与第15层 nearest 有别，可听亲近与我身，也容许 Gordon 所提镜像联想。译保锁、贴近与自己三项。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-459-460-letter-gate"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-460-letter-gate-18",
+      "lemma": "for a good boy",
+      "kind": "wordplay",
+      "text": "词面可听作好男孩，Gordon 听作 goodbye。译用「好孩再会」，留称谓和告别；句中请求有急促岔口。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-459-460-letter-gate"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-460-letter-gate-19",
+      "lemma": "peppering with fear, my goodless graceless",
+      "kind": "sound",
+      "text": "筛胡椒接颤抖，goodless 近 Godless。译保撒胡椒般的颤动和失神失福两层。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-460-letter-gate-20",
+      "lemma": "hvisper",
+      "kind": "wordplay",
+      "text": "Gordon 并读 whisper、Hesperus 和 Vesper，幽会顺势入耳。译以「昏星耳语」，不把词目确认为天体名。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-459-460-letter-gate"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-460-letter-gate-21",
+      "lemma": "Ships just there beside the Ship",
+      "kind": "wordplay",
+      "text": "大小写并置且 Ships 有复尾。先保专名语气与旁边的船，酒馆或街名尚待确证。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii2-460-letter-gate-22",
+      "lemma": "poor fool's circuts of lovemountjoy square",
+      "kind": "wordplay",
+      "text": "Gordon 将 fool's circle、full circle、方场和恋爱傻子并读，另听到 future perfect。译留未来、傻汉、绕圈与方；地名仍存疑。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-459-460-letter-gate"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii2-460-letter-gate-23",
+      "lemma": "let me just your caroline for you, I must really so late.",
+      "kind": "syntax",
+      "text": "连缀句缺常规谓语；Gordon 列历法、裙撑或帽子等候选。译让 caroline 作临时动作，末尾赶话仍缺落点。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-459-460-letter-gate"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii2-460-letter-gate-24",
+      "lemma": "louther and lover, immutating aperybally",
+      "kind": "sound",
+      "text": "louther 挨近 loather，又与 lover 并响。后半可听作 imitation 和学舌；译保厌恋交叠，不补音量增长。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-459-460-letter-gate"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii2-460-letter-gate-25",
+      "lemma": "My prince of the courts who'll beat me to love!",
+      "kind": "wordplay",
+      "text": "courts 兼球场与法庭；love 是球场零分，也是爱。beat 兼输赢与打击。译取「打到爱零分」，后接 game。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-459-460-letter-gate"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-460-letter-gate-26",
+      "lemma": "objects of which I'll knowor forget",
+      "kind": "syntax",
+      "text": "knowor 连写，知道与忘记同时牵同一批东西；译保不确定和紧接的集体口吻。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iii2-465-01": [
