@@ -4323,6 +4323,248 @@
         "gordon-iii1-415-416-ondt"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "iii1-416-whim",
+      "lemma": "Now whim the sillybilly of a Gracehoper",
+      "kind": "sound",
+      "text": "whim 兼任性与 when 的关节声，sillybilly 用叠音先定滑稽口吻。",
+      "source_ids": [
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-416-jungle",
+      "lemma": "jingled through a jungle of love and debts and jangled through a jumble of life in doubts afterworse",
+      "kind": "sound",
+      "text": "jingled／jungle 和 jangled／jumble 两组响声相推；love／life 与 debts／doubts 互换。afterworse 将 afterwards 拐向越混越糟。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-416-hunger"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-416-drikking",
+      "lemma": "wetting with the bimblebeaks, drikking with nautonects, bilking with durrydunglecks",
+      "kind": "wordplay",
+      "text": "湿、喝、赖账串成三拍。nautonects 近仰泳蝽属 Notonecta，durrydunglecks 可听见污泥和粪甲。馆藏仰泳蝽只核属名，正文无须定种。",
+      "source_ids": [
+        "joyce-fp",
+        "smithsonian-notonecta-416"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-416-ladybird",
+      "lemma": "horing after ladybirdies (ichnehmon diagelegenaitoikon)",
+      "kind": "wordplay",
+      "text": "ladybird 同时落在虫名与女伴，horing 添寻欢口吻。Gordon 据 McHugh 将 ichnehmon 连姬蜂类，并回指 418.15 寄生描写；括注余字形待核，正文照录。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-416-hunger",
+        "jjda-iii1-l39pc-416"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii1-416-sexton",
+      "lemma": "he fell joust as sieck as a sexton and tantoo pooveroo quant a churchprince",
+      "kind": "wordplay",
+      "text": "sexton 是教堂司事，可管墓地；病与穷各拉一重教会角色。churchprince 又擦过穷如教堂鼠的谚意。拟意大利语叠入比较，中文用「简直」留反讽。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-416-hunger",
+        "sandulescu-unenglish-416"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-416-midges",
+      "lemma": "wheer the midges to wend hemsylph or vosch to sirch for grub",
+      "kind": "wordplay",
+      "text": "去路和觅食同时发问。midges 带蠓虫，grub 是口粮又近幼虫，hemsylph 擦过 himself。译文保留虫语，vosch 的具体源头待核。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-416-hunger"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii1-416-hospes",
+      "lemma": "for his corapusse or to find a hospes, alick, he wist gnit!",
+      "kind": "wordplay",
+      "text": "corapusse 让 corpse 与 carapace 相擦；hospes 兼主人、客人，并可引出临终收容。gnit 在否定上再添虱卵／小飞虫声。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-416-hunger",
+        "sandulescu-unenglish-416"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-416-bruko",
+      "lemma": "Bruko dry! fuko spint!",
+      "kind": "sound",
+      "text": "可听 broke、dry、spent 与粗口，破产、干涸、花尽轮番挤出。第12层草稿的 Fuko 大写，稿段所录通行文用小写。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pc-416",
+        "jjda-iii1-pcd12-415"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-416-sultamont",
+      "lemma": "Sultamont osa bare! And volomundo osi videvide!",
+      "kind": "wordplay",
+      "text": "bare、videvide 共推空无，又可听 mondo 的世界义。Gordon 提到空柜读法，首个拟词所指未定，正文暂留音。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-416-hunger"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii1-416-nichts",
+      "lemma": "Nichtsnichtsundnichts!",
+      "kind": "structure",
+      "text": "德语 nichts 叠三次，用 und 接末项，回响 415.29 翁特宅名 Nixnixundnix。",
+      "source_ids": [
+        "joyce-fp",
+        "duden-nix"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-416-money",
+      "lemma": "Not one pickopeck of muscowmoney to bag a tittlebits of beebread!",
+      "kind": "wordplay",
+      "text": "pickopeck 近微量与戈比，muscowmoney 合莫斯科与钱，bag 擦过买和装袋。beebread 是蜂群保存的花粉粮，中文留「蜂粮」。",
+      "source_ids": [
+        "joyce-fp",
+        "uf-honey-bee-glossary-416"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-416-iomio",
+      "lemma": "Iomio! Iomio! Crick's corbicule, which a plight!",
+      "kind": "wordplay",
+      "text": "两声叹词后仿举基督身体起誓；Crick 同听鸣蟋。corbicule 连蜂后足花粉篮，译句保篮及惊呼。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-416-hunger",
+        "uf-honey-bee-glossary-416"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-416-bog",
+      "lemma": "O moy Bog, he contrited with melanctholy.",
+      "kind": "wordplay",
+      "text": "神名句兼英语祷声和斯拉夫语 Bog。contrited 作动词，melanctholy 把忧郁折向圣洁口吻。与下一声悔罪辞变拍同读。",
+      "source_ids": [
+        "joyce-fp",
+        "usccb-contrition-416",
+        "gordon-iii1-416-hunger"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-416-sluggard",
+      "lemma": "Meblizzered, him sluggered!",
+      "kind": "allusion",
+      "text": "第12层草稿分写 Me blizzered，通行见证黏合。blizzard、bless，slugger、sluggard 等声相冲；Gordon 据 McHugh 连《箴言》6.6 懒汉观蚁。译文留我／他和风雪、懒汉。",
+      "source_ids": [
+        "joyce-fp",
+        "usccb-proverbs-ant-416",
+        "gordon-iii1-416-hunger",
+        "jjda-iii1-pcd12-415"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-416-hungry",
+      "lemma": "I am heartily hungry!",
+      "kind": "allusion",
+      "text": "悔罪辞以 O my God 呼告，随后说 I am heartily sorry。Joyce 让饥饿闯入忏悔句型，译为「我打心眼里饿啊」。",
+      "source_ids": [
+        "joyce-fp",
+        "usccb-contrition-416",
+        "gordon-iii1-416-hunger"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-416-whilepaper",
+      "lemma": "eaten all the whilepaper, swallowed the lustres",
+      "kind": "wordplay",
+      "text": "whilepaper 摇摆在墙纸与吃掉光阴之间，lustres 可见吊灯与光泽。译文保留室内实物及耗时联想。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-416-hunger",
+        "sandulescu-unenglish-416"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-416-stairs",
+      "lemma": "forty flights of styearcases, chewed up all the mensas and seccles",
+      "kind": "wordplay",
+      "text": "styearcases 叠岁月、阶梯，四十保留。mensas、seccles 可按桌椅读，也带时序串项的近声，暂不把每件配定单位。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-416-hunger"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-416-mudballs",
+      "lemma": "ronged the records, made mundballs of the ephemerids",
+      "kind": "wordplay",
+      "text": "啃档卷，把蜉蝣及短时日纪搓成丸。Gordon 引 McHugh 释蜉蝣短命，又读出泥粪球，与前文粪甲相应。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-416-hunger"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-416-ternitary",
+      "lemma": "vorasioused most glutinously with the very timeplace in the ternitary",
+      "kind": "wordplay",
+      "text": "voracious、gluttonous、glutinous 一口相咬；timeplace 同吞时间地点。ternitary 兼有 termite、eternity 的影子，「白蚁永穴」搭留两声。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-416-hunger",
+        "sandulescu-unenglish-416"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-416-cicada",
+      "lemma": "not too dusty a cicada of neutriment for a chittinous chip so mitey",
+      "kind": "wordplay",
+      "text": "cicada 置于食量衡量处，neutriment 近 nutriment，chittinous 近几丁质，mitey 又小螨又强大。译文以「一蝉」拟量，几丁与小屑并留。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-416-hunger"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-416-chrysalmas",
+      "lemma": "when Chrysalmas was on the bare branches, off he went from Tingsomingenting.",
+      "kind": "structure",
+      "text": "圣诞混蛹及晶霜，落光枝。中文用「蛹诞节」保节名与虫蜕，屋名照应 414.34。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-416-hunger",
+        "knuth-ting-414"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iii1-417-01": [
