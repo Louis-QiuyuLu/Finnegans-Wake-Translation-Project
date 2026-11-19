@@ -7923,6 +7923,165 @@
         "gordon-iii1-424-425-letters"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "iii1-425-mine",
+      "lemma": "I have them all, tame, deep and harried, in my mine's I.",
+      "kind": "wordplay",
+      "text": "have 把前面的诗、信一把揽下。tame 和 harried 并排，安驯与受扰互拧。mine’s I 改造 mind’s eye，把内眼转成我的矿藏。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-425-426-oath",
+        "jjda-iii1-pdd15-421",
+        "jjda-iii1-l39pd-419"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-425-throat",
+      "lemma": "cut my throat with my tongue tonight",
+      "kind": "wordplay",
+      "text": "口头失言本可自害；小说让舌头真去割自己的喉咙，接上下面改拿铅笔。willhap 兼将然和或然，第15层移这词到后半句。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-425-426-oath",
+        "jjda-iii1-pdd15-421",
+        "jjda-iii1-l39pd-419"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-425-ormuzd",
+      "lemma": "I will be ormuzd moved to take potlood",
+      "kind": "wordplay",
+      "text": "Ormazd 是阿胡拉·马兹达名形；ormuzd moved 也可听 almost moved。potlood 确为荷兰语铅笔，Gordon 又联 take potluck；中文用「铅签赌一把」补两读。草稿另有 in hand。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-425-426-oath",
+        "iranica-ahura-425",
+        "ivdnt-potlood-425",
+        "jjda-iii1-pdd15-421",
+        "jjda-iii1-l39pd-419"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-425-patrick",
+      "lemma": "introvent it Paatryk just like a work of merit",
+      "kind": "wordplay",
+      "text": "introvent 叠 introduce、invent，也可触内外转向。Paatryk 近 Patrick；Gordon 联圣帕特里克引入文字的说法。这里用作肖恩自夸，不能当爱尔兰文字史。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-425-426-oath"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-425-mark",
+      "lemma": "mark my words and append to my mark twang",
+      "kind": "wordplay",
+      "text": "mark 可叫听者记住，也可指落款；twang 是说话鼻音或拨弦响。Gordon 另听 Mark Twain。这里保同一声兼记字、签名与听腔。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-425-426-oath"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-425-puck",
+      "lemma": "your pucktricker's ops for you, broather brooher",
+      "kind": "wordplay",
+      "text": "pucktricker 叠捣鬼、Puck 与 Patrick 的近音，ops可听眼目；broather、brooher 连叫两声变形的 brother。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-425-426-oath"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-425-only",
+      "lemma": "only for, as a papst",
+      "kind": "syntax",
+      "text": "only for 领起末尾 I would never，翻回前面的「我会」。先许著书，到这一处才拿身份辞谢费力。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-425-426-oath"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-425-titles",
+      "lemma": "as a papst and an immature and a nayophight and a spaciaman spaciosum and a hundred and eleven other things",
+      "kind": "wordplay",
+      "text": "papst 有教宗音，又可听乳食；nayophight 变体贴 neophyte、nay 与 fight。spaciaman spaciosum 装成拉丁空阔人。最后明说另有一百一十一项。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-425-426-oath"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-425-fly",
+      "lemma": "a chap too fly and hairyman for to infradig the like of that ultravirulence",
+      "kind": "wordplay",
+      "text": "fly 可机灵，也闪苍蝇声；hairyman 则毛茸。infradig 近 infra dignitatem，有失身份；ultravirulence 把烈毒推到极端。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-425-426-oath"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-425-oath",
+      "lemma": "on my piop and oath by the awe of Shaun (and that's a howl of a name!)",
+      "kind": "sound",
+      "text": "piop 近 pipe；425／426页断在烟斗与誓之间。awe、Shaun、howl 让誓言自己嚎起来，名字由赞叹转作出声。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-425-426-oath",
+        "jjda-iii1-pdd15-421",
+        "jjda-iii1-l39pd-419"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-425-ahriman",
+      "lemma": "I will commission to the flames any incendiarist whosoever or ahriman howsoclever",
+      "kind": "wordplay",
+      "text": "先骂纵火，自己却要把人交给火，commission 仍如发差遣令。阿赫里曼与上页奥尔穆兹德成对；资料核名形和某一传统中的相对关系。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-425-426-oath",
+        "iranica-ahura-425",
+        "iranica-ahriman-426"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-425-mother",
+      "lemma": "set ever annyma roner moother of mine on fire",
+      "kind": "allusion",
+      "text": "Gordon 把拟名和旧歌 Little Annie Rooney、安娜·利维娅相联，兼听 set the Thames on fire 的夸辞。乐谱可核歌名，不能单凭谱断定指涉。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-425-426-oath",
+        "loc-little-annie-rooney-426"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-425-rock",
+      "lemma": "Rock me julie but I will soho!",
+      "kind": "allusion",
+      "text": "第15层以逗号叫朱莉，刊文连成一口。Krehbiel 采谱写把人当婴儿摇，和河上的摇荡、下句哭声接上。soho 保招呼或喊声，其他所指待核。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-425-426-oath",
+        "jjda-iii1-pdd15-421",
+        "jjda-iii1-l39pd-419",
+        "krehbiel-rock-me-julie-426"
+      ],
+      "certainty": "proposal"
     }
   ]
 }
