@@ -7649,9 +7649,10 @@
       "id": "fw-iii1-425-01-n04",
       "lemma": "Sireland",
       "kind": "wordplay",
-      "text": "可见 sire 与 Ireland 叠写，紧接 calls you。译作父邦，未纳海妖；Siren 这层联系仍待外证。",
+      "text": "Sireland 合 sire 与 Ireland，父辈、故土在「唤你」里同声。Siren 的声音可另存，暂不令海妖进正文。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "gordon-iii1-428-blessing"
       ],
       "certainty": "proposal"
     },
@@ -7659,21 +7660,24 @@
       "id": "fw-iii1-425-01-n05",
       "lemma": "Samoanesia",
       "kind": "allusion",
-      "text": "此名与乡亲、长老、草席相连。萨摩亚、波利尼西亚及史蒂文森掌故的具体联系尚未外核，暂不据此定叙事地点。",
+      "text": "Gordon 将 Samoa、Polynesia 与 amnesia 并读。接饮食、草席与不会相忘的声明，故译「萨摩失忆尼西亚」，地理位置仍是小说拟境。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "gordon-iii1-428-blessing"
       ],
-      "certainty": "uncertain"
+      "certainty": "proposal"
     },
     {
       "id": "fw-iii1-425-01-n06",
       "lemma": "foggy dews",
       "kind": "culture",
-      "text": "此处祝愿雾露替桶箍镶钻。旧注指定1916年挽歌，未核歌曲文本与版本，撤回确定对应，保留送别中的露珠意象。",
+      "text": "雾露给桶箍镶上钻光。爱尔兰传统音乐档案所收 The Foggy Dew 可供题名对读；原句照样是露珠，未能据此指定歌本。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "gordon-iii1-428-blessing",
+        "itma-foggy-dew-428"
       ],
-      "certainty": "uncertain"
+      "certainty": "proposal"
     },
     {
       "id": "iii1-425-lather",
@@ -8733,6 +8737,241 @@
         "jjda-iii1-pdd15-421",
         "jjda-iii1-l39pd-419",
         "teanglann-muise-427"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-428-soup",
+      "lemma": "Palmwine breadfruit sweetmeat milksoup! Suasusupo! However!",
+      "kind": "sound",
+      "text": "酒、果、蜜食、奶汤一口报数。milksoup 又可贴 milksop，软弱人。Gordon 在 supo 听见奶词，正文保整声，不坐实 Suasusupo 的各片。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-428-blessing"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-428-mats",
+      "lemma": "the elders luking and marking the jornies, chalkin up drizzle in drizzle out on the four bare mats",
+      "kind": "wordplay",
+      "text": "mark、chalk 同带划记，drizzle in／out 使阴雨像一天进出。四空席可听市门、坐席和四方。草稿 chalking，正文留 chalkin。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-428-blessing",
+        "jjda-iii1-pdd15-421",
+        "jjda-iii1-l39pd-419"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-428-deep",
+      "lemma": "how the deepings did it all begin",
+      "kind": "wordplay",
+      "text": "问事情从何处开头，deepings 添下潜声，句面也像 how the deuce 一类惊叹。译文先落实「哪一重深处」。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-428-blessing"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-428-scruples",
+      "lemma": "scrimmaging through your scruples to collar a hold of an imperfection being committled",
+      "kind": "wordplay",
+      "text": "顾虑中有抱团推挤、拽领擒住的体育词。committled 夹 committed 和 little 声，责难也被缩小。主体仍模糊。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-428-blessing"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-428-lloyd",
+      "lemma": "Mery Loye is saling moonlike.",
+      "kind": "allusion",
+      "text": "Gordon 听出音乐厅艺人 Marie Lloyd，V&A 资料可核其名。saling 像扬帆，又可听歌声远荡；人物仍用拟名。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-428-blessing",
+        "vam-marie-lloyd-428"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-428-slyly",
+      "lemma": "Slyly mamourneen's ladymaid at Gladshouse Lodge",
+      "kind": "wordplay",
+      "text": "mamourneen 可比爱尔兰语 muirnín 一类亲昵称呼。底本所有格像 Slyly 心肝的侍女；第15层把名字大写并以 is 直说她当侍女。庄园与人物身份未定。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-428-blessing",
+        "teanglann-muirnin-428",
+        "jjda-iii1-pdd15-421",
+        "jjda-iii1-l39pd-419"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii1-428-coat",
+      "lemma": "Turn your coat, strong character, and tarry among us down the vale, yougander, only once more!",
+      "kind": "wordplay",
+      "text": "翻衣可回头，也可像倒戈换袍。yougander 同时叫你公鹅，并带年轻声。咒愿从再待一次转向滚回老家。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-428-blessing"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-428-moss",
+      "lemma": "the mosse of prosperousness gather you rolling home",
+      "kind": "allusion",
+      "text": "滚石不生苔的惯语在祝愿中倒转，滚回家却要聚苔。mosse、prosperousness 叠繁茂和福运。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-428-blessing"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-428-fireplug",
+      "lemma": "the fireplug of filiality reinsure your bunghole!",
+      "kind": "wordplay",
+      "text": "消防栓、孝与续保撞在一处；bunghole 可听木桶塞孔，保留身体笑料的余地。第15层作 bunghole，本文少 g。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-428-blessing",
+        "jjda-iii1-pdd15-421",
+        "jjda-iii1-l39pd-419"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-428-barley",
+      "lemma": "the barleywind behind glow luck to your bathershins!",
+      "kind": "wordplay",
+      "text": "顺风祝词竟吹来麦味，bathershins 明带涉水小腿，也近 widdershins 的逆向声。译文保风向、照运气和胫。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-428-blessing"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-428-horn",
+      "lemma": "winding your hobbledehorn, right royal post",
+      "kind": "wordplay",
+      "text": "winding 可吹号，hobble 又把步子吹成跛脚。post 是邮差、邮务，也接前文皇家口吻。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-428-blessing"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-428-dame",
+      "lemma": "pulse of our slumber, dreambookpage, by the grace of Votre Dame",
+      "kind": "allusion",
+      "text": "他成了睡中脉搏和梦册书页。Votre Dame 把熟悉的 Notre Dame 改作「您」的圣母。第15层作 dreambookpoge。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-428-blessing",
+        "jjda-iii1-pdd15-421",
+        "jjda-iii1-l39pd-419"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-428-morning",
+      "lemma": "the natural morning of your nocturne blankmerges into the national morning of golden sunup",
+      "kind": "wordplay",
+      "text": "natural／national 变一声，黎明从个体夜曲挪到邦国；blankmerges 有白、空及悄合。草稿写 mourning，刊文及底本写 morning，哀声仍贴晨声。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-428-blessing",
+        "jjda-iii1-pdd15-421",
+        "jjda-iii1-l39pd-419"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-428-port",
+      "lemma": "Don Leary gets his own back from old grog Georges Quartos",
+      "kind": "allusion",
+      "text": "拟人名 Don Leary 近 Dunleary 港名。地名资料载乔治四世访问后于1821年改 Kingstown，1920年用 Dún Laoghaire。原文让港镇讨回其名，又像人物报复。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-428-blessing",
+        "creativeireland-dunleary-367"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-428-wind",
+      "lemma": "the Jonnyjoys takes the wind from waterloogged Erin's king",
+      "kind": "wordplay",
+      "text": "takes the wind 同时是抢上风和令对方泄气；水浸也让 loogged 撞 Waterloo。保船名拟音及埃林王，具体船史与人物留待核。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-428-blessing"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii1-428-moyle",
+      "lemma": "you will shiff across the Moylendsea and round up in your own escapology",
+      "kind": "wordplay",
+      "text": "shiff 掠 skiff、shift 和 ship，船行兼换位。Moylendsea 牵 Moyle 水名与越海，round up 兜回，escapology 像演出脱逃术。草稿 skiff，刊本 shiff。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-428-blessing",
+        "jjda-iii1-pdd15-421",
+        "jjda-iii1-l39pd-419"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-428-sack",
+      "lemma": "some canonisator's day or other, sack on back, alack!",
+      "kind": "sound",
+      "text": "不确定哪天，偏以封圣人命名；sack、back、alack 接连敲拍，邮袋、驼背与哀声余音相叠。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-428-blessing"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-428-pockets",
+      "lemma": "picture pockets turned knockside out in the rake of the rain for fresh remittances",
+      "kind": "wordplay",
+      "text": "翻空口袋像等钱寄来，picture 又可读其样子如画。rake 带耙刮与雨扫，保雨中等新汇款的形象。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-428-blessing"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-428-tenant",
+      "lemma": "timus tenant",
+      "kind": "wordplay",
+      "text": "时间租客似听 time；Gordon 又联萨摩亚语雨词及临时任职语。暂译时光佃客，复合词根留疑。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-428-blessing"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii1-428-daisies",
+      "lemma": "the tussocks grow quickly under your trampthickets and the daisies trip lightly over your battercops.",
+      "kind": "wordplay",
+      "text": "trampthickets 合践踏、草丛，还可听 tram tickets。battercops 近受撞的头顶，也可听 buttercups。雏菊跳过头，Gordon 联墓草俗语；译文保轻盈和磕损，不写定死讯。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-428-blessing"
       ],
       "certainty": "proposal"
     }
