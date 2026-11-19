@@ -13960,6 +13960,192 @@
         "nli-joyce-papers-birth-460"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "iii2-461-vanisha-01",
+      "lemma": "joey, don't be ennoyed with me, my old evernew",
+      "kind": "sound",
+      "text": "Joey 与 ennoyed 把人名和抱怨挤进同一句。Gordon 听出 joy；old 与 evernew 并列，译保既旧又常新。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-461-cosmetic"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-461-vanisha-02",
+      "lemma": "you citch water on the wagon for me being turned a star",
+      "kind": "syntax",
+      "text": "citch 近 catch。Gordon 由它联读章末入水；Mink 将 wagon 和 star 对读大熊座的大车。译保捞水和变星，for 的受益、缘由与伴随关系仍待考。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-461-cosmetic",
+        "mink-gazetteer-460"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii2-461-vanisha-03",
+      "lemma": "dubeurry my two fesces",
+      "kind": "wordplay",
+      "text": "dubeurry 近 bury，Gordon 又连 Du Barry 妆品。fesces 让 faces 与 faeces 相碰，two 提出双面。译造「杜埋」「粪脸」，不把词换回普通面孔。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-461-cosmetic"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-461-vanisha-04",
+      "lemma": "Pouts Vanisha Creme",
+      "kind": "allusion",
+      "text": "Gordon 指向 Pond’s Vanishing Cream，1915 年广告可核商品名与消隐说法。Pouts 把噘唇压进牌名，Vanisha 仍像消影。译保戏拟霜名。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-461-cosmetic",
+        "unl-ponds-ad-1915-461"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-461-vanisha-05",
+      "lemma": "their way for spilling cream, and, accent",
+      "kind": "wordplay",
+      "text": "spilling 扭着 spelling，奶霜泼开也写开；Creme 又可对有重音的法语 crème。正文用「泼写」，不指定广告商刻意漏写。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-461-cosmetic"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-461-vanisha-06",
+      "lemma": "umto extend my personnalitey to the latents",
+      "kind": "wordplay",
+      "text": "um 起话头，personnalitey 扭合性情词形。Gordon 读 latents 为潜藏，也听到 latest 新款。译保向内伸与向新潮伸。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-461-cosmetic"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-461-vanisha-07",
+      "lemma": "I'll boy me for myself only",
+      "kind": "sound",
+      "text": "boy 与 buy 互拖，自己又连说两遍。译保买给自己，把小子层挪到衣服款式；它也回响 459.34 的 boyish bob。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-461-cosmetic"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-461-vanisha-08",
+      "lemma": "rainproof of pinked elephant's breath grey",
+      "kind": "wordplay",
+      "text": "pinked 可指剪锯齿边或穿出小孔，还沾粉色。Gordon 指出雨衣透孔的矛盾；Mink 另列 Elvery’s Elephant House。译让剪边、粉象与灰并存，未把灰定成某品牌色。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-461-cosmetic",
+        "mink-gazetteer-460"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-461-vanisha-09",
+      "lemma": "the loveliest sheerest dearest widowshood over airforce blue",
+      "kind": "wordplay",
+      "text": "widowshood 同时容纳守寡与兜帽，sheerest 在衣饰处可指薄透，dearest 牵可爱与价高。译保叠形容词及蓝色，未擅加帽色；空军蓝亦可呼应信纸。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-461-cosmetic"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-461-vanisha-10",
+      "lemma": "Hope Bros., Faith Street, Charity Corner,",
+      "kind": "allusion",
+      "text": "卡瓦菲档案存伦敦 Hope Brothers 服装商广告卡；三词又对《哥林多前书》13.13 信、望、爱。译保商号和仿街址，街角具体位置待考。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "cavafy-hope-brothers-461",
+        "usccb-1cor13-461"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-461-vanisha-11",
+      "lemma": "as the bee loves her skyhighdeed",
+      "kind": "wordplay",
+      "text": "蜜蜂的高飞挨着空军蓝，skyhighdeed 又像自夸壮举。第15层止于 skyhigh；见证多 deed，译保动作。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-461-vanisha-12",
+      "lemma": "a crush on heliotrope",
+      "kind": "wordplay",
+      "text": "crush 是迷恋，也可听作压碎花。RHS 记香水草有紫花而芬芳的实例。服色上下文容许香水草紫，旧译「向日葵的紫罗兰花色」误把向日葵与紫罗兰拼在一起。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-461-cosmetic",
+        "rhs-heliotrope-chatsworth-461"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-461-vanisha-13",
+      "lemma": "the dusess of yore cycled round the Finest Park",
+      "kind": "allusion",
+      "text": "dusess 可近 duchess，of yore 可听出 York。Gordon 提约克公爵夫人与飞行例，词面 cycled 容自行车。Mink 将 Finest Park 对到凤凰公园；中文「凤美」留赞辞，人物未定。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-461-cosmetic",
+        "mink-gazetteer-460"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii2-461-vanisha-14",
+      "lemma": "laughing at what's atever!",
+      "kind": "sound",
+      "text": "what、whatever 与 ever 反复卡住。正文保重复和促顿。第15层另把 Ever 断成独句，定稿见证连续。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iii2-465-01": [
