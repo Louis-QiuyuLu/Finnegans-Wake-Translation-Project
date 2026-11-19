@@ -9455,6 +9455,277 @@
         "jjda-iii2-qad15-429"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "iii2-451-latouche",
+      "lemma": "sensitive coin I'd be possessed of at Latouche's",
+      "kind": "allusion",
+      "text": "拉图什与凯恩在都柏林经营银行，故可听作说话人盘算银行里有多少钱；账目与存款皆未坐实。sensitive 也可听见 cents，译作「感应钱」。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "dib-la-touche-451"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-451-sink",
+      "lemma": "I'd sink it sumtotal",
+      "kind": "wordplay",
+      "text": "sink 可指投钱，也让总数往下沉。Gordon 另指出 sinking fund；中文把「沉」接上后文「投」，留两路动作。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-451-venture"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-451-farthing",
+      "lemma": "dolly farting",
+      "kind": "sound",
+      "text": "Gordon 听作 bally farthing（该死的一法新）。dolly 又近 dollar，farting 直露放屁声；「娃屁法新」取低俗声口，美元回声留在本注。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-451-venture"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-451-vestments",
+      "lemma": "vestments of subdominal poteen at prime cost",
+      "kind": "wordplay",
+      "text": "vestments 是法衣，紧接投钱又近 investments。poteen 指私烧烈酒，at prime cost 按本钱；subdominal 贴近腹部，正文不添解剖或酿酒地点。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-451-venture"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-451-bait",
+      "lemma": "I bait you my chancey oldcoat",
+      "kind": "wordplay",
+      "text": "Gordon 按口音听作 bet（赌）。原形 bait 又可作饵，承前文钓鱼；中文用「打个饵赌」。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-451-venture"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-451-ounce",
+      "lemma": "the whole ounce you half on your backboard",
+      "kind": "syntax",
+      "text": "Faded Page、JJDA 1939 转录与第15层均作 half；Gordon 引作 have，读作背上衣料轻薄，衬出赌注不相称。正文保留全量 whole 与半量 half 并列，不把分量直接改成半盎司。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-451-venture"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-451-madamaud",
+      "lemma": "if madamaud strips mesdamines may cold strafe illglands!",
+      "kind": "wordplay",
+      "text": "madamaud 近 Madame 与 Maud；Gordon 从 mesdamines 听出 mesdames 与 gamines，并以 outstrip 提醒另有胜过一路。正文保留脱衣与病腺，人物归属留疑。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-451-venture"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-451-registers",
+      "lemma": "make it pay like cash registers",
+      "kind": "structure",
+      "text": "收银机承接盈利话头；同页 450.28 的 register 还管歌声归类。中文「叮当」把账款送回声音。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-451-venture"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-451-pot",
+      "lemma": "a pot on a pole",
+      "kind": "allusion",
+      "text": "Gordon 联系 I.2 获名故事。章中围栏高杆顶端确有倒扣花盆，见 031 页开头故事；本句仍作赌语保证。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-451-venture"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-451-poissons",
+      "lemma": "one man's fish and a dozen men's poissons",
+      "kind": "sound",
+      "text": "fish 与法语 poissons 都是鱼；后者又近 poisons（毒物）。「鱼毒」让同义重说走音，保留两种拼法之间一字之差。第15层首个鱼字拼 fisch。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-451-plentihorns",
+      "lemma": "sowing my wild plums to reap ripe plentihorns mead",
+      "kind": "wordplay",
+      "text": "播野李借野燕麦俗谚声势。plentihorns 同时容下丰足与角杯；mead 可指蜜酒，亦可听作草地，接播种收成。Gordon 另提李子蜜酒。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-451-venture"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-451-drink-list",
+      "lemma": "lashings of erbole and hydromel and bragget",
+      "kind": "wordplay",
+      "text": "hydromel 指蜜酒，bragget 可读麦蜜酒；底本 erbole，第15层 erboule。首项取音，未坐实具体酒种或配料。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-451-venture"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-451-fluke",
+      "lemma": "my magic fluke in close time",
+      "kind": "wordplay",
+      "text": "fluke 可读偏口鱼或侥幸，也近 flute；close time 可指封渔期，又紧挨前文节拍。正文合鱼与笛，时序仍随封渔。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-451-venture"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-451-mart",
+      "lemma": "zooming tophole on the mart as a factor",
+      "kind": "wordplay",
+      "text": "tophole 赞居首，也可照 Gordon 所读指笛孔；factor 可作行商、代理商，还可作数学里的因数，牵到后面的 multimony。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-451-venture"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-451-bective",
+      "lemma": "the Bective's wouldn't hold me",
+      "kind": "allusion",
+      "text": "Bective 足球会由旧生组织，1881 年已打橄榄球，后来沿用 Rangers 名号。此处可借熟名夸无人拦得住；底本留撇号，不据此指定哪场比赛。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "bective-rangers-origins-451"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-451-solman",
+      "lemma": "unsleeping Solman Annadromus, ye god of little pescies",
+      "kind": "wordplay",
+      "text": "拟人名罩着 salmon 与 anadromous（溯河洄游）；pescies 暗带鱼名声形。第15层 Annadromous，底本 Annadromus，故正文保留祷辞人名，注中释鱼。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-451-venture"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-451-multimony",
+      "lemma": "mony makes multimony like the brogues and the kishes",
+      "kind": "wordplay",
+      "text": "mony 撞合 many 与 money，multimony 又将繁衍、成婚揉进倍增。brogues 可指鞋，也可听作爱尔兰口音；kishes 指编筐。第15层将此句放在列队之后，底本放在前。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-451-venture"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-451-rivers",
+      "lemma": "I'd axe the channon and leip a liffey and drink annyblack water that rann onme way",
+      "kind": "wordplay",
+      "text": "依次可听见 Shannon、Liffey 与 Blackwater，anny 又近 Anna。Gordon 在 axe／channon 听出问话、炮与教规人物的线索，另猜 rann 回声指 Bann。正文译出斧、问与流动，班河留疑。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-451-venture"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-451-scats",
+      "lemma": "How's thats for scats, mine shatz, for a lovebird?",
+      "kind": "sound",
+      "text": "Gordon 将 scats 连到散唱；shatz 近德语 Schatz，可作爱称。中文留呼喊与唱声；情鸟也是唱情歌的人。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-451-venture"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-451-peter",
+      "lemma": "To funk is only peternatural its daring feers divine",
+      "kind": "wordplay",
+      "text": "funk 在此指畏缩，peternatural 让 preternatural 和 Peter 相碰；daring feers 把胆量与惧意拧在一起。第15层明标逗号与撇号，正文依底本保留语势突转。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-451-varian",
+      "lemma": "Like Varian's balaying all behind me.",
+      "kind": "allusion",
+      "text": "瓦里安家族制刷，厂商自述 1856 年迁都柏林。balaying 近法语 balayer（扫）；喻及扫具品牌，未核定具体制品。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "varian-company-history-451"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iii2-455-01": [
