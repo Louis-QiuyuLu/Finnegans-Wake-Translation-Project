@@ -4785,6 +4785,351 @@
         "jjda-iii2-l39qa-429"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "iii2-441-chastity",
+      "lemma": "Keep cool your fresh chastity which is far better far.",
+      "kind": "sound",
+      "text": "fresh 与 cool 像用在食物上。far 首尾反复；第15层多一个 far 并分逗号，底本收紧。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-441-vestalite",
+      "lemma": "vestalite emerald of the first importance",
+      "kind": "wordplay",
+      "text": "vestalite 近维斯塔女祭司，green 珍物又可入贞洁话语。Gordon 对读《哈姆雷特》第一幕第三场，正文取灶与贞，人物不指死。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-440-441-gem",
+        "folger-hamlet-1-3-440"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-441-family",
+      "lemma": "descended to me by far from our family",
+      "kind": "syntax",
+      "text": "珍物先从家族传给说话者，再说由你珍藏，两个转交位置都应留。far 接前句重复。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-441-extremes",
+      "lemma": "which you treasure up so closely where extremes meet",
+      "kind": "wordplay",
+      "text": "抽象两端相接，也可读身躯。第15层有 in the sanctuary 和 your nether，底本省去，中文不补。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-440-441-gem",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-441-mozzed",
+      "lemma": "mozzed lesmended",
+      "kind": "wordplay",
+      "text": "Gordon 并听少说少补的俗语。MacArthur 引校样写 morzed lesmended，并列布列塔尼语 morzhed（大腿）及带问号的另一词。底本 mozzed，只凭校样转录。",
+      "source_ids": [
+        "joyce-fp",
+        "gjs-macarthur-lavariant-431",
+        "gordon-iii2-440-441-gem",
+        "jjda-iii2-qad15-429",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-441-hal",
+      "lemma": "the whole ekumene universe belong to merry Hal and do whatever his Mary well likes",
+      "kind": "wordplay",
+      "text": "ekumene 与 universe 重叠世界，merry／Mary 贴声。末 likes 跨页接回，正文未坐实哪位亨利与玛丽。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-440-441-gem",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-441-hornets",
+      "lemma": "the gong goes for hornets-two-nest marriage",
+      "kind": "wordplay",
+      "text": "婚锣响，马蜂窝也响。第15层 to、底本 two，中文用二与归巢同声串婚礼。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-440-441-gem",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-441-nullity",
+      "lemma": "step into your harness and strip off that nullity suit",
+      "kind": "wordplay",
+      "text": "harness 可听马具与婚配束缚，suit 是衣也带法律诉状，nullity 又挨婚姻无效。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-441-faminy",
+      "lemma": "Faminy, hold back!",
+      "kind": "wordplay",
+      "text": "Faminy 同时近 family 与 famine。正文用「家饥口」保一家与饥。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-441-race",
+      "lemma": "For the race is to the rashest of, the romping, jomping rushes of.",
+      "kind": "allusion",
+      "text": "《传道书》9:11 说竞跑不归快者。此处偏说归最躁者，两个 of 无所着落。正文用「的」短悬，留躁踏节奏。",
+      "source_ids": [
+        "joyce-fp",
+        "bible-ecclesiastes-9-11-441",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-441-hoist",
+      "lemma": "Haul Seton's down, black, green and grey, and hoist Mikealy's whey and sawdust.",
+      "kind": "wordplay",
+      "text": "牵下与升上相对，旗声混入乳清与木屑。两拟名或近撒但和米迦勒，原文终未明说旗物。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-441-clothes",
+      "lemma": "What's overdressed if underclothed?",
+      "kind": "wordplay",
+      "text": "外头过盛与里头不足对问。Gordon 又听 undisclosed，衣物与隐情可以同读。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-440-441-gem"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-441-knot",
+      "lemma": "Poposht forstake me knot where there's white lets ope.",
+      "kind": "wordplay",
+      "text": "forstake me knot 可听弃我，也可听保住结。Gordon 将 ope 同《哈姆雷特》的贞洁珍物并读。Poposht 仍留嘘音。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-440-441-gem",
+        "folger-hamlet-1-3-440",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-441-humprey",
+      "lemma": "Blesht she that walked with good Jook Humprey for he made her happytight.",
+      "kind": "allusion",
+      "text": "Jook 近 Duke。旧词典将与汉弗雷公爵吃饭释作无饭可吃，语源列疑；本句写同行，下一句忽转食物。",
+      "source_ids": [
+        "joyce-fp",
+        "farmer-henley-humphrey-441",
+        "gordon-iii2-440-441-gem",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-441-dripping",
+      "lemma": "all the dripping you can dumple to",
+      "kind": "wordplay",
+      "text": "dripping 是滴下的脂汁，也成后面的名号。dumple 像面团也像 tumble，故写团和咽。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-440-441-gem"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-441-scouse",
+      "lemma": "buffkid scouse too ad libidinum",
+      "kind": "wordplay",
+      "text": "博物馆资料可证 scouse 为杂炖，buffkid 可另听小牛或皮革。ad libidinum 将随意吃挨到欲望，与 ad libitum 互响。",
+      "source_ids": [
+        "joyce-fp",
+        "liverpool-museum-scouse-441",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-441-lassitudes",
+      "lemma": "in these lassitudes if you've parents and things to look after",
+      "kind": "wordplay",
+      "text": "lassitudes 写倦怠，也贴 latitudes 和 lass。照应天气及姑娘，不把看顾父母写成去向。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-440-441-gem",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-441-cantilene",
+      "lemma": "what stuck to the Comtesse Cantilene while she was sticking out Mavis Toffeelips",
+      "kind": "wordplay",
+      "text": "黏住的食物变黏住的名。Cantilene 像歌调，sticking out 可伸出嘴，也可打发人。Gordon 读为嘴唇喂食，正文取此一层。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-440-441-gem"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-441-huspals",
+      "lemma": "her soprannated huspals",
+      "kind": "wordplay",
+      "text": "soprannated 合 soprano 和 superannuated，huspals 近 husband、pal。女高音与衰老并存，来客身分不定。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-440-441-gem",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-441-droopink",
+      "lemma": "La Dreeping! Die Droopink!",
+      "kind": "sound",
+      "text": "冠词换法、德两声，滴脂又成艺名。译以拉／迪和滴／垂保两次登场。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-440-441-gem",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-441-puresuet",
+      "lemma": "The inimitable in puresuet of the inevitable!",
+      "kind": "wordplay",
+      "text": "in pursuit 被 puresuet 牵回纯板油。inimitable 与 inevitable 尾拍并行，保戏拟口号。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-440-441-gem",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-441-taught",
+      "lemma": "nothing to touch it, we are taucht,",
+      "kind": "sound",
+      "text": "touch／taucht 将碰触及受教套在一起。旧译只说可媲美，正文复出两声。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-441-pudding",
+      "lemma": "a mouthpull of white pudding",
+      "kind": "wordplay",
+      "text": "mouthpull 近 mouthful，嘴拉与一口同在。Gordon 注 white pudding 是白肠类食物，并指出身体旁音。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-440-441-gem"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-441-lunchlight",
+      "lemma": "the wish is on her rose marine and the lunchlight in her eye",
+      "kind": "wordplay",
+      "text": "rose marine 可听 rosemary，lunchlight 挪走一般眼神光。译把迷迭香、午饭与愿望并置。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-440-441-gem",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-441-rollingpin",
+      "lemma": "when you pet the rollingpin write my name on the pie",
+      "kind": "wordplay",
+      "text": "pet 给厨房动作加爱抚意味。擀杖触及饼皮，命令只说写名字。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-440-441-gem",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-441-rich-rare",
+      "lemma": "Guard that gem, Sissy, rich and rare, ses he.",
+      "kind": "allusion",
+      "text": "摩尔歌辞首句并写珍稀宝石，歌中另有指环。此处呼妹妹，继续珍物训诫。互文只说明声词重合。",
+      "source_ids": [
+        "joyce-fp",
+        "moore-rich-and-rare-441",
+        "gordon-iii2-440-441-gem"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-441-runabout",
+      "lemma": "the sable stoles and a runabout to match it",
+      "kind": "wordplay",
+      "text": "stoles 已可作披肩又像 stole，runabout 是小车也是奔走者。Gordon 联富贵追逐，正文保衣与车。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-440-441-gem",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-441-ring",
+      "lemma": "Sing him a ring. Touch me low. And I'll lech ye so, my soandso.",
+      "kind": "sound",
+      "text": "sing／ring 与 low／so 押口。lech 含欲念，soandso 指某某，讳名仍留。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-441-countdown",
+      "lemma": "Show and show. Show on show. She. Shoe. Shone.",
+      "kind": "sound",
+      "text": "展演叠句后压成三个单音。Gordon 旁听倒数 three／two／one，中文保她、鞋、闪和连起音。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-440-441-gem",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iii2-442-01": [
