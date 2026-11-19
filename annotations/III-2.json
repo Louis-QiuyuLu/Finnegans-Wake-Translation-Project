@@ -9966,6 +9966,304 @@
         "gordon-iii2-451-courtship"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "iii2-451-famiksed",
+      "lemma": "Only for one thing that, howover famiksed I would become",
+      "kind": "wordplay",
+      "text": "Gordon 从 famiksed 听见 family；另可听 mixed 或 fame。中文用「成家混得再好」，让夸辞转入顾虑。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-452-weather-errand"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-451-shoepisser",
+      "lemma": "shoepisser pluvious",
+      "kind": "wordplay",
+      "text": "前词直露尿鞋，后词含雨意，也像 previous 走音。第15层两词均以大写起首，像给人取绰号。Gordon 猜指谢姆，正文保存拟名。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-452-weather-errand"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-451-assideration",
+      "lemma": "in assideration of",
+      "kind": "wordplay",
+      "text": "框架近 in consideration of。旧法医学卷二第73页转述 Ozanam，以 assideration 指外寒所致情形，并区分溺水。中文将这一层写入寒冻。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-452-weather-errand",
+        "beck-assideration-452"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-452-luftsucks",
+      "lemma": "luftsucks woabling around with the hedrolics in the coold amstophere",
+      "kind": "wordplay",
+      "text": "Luft 指空气，sucks 带吸吮声；woabling 颤摆，hedrolics 近 hydraulics。Gordon 从 amstophere 听出 Amsterdam，原形也近 atmosphere。所指风物仍留疑。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-452-weather-errand"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-452-borting",
+      "lemma": "till the borting",
+      "kind": "sound",
+      "text": "Gordon 从 borting 听出鼻塞的 morning。第15层作 bording；译文让早晨转作「早磴」。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-452-weather-errand"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-452-perish",
+      "lemma": "perish the Dane and his chapter of accidents",
+      "kind": "allusion",
+      "text": "Gordon 从 perish the Dane 听出 perish the name，联想到《尤利西斯》同章谈莎士比亚时，斯蒂芬提到 Myrto 又插一声 absit nomen。正文兼顾丹麦人与一整章意外，人物归属留疑。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-452-weather-errand",
+        "joyce-ulysses-absit-452"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-452-atramental",
+      "lemma": "atramental to the better half of my alltoolyrical health",
+      "kind": "wordplay",
+      "text": "Gordon 以 attributable 解 atramental，拼形也近墨黑。better half 可指较好半边，也常用来称配偶。此处又接自己的健康，正文译较好半边。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-452-weather-errand"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-452-capsflap",
+      "lemma": "not considering my capsflap",
+      "kind": "wordplay",
+      "text": "cap 与 flap 叠出帽搭，与下一句 hat 相应。语法仍是「还没算」，所指是否另有病腔暂缺证据。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii2-452-cackling",
+      "lemma": "the truth now out of the cackling bag",
+      "kind": "sound",
+      "text": "话从袋中抖出，bag 却咯咯作响。真话听来也像一阵喧闹。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-452-sotisfiction",
+      "lemma": "I never could tell the leest falsehood that would truthfully give sotisfiction",
+      "kind": "wordplay",
+      "text": "leest 近 least。sotisfiction 把 satisfaction（称心）与 sot（醉汉）、fiction（虚构）碰在一起。Gordon 听出让醉人称心的假话；中文保留假话与真能称心相撞。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-452-weather-errand"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-452-applesauce",
+      "lemma": "I'm not talking apple sauce eithou. Or up in my hat.",
+      "kind": "wordplay",
+      "text": "Gordon 注 apple sauce 作胡说。下一句近 talk through one's hat，底本用 up in，中文保留苹果酱和帽里胡扯两层。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-452-weather-errand"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-452-earnst",
+      "lemma": "I earnst. Schue!",
+      "kind": "sound",
+      "text": "earnst 近 earnest，也像人名 Ernst；Schue 疑为喷嚏声，与第15层 Fschue 和前文病腔相合。「恩真」保留拟名与认真间的别扭。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-452-sissibis",
+      "lemma": "Sissibis dearest",
+      "kind": "sound",
+      "text": "重叠的 s 音承接喷嚏。Sissibis 也像把姊妹称呼与拟名混念。正文取音，保留亲昵称呼。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-452-maccourther",
+      "lemma": "Tennis Flonnels Mac Courther, his correspondance",
+      "kind": "allusion",
+      "text": "Gordon 听出网球法兰绒和 tennis court，也联想到丹尼斯·弗洛伦斯·麦卡锡。传记可核此人确为诗人、译者，且有长期通信；此处信札尚未核定。底本 Mac Courther 分写、correspondance 作 a。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-452-weather-errand",
+        "dib-maccarthy-florence-452"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-452-tripos",
+      "lemma": "besated upon my tripos",
+      "kind": "wordplay",
+      "text": "besated 可拆作坐稳。Gordon 从 tripos 联想到三足座及德尔斐神谕。正文先取三脚凳，神谕留待对读。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-452-weather-errand"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-452-hothelizod",
+      "lemma": "just thinking like thauthor how long I'd like myself to be continued at Hothelizod",
+      "kind": "wordplay",
+      "text": "Hothelizod 叠 hotel 与 Chapelizod 一带地名。to be continued 将住期、自身延续与故事待续缠在一起。中文用「还想续多久」。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-452-weather-errand"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-452-focus",
+      "lemma": "peeking into the focus and pecking at thumbnail reveries",
+      "kind": "allusion",
+      "text": "focus 可作焦点，拉丁语同形词指炉灶。Gordon 联系《画像》第二章，斯蒂芬听人说话，同时从炉煤中看出曲折通道。中文「火眼」保留火意与聚焦。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-452-weather-errand",
+        "joyce-portrait-hearth-452"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-452-phono",
+      "lemma": "pricking up ears to my phono on the ground and picking up airs from th'other over th'ether",
+      "kind": "sound",
+      "text": "一个声源在地上，另一头隔着以太送来曲调。pricking、picking 与 th'other、th'ether 连响，既有留声机，也像接收无线电。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-452-weather-errand"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-452-tramsported",
+      "lemma": "'tis tramsported with grief I am this night sublime",
+      "kind": "wordplay",
+      "text": "拼形在 transport 中显出 tram；Gordon 还听出德语 Traum（梦）。「悲哀载得我出了神」保留情绪强度与移动感，电车和梦留在注中。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-452-weather-errand"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-452-plow",
+      "lemma": "frank and hoppy, to the tune the old plow tied off",
+      "kind": "sound",
+      "text": "hoppy 既有跳跃，也逼近 happy。Gordon 提到耕地时一唱一和的歌；第15层已见此曲语，曲名出处未定，正文暂译《老犁拴好了》。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-452-weather-errand"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-452-nostorey",
+      "lemma": "from our nostorey house, upon this benedictine errand",
+      "kind": "wordplay",
+      "text": "nostorey 面上无楼层，又近 no story。benedictine 可联本笃会及祝福语。差使性质仍随说话人夸口。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-452-livy",
+      "lemma": "efferfreshpainted livy, in beautific repose",
+      "kind": "wordplay",
+      "text": "livy 可随受称为 her 的莉维亚及利菲河读。前有 annals，词形又牵出罗马史家 Livy；beautific 近 beatific，也露出美丽一层。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-452-ramescheckles",
+      "lemma": "from pharoph the nextfirst down to ramescheckles the last bust thing",
+      "kind": "allusion",
+      "text": "pharoph 挂着法老，nextfirst 让下一任又作头号。Gordon 听出 Ramses、ramshackle 与 bust。都灵埃及博物馆王令目录可核拉美西斯十一世在王朝末年，具体雕像未对定。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-452-weather-errand",
+        "museoegizio-ramses-xi-452"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iii2-455-01": [
