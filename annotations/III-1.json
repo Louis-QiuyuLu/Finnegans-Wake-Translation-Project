@@ -6167,11 +6167,12 @@
       "id": "iii1-flannelfeet",
       "lemma": "Flannelfeet",
       "kind": "wordplay",
-      "text": "列在一串辱骂中，可按 flannel、feet 的字面试译「法兰绒足」。俚语义与谢姆具体行动均待核，不添阴谋情节。",
+      "text": "flannel、feet 字面作法兰绒脚。Gordon 提出病人袜套的读法，可接前句肺痨；正文保留骂语和衣物。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "gordon-iii1-422-courts"
       ],
-      "certainty": "uncertain"
+      "certainty": "proposal"
     },
     {
       "id": "iii1-421-patersen",
@@ -6509,6 +6510,211 @@
         "gordon-iii1-421-422-reply",
         "jjda-iii1-pdd15-421",
         "jjda-iii1-l39pd-419"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-422-fact",
+      "lemma": "fullblown fact and well celibated",
+      "kind": "wordplay",
+      "text": "fullblown 写事实吹胀，也可说病势发展完全。celibated 近 celebrated，却把 celibate 塞进庆典，正撞上下文离婚法庭。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-422-courts"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-422-courts",
+      "lemma": "the four divorce courts and all the King's paunches",
+      "kind": "wordplay",
+      "text": "四庭可能借都柏林 Four Courts 改名添入离婚；paunches 实写鼓肚。Gordon 另听见御邮封袋，与本章邮差相接。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-422-courts"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-422-solitary",
+      "lemma": "the solitary from seeing Scotch snakes",
+      "kind": "wordplay",
+      "text": "solitary 可略去 confinement 作独囚读。Scotch 可指苏格兰，也可指威士忌；酒后见蛇，仍保留蛇形。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-422-courts"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-422-licence",
+      "lemma": "a lowsense for the production of consumption",
+      "kind": "wordplay",
+      "text": "lowsense 取 licence 音影，也留 low sense。consumption 可指肺痨，又是耗费；把消耗当作工场产品，正成反语。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-422-courts"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-422-heads",
+      "lemma": "dalickey cyphalos on his brach premises",
+      "kind": "wordplay",
+      "text": "Gordon 并读 dolichocephalic、brachycephalic 两套头形术语。译文留长短相衬；达利为拟音，具体人名与场所待核。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-422-courts"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-422-contempt",
+      "lemma": "purge his contempt and dejeunerate into a skillyton be thinking himself to death",
+      "kind": "wordplay",
+      "text": "purge contempt 接藐视法庭的解除用语，又作排泄读；déjeuner 与 degenerate 在进餐声里碰撞。skillyton 保 skeleton 骨架及 skill 声影。第15稿层有插入标点，正文照底本连读。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-422-courts",
+        "jjda-iii1-pdd15-421",
+        "jjda-iii1-l39pd-419"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-422-flattyro",
+      "lemma": "Flattyro!",
+      "kind": "wordplay",
+      "text": "可拆 flat、tyro，承前一声脚骂；flat 亦可指平庸。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-422-courts"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-422-homo",
+      "lemma": "Thou. (I beg your pardon.) Homo!",
+      "kind": "wordplay",
+      "text": "先喊汝，插一句致歉，又喊人。Homo 可唤起拉丁「人」及 Ecce homo，也可能带当时的贬称声影；译文保留突兀换称。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-422-courts"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-422-bedfellow",
+      "lemma": "putting his bedfellow on me! (like into mike and nick onto post)",
+      "kind": "wordplay",
+      "text": "on me 与两组介词、动作相扣。mike 似话筒，nick 可近人名或刻痕。关系留在硬把同床人往身上搁的怪句里。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-422-courts"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii1-422-criniman",
+      "lemma": "The criniman: I'll give it to him for that!",
+      "kind": "wordplay",
+      "text": "criniman 可听 criminal，也可循 Gordon 取毛发。以扫自带毛人声影，见《创世记》27.11；此处借影，身份仍未定。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-422-courts",
+        "usccb-genesis-27-342"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-422-leopard",
+      "lemma": "the lobbard change hisstops",
+      "kind": "allusion",
+      "text": "《耶利米书》13.23 问豹能否换斑点。lobbard 叠懒汉或笨汉声，hisstops 把 spots 换成 stops，音栓与行文停顿皆可听见。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-422-courts",
+        "usccb-jeremiah-leopard-422"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-422-keeping",
+      "lemma": "Is he on whosekeeping or are my!",
+      "kind": "wordplay",
+      "text": "whosekeeping 拉扯由谁照管与谁供养。are my 有 am I 声影，原句错拧人称，译文稍留颠倒。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-422-courts"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii1-422-posthumust",
+      "lemma": "Obnoximost posthumust!",
+      "kind": "wordplay",
+      "text": "obnoxious 吞入 most，posthumous 又挨近本章 postal 词群；这里是骂语，具体生父与出生时序未定。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-422-courts"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-422-hornbook",
+      "lemma": "his unique hornbook and his prince of the apauper's pride",
+      "kind": "allusion",
+      "text": "hornbook 指旧式识字板，可与 unique 合听独角。prince 和 pauper 疑戏拟马克·吐温书名；pride 接下一句学徒傲气。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-422-courts"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-422-pigdish",
+      "lemma": "a mosselman's present! Ho's nos halfcousin of mine, pigdish!",
+      "kind": "wordplay",
+      "text": "mosselman 可听旧称 Mussulman，旋接猪菜盘，结尾还露 ham 声影。第15层作 He’s nos，1939 刊文与本项目底本留 Ho’s nos；不据草稿修正。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-422-courts",
+        "jjda-iii1-pdd15-421",
+        "jjda-iii1-l39pd-419"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-422-fast",
+      "lemma": "famish with the cuistha first. Aham!",
+      "kind": "wordplay",
+      "text": "famish 与末尾 ham 声影相牵；Aham 亦像清嗓。cuistha 暂按拟音落笔，词根和所指待核。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-422-courts"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii1-422-petition",
+      "lemma": "his prentis' pride in your aproper's purse",
+      "kind": "wordplay",
+      "text": "学徒傲气进钱袋，反扣上文穷王子傲气；原句连用 p 音，中文以反复的傲气和钱袋衔接。aproper 是否另带专名，仍待核。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-422-courts"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-422-aesop",
+      "lemma": "with yet an esiop's foible, as to how?",
+      "kind": "allusion",
+      "text": "esiop、foible 可听 Aesop、fable，又牵以扫及小癖。末问从肖恩骂语转作听众谦辞，接前面的蚁蝗寓言。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-422-courts",
+        "loc-aesop-ant-grasshopper"
       ],
       "certainty": "proposal"
     }
