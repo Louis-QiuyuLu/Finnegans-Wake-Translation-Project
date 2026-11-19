@@ -7847,6 +7847,213 @@
         "jjda-iii2-l39qa-429"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "iii2-447-luke",
+      "lemma": "Luke at all the memmer manning he's dung for the pray of birds",
+      "kind": "wordplay",
+      "text": "Luke 近 look，dung 兼听 done，pray 近 prey。第15层用 prey，底本把鸟祷和猛禽岔开。Manning 的人物联想仍待核。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-447-bridges",
+        "jjda-iii2-qad15-429",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-447-offices",
+      "lemma": "our priest-mayor-king-merchant",
+      "kind": "structure",
+      "text": "同一称呼连缀四职，不加显赫或身份定论。上一句听作散粪又像施功。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-447-castleknock",
+      "lemma": "strewing the Castleknock Road and drawing manure upon it till the first glimpse of Wales",
+      "kind": "structure",
+      "text": "撒粪和施肥沿路延长，终点措辞只说初见威尔士，不实写横海抵岸。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-447-bridges",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-447-balls",
+      "lemma": "from Ballses Breach Harshoe up to Dumping's Corner",
+      "kind": "wordplay",
+      "text": "市议会资料可核 Ball’s Bridge 跨多德尔河。Breach、Harshoe、Dumping 将地名拟作裂口、马蹄铁及倒粪处，具体路线待核。",
+      "source_ids": [
+        "joyce-fp",
+        "dublin-ballsbridge-447",
+        "gordon-iii2-447-bridges"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-447-eleven",
+      "lemma": "the Mirist fathers' brothers eleven versus White Friars",
+      "kind": "wordplay",
+      "text": "eleven 与 versus 像记球赛对阵。第15层写 White Friars elevens，底本把 eleven 放在前队。两实际会籍未坐实。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-447-bridges",
+        "jjda-iii2-qad15-429",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-447-stag",
+      "lemma": "out on a rogation stag party",
+      "kind": "wordplay",
+      "text": "rogation 可作祈丰，stag party 兼雄鹿和男子聚会。正文并声，不指定赛制。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-447-bridges",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-447-capon",
+      "lemma": "Compare them caponchin trowlers",
+      "kind": "wordplay",
+      "text": "阉鸡、下巴与拖网词相缀，Compare 延续作文题口令。「拖网手」暂不指实际职业。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-447-bridges",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-447-belches",
+      "lemma": "the Bridge of Belches in Fairview",
+      "kind": "allusion",
+      "text": "市图书馆资料可核 Ballybough Bridge 与 Fairview 相接。Gordon 另听叹息桥，正文先保打嗝拟名，未等同实桥。",
+      "source_ids": [
+        "joyce-fp",
+        "dublin-ballybough-447",
+        "gordon-iii2-447-bridges",
+        "jjda-iii2-qad15-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-447-watering",
+      "lemma": "noreast Dublin's favourite souwest wateringplatz and ump as you lump it.",
+      "kind": "wordplay",
+      "text": "东北与西南正面错接，wateringplatz 可听水边或饮酒处。ump／lump 连声像抱怨只好忍下。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-447-bridges",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-447-citizen",
+      "lemma": "What do you mean by Jno Citizen and how do you think of Jas Pagan?",
+      "kind": "structure",
+      "text": "Jno 与 Jas 是简写名。Citizen／Pagan 像两道问答题，前问词义，后问看法，未指定人名原型。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-447-egan",
+      "lemma": "Compost liffe in Dufblin by Pierce Egan",
+      "kind": "allusion",
+      "text": "Egan 实有 Life in London。此处形成都柏林拟书名，Compost 又是堆肥，Dufblin 继续弄脏城名。",
+      "source_ids": [
+        "joyce-fp",
+        "egan-life-london-447",
+        "gordon-iii2-447-bridges",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-447-ralli",
+      "lemma": "the baugh in Baughkley of Fino Ralli",
+      "kind": "sound",
+      "text": "第二组拟题和署名沿用前式。Baugh 连叠拟笑响，地名与作者本事未定。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-447-bridges",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-447-asea",
+      "lemma": "orders of religion in Asea! Why such an order number",
+      "kind": "wordplay",
+      "text": "Asea 看似 Asia，又听得见 asea。order 从修会挪到次序与编号，正文随问句复沓。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-447-spaign",
+      "lemma": "the greenest island off the black coats of Spaign",
+      "kind": "wordplay",
+      "text": "coats 近 coast，黑袍与海岸错接。Spaign 只是拟拼，正文不钉岛名。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-447-bridges",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-447-perdrix",
+      "lemma": "Overset into universal: I am perdrix and upon my pet ridge.",
+      "kind": "wordplay",
+      "text": "法语 perdrix 是鹧鸪一类鸟名，与英语 pet ridge 近声。Overset 让翻译像翻倒。universal 未明说是哪种通用语。",
+      "source_ids": [
+        "joyce-fp",
+        "cnrtl-perdrix-447",
+        "gordon-iii2-447-bridges",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-447-oralmus",
+      "lemma": "Oralmus! Way, O way",
+      "kind": "sound",
+      "text": "Oralmus 像祷词 Oremus 插入 oral。Way, O way 同时催让道，又似哀叹。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-447-bridges",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-447-taxi",
+      "lemma": "the autointaxication of our town of the Fords in a huddle!",
+      "kind": "wordplay",
+      "text": "auto、taxi、intoxication 与 taxation 相叠。市图书馆核爱尔兰城名含渡口，底本大写 Fords 又容汽车牌名。huddle 把挤塞留到句尾。",
+      "source_ids": [
+        "joyce-fp",
+        "dublin-hurdled-ford-447",
+        "gordon-iii2-447-bridges",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iii2-450-01": [
