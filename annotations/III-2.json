@@ -5876,6 +5876,369 @@
         "gordon-iii2-442-443-call"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "iii2-443-wind",
+      "lemma": "if I get the wind up",
+      "kind": "syntax",
+      "text": "惯用语可指生怕或慌张。后面另起怒火桶的夸词，两种情绪并存。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-443-444-threat"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-443-wrath",
+      "lemma": "in the buckets of my wrath",
+      "kind": "wordplay",
+      "text": "wrath 与赌话插进条件句。「桶」把怒火说成可量的东西，未具体指所盛何物。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-443-444-threat"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-443-progromme",
+      "lemma": "progromme, as sweet course",
+      "kind": "wordplay",
+      "text": "progromme 让 programme 近 pogrom，甜点又成节目一项。译文用「闹事节目」留暴冲之感，减弱迫害一层。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-443-444-threat",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-443-pitch",
+      "lemma": "do a rash act and pitch in and swing",
+      "kind": "wordplay",
+      "text": "pitch in 指加入或扑上，swing 可抡拳、打旋，Gordon 另听球路与绞架。正文保抡打，其他声义留注。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-443-444-threat"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-443-stranger",
+      "lemma": "your perfect stranger in the meadow of heppiness",
+      "kind": "sound",
+      "text": "perfect stranger 指素不相识，未明说情郎。heppiness 改 happiness 元音，正文用「乐呵呵」带过。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-443-444-threat"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-443-street",
+      "lemma": "wipe the street up with the clonmellian",
+      "kind": "wordplay",
+      "text": "把痛打一顿的擦地惯语推到街上。clonmellian 像 Clonmel 人，本文暂从地名音译。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-443-444-threat"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-443-verses",
+      "lemma": "bringing proceedings verses the joyboy",
+      "kind": "wordplay",
+      "text": "诉讼中应为 versus，偏写 verses。Gordon 经 McHugh 提出王尔德审判之联想，不据此辨认人名。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-443-444-threat",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-443-jury",
+      "lemma": "magistrafes and twelve good and gleeful men?",
+      "kind": "structure",
+      "text": "十二人接陪审惯式，「善良又乐呵」挪动旧套语。底本问号，JJDA 的1939转录在此收句点。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-443-444-threat",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-443-filius",
+      "lemma": "Filius nullius per fas et nefas.",
+      "kind": "allusion",
+      "text": "Filius nullius 字面「无人的儿子」，见旧法律称谓。per fas et nefas 说取道合规或违规，未加「逆」字。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-443-444-threat"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-443-federal",
+      "lemma": "the widest federal in my cup",
+      "kind": "wordplay",
+      "text": "Gordon 并听白羽怯懦与以 Federal Cup 为名的竞技奖杯。此处未锁定具体赛事。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-443-444-threat"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-443-pensamientos",
+      "lemma": "pansements then for his pensamientos",
+      "kind": "wordplay",
+      "text": "法语 pansements 是敷料，西语 pensamientos 是心思，也可指三色堇。两词跨语呼应，Gordon 还听出贬谑。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-443-444-threat"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-443-burkes",
+      "lemma": "burkes for his shins",
+      "kind": "sound",
+      "text": "踢在胫骨上，burkes 又近姓氏 Burke。Gordon 与下文外科医联读，正文不直接指认凶犯。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-443-444-threat"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-443-dublin",
+      "lemma": "Dumnlimn wimn humn.",
+      "kind": "sound",
+      "text": "Gordon 试还原为都柏林将嗡鸣，底本三词都有鼻尾，译文保糊成一团的声响。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-443-444-threat"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-443-lust",
+      "lemma": "complete in fighting lust",
+      "kind": "wordplay",
+      "text": "fighting lust 可指好斗之欲，也可指与欲相斗。正文「斗欲」让两读共存。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-443-444-threat"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-443-charley",
+      "lemma": "Charley you're my darling",
+      "kind": "allusion",
+      "text": "苏格兰歌副歌说查理是我的心肝。此处把 is my 改作直接招呼，且整句接在 your 后头。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-443-444-threat",
+        "nls-charlie-darling-443"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-443-hume",
+      "lemma": "Home Surgeon Hume, the algebrist",
+      "kind": "wordplay",
+      "text": "Home 与 Hume 相近，外科医又是代数匠。Gordon 牵连前文 Burke 与尸体解剖，本文不指定医师原型。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-443-444-threat"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-443-rollo",
+      "lemma": "Rollo the Gunger, son of a wants a flurewaltzer to Arnolff's",
+      "kind": "wordplay",
+      "text": "Gunger 可听成 ganger。Gordon 从 flurewaltzer 听出 floorwalker，关联 Arnott’s，也有地板华尔兹声。第15层未见 son of a，底本保亲缘插语。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-443-444-threat",
+        "jjda-iii2-qad15-429",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-443-age",
+      "lemma": "well over or about fiftysix or so, pithecoid proportions",
+      "kind": "structure",
+      "text": "岁数先说早过，又说约莫；猿猴形体另列，没有定下确数。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-443-444-threat"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-443-toch",
+      "lemma": "R.C. Toc H, nothing but claret",
+      "kind": "culture",
+      "text": "R.C. 可读罗马天主教；Toc H 有独立组织名，源自兵士休憩所 Talbot House。claret 紧接酒类嗜好，不能把串列并为「天主教青年会」。",
+      "source_ids": [
+        "joyce-fp",
+        "bham-toc-h-443",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-443-studbook",
+      "lemma": "not in the studbook by a long stortch",
+      "kind": "wordplay",
+      "text": "借马匹血统谱说身世，stortch 改 stretch。第15层作 stretch。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-443-444-threat",
+        "jjda-iii2-qad15-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-443-collar",
+      "lemma": "jawcrockeries, alias grinner through collar",
+      "kind": "wordplay",
+      "text": "jaw 与 crockery 并列成颌部瓷器。Gordon 关联套马颈圈扮鬼脸的乡集游戏，不实指牙托或衬衣领。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-443-444-threat"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-443-colmans",
+      "lemma": "meat and colmans suit",
+      "kind": "wordplay",
+      "text": "meat 与芥末名 Colman’s 相邻，又直接连到 suit。正文保留衣着里混进食物的错接。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-443-444-threat"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-443-boots",
+      "lemma": "tar's baggy slacks, obviously too roomy for him and springside boots",
+      "kind": "structure",
+      "text": "裤肥直接承接 slacks，tar 可指水手；弹边靴另列。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-443-444-threat"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-443-mathew",
+      "lemma": "Father Mathew's bridge pin",
+      "kind": "allusion",
+      "text": "档案可核马修神父劝人戒酒。徽针戴在酒客身上，读来反讽；bridge 保留，实物形制待核。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-443-444-threat",
+        "ica-mathew-443"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-443-pubpal",
+      "lemma": "Wheatley's at Rhoss's on a barstool, with some pubpal of the Olaf Stout kidney",
+      "kind": "wordplay",
+      "text": "酒友与他一类，kidney 在这里指类型。饮品名、店名与黑啤声保留，人物实指未定。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-443-444-threat"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-443-weekly",
+      "lemma": "poorchase movables by hebdomedaries for to putt in a new house to loot",
+      "kind": "wordplay",
+      "text": "purchase 里挤进 poor，hebdo- 带每周回转，movables 是可搬动财物。第15层和底本有 hebdomedaries，1939转录少一个 d。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-443-444-threat",
+        "jjda-iii2-qad15-429",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-443-buinness",
+      "lemma": "pension in Buinness's",
+      "kind": "wordplay",
+      "text": "Buinness’s 看似 Guinness’s，又让人听到 business。译文把商事嵌入雇主名。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-443-444-threat"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-443-screen",
+      "lemma": "filmacoulored featured at the Mothrapurl skrene",
+      "kind": "wordplay",
+      "text": "电影正片混拼 colour／color，银幕亦可能显出 mother-of-pearl 珠母色。正文不指定影院。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-443-444-threat"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-443-angels",
+      "lemma": "about Michan and his lost angeleens is corkyshows do morvaloos",
+      "kind": "wordplay",
+      "text": "lost angeleens 既可听失落小天使，也可闻 Los Angeles。Gordon 释 corker 的夸叹，科克地名先作声影，未指定片名。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-443-444-threat"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-444-railway",
+      "lemma": "general omnibus character with a dash of railwaybrain",
+      "kind": "wordplay",
+      "text": "omnibus 可指杂拌、总汇，也牵公车，与铁路脑并列。无证指为铁路事故。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-443-444-threat"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-444-decade",
+      "lemma": "fecundclass family of upwards of a decade",
+      "kind": "wordplay",
+      "text": "decade 借十年一词数口，fecundclass 把多产拧成阶级。本文不指定子女各自亲缘。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-443-444-threat"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-444-brogues",
+      "lemma": "both harefoot and loadenbrogued, to boot and buy off, Imean.",
+      "kind": "wordplay",
+      "text": "兔脚／赤脚与重靴并陈；to boot 又说「外加」，Imean 近 Amen。正文用脚、靴与「我说，阿们」补声。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-443-444-threat"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iii2-446-01": [
