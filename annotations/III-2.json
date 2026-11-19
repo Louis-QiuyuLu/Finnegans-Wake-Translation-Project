@@ -10708,6 +10708,281 @@
         "gordon-iii2-453-wake-list"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "iii2-453-shays",
+      "lemma": "Just a plain shays by the fire for absenter Sh the Po",
+      "kind": "allusion",
+      "text": "shays 在炉旁可听作法语 chaise（椅）；Gordon 并读《尤利西斯》〈欧迈俄斯〉，布卢姆想象水手返家，炉旁已无他的座位。Sh the Po 保留肖恩和邮字声形，译「肖邮」。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-453-454-toast",
+        "ulysses-eumaeus-fireside-453"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-453-hummingsphere",
+      "lemma": "an eastern hummingsphere of myself",
+      "kind": "wordplay",
+      "text": "hummingsphere 搅合 hemisphere（半球）和 humming（哼鸣）。Gordon 又以半球照应前文 better half。正文用「东方哼鸣半球」。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-453-454-toast"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-453-way",
+      "lemma": "the moment that you name the way",
+      "kind": "sound",
+      "text": "way 指路。Gordon 听见 name the day（定日子），可能回扣婚约；中文先报路，定日之声留在注中。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-453-454-toast"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-453-scuttle",
+      "lemma": "Look in the slag scuttle and you'll see me sailspread over the singing",
+      "kind": "wordplay",
+      "text": "煤渣斗接回炉火，scuttle 又有船具或凿沉之义。sailspread 给歌声张帆，singing 可近 singeing（烧灼）。Gordon 亦从炉灰延伸出铺土读路，此处并存。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-453-454-toast"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-453-trippings",
+      "lemma": "what do ye want trippings for when you've Paris inspire your hat?",
+      "kind": "wordplay",
+      "text": "trippings 可指旅行，也可听出蹦跳或绊脚；inspire 同时牵灵感及吹气声。中文保帽与巴黎，未将猜想写成实际旅程。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-453-454-toast"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-453-cordials",
+      "lemma": "Sussumcordials all round",
+      "kind": "allusion",
+      "text": "弥撒序文有 Sursum corda，召人举心向上；cordials 又可作酒，all round 像给在场者逐一倒酒。译「举心酒，一人一杯」，保礼仪与酒席同时开场。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-453-454-toast",
+        "vatican-sursum-corda-453"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-453-aloyiss",
+      "lemma": "let ye alloyiss and ominies",
+      "kind": "wordplay",
+      "text": "Gordon 从 alloyiss 听见 alias，ominies 可近 omnes（众人）；alloyiss 也让 Aloysius 名形若隐若现。正文保两声拟呼，所指存疑。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-453-454-toast"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii2-453-troth",
+      "lemma": "though blighted troth be all bereft, on my poor headsake, even should we forfeit our life",
+      "kind": "wordplay",
+      "text": "blighted troth 近 plighted troth（订下的婚誓），blighted 又写破败；headsake 压合看在我份上与头痛。中文保持即使丧命的让步，不改成命令。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-453-454-toast"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-453-bones",
+      "lemma": "Lo, improving ages wait ye! In the orchard of the bones.",
+      "kind": "syntax",
+      "text": "骨头果园自成句，接在预言之后，既能作地点断句，又给改良之说一转。正文保存句号，不专指骷髅。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-453-454-toast"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-453-hooked",
+      "lemma": "after their forty years shower, the odds are, we shall all be hooked and happy, communionistically",
+      "kind": "wordplay",
+      "text": "阵雨以四十年计，底本省所有格符号，稿层可见 years'。odds 添赌口，hooked 可指钩连、成婚、上瘾；后词带共领圣餐，连到马上劝饮。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-453-454-toast"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-453-eliceam",
+      "lemma": "among the fieldnights eliceam, élite of the elect, in the land of lost of time",
+      "kind": "wordplay",
+      "text": "fieldnights 叠田野、夜与骑士形声；eliceam 近 Elysian，第15层作 elycean。lost of time 又近 lots of time，故中文留失落，时光充足的反读另注。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-453-454-toast"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-453-johannisburg",
+      "lemma": "Johannisburg's a revelation! Deck the diamants that never die!",
+      "kind": "allusion",
+      "text": "城市拼法近 Johannesburg；Gordon 兼读《启示录》城中宝石。第21章确列城基诸宝石，文意不等于经中列了钻石。酒席也容 Johannisberg 酒庄近音，未坐实酒种。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-453-454-toast",
+        "schloss-johannisberg-history-453",
+        "bible-revelation-21-usccb"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-453-postilium",
+      "lemma": "Out with lent! Clap hands postilium! Fastintide is by.",
+      "kind": "wordplay",
+      "text": "两端赶走大斋并宣告禁食期已过。第15层有逗号和 postillion（驿车骑手），JJDA 1939 转录与底本用 postilium。正文暂留拟音，骑手或礼仪声形由注释交代。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-453-454-toast"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-454-sole",
+      "lemma": "Your sole and myopper must hereupon part company.",
+      "kind": "wordplay",
+      "text": "sole 可作鞋底，也近 soul；myopper 可拆 my upper，为鞋帮。Gordon 又听出独唱者离开剧团。用「拆伙」兼顾伴侣、剧团和鞋履。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-453-454-toast"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-454-welt",
+      "lemma": "So for e'er fare thee welt! Parting's fun.",
+      "kind": "wordplay",
+      "text": "fare thee welt 扭 farewell；welt 可指鞋沿，也可指条状伤痕。第15层 e'er 后另有 now。正文留鞋沿，伤痕留注。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-454-wringle",
+      "lemma": "Take thou, the wringle's thine, love.",
+      "kind": "wordplay",
+      "text": "wringle 近 ring，又可听见 wring 与 wrinkle。后句仍像交付婚戒，正文用「拧戒」。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-453-454-toast"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-454-dime",
+      "lemma": "This dime doth trost thee from mine alms.",
+      "kind": "wordplay",
+      "text": "dime 有一角钱面额，又近 diamond 的开头。trost 可听信赖与慰藉，Gordon 也听出 thrust，alms 与 arms 相近。正文让一角钻同时像施舍与信物。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-453-454-toast"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-454-swisstart",
+      "lemma": "Goodbye, swisstart, goodbye! Haugh! Haugh!",
+      "kind": "sound",
+      "text": "swisstart 让 Swiss 贴近 sweetheart，正文兼写「瑞丝甜心」。底本双声 Haugh，不沿第15层的 Laugh 指令。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-454-letterman",
+      "lemma": "a letterman does be often thought reading ye between lines that do have no sense at all",
+      "kind": "syntax",
+      "text": "thought reading 可析成别人以为他在读，也可让人听见读心。reading ye 保留读你这个受词；习惯体 does be 和强调的 do have 让断言又认真又别扭。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-453-454-toast"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-454-leg",
+      "lemma": "With much leg. Inflexibly yours.",
+      "kind": "wordplay",
+      "text": "信末惯常殷勤语偏成腿与不弯，Gordon 提到 make a leg（屈身行礼）的动作。正文以「谨致多腿」连到硬挺挺。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-453-454-toast"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-454-posht",
+      "lemma": "Ann Posht the Shorn. To be continued. Huck!",
+      "kind": "structure",
+      "text": "拟署名夹着邮递、Ann 与 Shaun／shorn。待续也回响 452.11 的住期与故事延续；Gordon 指出 Huck 又可由 454.15 后的 hicky、hecky、hock 回答。正文用音，不锁定典故。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-453-454-toast"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iii2-455-01": [

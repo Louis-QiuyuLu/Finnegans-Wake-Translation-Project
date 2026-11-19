@@ -371,6 +371,7 @@
 - 2026-11-19 修订 III.2 451.34后半至452.21前半，核寒冻病腔、书信、炉边遐想与法老拟名，补23注。续核452.21同行 The Vico road goes，见 reports/reviews/2026-11-19-iii2-451-34-452-21.r0.md。
 - 2026-11-19 修订 III.2 452.21后半至453.03前半，核维科路、卢坎领主、赌语、冰与尾波，补14注。续核453.03同行 I don't want yous to be billowfighting，见 reports/reviews/2026-11-19-iii2-452-21-453-03.r0.md。
 - 2026-11-19 修订 III.2 453.03后半至453.21前半，核浪枕仗、缝纫茶会、林间拟名与曲舌誓辞，补20注。续核453.21同行 Just a plain shays by the fire，见 reports/reviews/2026-11-19-iii2-453-03-21.r0.md。
+- 2026-11-19 修订 III.2 453.21后半至454.07，核炉旁留座、拟弥撒祝酒、戒指和邮差署名，补21注。续核454.08 Something of a sidesplitting nature，见 reports/reviews/2026-11-19-iii2-453-21-454-07.r0.md。
 
 ## 下次如何继续
 
