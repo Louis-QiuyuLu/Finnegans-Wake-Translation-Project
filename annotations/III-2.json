@@ -5340,21 +5340,26 @@
       "id": "fw-iii2-442-01-n05",
       "lemma": "Fred Wetherly",
       "kind": "allusion",
-      "text": "原文称其为 homerole poet，并说他表达得更好。人物生卒年与《丹尼男孩》作品联系待核，暂不作传记断言。",
+      "text": "弗雷德·韦瑟利近作词人 Fred E. Weatherly，康涅狄格学院藏《丹尼男孩》乐谱可核后者署名。下句坐栅阶另可对读 Dufferin 作词的《爱尔兰移民挽歌》，不能挪给 Weatherly。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "conncoll-weatherly-445",
+        "conncoll-irish-emigrant-445",
+        "jjda-iii2-l39qa-429"
       ],
-      "certainty": "uncertain"
+      "certainty": "proposal"
     },
     {
       "id": "fw-iii2-442-01-n06",
       "lemma": "Liffalidebankum",
       "kind": "wordplay",
-      "text": "字形可见 Liff、bank，正文试留利菲河岸语感。爱丽丝仙境的对应未证，撤回。",
+      "text": "Liff、lide、bank 使利菲河与滑岸同响，后缀保拟音。底本与 JJDA 1939 转录用 Liffalidebankum，第15层另录 Liffaslidebankum。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429"
       ],
-      "certainty": "uncertain"
+      "certainty": "proposal"
     },
     {
       "id": "iii2-442-ministriss",
@@ -6888,6 +6893,182 @@
         "jjda-iii2-l39qa-429"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "iii2-445-sleep",
+      "lemma": "Lights out now (bouf!), tight and sleep on it.",
+      "kind": "sound",
+      "text": "bouf 模仿吹灯。tight and sleep 倒置 sleep tight，又接 sleep on it，睡醒再斟酌。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-445-446-farewell",
+        "jjda-iii2-qad15-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-445-bottle",
+      "lemma": "I'll bottle your greedypuss beautibus",
+      "kind": "wordplay",
+      "text": "bottle 写装瓶，也像收束住嘴。greedypuss 有贪相和猫声，beautibus 保夸腔。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "gordon-iii2-445-446-farewell"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-445-heifer",
+      "lemma": "me bullin heifer",
+      "kind": "wordplay",
+      "text": "bullin 近 bulling，把小母牛与求偶声相缀。译文用「发情」，没有指定怀胎。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-445-arrams",
+      "lemma": "the peer of arrams that carry a wallop. Between them.",
+      "kind": "wordplay",
+      "text": "peer 可听 pair，arrams 近 arms。Gordon 提议双臂托心的克拉达戒图，底本只说两臂与其间，未明写戒指。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-445-446-farewell",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-445-return",
+      "lemma": "Unbeknownst to you would ire turn o'er see, a nuncio would I return here.",
+      "kind": "wordplay",
+      "text": "ire turn 是怒转又像 I return，o’er see 近 oversea，也可联想到使节来自圣座。两次回返须听得见。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-445-446-farewell",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-445-times",
+      "lemma": "How (from the sublime to the ridiculous) times out of oft, my future",
+      "kind": "wordplay",
+      "text": "次数套语错接 how...times 与 oft，my future 可指未来伴侣。正文从训话转作亲昵口吻。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-445-446-farewell"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-445-mirror",
+      "lemma": "recollection by rintrospection of thee but me far away on the",
+      "kind": "structure",
+      "text": "rintrospection 似从内省折回回想；紧跟 but me，受话者与枕上说话者分开。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-445-446-farewell",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-445-empties",
+      "lemma": "breathing foundly o'er my names all through the empties",
+      "kind": "wordplay",
+      "text": "底本用 foundly，留 fondly 声；第15层作 fondly。my names 是说话者自己的多名，empties 可读空瓶。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-qad15-429",
+        "jjda-iii2-l39qa-429",
+        "gordon-iii2-445-446-farewell"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-445-knockers",
+      "lemma": "moidhered by the rattle of the doppeldoorknockers",
+      "kind": "sound",
+      "text": "doppel 叠双，门环先成响声。Gordon 并听扰闹、死前咯响和邮差叩门，译文保重响。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-445-446-farewell"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-445-homerole",
+      "lemma": "Our homerole poet to Ostelinda",
+      "kind": "wordplay",
+      "text": "homerole 可听 homely、home role 或 Home Rule。诗人归属与献辞相连，不定为政治职衔。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-445-446-farewell",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-445-stile",
+      "lemma": "You're sitting on me style, maybe, whereoft I helped your ore.",
+      "kind": "allusion",
+      "text": "style 像供人翻越栅栏的 stile，your ore 可连作 you o’er，第15层另录 yous ore。《爱尔兰移民挽歌》开头也有坐栅阶，述者换位，歌辞署名与本段虚拟署名分列。",
+      "source_ids": [
+        "joyce-fp",
+        "conncoll-irish-emigrant-445",
+        "gordon-iii2-445-446-farewell",
+        "jjda-iii2-qad15-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-445-rumilie",
+      "lemma": "Littlegame rumilie",
+      "kind": "wordplay",
+      "text": "little game 可指小猎物，也可听成小把戏。rumilie 暂留声音，未指定动物或酒名。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-445-oblique",
+      "lemma": "Toobliqueme!",
+      "kind": "sound",
+      "text": "可听成求体谅的话，也明嵌 oblique。译文试作「恕我斜扯」。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-445-seat",
+      "lemma": "a big corner fill you do in this unadulterated seat of our affections",
+      "kind": "wordplay",
+      "text": "corner 与 seat 把情爱写成可坐可占之地，unadulterated 也可听见通奸之反义。保原文「一大角」，不加半壁。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-445-airwing",
+      "lemma": "Aerwenger's my breed so may we uncreepingly",
+      "kind": "wordplay",
+      "text": "Aerwenger 可听 air-wing、Earwicker、earwig。上页勿爬，下一页多足，宜跨页连读。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-445-446-farewell",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iii2-446-01": [
@@ -6905,11 +7086,13 @@
       "id": "fw-iii2-446-01-n02",
       "lemma": "Amberhann",
       "kind": "wordplay",
-      "text": "地名紧接 sands，字首可见 amber。正文保留拟音；香农河与特定西海岸沙洲之说待核。",
+      "text": "Amberhann 可听亚伯拉罕，前接如海沙繁衍，对读《创世记》22:17。未确定沙洲或真实地名。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "gordon-iii2-445-446-farewell",
+        "bible-genesis-22-usccb"
       ],
-      "certainty": "uncertain"
+      "certainty": "proposal"
     },
     {
       "id": "fw-iii2-446-01-n03",
@@ -6950,6 +7133,88 @@
         "joyce-fp"
       ],
       "certainty": "uncertain"
+    },
+    {
+      "id": "iii2-446-multipede",
+      "lemma": "multipede like the sands on Amberhann!",
+      "kind": "allusion",
+      "text": "multipede 既像多足虫，又听得见 multiply。Gordon 连到《创世记》22:17，亚伯拉罕的后裔如海沙无数；跨页诙语保住两层。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-445-446-farewell",
+        "bible-genesis-22-usccb"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-446-want",
+      "lemma": "Iy waount yiou! yore ways to melittleme",
+      "kind": "sound",
+      "text": "人称与 want 拉长改拼，yore 兼旧时与 your 声。melittleme 有小小我，也可听 melt me。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-445-446-farewell",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-446-pansy",
+      "lemma": "Ickam purseproud in sending uym loveliest pansiful thoughts",
+      "kind": "wordplay",
+      "text": "purseproud 把寄情挤进钱袋之傲。pansiful 可听 pansy、pensive 与 fanciful，正文用花名托出思念。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-445-446-farewell",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-446-hyphen",
+      "lemma": "me dash in-you through wee dots Hyphen",
+      "kind": "wordplay",
+      "text": "点划近电报码，连字号 Hyphen 又像婚神 Hymen。译文保点、划、入、连。未定实际通信手段。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-445-446-farewell"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-446-bedding",
+      "lemma": "the so pretty arched godkin of beddingnights",
+      "kind": "wordplay",
+      "text": "arched 可听弓和婚拱，beddingnights 让新婚夜紧贴床笫。godkin 是小神，也像小亲族。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-445-446-farewell"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-446-armor",
+      "lemma": "your sallysfashion how I'm a man of Armor",
+      "kind": "wordplay",
+      "text": "Armor 并闻甲胄、honor 与 amor，呼应离别前求婚口气。Sally 只按名声试译，身份待核。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-445-446-farewell",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-446-isabellis",
+      "lemma": "let me so, let me sue, let me see your isabellis.",
+      "kind": "sound",
+      "text": "so、sue、see 三次移音，sue 有请求也有诉讼声。isabellis 暂保拟名，不扩写为容貌。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-445-446-farewell",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iii2-450-01": [
