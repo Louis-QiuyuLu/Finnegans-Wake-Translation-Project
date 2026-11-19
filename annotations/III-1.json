@@ -6309,6 +6309,208 @@
         "jjda-iii1-l39pd-419"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "iii1-421-kind",
+      "lemma": "—Kind Shaun, we all requested, much as we hate to say it,",
+      "kind": "structure",
+      "text": "先礼称，再说难以开口。requested 兼请问与请求，保问话的客气外壳。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-421-422-reply"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-421-money",
+      "lemma": "since you rose to the use of money",
+      "kind": "wordplay",
+      "text": "套用懂得用理性的说法，改成懂得用钱。与前文问及金币、邮务生计照应。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-421-422-reply"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-421-slanga",
+      "lemma": "without suggesting for an instant, millions of moods used up slanguage tun times as words",
+      "kind": "sound",
+      "text": "遮掩话、「百千万回」、俚语与酒桶挤在同一句。moods 兼语气，tun 近 ten，又是大桶，补「成桶十倍」。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-421-422-reply"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-421-sinscript",
+      "lemma": "as the penmarks used out in sinscript with such hesitancy by your cerebrated brother—excuse me not mentioningahem?",
+      "kind": "wordplay",
+      "text": "笔迹跟口语计量，sinscript 夹罪与文体，cerebrated 兼动脑和被称颂。mentioningahem 以清喉替不提的人，保咳声。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-421-422-reply",
+        "jjda-iii1-l39pd-419"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-421-celebrated",
+      "lemma": "—CelebrAted! Shaun replied under the sheltar of his broguish",
+      "kind": "wordplay",
+      "text": "肖恩复述时把 cerebrated 扳成 CelebrAted，中字母突显纠声。sheltar／broguish 可听乡音与遮蔽；音形也可带粗鞋联想。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pd-419",
+        "gordon-iii1-421-422-reply"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-421-lantern",
+      "lemma": "vigorously rubbing his magic lantern to a glow of fullconsciousness.",
+      "kind": "structure",
+      "text": "用力擦亮魔灯，灯光和神志同时转亮。后文拟人名又引提灯者，不把两灯认作同物。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-421-422-reply",
+        "laertius-diogenes-421"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-421-hecitency",
+      "lemma": "HeCitEncy! Your words grates on my ares.",
+      "kind": "wordplay",
+      "text": "上句 hesitancy 变声，内嵌 H、C、E。ares 擦过 ears 与 arse，把刺耳牵向粗口。译文补耳和屁股。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-421-422-reply",
+        "jjda-iii1-l39pd-419"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-421-draper",
+      "lemma": "Notorious I rather would feel inclined to myself in the first place to describe Mr O'Shem the Draper with before letter",
+      "kind": "allusion",
+      "text": "Notorious 置首，顶替先前 CelebrAted。布商名唤起 Swift 署名 Drapier；before letter 可读前述信及前缀 O。",
+      "source_ids": [
+        "joyce-fp",
+        "swift-drapier-halfpence-414",
+        "gordon-iii1-421-422-reply"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-421-diagnosis",
+      "lemma": "as should I be accentually called upon for a dieoguinnsis to pass my opinions, properly spewing, into impulsory irelitz.",
+      "kind": "wordplay",
+      "text": "语音与诊断俱在；dieoguinnsis 近 diagnosis、Diogenes 与 Guinness。拉尔修载提灯、住瓮，供与魔灯、酒桶邻读。irelitz 可听 Irish 和语言班；impulsory 兼冲动与强制。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-421-422-reply",
+        "laertius-diogenes-421"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-421-denmark",
+      "lemma": "as to the views of Denmark. No, sah!",
+      "kind": "wordplay",
+      "text": "Denmark 也像把 penmarks 听岔，Gordon 又对照 293.12 地名。保丹麦和口头拒答，未定所指见解。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-421-422-reply"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-421-gee",
+      "lemma": "before my high Gee is that I much doubt of it.",
+      "kind": "sound",
+      "text": "high Gee 可听音高 G 与对上主起誓，回声邮签 Gee／Gone。自称全信，尾句却深疑。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-421-422-reply"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-421-roast",
+      "lemma": "I've no room for that fellow on my fagroaster, I just can't.",
+      "kind": "wordplay",
+      "text": "Gordon 读寄宿学校跑腿名册，roaster 添烤灼声。第15层分句，通行稿逗号叠喘，译文短句留重复。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-421-422-reply",
+        "jjda-iii1-pdd15-421"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-421-agencies",
+      "lemma": "learn from Rooters and Havers through Gilligan's maypoles",
+      "kind": "allusion",
+      "text": "Gordon 读收听新闻；Rooters／Havers 擦过 Reuters／Havas，机构资料只核名称史。报杆转出天线声，Gilligan 所指未定。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-421-422-reply",
+        "reuters-history-421",
+        "afp-havas-421"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii1-421-doodler",
+      "lemma": "a nice pathetic notice he, the pixillated doodler, is on his last with illegible clergimanths boasting always of his ruddy complexious!",
+      "kind": "wordplay",
+      "text": "pixillated 可取昏醉、疯癫。第15层用 clergimanitis，通行改 clergimanths，疾病、教士与读不清混入脸红自夸。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-421-422-reply",
+        "jjda-iii1-pdd15-421",
+        "jjda-iii1-l39pd-419"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-422-mammy",
+      "lemma": "She, the mammy far, was put up to it by him, the iniquity that ought to be depraved of his libertins",
+      "kind": "syntax",
+      "text": "被撺掇者是母亲，撺掇者接祸根；depraved 近 deprived，libertins 混自由与放荡。跨页处分延续同一人。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-421-422-reply",
+        "jjda-iii1-pdd15-421"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-422-irons",
+      "lemma": "to be silenced, sackclothed and suspended, and placed in irons",
+      "kind": "structure",
+      "text": "堵嘴、麻衣、悬停与上镣依次接。suspended 可听停职和吊挂，正文并留。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-421-422-reply",
+        "jjda-iii1-l39pd-419"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-422-censor",
+      "lemma": "into some drapyery institution off the antipopees for wordsharping only if he was klanver enough to pass the panel fleischcurers and the fieldpost censor. Gach!",
+      "kind": "wordplay",
+      "text": "布商继续出现在拟机构里，antipopees 合对跖与反教皇。wordsharping 贴削笔与磨词，panel 近 penal，fleischcurers 夹肉与腌治。末句为勉强闯关条件，Gach 单作厌声。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-421-422-reply",
+        "jjda-iii1-pdd15-421",
+        "jjda-iii1-l39pd-419"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iii1-425-01": [
