@@ -4,9 +4,11 @@
       "id": "fw-iii2-429-01-n01",
       "lemma": "Jaunty Jaun",
       "kind": "wordplay",
-      "text": "原文以这组头韵开章，继承前章 Shaun 的声音并改写人名。译作若昂，未据此固定为唐璜或传教士。",
+      "text": "Jaunty 与 Jaun 同起 J，承上章 Shaun 又换名。Gordon 听 James Joyce 的首字母和 Don Juan。中文沿用若昂，前加「俏昂」补头韵，地名和语种并不随译名定下。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "gordon-iii2-429-430-opening",
+        "jjda-guide-iii2-429"
       ],
       "certainty": "proposal"
     },
@@ -14,31 +16,39 @@
       "id": "fw-iii2-429-01-n02",
       "lemma": "cothurminous",
       "kind": "wordplay",
-      "text": "此词修饰夜行第一程的 leg。译文试留高底靴语感；希腊语 cothurnus 与其他词的复合链尚待词典核查。",
+      "text": "高靴词 cothurnus 可核希腊词义；cothurminous 又靠近 coterminous。正文留夜程与脚腿，具体拼合列作试读。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "gordon-iii2-429-430-opening",
+        "perseus-cothurnus-429"
       ],
-      "certainty": "uncertain"
+      "certainty": "proposal"
     },
     {
       "id": "fw-iii2-429-01-n03",
       "lemma": "Lazar's Walk",
       "kind": "culture",
-      "text": "原文把堤堰设在此地名旁。旧注指定汤森街及麻风院史，尚无外证，暂不采作定论。",
+      "text": "Rose 释 Lazar 或 Leper’s Walk。Gordon 并联系拉撒路出墓与瘫者起身拿床行走，两事各在《约翰福音》不同章。正文取拉撒路步道；都柏林具体街址待核。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "gordon-iii2-429-430-opening",
+        "jjda-guide-iii2-429",
+        "kjv-john-lazarus-398",
+        "usccb-john-bed-walk-429"
       ],
-      "certainty": "uncertain"
+      "certainty": "proposal"
     },
     {
       "id": "fw-iii2-429-01-n04",
       "lemma": "holy januarious",
       "kind": "allusion",
-      "text": "这是若昂脚麻描写中的誓语。旧注列圣雅纳略、血液化与雅努斯，均未另核，暂不带入正文因果。",
+      "text": "梵蒂冈资料可核 Januarius 圣名，正文留合音誓词。Gordon 另听门神 Janus，并以两人相倚读双面影。两路可并，脚麻还是脚麻。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "gordon-iii2-429-430-opening",
+        "vatican-januarius-429"
       ],
-      "certainty": "uncertain"
+      "certainty": "proposal"
     },
     {
       "id": "fw-iii2-429-01-n05",
@@ -57,6 +67,255 @@
       "text": "与给 medlard apples 命名相连。圣斯威辛节期与四十日雨俗尚待核，不能凭原文定为节日气象预言。",
       "source_ids": [
         "joyce-fp"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii2-opening-leg",
+      "lemma": "the first cothurminous leg of his nightstride being pulled through",
+      "kind": "wordplay",
+      "text": "leg 是一程也是腿，pulled through 做完一程，也让 Gordon 听见拉腿作弄。nightstride 保夜步，译文把靴、腿、路程拉进一句。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-429-430-opening"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-opening-son",
+      "lemma": "let God's son now be looking down on the poor preambler!",
+      "kind": "wordplay",
+      "text": "括号像临口求垂顾。preambler 可听走路前的前言、尚不会走的人或童车声。第15层写 on to，底本作 on。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-429-430-opening",
+        "jjda-iii2-qad15-429",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-opening-shoes",
+      "lemma": "both of his bruised brogues that were plainly made a good bit before his hosen were",
+      "kind": "wordplay",
+      "text": "松开的是两只受伤粗鞋。hosen 指袜裤，原句拿鞋袜年龄开玩笑。Gordon 又读旧鞋磨穿以致露袜；plainly 合明显与鞋朴素。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-429-430-opening",
+        "jjda-guide-iii2-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-opening-kindness",
+      "lemma": "his humane treatment of any kind of abused footgear",
+      "kind": "wordplay",
+      "text": "把鞋当可受虐的生物，因而拿人道待遇相待。large／lively 又把体量和活泼并说。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-429-430-opening"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-opening-barrels",
+      "lemma": "a matter of maybe nine score or so barrelhours distance off",
+      "kind": "wordplay",
+      "text": "nine score 是九个二十。barrelhours 用时数称距离，像光年一样由所乘之物／所行速度计；起算点未说实。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-429-430-opening"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-opening-measure",
+      "lemma": "you could planemetrically see",
+      "kind": "wordplay",
+      "text": "测量平面与亲眼看合一。第15层 planimetrically，1939 及底本 planemetrically，plane 音留在测量。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-429-430-opening",
+        "jjda-iii2-qad15-429",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-opening-child",
+      "lemma": "our cotted child of yestereve will soon fill space and burst in systems",
+      "kind": "wordplay",
+      "text": "昨夜在小床里，如今几乎涨满空间而裂开；cotted 可碰 cot、cottage 与 coddled。星系只是 systems 的宇宙语境一读。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-429-430-opening",
+        "jjda-iii2-qad15-429",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-opening-image",
+      "lemma": "amply altered for the brighter, though still the graven image of his squarer self",
+      "kind": "wordplay",
+      "text": "变亮却仍像旧日雕像，squarer 又接平面尺、方正。草稿 amply 放在括语前，底本移到括语后。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-429-430-opening",
+        "jjda-iii2-qad15-429",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-opening-toes",
+      "lemma": "he had a bullock's hoof in his buskin, with his halluxes so splendid",
+      "kind": "wordplay",
+      "text": "先有一只脚麻木，仿佛靴中是牛蹄。halluxes 是两大脚趾，也可似 callouses。buskin 与开篇高靴复接。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-429-430-opening",
+        "perseus-cothurnus-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-opening-poesther",
+      "lemma": "bigmouthed poesther",
+      "kind": "wordplay",
+      "text": "可听大嘴 poet 也闻邮差 poster／post 的声。中文并作诗邮佬。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-429-430-opening"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-opening-constable",
+      "lemma": "restant, against a butterblond warden of the peace, one comestabulish Sigurdsen",
+      "kind": "wordplay",
+      "text": "restant 留倚歇；comestabulish 近 constable，又像建议就来安顿歇息。Gordon 将 Sigurdsen 对读其他巡警拟名，正文只留人名与似是而非官称。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-429-430-opening"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-opening-black",
+      "lemma": "such exsearfaceman to rest from roving the laddyown he bootblacked?",
+      "kind": "syntax",
+      "text": "前退役者又是旧日擦靴人，laddyown 可切 lad 与 own。Gordon 提出谁歇、谁走的两读；中文让倚靠与擦靴同现，人物履历不坐实。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-429-430-opening"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii2-opening-bottle",
+      "lemma": "buried upright like the Osbornes, kozydozy, had tumbled slumbersomely on sleep at night duty behind the curing station, equilebriated amid the embracings of a monopolized bottle",
+      "kind": "wordplay",
+      "text": "竖埋承倒头睡，kozydozy 合安舒和打盹。equilebriated 合平衡与醉酒；抱瓶而平稳，正是荒唐。curing station 或可听警署／救治。草稿 monopolised，底本 monopolized。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-429-430-opening",
+        "jjda-iii2-qad15-429",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-opening-hedge",
+      "lemma": "twentynine hedge daughters out of Benent Saint Berched's national nightschool",
+      "kind": "allusion",
+      "text": "hedge daughters 由篱校生扭成篱边女儿；Berched 音挨 birch 桦树、桦条。第15层连写 hedgedaughters，刊文分开。尚不指定真实校舍。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-429-430-opening",
+        "jjda-iii2-qad15-429",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-opening-year",
+      "lemma": "a once-upon-a-four year",
+      "kind": "wordplay",
+      "text": "童话「从前有一次」挤进四年一临的说法。二十九人数可让人想到闰日；这里只采拟历法口吻。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-429-430-opening"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-opening-pond",
+      "lemma": "under its tree, against its warning, beseated, as they were, upon the brinkspondy",
+      "kind": "wordplay",
+      "text": "在树下又违树警。Gordon 以桦条惩戒解释警告；brink 和 pond 让坐席落在水边。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-429-430-opening"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-opening-bear",
+      "lemma": "the rarerust sight of the first human yellowstone landmark (the bear, the boer, the king of all boors, sir Humphrey his knave we met on the moors!)",
+      "kind": "sound",
+      "text": "人形路标似黄石，也可能牵地名。bear／boer／boors 连变尊称、动物和骂人话，末尾仍绕汉弗莱与荒原。本批不坐实旅地。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-429-430-opening"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-opening-feet",
+      "lemma": "with their eight and fifty pedalettes, playing foolufool jouay allo misto posto, O so jaonickally",
+      "kind": "sound",
+      "text": "五十八小脚和二十九人相应。foolufool 重念，jouay 近法语 jouer，misto／posto 像意语，jaonickally 又挨若昂与技巧声；中文保混语节拍，游戏规则留疑。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-429-430-opening",
+        "jjda-iii2-qad15-429",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii2-opening-finger",
+      "lemma": "typtap teens, describing a charming dactylogram of nocturnes",
+      "kind": "wordplay",
+      "text": "年岁与踢踏、打字短声同起，dactylogram 可作指纹，也牵手指动作与诗律。夜曲把拍子留下。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-429-430-opening"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-opening-log",
+      "lemma": "the snores of the log who looked stuck to the sod as ever and oft, when liquefied, (vil!) he murmoaned abasourdly in his Dutchener's native",
+      "kind": "wordplay",
+      "text": "人会鼾，木头却钉在草泥，化液再接醉声。Gordon 在 abasourdly 听见 absurd 与法语 sourd。Dutchener 词形未足以落实荷兰语或德语，中文保拟称。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-429-430-opening",
+        "jjda-guide-iii2-429"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii2-opening-trove",
+      "lemma": "treasure trove for the crown: Dotter dead bedstead mean diggy smuggy flasky!",
+      "kind": "sound",
+      "text": "掘宝归冠像法令；后面床架、掘、藏、瓶断成醉话，Dotter 也近女儿一音。保碎响，人物和事件关系留空。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-429-430-opening",
+        "jjda-iii2-l39qa-429"
       ],
       "certainty": "uncertain"
     }
