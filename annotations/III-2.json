@@ -8349,6 +8349,277 @@
         "gordon-iii2-447-448-traffic"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "iii2-448-giddles",
+      "lemma": "Do you know what, liddle giddles?",
+      "kind": "sound",
+      "text": "liddle 拟童音，giddles 可能合 giddy、giggle 与 girls。译文保招呼与咯咯声。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "gordon-iii2-448-449-nocturne"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-448-votes",
+      "lemma": "the smiling voteseeker who's now snoring elued",
+      "kind": "wordplay",
+      "text": "候选人讨票又打鼾，elued 近法语 élu 与 aloud。第15层写 elected，中文试并当选与响鼾。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-448-449-nocturne"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-448-hiking",
+      "lemma": "strike off hiking for good and all as I bldy well bdly ought",
+      "kind": "wordplay",
+      "text": "strike off 划掉一项，也可闻罢工。重复缩拼保夹骂，for good and all 说从此全免。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "gordon-iii2-448-449-nocturne"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-448-temse",
+      "lemma": "until such temse as some mood is made under privy-sealed orders",
+      "kind": "wordplay",
+      "text": "公文口气夹进时势与情绪，temse 近 time，也带 temps。第15层此处另有 loiter on。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-448-449-nocturne"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-448-boil",
+      "lemma": "an increase of automoboil and footwear for these poor discalced",
+      "kind": "wordplay",
+      "text": "automoboil 挪动 automobile 并带沸腾声，鞋履对光脚。不能只凭措辞断定补给汽油或特定修会。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "gordon-iii2-448-449-nocturne"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-448-spa",
+      "lemma": "a bourse from bon Somewind for a cure at Badanuweir",
+      "kind": "wordplay",
+      "text": "bourse 可指钱袋或款项，Somewind 像一阵不定的好风。第15层分写 Bad Anyweir，似德语浴疗地名与 anywhere，实地未定。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "gordon-iii2-448-449-nocturne",
+        "jjda-iii2-qad15-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-448-income",
+      "lemma": "as I sartunly think now, honest to John, for an income plexus",
+      "kind": "wordplay",
+      "text": "sartunly 近 certainly 和 Saturn，收入结丛近 income tax 与 solar plexus。正文先保收入错接，未另造机构。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "gordon-iii2-448-449-nocturne"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-448-amen",
+      "lemma": "the sanguine boundary limit. Amean.",
+      "kind": "wordplay",
+      "text": "sanguine 兼血色与乐观气质，给上限添一重血气。Amean 叠 I mean、Amen，译文保两次收声。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "gordon-iii2-448-449-nocturne"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-448-voice",
+      "lemma": "with voise somewhit murky, what though still high fa luting",
+      "kind": "sound",
+      "text": "voise 在声与噪之间。high fa luting 让高腔兼闻音阶 fa 与吹奏，正文用「法啦」。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "gordon-iii2-448-449-nocturne"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-448-dorse",
+      "lemma": "he turned his dorse to her to pay court to it",
+      "kind": "structure",
+      "text": "dorse 是背部，随即改代词为 it。译文把献殷勤暂接在背上，原句去向仍可存疑。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-448-boosey",
+      "lemma": "ouverleaved his booseys to give the note and score",
+      "kind": "allusion",
+      "text": "翻页与音符、曲谱相连。公司史可核 Boosey 出版乐谱，Gordon 提议从 booseys 听出社名。未能认定具体谱本。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "boosey-company-history-449",
+        "gordon-iii2-448-449-nocturne"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-449-phonoscopic",
+      "lemma": "phonoscopically incuriosited and melancholic this time whiles",
+      "kind": "wordplay",
+      "text": "phono- 是声，-scopic 又说看。incuriosited 写兴味涣散，下一句转向星空。第15层的逗号位置有别。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "gordon-iii2-448-449-nocturne",
+        "jjda-iii2-qad15-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-449-firmament",
+      "lemma": "on the fulmament he gaped in wulderment",
+      "kind": "sound",
+      "text": "firmament 与闪雷声相扰，wulderment 近 bewilderment，也可闻狼音。正文用闪穹、惊怔留声。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "gordon-iii2-448-449-nocturne"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-449-saturn",
+      "lemma": "his onsaturncast eyes in stellar attraction",
+      "kind": "wordplay",
+      "text": "土星与斜眼的 cast 混叠，stellar 又牵星光和吸引。承前文 sanguine、sartunly 的气质声影。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "gordon-iii2-448-449-nocturne"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-449-birds",
+      "lemma": "followed swift to an imaginary swellaw",
+      "kind": "wordplay",
+      "text": "swift 可作飞快，也指雨燕。swellaw 让 swallow 改音，中文保两鸟和速度，所见仍是假想。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "gordon-iii2-448-449-nocturne"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-449-vanissy",
+      "lemma": "the vanity of Vanissy! All ends vanishing!",
+      "kind": "allusion",
+      "text": "《传道书》1:2 复唱虚空。此处改 Vanissy 为拟名，又用 vanishing 接消散，不指定人物身份。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "usccb-ecclesiastes-1-449",
+        "gordon-iii2-448-449-nocturne"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-449-grog",
+      "lemma": "Pursonally, Grog help me, I am in no violent hurry.",
+      "kind": "wordplay",
+      "text": "Pursonally 带 purse，祈求转向烈酒 grog。violent 还可听 violet，接后文 blue。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "gordon-iii2-448-449-nocturne"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-449-ducks",
+      "lemma": "If time enough lost the ducks walking easy found them.",
+      "kind": "allusion",
+      "text": "P. W. Joyce 在第114页以迟缓失鸭劝勿拖延，并提狐狸。底本补出慢走找回，第15层 ducks 后有逗号。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "pw-joyce-lost-ducks-449",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-448-449-nocturne"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-449-fox",
+      "lemma": "I'll nose a blue fonx with any tristys blinking upon this earthlight",
+      "kind": "wordplay",
+      "text": "鼻嗅与愁眼眨动同现，Gordon 又联想到蓝狐皮。earthlight 保为地辉，未定狐是皮衣或活物。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "gordon-iii2-448-449-nocturne"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-449-paths",
+      "lemma": "the deerdrive, conconey's run or wilfrid's walk",
+      "kind": "wordplay",
+      "text": "鹿径、兔跑、步道排开。三者可读拟地名，不按真人路线定位。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "gordon-iii2-448-449-nocturne"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-449-spoon",
+      "lemma": "turn back as lief as not if I could only spoonfind",
+      "kind": "wordplay",
+      "text": "as lief as not 说乐意折返。spoonfind 既可听做爱侣亲昵，也让茶匙先声抵达。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "gordon-iii2-448-449-nocturne"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-449-lyons",
+      "lemma": "my lady of Lyons, to guide me by gastronomy under her safe conduct.",
+      "kind": "wordplay",
+      "text": "里昂、茶馆商号与饮食联想均可存疑。gastronomy 把天文导航换成饮食，safe conduct 同说引路与通行。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "gordon-iii2-448-449-nocturne"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iii2-450-01": [
