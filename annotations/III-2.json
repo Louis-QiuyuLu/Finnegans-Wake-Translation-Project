@@ -5329,9 +5329,10 @@
       "id": "fw-iii2-442-01-n04",
       "lemma": "calorrubordolor",
       "kind": "wordplay",
-      "text": "可按 calor、rubor、dolor 试听热、红、痛，紧随身体惩戒威胁。医学史分类与拉丁语源仍待外核。",
+      "text": "calor、rubor、dolor 可读热、红、痛，前接花色与打击，后接三拍自述。这里只核文字节拍，医学分类待考。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "jjda-iii2-l39qa-429"
       ],
       "certainty": "uncertain"
     },
@@ -6502,6 +6503,388 @@
       "text": "have it in for 指存心跟某人为难。歌声忽折回报复，与下句训斥接榫。",
       "source_ids": [
         "joyce-fp",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-444-bedminners",
+      "lemma": "I'll teach you bed minners, tip for tap, to be playing",
+      "kind": "wordplay",
+      "text": "bed manners 和 bad manners 错舌；tip for tap 变 tit for tat，也留下敲击拍子。第15层有 not，底本与 JJDA 1939 转录作 to，正文保反讽。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-444-445-pursuit",
+        "jjda-iii2-qad15-429",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-444-tangotricks",
+      "lemma": "oddaugghter tangotricks with micky dazzlers",
+      "kind": "wordplay",
+      "text": "odd 与 daughter 接叠，tango 又搭 tricks。米基保作拟称，不能从该词定出舞伴或族籍。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-444-445-pursuit"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-444-corsehairs",
+      "lemma": "corsehairs on your river-frock",
+      "kind": "wordplay",
+      "text": "corsehairs 近 coarse hairs，未说明人毛还是兽毛。裙名留河流声。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-444-445-pursuit"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-444-burberry",
+      "lemma": "the squirmside of your burberry lupitally covered with chiffchaff and shavings",
+      "kind": "wordplay",
+      "text": "squirm 让衣料里侧仿佛扭动，lupitally 可听 liberally；chiffchaff 还像草屑或鸟声，刨花另列。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-444-445-pursuit"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-444-lanes",
+      "lemma": "Up Rosemiry Lean and Potanasty Rod you wos, wos you?",
+      "kind": "sound",
+      "text": "Lean、Rod 保巷与路的声影，也可听 lean、rod。连问复沓，未查定街名。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-444-overstand",
+      "lemma": "I overstand you, you understand.",
+      "kind": "wordplay",
+      "text": "over 与 under 对列，说话人用懂来压受话人一头。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-444-parcels",
+      "lemma": "Asking Annybettyelsas to carry your parcels",
+      "kind": "structure",
+      "text": "这句省主语，三个名字挤成一串；未决定人数。Gordon 联想到《尤利西斯》〈佩涅洛佩〉，本注只据原词校译。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-444-445-pursuit"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-444-netglory",
+      "lemma": "you dreaming of net glory",
+      "kind": "wordplay",
+      "text": "net 可读网或净得，dreaming 还可能兼指不着边的念头。正文保网。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-444-wolf",
+      "lemma": "You'll ging naemaer wi'Wolf the Ganger.",
+      "kind": "sound",
+      "text": "ging、naemaer、wi’ 刻意挤短。Ganger 可指工头，也呼应跟人走，正文留工头名号。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-qad15-429",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-444-slickers",
+      "lemma": "had dates with slickers in particular hotels, had we?",
+      "kind": "wordplay",
+      "text": "连问从 you 滑成 we。slicker 可指圆滑人，也指雨衣，后者呼应 burberry。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-444-445-pursuit",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-444-mother",
+      "lemma": "Lonely went to play your mother, isod?",
+      "kind": "wordplay",
+      "text": "play 可说扮演，也近 please。isod 暂在问语和名字之间留响，不定为伊索寓言。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-444-445-pursuit",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-444-doll",
+      "lemma": "Hay, dot's a doll yarn!",
+      "kind": "sound",
+      "text": "拟音串似 that’s a tall yarn，doll 又拉向布娃娃。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-444-445-pursuit"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-444-homeseek",
+      "lemma": "I'll homeseek you, Luperca",
+      "kind": "wordplay",
+      "text": "seek 说上门找，也听成 homesick。保 Luperca 呼格，不锁定受话人身份。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-444-445-pursuit",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-444-palatine",
+      "lemma": "there's a palatine in Limerick",
+      "kind": "allusion",
+      "text": "Rathkeale 纪念馆可核利默里克郡的普法尔茨移民史。palatine 也有贵族称号一义，本文取与地方史相接的读法。",
+      "source_ids": [
+        "joyce-fp",
+        "ipa-limerick-palatines-445",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-445-striped",
+      "lemma": "striped conference here's how.",
+      "kind": "wordplay",
+      "text": "Gordon 并听 strict、stripped 与鞭痕条纹。正文暂用「条纹会审」。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-444-445-pursuit"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-445-bios",
+      "lemma": "Nerbu de Bios!",
+      "kind": "sound",
+      "text": "拟起誓声可听 never 与 bios。语言归属仍待核。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-444-445-pursuit"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-445-railway",
+      "lemma": "to walk upon the railway, Gard, and I'll goad to beat behind the bush!",
+      "kind": "wordplay",
+      "text": "Gard 在第15层从 God 转出，兼警卫与呼神。beat behind the bush 又偏离绕弯子的套语。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-444-445-pursuit",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-445-harrier",
+      "lemma": "hatsnatching harrier to hiding huries hinder hedge",
+      "kind": "sound",
+      "text": "几乎句句押 h。harrier 可以是猎犬，huries 不定为仙女或寻常行人，保拟音。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-444-445-pursuit"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-445-snap",
+      "lemma": "Snap! I'll tear up your limpshades",
+      "kind": "sound",
+      "text": "啪声可听成犬颚一合或快门一响。limpshade 让灯罩近帽罩，后文连鞋和袜带，本文按衣着读。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-444-445-pursuit"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-445-silkskin",
+      "lemma": "trotters in the closet, I will, and cut your silkskin into garters",
+      "kind": "wordplay",
+      "text": "trotters 是跑脚，也可指蹄；silkskin 贴身兼丝织物。两处借穿戴写约束。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-444-445-pursuit"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-445-unbrodhel",
+      "lemma": "ask unbrodhel ways when I make you reely smart",
+      "kind": "wordplay",
+      "text": "unbrodhel 可听 unbridled 与 brothel；第15层写 ashandbrothel。reely smart 又兼痛、转圈和长心眼。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-444-445-pursuit",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-445-skelp",
+      "lemma": "skelp your budd and kiss the hurt",
+      "kind": "wordplay",
+      "text": "skelp 说拍打，budd 挨着 butt，也带嫩芽声。下一动作又亲痛处。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-444-445-pursuit",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-445-indulgences",
+      "lemma": "plenary sadisfaction, plays the bishop, for your partial's indulgences",
+      "kind": "wordplay",
+      "text": "全份与部分照应大赦熟语，satisfaction 又混入 sadism。plays the bishop 让教会口气像演戏。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-444-445-pursuit"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-445-rodeo",
+      "lemma": "if your my rodeo gell. Fair man and foul suggestion.",
+      "kind": "structure",
+      "text": "第15层把骑牛姑娘条件安在条纹会审，底本移到补赎句，且保 your。占卜式「美男子」随即转为「坏主意」。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-444-445-pursuit"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-445-pinpernelly",
+      "lemma": "lecit pleasure coming bangslanging your way, Miss Pinpernelly satin",
+      "kind": "sound",
+      "text": "lecit 可听成 licit，bangslanging 急响，后接拟人称。第15层作 Pimpernelly Satin。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-444-445-pursuit"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-445-pud",
+      "lemma": "the man who lifts his pud to a woman is saving the way for kindness",
+      "kind": "wordplay",
+      "text": "pud 可作男性身体俚语，此处暴力话语故称「仁慈」。正文保粗话含混。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-444-445-pursuit",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-445-mottob",
+      "lemma": "rebmemer your mottob Aveh Tiger Roma",
+      "kind": "wordplay",
+      "text": "mottob 倒写恰为 bottom，又近 motto；rebmemer 也错置字母。暂译「臀铭」，铭文原样留存。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-444-445-pursuit",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-445-splitpuck",
+      "lemma": "draw my prancer and give you one splitpuck in the crupper",
+      "kind": "wordplay",
+      "text": "prancer 是腾跃的马，crupper 是后鞧或臀后；puck 可听作打击。抽出何物未定，不补长鞭。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-444-445-pursuit",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-445-flowers",
+      "lemma": "the poppy blush of shame to your peony hindmost",
+      "kind": "wordplay",
+      "text": "两花都可染红，羞色从牡丹臀涨成虞美人红。译文保花名与后身。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-444-445-pursuit"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-445-papapardon",
+      "lemma": "yelp papapardon",
+      "kind": "allusion",
+      "text": "Ferrer 将笔记 VI.B.17.087(g) 系于此行，并转录 Chervin 第142–143页的女孩受罚后结巴求饶。正文用「爸、爸爸饶命」补重音。",
+      "source_ids": [
+        "joyce-fp",
+        "gjs-ferrer-papapardon-445",
+        "gordon-iii2-444-445-pursuit"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-445-tantrums",
+      "lemma": "radden your rhodatantarums to the beat",
+      "kind": "wordplay",
+      "text": "radden 可近 redden，rhodatantarums 有 tantrums 和花名声影。正文用发红的杜鹃脾气，地名联想留待核。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-444-445-pursuit"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-445-slate",
+      "lemma": "lickspoon, and stop looking at your bussycat bow in the slate?",
+      "kind": "wordplay",
+      "text": "舔勺作骂，bussycat 近 pussycat，bow 可为结或弯势。slate 兼书写板和映面，未确定是发带。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-444-445-pursuit"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-445-cupid",
+      "lemma": "if you think I'm so tan cupid as all that.",
+      "kind": "wordplay",
+      "text": "tan 接晒棕，又贴 Cupid，也可能近 cupid 一类欲求字。正文暂守肤色与爱神并置，因果回钩保留。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-444-445-pursuit",
         "jjda-iii2-l39qa-429"
       ],
       "certainty": "proposal"
