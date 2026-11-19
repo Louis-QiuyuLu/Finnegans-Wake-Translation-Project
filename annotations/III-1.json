@@ -6127,11 +6127,15 @@
       "id": "iii1-thunderword-8",
       "lemma": "Ullhodturdenweirmudgaardgringnirurdrmolnirfenrirlukkilokkibaugimandodrrerinsurtkrinmgernrackinarockar",
       "kind": "sound",
-      "text": "保留雷鸣长词的连续音节。后接 Thor’s for yo!，可确认文本把它同托尔之声相连；旧注所列各神名、语源与「完全由古诺斯语构成」尚待逐项核证。",
+      "text": "本底本去两处行末断字后实数101字母，仍照排印连缀。第15层 mandodrerin 与刊文／底本 mandodrrerin 相差一个 r。《欺骗古鲁菲》可核 Mjöllnir、芬里尔、洛基和苏尔特等近形；对应只到若干词片，其余不逐片定源。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "gordon-iii1-424-root",
+        "jjda-iii1-pdd15-421",
+        "jjda-iii1-l39pd-419",
+        "wikiheimild-gylfaginning-424"
       ],
-      "certainty": "uncertain"
+      "certainty": "proposal"
     },
     {
       "id": "iii1-tcd",
@@ -6161,11 +6165,13 @@
       "id": "iii1-jon-jacobsen",
       "lemma": "Jon Jacobsen",
       "kind": "wordplay",
-      "text": "此名同 swigged a slug 相连，因而译文保留饮酒动作。威士忌品牌与丹麦作家的双指待核，暂不坐实异教文学寓意。",
+      "text": "人名安在一口猛饮里。Gordon 引 Glasheen 联系 John Jameson，品牌资料可核这姓名。正文仍译变音后的约恩·雅各布森；丹麦作家读法有待补证。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "gordon-iii1-424-root",
+        "jameson-history-424"
       ],
-      "certainty": "uncertain"
+      "certainty": "proposal"
     },
     {
       "id": "iii1-flannelfeet",
@@ -7391,6 +7397,202 @@
         "joyce-fp",
         "gordon-iii1-423-424-expulsion",
         "jjda-iii1-l39pd-419"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-424-teller",
+      "lemma": "thrice truthful teller, Shaun of grace?",
+      "kind": "sound",
+      "text": "三个 th／t 起头，郑重里有催逼；grace 续接 gracious 和求恩话，也给后面的 Shaun O’ 预备名字声。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-424-root"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-424-goodness",
+      "lemma": "Vouchsafe to say. You will now, goodness, won't you? Why?",
+      "kind": "syntax",
+      "text": "问者欲讨准话。goodness 可是呼语，也像一声「我的天」，译文暂作央求。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-424-root"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii1-424-root",
+      "lemma": "For his root language, if you ask me whys",
+      "kind": "allusion",
+      "text": "肖恩把敌意归到谢姆说话的根。结城英雄与 Gordon 都联系维柯的原初语言；译作「根语」，保 root 的词根义和下一串变音。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-424-root",
+        "yuki-wake-orientation-3"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-424-cross",
+      "lemma": "blessed himself devotionally like a crawsbomb, making act of oblivion",
+      "kind": "wordplay",
+      "text": "十字祝祷走作十字炮。Gordon 又听见十字弩；act of oblivion 可同宗教礼句并读，也像宣布遗忘或赦免。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-424-root"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-424-mouth",
+      "lemma": "footinmouther! (what the thickuns else?)",
+      "kind": "wordplay",
+      "text": "涉口误套语 put one’s foot in one’s mouth，也能听口蹄病的倒装。第15层把这声塞进肖恩引语，刊文挪至动作之后。是谁骂、骂的是谁，仍可两读。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-424-root",
+        "jjda-iii1-pdd15-421",
+        "jjda-iii1-l39pd-419"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-424-lettuce",
+      "lemma": "picksticked into his lettruce invrention",
+      "kind": "wordplay",
+      "text": "thickuns 和 picksticked 可能分别擦过 Dickens、Pickwick。pick、stick 保挑和插，lettruce 又像 letter 和 lettuce；invrention 把发明念岔。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-424-root",
+        "loc-dickens-pickwick-424"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-424-thor",
+      "lemma": "Thor's for yo!",
+      "kind": "sound",
+      "text": "紧接一口长词，直呼雷神 Thor。稿层作 you，刊文缩 yo；中文收成一响。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-424-root",
+        "jjda-iii1-pdd15-421",
+        "jjda-iii1-l39pd-419"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-424-name",
+      "lemma": "The hundredlettered name again, last word of perfect language.",
+      "kind": "structure",
+      "text": "听众仍称百字名，译文保存称呼。本底本去行末连字符后有101个英文字母；第15层答话称 lost word，刊文作 last word。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-424-root",
+        "jjda-iii1-pdd15-421",
+        "jjda-iii1-l39pd-419"
+      ],
+      "certainty": "supported"
+    },
+    {
+      "id": "iii1-424-shauno",
+      "lemma": "strong Shaun O', we foresupposed. How?",
+      "kind": "wordplay",
+      "text": "suppose 后添 foresuppose，像抢先料定。Shaun O’ 只拖出姓氏前缀，也可回听 Shaun of grace；不替原文补上姓。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-424-root"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-424-peax",
+      "lemma": "Peax! Peax! Shaun replied in vealar penultimatum.",
+      "kind": "wordplay",
+      "text": "Peax 可读 peace，又挨近 peas；vealar 拼小牛肉与软腭音。penultimatum 同时是倒数第二与最后通牒。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-424-root"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-424-pebils",
+      "lemma": "pebils before Sweeney's",
+      "kind": "allusion",
+      "text": "把箴语的珍珠和猪改成石砾与 Sweeney 人家；pebils 又转出豌豆与石子之声。1939 网本作 Sweenys，底本保所有格。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-424-root",
+        "jjda-iii1-l39pd-419"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-424-cane",
+      "lemma": "from his treestem sucker cane. Mildbut likesome!",
+      "kind": "wordplay",
+      "text": "sucker 承吸饮，也可指植物萌蘖；cane 兼手杖和茎秆，Gordon 又听见 sugar cane。两声短评判断酒淡、仍合口。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-424-root"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-424-tib",
+      "lemma": "the four waves till tibbes grey eves and the rests asleep.",
+      "kind": "wordplay",
+      "text": "灰暮、睡去与 rest 相牵。Gordon 在 tibbes 听见家猫，在灰暮又听见墓地。四道浪留数，未指定四条地理水域。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-424-root"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii1-424-senses",
+      "lemma": "No one in his seven senses could as I have before said, only you missed my drift, for it's being incendiary.",
+      "kind": "syntax",
+      "text": "could 承上问能否接近那种语言，到此省略动作。seven 夸足常用理智套语，missed my drift 既未领会也接四浪漂流，incendiary 既能纵火也能煽动。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-424-root"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-424-syllables",
+      "lemma": "the silbils and wholly words I can show you in my Kingdom of Heaven.",
+      "kind": "wordplay",
+      "text": "silbils 从 syllables 拐到女预言者 Sibyls，wholly 同音 holy。整词与圣词同时上场；在天国亮出词语，是肖恩自己的抄袭指控。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-424-root"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-424-mono",
+      "lemma": "The lowquacity of him! With his threestar monothong!",
+      "kind": "wordplay",
+      "text": "loquacity 拼入 low，话多却话低。monothong 扭 monophthong 的单元音，也可听一神之声；三星可唤酒标，与先前饮酒相接。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-424-root"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-424-mint",
+      "lemma": "Thaw! The last word in stolentelling! And what's more rightdown lowbrown schisthematic robblemint!",
+      "kind": "wordplay",
+      "text": "化冻回应 Frost!。stolentelling 把 storytelling 换成偷讲；lowbrown 附低俗与褐色，schisthematic 可听教裂，robblemint 合 rob、rabble、mint，铺成群伙偷铸。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-424-root"
       ],
       "certainty": "proposal"
     }
