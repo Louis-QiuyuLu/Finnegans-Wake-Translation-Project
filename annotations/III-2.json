@@ -15113,6 +15113,328 @@
         "gordon-iii2-462-463-dave"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "iii2-463-kin-port-01",
+      "lemma": "He has novel ideas I know and he's a jarry queer fish betimes",
+      "kind": "wordplay",
+      "text": "novel 可作新奇与小说，jarry 保怪脾气，也可能牵 Alfred Jarry 或 Jerry。正文保怪鱼与雅里声，人物对应仍待考。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "gordon-iii2-463-kin-port"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-463-kin-port-02",
+      "lemma": "cantanberous, the poisoner of his word",
+      "kind": "wordplay",
+      "text": "近 cantankerous，又可听 canton 或 Cantab 一类地名学校声，远接 Auxonian。poisoner 针对他自己的话，译保下毒对象。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "gordon-iii2-463-kin-port"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-463-kin-port-03",
+      "lemma": "lice and all and semicoloured stainedglasses",
+      "kind": "wordplay",
+      "text": "虱子加半彩有色玻璃，stainedglasses 可兼眼镜与彩玻窗。Gordon 并提观看者的滤色与肖像细节。正文保戴的联想，物件不定。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "gordon-iii2-463-kin-port"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-463-kin-port-04",
+      "lemma": "I'm enormously full of that foreigner, I'll say I am!",
+      "kind": "syntax",
+      "text": "full of 先写装得满，再由末句重复加码。可兼得意或被对方占满心思；译文保一肚子装着，语气不收成单一赞叹。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-463-kin-port-05",
+      "lemma": "Got by the one goat, suckled by the same nanna",
+      "kind": "wordplay",
+      "text": "got 可作男性生父的 beget，goat 是山羊；nanna 可是奶妈，也近 nanny goat。译保同父与同乳，罗慕路斯传说只作候选。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "gordon-iii2-463-kin-port"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-463-kin-port-06",
+      "lemma": "as thick and thin now as two tubular jawballs",
+      "kind": "wordplay",
+      "text": "厚薄同在，近 through thick and thin；tubular 与颌球贴合，可叠管钟和硬糖。译保两枚、管状、颌，不把两人只译成同甘共苦。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "gordon-iii2-463-kin-port"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-463-kin-port-07",
+      "lemma": "his patent henesy, plasfh it, yet am I amorist",
+      "kind": "wordplay",
+      "text": "henesy 近 heresy，另可能擦过 Hennessy 酒名，接下文酒鼻。底本 plasfh 与 2010 栏 blasph 分列；译保咒声和依旧爱恋。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-463-kin-port-08",
+      "lemma": "I love him. I love his old portugal's nose.",
+      "kind": "wordplay",
+      "text": "鼻子也可指品酒闻香。Gordon 听出老波特酒；IVDP 记陈年酒香可更强。译「陈年葡萄牙酒鼻」保地名、鼻和酒香，具体品种未定。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "gordon-iii2-463-kin-port",
+        "ivdp-port-aromas-463"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-463-kin-port-09",
+      "lemma": "the nasturtium for ye now that saved manny a poor sinker from water on the grave",
+      "kind": "wordplay",
+      "text": "旱金莲是园艺语境的 nasturtium 候选。sinker 带下沉者，也近 sinner、stinker；water on the grave 让坟水和水葬互闻。译保沉客和墓水。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "gordon-iii2-463-kin-port",
+        "rhs-nasturtium-463"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-463-kin-port-10",
+      "lemma": "The diasporation of all pirates and quinconcentrum of a fake",
+      "kind": "wordplay",
+      "text": "diasporation 向外散，quinconcentrum 向中聚，另带五点形 quincunx。译保海盗散和假货五点聚心，不强接前句因果。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-463-kin-port-11",
+      "lemma": "Basilius O'Cormacan MacArty?",
+      "kind": "allusion",
+      "text": "名字可听称王的 Basilius 和 Cormac mac Airt。Gordon 联到传说中的科马克，UCC 所引 M240.2 确提船队出海；正文中的人仍是假货口吻。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "gordon-iii2-463-kin-port",
+        "ucc-cormac-birth-annals-463"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-463-kin-port-12",
+      "lemma": "To camiflag he turned his shirt.",
+      "kind": "wordplay",
+      "text": "camiflag 牵 camouflage、旗与衬衫，Gordon 另联 camisia。译以翻身衣成旗，接海盗语汇，不补脱衣动作。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "gordon-iii2-463-kin-port"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-463-kin-port-13",
+      "lemma": "borrowing all before him",
+      "kind": "wordplay",
+      "text": "字面问他是否向眼前各人借钱；Gordon 同听 carrying all before him，一路得手。译以反问保一路借过。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "gordon-iii2-463-kin-port"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-463-kin-port-14",
+      "lemma": "everybody red in Rossya, white in Alba",
+      "kind": "culture",
+      "text": "俄国红白政治读法可参 Gordon。白端地名写 Alba，也可读白色或苏格兰名称。译存罗斯雅与阿尔巴两地，不把后者硬并到俄罗斯。2010 栏作 everybooby。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "gordon-iii2-463-kin-port"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii2-463-kin-port-15",
+      "lemma": "every distinguished Ourishman he could ever distinguish before or behind from a Yourishman",
+      "kind": "wordplay",
+      "text": "distinguished／distinguish 反复，Ourishman／Yourishman 把 Irish 分写咱方、你方。译保分辨动作及两面称谓，before／behind 留前后视点。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-463-kin-port-16",
+      "lemma": "the customary halp of a crown and peace?",
+      "kind": "wordplay",
+      "text": "halp 近 half，也可听 help；peace 近 pence。旧制半克朗值二先令六便士，后面的 peace 未写具体数目。正文留便士和平安并响。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "mint-halfcrown-463",
+        "gordon-iii2-463-kin-port"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-463-kin-port-17",
+      "lemma": "aged with his pebbled eyes, and johnnythin",
+      "kind": "sound",
+      "text": "pebbled 先写眼如石；johnnythin 让 Johnny 和瘦相附。Gordon 另读戴维与约拿单，译「约翰条」，人物关系不钉死。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "gordon-iii2-463-kin-port"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-463-kin-port-18",
+      "lemma": "livicking on pidgins' ifs with puffins' ands",
+      "kind": "wordplay",
+      "text": "livicking 把 live 与 lick 挤在一起；pidgin 与 pigeon 同声，又对 puffin。if／and 是话语碎片，译保舔活、鸽话和两个连接词。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-463-kin-port-19",
+      "lemma": "he's been slanderising himself, but I pass no remark",
+      "kind": "wordplay",
+      "text": "slanderising 带 slander，也近 slenderizing。译保自毁名誉与变瘦，末句仍由说话人不置评。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "gordon-iii2-463-kin-port"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-463-kin-port-20",
+      "lemma": "Give him an eyot in the farout. Moseses and Noasies, how are you?",
+      "kind": "sound",
+      "text": "eyot 是小洲，farout 把远处接成一个词；两个人名都拉长成错复尾。译留小洲和两处重音，接下句水上典故。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-463-kin-port-21",
+      "lemma": "Columbsisle Jonas wrocked in the belly of the whaves, as quotad before",
+      "kind": "allusion",
+      "text": "约拿在大鱼腹，祷词又写波涛。小说让 whale／wave 在 whaves 叠响，wrocked 可兼摇动与遇难；Columbsisle 保岛名及人名音，具体岛待考。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "usccb-jonah2-463",
+        "gordon-iii2-463-kin-port"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-463-kin-port-22",
+      "lemma": "Bravo, senior chief! Famose!",
+      "kind": "sound",
+      "text": "喝彩紧接首领／厨长两读，Famose 有成名声。2010 比较栏作 Brayvo，底本写 Bravo。译保两声夸呼。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-463-kin-port-23",
+      "lemma": "hold a chef's cankle to the darling at all for sheer dare",
+      "kind": "wordplay",
+      "text": "hold a candle to 是比得上，cankle 又勾脚踝；chef’s 接 chief。译用「主厨脚烛」，保比胆与身体滑音。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-463-kin-port-24",
+      "lemma": "that prisonpotstill of spanish breans",
+      "kind": "wordplay",
+      "text": "pot still 是壶式蒸馏器，prison 接牢狱，breans 可叠 beans 与 brains。Gordon 列西班牙豆肉炖锅，菜式可核，正文所指仍待考。译「豆脑监牢蒸馏壶」。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "gordon-iii2-463-kin-port",
+        "spain-olla-podrida-463"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii2-463-kin-port-25",
+      "lemma": "the knave of trifles! A jollytan fine demented brick and the prince of goodfilips!",
+      "kind": "wordplay",
+      "text": "knave 可指恶棍也可指 J 牌，trifles 又可读甜点或琐事。brick 可指好伙计；goodfilips 近 good fillips，留弹指声，也容人名。译保杰克牌、疯砖与王子。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iii2-465-01": [
