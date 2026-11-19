@@ -11363,11 +11363,14 @@
   "fw-iii2-455-01": [
     {
       "id": "fw-iii2-455-01-n01",
-      "lemma": "Bouncer Naster",
+      "lemma": "Bouncer Naster raps on the bell with a bone",
       "kind": "wordplay",
-      "text": "原文让此形象拿骨敲铃，随后列权杖、沙漏。可作死神试读；Pater Noster 的词源变形尚待核，不直接改成主礼神父。",
+      "text": "Gordon 读出酒馆清场的 bouncer，骨头、铃、权杖、沙漏也容报死讯。正文保敲铃动作与拟名；Pater Noster 一层仍存疑。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-455-wagers-and-odds"
       ],
       "certainty": "uncertain"
     },
@@ -11375,9 +11378,12 @@
       "id": "fw-iii2-455-01-n02",
       "lemma": "Moy Kain",
       "kind": "wordplay",
-      "text": "原文称此处为换羽与艰难栖身之地。盖尔语与该隐语源链未核，正文保留合成地名，不认定地理所在。",
+      "text": "地名含 Kain，可与后面 abel 并听作该隐与亚伯。moult 与破衣缝线接续，具体地名与语根未定， 正文取音。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-455-wagers-and-odds"
       ],
       "certainty": "uncertain"
     },
@@ -11396,13 +11402,16 @@
     },
     {
       "id": "fw-iii2-455-01-n04",
-      "lemma": "Toborrow and toburrow and tobarrow",
+      "lemma": "Toborrow and toburrow and tobarrow!",
       "kind": "allusion",
-      "text": "可听 Tomorrow 重复，又逐次变成借、掘、手推车。与《麦克白》独白的联系属试读，旧注未列实际戏剧见证。",
+      "text": "《麦克白》5.5 在死讯后连说三次 tomorrow。这里三词挂近音，又改成借钱、钻掘和 barrow（手车、坟丘皆可）。译作「明儿借，明儿掘，明儿推坟车」，保三叠及三个动作物象。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "folger-macbeth-tomorrow-455"
       ],
-      "certainty": "uncertain"
+      "certainty": "proposal"
     },
     {
       "id": "fw-iii2-455-01-n05",
@@ -11487,6 +11496,203 @@
         "jjda-iii2-l39qa-429",
         "jjda-iii2-qad15-429",
         "gordon-iii2-454-455-reply"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-455-buns",
+      "lemma": "Saffron buns or sovran bonhams whichever you'r avider",
+      "kind": "wordplay",
+      "text": "saffron／sovran、buns／bonhams 成对走音。Ó Dónaill 的 banbh 词条列 bonham 为小猪。Gordon 听见 summum bonum（至善）；中文用「至上乳猪」，保口腹与价值错接。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-455-wagers-and-odds",
+        "teanglann-banbh-455"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-455-lump",
+      "lemma": "to like it and lump it, but give it a name.",
+      "kind": "wordplay",
+      "text": "like it or lump it 一类话通常带不由选择的语气，底本却用 and，将爱与忍叠在一起。报名字还可按 Gordon 所读，听作酒水点单。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-455-wagers-and-odds"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-455-iereny",
+      "lemma": "Iereny allover irelands.",
+      "kind": "wordplay",
+      "text": "Gordon 转述 eirênê（和平）读法；irelands 又听见怒气 ire。第15层作 Eireny 与 Irelands，正文从底本合为「爱怨兰处处安宁」。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-455-wagers-and-odds"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-455-refection",
+      "lemma": "food for refection when the whole flock's at home.",
+      "kind": "wordplay",
+      "text": "refection 可指饭食和恢复体力，也近 reflection（反思）。flock 同时是羊群、会众，正文先用「全群」，让饭食与歇息并行。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-455-wagers-and-odds"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-455-hogmanny",
+      "lemma": "Hogmanny di'yegut? Hogmanny di'yesmellygut? And hogmanny di'yesmellyspatterygut?",
+      "kind": "sound",
+      "text": "Hogmanay 可指苏格兰除夕。底本多一个 n，Hog 与 manny 兼带猪、多；三问在 gut 前逐次叠 smelly 与 spattery。第15层还把问句词形分开；中文保三问逐步添味。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-455-wagers-and-odds",
+        "dsl-hogmanay-455"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-455-hanny",
+      "lemma": "You take Joe Hanny's tip for it!",
+      "kind": "wordplay",
+      "text": "tip 接后两句排名，先读报马。Gordon 还听到施洗约翰与 Jokanaan 的近音；人物身份未定，正文只留乔·汉尼。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-455-wagers-and-odds"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-455-postmartem",
+      "lemma": "Postmartem is the goods. With Jollification a tight second.",
+      "kind": "wordplay",
+      "text": "第15层作 Post Mortem，底本 Postmartem。Gordon 兼读死后、Martem 与殉道。两个大写名也像赛马，a tight second 明说第二名咬得紧；正文恢复竞赛次序。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-455-wagers-and-odds"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-455-evergrim",
+      "lemma": "That's our crass, hairy and evergrim life",
+      "kind": "wordplay",
+      "text": "evergrim 近 evergreen 的构形，长久不变的却是阴沉。crass 与 hairy 仍依次落在粗与毛；未把长青直译进正文。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-455-wagers-and-odds"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-455-howdiedow",
+      "lemma": "till one finel howdiedow",
+      "kind": "sound",
+      "text": "finel 可听 fine 与 final，howdiedow 仍像招呼，也露 die。译「妙极的末次你好呀」，保终点处的招呼。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-455-stinkers",
+      "lemma": "his stinkers stank behind him with the sceptre and the hourglass.",
+      "kind": "wordplay",
+      "text": "stinkers 与 stank 复现臭声。Gordon 另从《尤利西斯》提 stinker 的雪茄义；第15层作 stack，底本 stank。权杖与沙漏在场，未明写谁拿，译文不派给死神。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-455-wagers-and-odds"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-455-atoms",
+      "lemma": "We may come, touch and go, from atoms and ifs but we're presurely destined to be odd's without ends.",
+      "kind": "wordplay",
+      "text": "atoms 接 ifs，从实物掉进未定；presurely 兼听 sure 与压力、预先。odd's without ends 戏拆 odds and ends，把剩料扯向大不确定，亦可接 453.08 衣料零头。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-455-wagers-and-odds"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-455-seemy",
+      "lemma": "Here we moult in Moy Kain and flop on the seemy side",
+      "kind": "wordplay",
+      "text": "moult 读脱毛，也近发霉声。seemy 近 seamy，叫人想到缝线与磨烂一侧。地点名依旧存拟音，未定为某处实地。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-455-wagers-and-odds"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-455-stopgap",
+      "lemma": "living sure of hardly a doorstep for a stopgap, with Whogoesthere and a live sandbag round the corner.",
+      "kind": "wordplay",
+      "text": "doorstep 与 stopgap 叠 step／stop 又换了所在，门口和堵缺都保留。Whogoesthere 是喝问也像拟名，与后面的活沙袋并置，不补出哨兵身份。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-455-wagers-and-odds"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-455-prospector",
+      "lemma": "But upmeyant, Prospector, you sprout all your abel and woof your wings dead certain however of neuthing whatever to aye forever",
+      "kind": "wordplay",
+      "text": "sprout 与 spout 相近，abel 搭 able、Abel，与前面的 Kain 相对；woof 可听织线及翼声。dead certain 与 neuthing 错接，译到「确信无疑」却「什么也没准」。第15层此处走向 Amneslethea 岸，底本转呼 Prospector。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-455-wagers-and-odds"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-455-hyam",
+      "lemma": "while Hyam Hyam's in the chair.",
+      "kind": "allusion",
+      "text": "Gordon 从叠音听出 I am；《出埃及记》3:14 确有神答摩西问名句。第15层 Hyam Huam 与底本 Hyam Hyam 分列。正文留坐主位的拟名，不替它定神格。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-455-wagers-and-odds",
+        "exodus-i-am-455"
       ],
       "certainty": "proposal"
     }
