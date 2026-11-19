@@ -4859,6 +4859,269 @@
         "joyce-fp"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "iii1-417-gross",
+      "lemma": "Behailed His Gross the Ondt, prostrandvorous upon his dhrone",
+      "kind": "wordplay",
+      "text": "Gordon 听出 His Grace 的敬称及 postprandial 的饭后义。gross、vorous 添肥大、饕食，dhrone 仍近 throne。译作「肥下」，让称颂带挖苦。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-417-feast"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-417-slippers",
+      "lemma": "his Papylonian babooshkees",
+      "kind": "wordplay",
+      "text": "Papylonian 叠 Babylon、papa，可联教皇装束；后词近 babouches 便鞋、babushka。正文留鞋，服饰其余联想入注。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-417-feast"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-417-cigals",
+      "lemma": "smolking a spatial brunt of Hosana cigals",
+      "kind": "wordplay",
+      "text": "Gordon 拟 brunt 为钝头雪茄，Hosana 近欢呼祝辞；cigals 同听 cigar、cigale 蝉。第12层在 spatial 与 brunt 间另有 beetler，通行文已删。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-417-feast",
+        "jjda-iii1-pcd12-415",
+        "jjda-iii1-l39pc-416"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-417-underwear",
+      "lemma": "unshrinkables farfalling from his unthinkables",
+      "kind": "wordplay",
+      "text": "unthinkables 近代称底衣的 unmentionables。farfalling 近 falling、farfalla（蝶），德语 verfallen 也是 Bonheim 的读法。何物掉落仍存疑。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-417-feast",
+        "bonheim-german-416-417"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii1-417-sunny",
+      "lemma": "swarming of himself in his sunnyroom",
+      "kind": "wordplay",
+      "text": "swarming 和 warming 相擦，一人取暖却闹如虫群，并牵出 sunnyroom 的温暖。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-417-feast"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-417-supper",
+      "lemma": "his comfortumble phullupsuppy of a plate o'monkynous and a confucion of minthe",
+      "kind": "wordplay",
+      "text": "晚餐塞满肚，monkey nuts 指花生，monkynous 又带苦修者 monk。confucion 近 infusion，字形又牵孔夫，minthe 保薄荷。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-417-feast"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-417-abstain",
+      "lemma": "a conformed aceticist and aristotaller",
+      "kind": "wordplay",
+      "text": "aceticist 近醋酸和 ascetic，aristotaller 听见 Aristotle 和 teetotaller。两称号与眼前饱餐反衬。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-417-feast"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-417-libido",
+      "lemma": "as appi as a oneysucker or a baskerboy on the Libido",
+      "kind": "wordplay",
+      "text": "吸蜜与晒日头并列，Libido 可听欲力也近 Lido 水滨浴场。译文保场景和拟名，未定物种。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-417-feast"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-417-four",
+      "lemma": "Floh biting his leg thigh and Luse lugging his luff leg and Bieni bussing him under his bonnet",
+      "kind": "structure",
+      "text": "咬腿股、拖腿、帽下亲吻三拍依次落实。luff 带航海声；此处 Bieni 省尾 e，后文 Bienie 又补回，中文同作比妮。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pc-416",
+        "bonheim-german-416-417"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-417-tutties",
+      "lemma": "Vespatilla blowing cosy fond tutties up the allabroad length of the large of his smalls",
+      "kind": "wordplay",
+      "text": "blowing 带吹与暖声，the large of his smalls 把小衣裤夸成大号。tutties 仍留拟声，动作方向沿裤长往上。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-417-feast"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii1-417-entomate",
+      "lemma": "As entomate as intimate could pinchably be.",
+      "kind": "wordplay",
+      "text": "entomate 将 entomo- 虫与 intimate 亲密叠合；pinchably 增添夹、掐触感。译文留「虫亲」「肉亲」。",
+      "source_ids": [
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-417-jilts",
+      "lemma": "Emmet and demmet and be jiltses crazed and be jadeses whipt!",
+      "kind": "sound",
+      "text": "emmet 是蚁，与骂声 demmet 连押。jilt、jade 带薄情和贬称，Gordon 还听见 Judas／Jesus 近响。正文保咒骂，近声留注。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-417-feast"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-417-eyefor",
+      "lemma": "schneezed the Gracehoper, aguepe with ptchjelasys and at his wittol's indts, what have eyeforsight!",
+      "kind": "wordplay",
+      "text": "喷嚏夹雪声，aguepe 可擦过法语 guêpe（黄蜂）和 agape；wittol 又是容忍伴侣不忠者，indts 近 ends。eyeforsight 在 Bonheim 处连德语嫉妒声。",
+      "source_ids": [
+        "joyce-fp",
+        "bonheim-german-416-417",
+        "gordon-iii1-417-feast"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-417-host",
+      "lemma": "that true and perfect host, a spiter aspinne",
+      "kind": "wordplay",
+      "text": "东道主又可听圣餐饼与寄生宿主；spiter／aspinne 叠恶意与织蛛。Gordon 以捕食连前后虫身，正文留席间欢迎与恶蛛同场。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-417-feast",
+        "bonheim-german-416-417"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-417-spass",
+      "lemma": "the greatest spass a body could with his queens laceswinging",
+      "kind": "wordplay",
+      "text": "德语 Spaß 指戏乐，queens 在虫场含虫后，laceswinging 又擦过 lacewing 草蛉。译文保虫后、甩带与摆翼。",
+      "source_ids": [
+        "joyce-fp",
+        "bonheim-german-416-417"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-417-formicolation",
+      "lemma": "spizzing all over him like thingsumanything in formicolation",
+      "kind": "wordplay",
+      "text": "嘶喷与蚁走般刺痒相混。thingsumanything 倒应格雷斯霍珀小屋 Tingsomingenting，保「样样有」对早先无物。",
+      "source_ids": [
+        "joyce-fp",
+        "bonheim-german-416-417",
+        "knuth-ting-414"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-417-houris",
+      "lemma": "an allallahbath of houris",
+      "kind": "wordplay",
+      "text": "all、Allah、bath 连音，houris 与浴场画面挤在同场。Gordon 对照 597.14 反复神名，正文用「安拉啦」保叠响。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-417-feast"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-417-dances",
+      "lemma": "ameising himself hugely at crabround and marypose",
+      "kind": "wordplay",
+      "text": "ameising 带 Ameisen 蚁声及逗乐、积聚，crabround 近蟹绕圈，marypose 可听西语 mariposa（蝶）、Mary 和 pose。",
+      "source_ids": [
+        "joyce-fp",
+        "bonheim-german-416-417",
+        "rae-mariposa-417",
+        "gordon-iii1-417-feast"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-417-virtues",
+      "lemma": "chasing Floh out of charity and tickling Luse, I hope too, and tackling Bienie, faith, as well, and jucking Vespatilla jukely by the chimiche",
+      "kind": "structure",
+      "text": "仁爱、希望、信德插在四项动作中，顺序照录。末句 jucking／jukely 叠音，chimiche 的烟囱读法暂留。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-417-feast"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii1-417-dorsan",
+      "lemma": "Never did Dorsan from Dunshanagan dance it with more devilry!",
+      "kind": "allusion",
+      "text": "O Hehir 将两名分读为 Dorsán（蚱蜢）及 Dún Seangáin（蚁堡）。保多尔桑拟名，也译出「蚁堡」，接蚁蝗舞步。",
+      "source_ids": [
+        "joyce-fp",
+        "ohehir-gaelic-417"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-417-odderkop",
+      "lemma": "The veripatetic imago of the impossible Gracehoper on his odderkop in the myre",
+      "kind": "wordplay",
+      "text": "veripatetic 擦过 peripatetic，imago 兼形象与虫的成形阶段。odderkop 可听怪脑壳及丹麦语蜘蛛 edderkop；正文留头栽泥里的动作。",
+      "source_ids": [
+        "joyce-fp",
+        "ddo-edderkop-417",
+        "gordon-iii1-417-feast"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-417-feather",
+      "lemma": "after his thrice ephemeral journeeys, sans mantis ne shooshooe, featherweighed animule",
+      "kind": "allusion",
+      "text": "三回短旅接蜉蝣，又可听 journée。featherweighed 是以羽比重的称量；大英博物馆图版可核阿尼纸草秤心图。螳螂／鞋声暂照拟声。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-417-feast",
+        "bm-ani-weighing-417"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-417-chorus",
+      "lemma": "sinctifying chronic's despair, was sufficiently and probably coocoo much for his chorous of gravitates.",
+      "kind": "wordplay",
+      "text": "sinctifying 合罪、圣化与指意，chronic 拉回时光；coocoo 同响布谷与疯闹。末语合沉重、庄严与合唱，Gordon 与上句秤羽连读。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-417-feast"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iii1-421-01": [
