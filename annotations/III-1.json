@@ -4699,29 +4699,34 @@
       "id": "iii1-culex",
       "lemma": "Culex",
       "kind": "allusion",
-      "text": "与 Pulex 构成问句对偶，周围贯穿虫类词形。旧注关于伪维吉尔同名诗的典故未核，暂不采为事实。",
+      "text": "Culex 是库蚊属名，又是《维吉尔附录》传世小诗题。诗题可作对照，乔伊斯是否直接用此诗仍待核。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "itis-culex-418",
+        "mqdq-culex-418"
       ],
-      "certainty": "uncertain"
+      "certainty": "proposal"
     },
     {
       "id": "iii1-pulex",
       "lemma": "Pulex",
       "kind": "wordplay",
-      "text": "与 Culex 配对，句中一方惊扰另一方。分类学词源待核；保留这层互相牵动，不推成凡人存在定论。",
+      "text": "Pulex 是蚤属名，与 Culex 同拍；本句由蚤唤醒蚊。此处借分类核词形，正文沿用虫名和拟音。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "itis-pulex-418",
+        "gordon-iii1-418-opening"
       ],
-      "certainty": "uncertain"
+      "certainty": "proposal"
     },
     {
       "id": "iii1-homo-vulgaris",
       "lemma": "Homo Vulgaris",
       "kind": "wordplay",
-      "text": "原文以拉丁双名状词组指称这一双念头所拨动的人。译作凡夫俗客，是按词形提出的试读，非正式物种名称。",
+      "text": "拟物种名指常人。前置双生两项和 tick 的钟声、叮咬同落凡人身上，中文保「滴答叮」。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "gordon-iii1-418-opening"
       ],
       "certainty": "proposal"
     },
@@ -4729,11 +4734,13 @@
       "id": "iii1-ad-majorem-lsd",
       "lemma": "Ad majorem l.s.d.",
       "kind": "wordplay",
-      "text": "l.s.d. 插入拉丁语状赞辞，后面另接 Divi gloriam。可试读为钱币缩写侵入宗教话语；耶稣会格言来源另待核。",
+      "text": "耶稣会格言 Ad majorem Dei gloriam 指上主更大荣耀。Joyce 把旧币镑、先令、便士缩记插入赞辞，再落 Divi gloriam；译文同留币名与颂声。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "jesuits-amdg-418",
+        "royal-mint-lsd-418"
       ],
-      "certainty": "uncertain"
+      "certainty": "proposal"
     },
     {
       "id": "iii1-miss-take",
@@ -5120,6 +5127,209 @@
       "source_ids": [
         "joyce-fp",
         "gordon-iii1-417-feast"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-418-art",
+      "lemma": "Let him be Artalone the Weeps with his parisites peeling off him",
+      "kind": "wordplay",
+      "text": "Artalone 夹 art alone，parisites 夹 Paris 与寄生者。Gordon 并听 Parthalon 与 Arthur Guinness，后一路和下一称号对照。正文留人名、独艺及巴黎。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-418-opening",
+        "iveagh-trust-guinness-418"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-418-crack",
+      "lemma": "I'll be Highfee the Crackasider.",
+      "kind": "wordplay",
+      "text": "Highfee 可听高酬，Gordon 听出 Iveagh；Crackasider 近 crusader，亦可带裂嘴笑声，接下文翁特大笑。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-418-opening",
+        "iveagh-trust-guinness-418"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-418-footle",
+      "lemma": "Flunkey Footle furloughed foul, writing off his phoney",
+      "kind": "sound",
+      "text": "四次 f 头韵将跑腿、遣休和勾销挤作一串。phoney 近伪造又近声学；假票只是与勾销相配的读法。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-418-opening"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-418-carme",
+      "lemma": "Conte Carme makes the melody that mints the money",
+      "kind": "sound",
+      "text": "伯爵称呼和歌声邻靠，melody、mints、money 三拍由旋律挤出钱。下句旧币缩记乘势插入赞辞。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-418-opening"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-418-darkener",
+      "lemma": "A darkener of the threshold. Haru?",
+      "kind": "allusion",
+      "text": "门槛暗影与呼召句。第12层草稿是在 threshold 后问号、Haru 后叹号，稿段所用见证调转。Gordon 将门槛联系《亡灵书》卷章，Haru 的神名联系仍存疑。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-418-opening",
+        "jjda-iii1-pcd12-415"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii1-418-orimis",
+      "lemma": "Orimis, capsizer of his antboat, sekketh rede from Evil-it-is, lord of loaves in Amongded.",
+      "kind": "allusion",
+      "text": "Orimis 近祈祷语 oremus 和 Osiris。Navarrete Franco 核渡向亡界的蚁舟；rede 是劝告，又可听 reed 芦苇。保拟地「亡中地」、掌饼者和问策关系。",
+      "source_ids": [
+        "joyce-fp",
+        "navarrete-franco-egypt-415",
+        "gordon-iii1-418-opening"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-418-thou",
+      "lemma": "Be it! So be it! Thou-who-thou-art, the fleet-as-spindhrift, impfang thee of mine wideheight. Haru!",
+      "kind": "allusion",
+      "text": "Gordon 将 Thou-who-thou-art 连《出埃及记》神名自称。飞沫保疾行，impfang 近德语收纳词，wideheight 把宽与高合为领受之物。",
+      "source_ids": [
+        "joyce-fp",
+        "usccb-exodus-i-am-418",
+        "gordon-iii1-418-opening"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-418-andt",
+      "lemma": "The thing pleased him andt, and andt,",
+      "kind": "sound",
+      "text": "andt 轮替 ant、and、Ondt，末逗把话送进歌行。译文保持两次蚁声。",
+      "source_ids": [
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-418-larved",
+      "lemma": "He larved ond he larved on he merd such a nauses",
+      "kind": "wordplay",
+      "text": "笑声混幼虫 larva，merd、nauses 把粪与鼻响、恶心声带入。Gordon 据此读翌句嗓门与排泄错置。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-418-opening"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-418-fauces",
+      "lemma": "The Gracehoper feared he would mixplace his fauces.",
+      "kind": "wordplay",
+      "text": "fauces 为咽口，亦向 feces 擦音。mixplace 不只是笑破喉，而是混错部位；译成「错换了地方」。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-418-opening"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-418-grondt",
+      "lemma": "I forgive you, grondt Ondt, said the Gracehoper, weeping, For their sukes of the sakes you are safe in whose keeping.",
+      "kind": "sound",
+      "text": "grondt 与 Ondt 同押，sukes／sakes／safe 连换喉声。译文保哭着原谅、受照应诸位，以及前后两行唱拍。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-418-opening"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-418-polka",
+      "lemma": "Teach Floh and Luse polkas, show Bienie where's sweet And be sure Vespatilla fines fat ones to heat.",
+      "kind": "structure",
+      "text": "三项吩咐接原四个拟虫名。heat 同听 eat，肥虫与热食都保留；唱词未指明猎物虫种。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-418-opening"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-418-count",
+      "lemma": "As I once played the piper I must now pay the count",
+      "kind": "wordplay",
+      "text": "pay the piper 的习语拆成当初吹笛、今日付账。count 既能计账，又回声前文伯爵 Conte。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-418-opening"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-418-moy",
+      "lemma": "So saida to Moyhammlet and marhaba to your Mount!",
+      "kind": "wordplay",
+      "text": "Moyhammlet 可连 my hamlet；Gordon 并录爱尔兰语读法。marhaba 在句中像问候，又与 Abraham 字母相换；正文拟名，其他宗教联想存疑。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-418-opening"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii1-418-pollen",
+      "lemma": "Let who likes lump above so what flies be a full 'un; I could not feel moregruggy if this was prompollen.",
+      "kind": "wordplay",
+      "text": "lump、flies、full 让团块、虫飞和饱腹同拍。moregruggy 叠不满与昏倦，prompollen 听花粉；上行句法仍有歧义。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-418-opening"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii1-418-horse",
+      "lemma": "I pick up your reproof, the horsegift of a friend, For the prize of your save is the price of my spend.",
+      "kind": "wordplay",
+      "text": "赠马俗谚遇上德语 Gift（毒物），又可联木马礼。prize／price 与 save／spend 成对，挖苦褒奖和代价是一笔账。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-418-opening"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-418-pollocks",
+      "lemma": "Can castwhores pulladeftkiss if oldpollocks forsake 'em Or Culex feel etchy if Pulex don't wake him?",
+      "kind": "allusion",
+      "text": "两行用性词、虫名挪写 Castor、Pollux。《奥德赛》同叙这对兄弟交替死生，照应 wake 的唤醒及守灵。正文留拟称，与库蚊、蚤并列。",
+      "source_ids": [
+        "joyce-fp",
+        "perseus-castor-pollux-418",
+        "gordon-iii1-418-opening"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-418-locus",
+      "lemma": "A locus to loue, a term it t'embarass, These twain are the twins that tick Homo Vulgaris.",
+      "kind": "wordplay",
+      "text": "locus 接 to 可拼听 locust，term it 可拼听 termite。loue 或作 love；中文用「一处可恋」「白蚁期」留空间与时间，蝗虫音借上下文补。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-418-opening"
       ],
       "certainty": "proposal"
     }
