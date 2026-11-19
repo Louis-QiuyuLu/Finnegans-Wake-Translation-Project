@@ -3222,9 +3222,10 @@
       "id": "iii1-gracehoper",
       "lemma": "Gracehoper",
       "kind": "wordplay",
-      "text": "词形可拆听作 grace 与 hoper，又近 grasshopper。正文保留格雷斯霍珀，避免固定成谢姆；寓言与兄弟的对应仍是读法。",
+      "text": "近 grasshopper（蚱蜢），又可听见 grace 与 hoper。国会图书馆所载伊索寓言英译里，蚱蜢挟琴求食，蚂蚁让他跳舞。此处借核琴舞母题，乔伊斯所用版本及角色与谢姆关系仍待核。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "loc-aesop-ant-grasshopper"
       ],
       "certainty": "proposal"
     },
@@ -3232,11 +3233,12 @@
       "id": "iii1-ondt",
       "lemma": "Ondt",
       "kind": "wordplay",
-      "text": "与 Gracehoper 对举，后文兼见 ant、and、andt 的字形变奏。丹麦语语源尚未查词典，不据此断定「邪恶」本义。",
+      "text": "与 Gracehoper 对举，后文有 ant、and、andt 等变形。《丹麦语词典》将 ondt 收在 ond 下，兼及恶与痛楚。正文沿用「翁特」，留住善恶悬念。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "ddo-ondt-414"
       ],
-      "certainty": "uncertain"
+      "certainty": "proposal"
     },
     {
       "id": "iii1-book-of-breathings",
@@ -3252,11 +3254,12 @@
       "id": "iii1-tingsomingenting",
       "lemma": "Tingsomingenting",
       "kind": "wordplay",
-      "text": "寓言先用此词称格雷斯霍珀住所，随后让他离开此地。德语、北欧方言与议会语源链均待核；正文保留拟音。",
+      "text": "小屋名，416.27 再现。Knuth 读出丹麦语 en ting som ingenting，意近「形同无物的一件东西」。正文留拟音。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "knuth-ting-414"
       ],
-      "certainty": "uncertain"
+      "certainty": "proposal"
     },
     {
       "id": "iii1-hegelstomes",
@@ -3672,6 +3675,182 @@
         "jjda-iii1-l39pa-403",
         "gordon-iii1-413-414-barrel"
       ]
+    },
+    {
+      "id": "iii1-414-apologuise",
+      "lemma": "I apologuise",
+      "kind": "sound",
+      "text": "apologise 中突起 guise 的近形。「告罪告嘴」留结巴般的起拍。",
+      "source_ids": [
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-414-spinooze",
+      "lemma": "spinooze you one",
+      "kind": "wordplay",
+      "text": "spin a yarn 是编故事；词尾近 snooze（打盹）。译文同留纺线与催眠。",
+      "source_ids": [
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-414-grimm",
+      "lemma": "grimm gests of Jacko and Esaup",
+      "kind": "allusion",
+      "text": "gests 可读行状，近 jests；grimm 兼响阴沉与格林。两名接近雅各与以扫，Esaup 又近 Aesop。《创世记》叙以扫为食物让出长子名分。",
+      "source_ids": [
+        "joyce-fp",
+        "usccb-genesis-25-jacob-414"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-414-feeble",
+      "lemma": "fable one, feeble too",
+      "kind": "sound",
+      "text": "fable 与 feeble 相撞，one 与 too 又可听成 one、two。以「寓言一则，弱言也一则」留自嘲与数拍。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pb-414"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-414-cousis",
+      "lemma": "the casus, my dear little cousis",
+      "kind": "wordplay",
+      "text": "casus 为个案，cousis 近 cousin。「小表亲，来瞧瞧这桩表案」留亲缘与拟判例口吻。",
+      "source_ids": [
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-414-thunder",
+      "lemma": "husstenhasstencaffincoffintussemtossemdamandamnacosaghcusaghhobixhatouxpeswchbechoscashlcarcarcaract",
+      "kind": "sound",
+      "text": "长声插在案名之前。开头近咳声；后段音节及语种组合待核。正文留整串。",
+      "source_ids": [
+        "joyce-fp"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii1-414-findlestilts",
+      "lemma": "a partner pair of findlestilts to supplant him",
+      "kind": "wordplay",
+      "text": "findlestilts 可听见 fiddle 与 stilts；supplant 令替换动作带出脚底联想。伊索寓言英译可对照琴舞母题。",
+      "source_ids": [
+        "joyce-fp",
+        "loc-aesop-ant-grasshopper"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-414-insect-names",
+      "lemma": "Floh and Luse and Bienie and Vespatilla",
+      "kind": "wordplay",
+      "text": "四个拟名接续虫语，可分别联想跳蚤、虱、蜜蜂和胡蜂。正文留人名口吻及先后次序。",
+      "source_ids": [
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-414-insect-games",
+      "lemma": "pupa-pupa and pulicy-pulicy and langtennas and pushpygyddyum",
+      "kind": "wordplay",
+      "text": "蛹与蚤叠唱；langtennas 可并听 lawn tennis 和 long antennae。末项暂以推扭蹭动作保留游戏口令，词源待核。",
+      "source_ids": [
+        "joyce-fp"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii1-414-commence-insects",
+      "lemma": "to commence insects with him",
+      "kind": "wordplay",
+      "text": "insects 与 incest 近声，接求偶和口器动作，也可听见 sex。「交虫」留交媾与虫身。",
+      "source_ids": [
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-414-mouthparts",
+      "lemma": "there mouthparts to his orefice and his gambills to there airy processes",
+      "kind": "syntax",
+      "text": "女方口器向他孔窍，他双腿向女方突肢。there 近 their；gambills 近 gambol，腿还在跳。",
+      "source_ids": [
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-414-waspering",
+      "lemma": "even if only in chaste, ameng the everlistings, behold a waspering pot",
+      "kind": "wordplay",
+      "text": "chaste 近 chase 或 jest；everlistings 可听常青与常听；waspering 可听 wasp 与 whisper。草稿同位作 wateringpot，译文保留壶形。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-c0yd-414"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-414-melissciously",
+      "lemma": "of curse melissciously",
+      "kind": "wordplay",
+      "text": "of course 转作咒语，melissciously 近 maliciously。虫群语境又引出蜜蜂联想，译作「咒然蜜恶」。",
+      "source_ids": [
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-414-feelhers",
+      "lemma": "fore feelhers, flexors, contractors, depressors and extensors",
+      "kind": "wordplay",
+      "text": "草稿作 fore antennas。刊文 feelhers 带出 feel her，随后列屈、缩、降、伸动作。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-c0yd-414"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-414-harry",
+      "lemma": "lamely, harry me, marry me, bury me, bind me",
+      "kind": "sound",
+      "text": "四个动作各带第一人称宾语，harry、marry、bury 连押，bind 收紧。译文四拍同以「我」收尾。",
+      "source_ids": [
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-414-spinner",
+      "lemma": "fourmish her in Spinner's housery",
+      "kind": "wordplay",
+      "text": "fourmish 近 furnish，也可听见蚁声。Spinner 与 housery 可读纺丝、屋舍，并牵出 hosiery 的袜业近声。",
+      "source_ids": [
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-414-groped",
+      "lemma": "so summery as his cottage, which was cald fourmillierly Tingsomingenting, groped up",
+      "kind": "wordplay",
+      "text": "草稿写 growed up；刊文换作 groped up，小屋生长带着盲摸之态。fourmillierly 近 familiarly，兼带蚁声。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-c0yd-414"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iii1-417-01": [
