@@ -3485,6 +3485,193 @@
         "jjda-iii1-l39pa-403",
         "gordon-iii1-413-dedication"
       ]
+    },
+    {
+      "id": "iii1-414-hooray",
+      "lemma": "Hooraymost! None whomsoever, Shaun replied, Heavenly blank!",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "答自传一问，开头可听欢呼，又把人物说成无名、空白。Gordon 听 blank 避咒字；正文留老天与空白，不把欢呼坐实为归家。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-413-414-barrel"
+      ]
+    },
+    {
+      "id": "iii1-414-ruby",
+      "lemma": "he had intentended and was peering now rather close to the paste of his rubiny winklering",
+      "kind": "wordplay",
+      "certainty": "uncertain",
+      "text": "intentended 重叠意向与持续，winklering 有 wink 与 ring；paste 又可指仿宝石料或膏糊。译取重说、眨戒和膏糊。实物与用途待考。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-413-414-barrel"
+      ]
+    },
+    {
+      "id": "iii1-414-cawcaw",
+      "lemma": "rawcawcaw romantical",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "raw 紧挨两声 caw。中文用「生嘎嘎」保留粗生、乌鸦叫和浪漫气并在。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403"
+      ]
+    },
+    {
+      "id": "iii1-414-voto",
+      "lemma": "in ex-voto, pay and perks and wooden halfpence",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "ex-voto 指还愿物，紧接工钱和外快。Swift《布商书简》第一封明说 William Wood 铸造半便士；小说同时把 Wood 变成木料，译作「伍德木半便士」。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "swift-drapier-halfpence-414",
+        "gordon-iii1-413-414-barrel"
+      ]
+    },
+    {
+      "id": "iii1-414-rhino",
+      "lemma": "some rhino, rhine, O joyoust rhine",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "rhino 在钱款清单里可作钱，rhine 再转莱茵。三个短重拍照列，不限定是具体币制。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-413-414-barrel",
+        "mink-grid-414-wood"
+      ]
+    },
+    {
+      "id": "iii1-414-spondee",
+      "lemma": "was handled over spondaneously by me",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "spondaneously 近 spontaneously 又露 spondee（双重音步）。Gordon 读 by me 也敲两拍；译用「我自己」及双重音。后句 spont 又将同音嵌入「花费」。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-413-414-barrel"
+      ]
+    },
+    {
+      "id": "iii1-414-anders",
+      "lemma": "my illwishers' Miss Anders; she woor her wraith of ruins the night she lost I left!",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "人名是 Anders，与上页 Enders 音近。wraith 带幽影，又近 wreath（花冠）；she lost I left 两事并列。译保留她失、我走及残垣幽影。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "jjda-iii1-pad11-403"
+      ]
+    },
+    {
+      "id": "iii1-414-ligname",
+      "lemma": "in the ligname of Mr van Howten of Tredcastles, Clowntalkin, timbreman",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "Gordon 连 in the name、拉丁 lignum（木）及 lingam。Mink 联 Howth Castle 与 Clondalkin；Logainm 核后者，Tredcastles 尚有三堡称及都柏林盾徽线索。拟名暂留木材和说话声。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-413-414-barrel",
+        "mink-grid-414-wood",
+        "logainm-clondalkin-414"
+      ]
+    },
+    {
+      "id": "iii1-414-bois",
+      "lemma": "the Bois in the Boscoor, our evicted tenemants",
+      "kind": "wordplay",
+      "certainty": "uncertain",
+      "text": "Bois 兼 boys 与法语木林；Mink 又联法语 bassecour（禽院）及比斯开湾。校样可分成 Bosco or。译保留林中孩子及遭逐房客，Boscoor 的确定地点待考。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "mink-grid-414-wood",
+        "jjda-iii1-pad11-403"
+      ]
+    },
+    {
+      "id": "iii1-414-spont",
+      "lemma": "I never spont it. Nor have I the ghuest of innation on me the way to.",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "spont 近 spent/spontaneous，回照 spondaneously；校样写 of a nation，定稿 innation 可听 notion，ghuest 又近 ghost 与 guest。译保留花钱否认和半点念头。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-413-414-barrel",
+        "jjda-iii1-pad11-403"
+      ]
+    },
+    {
+      "id": "iii1-414-pottage",
+      "lemma": "It went anyway like hot pottagebake.",
+      "kind": "translation",
+      "certainty": "proposal",
+      "text": "像热饼一样卖得快或散得快，pottage 又是浓粥。译「热粥饼」，未补谁买与银钱去处。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403"
+      ]
+    },
+    {
+      "id": "iii1-414-envelope",
+      "lemma": "I am as plain as portable enveloped, inhowmuch, you will now parably receive",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "plain 既正直、清楚，也可指黑啤；portable 近 porter 及可携寄递物。Gordon 将 enveloped、receive 连信封与酒，parably 预告寓言。译用波特酒封套保留牵引。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-413-414-barrel"
+      ]
+    },
+    {
+      "id": "iii1-414-cask",
+      "lemma": "Mooseyeare Goonness's registered andouterthus barrels",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "校样作 Guinness’s，本稿再拟作 Goonness’s。Mink 连健力士酒厂；厂方藏品说明其用木桶运酒。Gordon 又听 Monsieur 与 Mother Goose。现实桶运不能证小说挂号手续。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "mink-grid-414-wood",
+        "gordon-iii1-413-414-barrel",
+        "jjda-iii1-pad11-403",
+        "guinness-cooperage-414"
+      ]
+    },
+    {
+      "id": "iii1-414-whiff",
+      "lemma": "Quick take um whiffat andrainit. Now!",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "压扁语音中仍有 whiff 与 drain。动作先闻再喝尽；急呼留在句末。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-413-414-barrel"
+      ]
+    },
+    {
+      "id": "iii1-414-soviet",
+      "lemma": "So vi et! we responded. Song! Shaun, song! Have mood! Hold forth!",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "So vi et 可听 so be it 和 Soviet；Gordon 又听 mood／moed（胆气）。译用苏维也并将壮胆接酒桶与催唱。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-413-414-barrel"
+      ]
     }
   ],
   "fw-iii1-417-01": [
