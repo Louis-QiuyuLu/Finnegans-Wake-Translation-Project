@@ -7595,6 +7595,19 @@
         "gordon-iii1-424-root"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "iii1-425-lather-seam",
+      "lemma": "As he was rising",
+      "kind": "structure",
+      "text": "下一行 my lather 仍接 rising。Gordon 听见起泡、兴奋，还联到竖梯。前段以「撩起」收住，宾语由后段续上。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-424-425-letters",
+        "jjda-iii1-pdd15-421",
+        "jjda-iii1-l39pd-419"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iii1-425-01": [
@@ -7602,9 +7615,10 @@
       "id": "fw-iii1-425-01-n01",
       "lemma": "Shemese",
       "kind": "wordplay",
-      "text": "词形以 Shem 开头，后文又有 Siamanish。译作谢姆话，保留人名与语言名叠合；是否还直接含 Chinese，尚待外证。",
+      "text": "Shem 与 -ese 拼成话名，后面有 Siamanish。Gordon 指出 me shur 近 my shirt，Shemese 又像 chemise；中文用「谢姆话／衫」透出衣物声。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "gordon-iii1-424-425-letters"
       ],
       "certainty": "proposal"
     },
@@ -7612,11 +7626,12 @@
       "id": "fw-iii1-425-01-n02",
       "lemma": "Outragedy of poetscalds",
       "kind": "wordplay",
-      "text": "可听 outrage 与 tragedy 互撞，poet 与 scald 并置。译文兼留暴行与诗人；北欧诗人语源及自相残杀寓意待核。",
+      "text": "outrage 与 tragedy 同响，poetscalds 可并听诗匠 skald、烫灼 scald，Gordon 又联邮片 postcards。下句书信喜剧接续。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "gordon-iii1-424-425-letters"
       ],
-      "certainty": "uncertain"
+      "certainty": "proposal"
     },
     {
       "id": "fw-iii1-425-01-n03",
@@ -7657,6 +7672,257 @@
         "joyce-fp"
       ],
       "certainty": "uncertain"
+    },
+    {
+      "id": "iii1-425-lather",
+      "lemma": "my lather. Like you. And as I was plucking his goosybone. Like yea.",
+      "kind": "wordplay",
+      "text": "lather 可指皂沫或激动。Gordon 又把 plucking his goosybone 听作拉腿作弄；鹅骨也可接鹅管笔。译文留两人相反方向的动作。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-424-425-letters",
+        "jjda-iii1-pdd15-421",
+        "jjda-iii1-l39pd-419"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-425-store",
+      "lemma": "He store the tale of me shur. Like yup.",
+      "kind": "sound",
+      "text": "store 与 stole 声近，存下与偷走叠合。shur 近 sure，也可同 me 连念作 my shirt；中文留断续应声。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-424-425-letters"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-425-shelves",
+      "lemma": "well letterread in yourshelves",
+      "kind": "wordplay",
+      "text": "well-read、letter 与书架拼合，yourselves 又翻成自己的架。Gordon 还听见邮局收信格及商号信笺抬头。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-424-425-letters",
+        "jjda-iii1-pdd15-421",
+        "jjda-iii1-l39pd-419"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-425-firm",
+      "lemma": "the Shamous Shamonous, Limited",
+      "kind": "wordplay",
+      "text": "拟商号含谢姆、Shamus 和 sham 声。Limited 保留公司称谓，也压低夸辞；具体商号没有坐实。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-424-425-letters"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii1-425-worse",
+      "lemma": "could use worse of yourself",
+      "kind": "syntax",
+      "text": "Gordon 听见 use words by yourself。译文留反向比较与自己动笔的催问，语气照原文绕行。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-424-425-letters"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-425-show",
+      "lemma": "Undoubtedly but that is show",
+      "kind": "wordplay",
+      "text": "show 可听 so，又碰上显摆和表演，故先认当然再说摆样子。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-424-425-letters"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-425-milk",
+      "lemma": "the muttermelk of his blood donor beginning to work",
+      "kind": "wordplay",
+      "text": "乳与血在一句中错接。Gordon 并读输血、同母和上页饮酒见效；供血者身份留白。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-424-425-letters"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii1-425-day",
+      "lemma": "innocent of disseminating the foul emanation, it would be a fall day I could not, sole",
+      "kind": "wordplay",
+      "text": "否认散出恶臭也像否认传流言。fall day 暗带跌落，sole 可听独自或对听者的称呼。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-424-425-letters"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-425-space",
+      "lemma": "you can keep your space",
+      "kind": "structure",
+      "text": "听众叫他肯花时间，肖恩回你只管守住地盘。Gordon 由此联系谢姆与肖恩的时间／空间对照。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-424-425-letters"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-425-wards",
+      "lemma": "by the power of blurry wards I am loyable to do it (I am convicted of it!)",
+      "kind": "wordplay",
+      "text": "wards 近 words，又可作护卫，loyable 可在 loyal 与 liable 之间听。convicted 把确信拖进定罪语域。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-424-425-letters",
+        "jjda-iii1-l39pd-419"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-425-fippence",
+      "lemma": "bet ye fippence off me boot allowance!",
+      "kind": "sound",
+      "text": "fippence 是口语 fivepence，押注从靴津出。Gordon 对照265页边栏的赌钱口吻。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-424-425-letters"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-425-transfusion",
+      "lemma": "the allergrossest transfusiasm",
+      "kind": "wordplay",
+      "text": "aller- 递上最高级口气，gross 又大又粗；transfusion 与 enthusiasm 合为输血热兴。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-424-425-letters"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-425-siam",
+      "lemma": "soroquise the Siamanish better than most",
+      "kind": "wordplay",
+      "text": "第15层 soloquise，刊文 soroquise。可听自语或代声。Siamanish 兼暹罗语声与谢姆声，故译暹姆。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-424-425-letters",
+        "jjda-iii1-pdd15-421",
+        "jjda-iii1-l39pd-419"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-425-ear",
+      "lemma": "an openear secret",
+      "kind": "wordplay",
+      "text": "两词构成公开秘密的套话，词缝又露耳朵；肖恩公开的是口述才具。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-424-425-letters"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-425-left",
+      "lemma": "extremely ingenuous at the clerking even with my badily left",
+      "kind": "wordplay",
+      "text": "ingenuous 作率真，与前面 ingenious 才智近形。笨左手照样能办文书，是肖恩自己的夸语。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-424-425-letters"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-425-pen",
+      "lemma": "arrah go braz, I'd pinsel it with immenuensoes",
+      "kind": "wordplay",
+      "text": "go braz 可比爱尔兰语 go brách，仍是拟音。pinsel 近 pencil，也可听画笔。immenuensoes 混记文书助手与暗示语。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-424-425-letters",
+        "teanglann-brach-425"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-425-peas",
+      "lemma": "perorate a chickerow of beans for the price of two maricles",
+      "kind": "wordplay",
+      "text": "长篇讲说却朝豆去。Gordon 并读鹰嘴豆、串珠和两声圣母祷，maricles 将 Mary 声塞进 miracles。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-424-425-letters"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-425-book",
+      "lemma": "my trifolium librotto, the authordux Book of Lief",
+      "kind": "wordplay",
+      "text": "trifolium 可见三叶、三页，librotto 缝书和唱本。authordux 并作者与正统，Lief 挨 life 并回听利菲河名。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-424-425-letters"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-425-faith",
+      "lemma": "if given to daylight, (I hold a most incredible faith about it)",
+      "kind": "wordplay",
+      "text": "作品未见天日，他先宣称相信得难以相信。括号保信与不信拧在一处。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-424-425-letters"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-425-fecks",
+      "lemma": "my soamheis brother, Gaoy Fecks",
+      "kind": "allusion",
+      "text": "soamheis 可牵同胞和暹罗双生。拟名可听 Guy Fawkes；Gordon 另读偷窃，历史姓名相近只供比对。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-424-425-letters",
+        "ukparliament-fawkes-425"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-425-prink",
+      "lemma": "in audible black and prink.",
+      "kind": "wordplay",
+      "text": "分写可读有声，连作 inaudible 又可听无声。prink 混粉色、印字和墨水，保写字、说话互拗。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-424-425-letters"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-425-comedy",
+      "lemma": "Acomedy of letters!",
+      "kind": "wordplay",
+      "text": "可听一场书信喜剧，连写又似 academy。letters 在信件、字母、文墨之间换位。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-424-425-letters"
+      ],
+      "certainty": "proposal"
     }
   ]
 }
