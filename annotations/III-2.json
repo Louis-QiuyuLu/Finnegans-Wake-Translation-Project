@@ -8054,6 +8054,301 @@
         "jjda-iii2-l39qa-429"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "iii2-447-bones",
+      "lemma": "Hailfellow some wellmet boneshaker",
+      "kind": "wordplay",
+      "text": "hail-fellow-well-met 拆成招呼，hail 又可招车。boneshaker 可指旧式自行车，Gordon 提议出租车。译文保车种歧义。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "gordon-iii2-447-448-traffic"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-447-showery",
+      "lemma": "to ascertain the facts for herself, run up your showeryweather",
+      "kind": "wordplay",
+      "text": "herself 随后换成 your。run up 像升旗，也像撑雨具，showeryweather 把阵雨黏上去。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "gordon-iii2-447-448-traffic",
+        "jjda-iii2-qad15-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-447-gondola",
+      "lemma": "take the Drumgondola tram",
+      "kind": "wordplay",
+      "text": "1910 年路牌确有 Drumcondra。拼入 gondola 后像让电车下水，刊文行程待考。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "dublin-dutc-1910-448",
+        "gordon-iii2-447-448-traffic"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-447-vestee",
+      "lemma": "the midlimb and vestee endorsed by the hierarchy fitted with ecclastics",
+      "kind": "wordplay",
+      "text": "衣物与教阶批许相接，ecclastics 把教士词挤进 elastics。衣物款式与材料未定。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "gordon-iii2-447-448-traffic"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-447-quay",
+      "lemma": "pick a trail and stand on, say, Aston's, I advise you strongly, along quaith",
+      "kind": "wordplay",
+      "text": "Aston’s 可听 Aston Quay，quaith 黏 quay 与 with。说话者插入劝告，打断行路口令。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "dublin-aston-quay-448",
+        "gordon-iii2-447-448-traffic"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-447-act",
+      "lemma": "a copy of the Seeds and Weeds Act when you have procured one for yourself",
+      "kind": "wordplay",
+      "text": "1909 年确有 Weeds and Agricultural Seeds (Ireland) Act。题序和措辞有别，直接借用待核。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "uk-weeds-seeds-1909-448"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-448-window",
+      "lemma": "take a good longing gaze into any nearby shopswindow",
+      "kind": "wordplay",
+      "text": "longing 兼久看与眼馋。第15层把假定门牌放到早先的码头句，底本放在橱窗后。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "gordon-iii2-447-448-traffic",
+        "jjda-iii2-qad15-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-448-eleven",
+      "lemma": "the hoyth of number eleven, Kane or Keogh's",
+      "kind": "wordplay",
+      "text": "门牌十一接三十二分钟。hoyth 又可听 Howth，译文取高处，不认定商号门牌。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "gordon-iii2-447-448-traffic"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-448-turn",
+      "lemma": "minutes' time proceed to turn aroundabout on your heehills",
+      "kind": "wordplay",
+      "text": "aroundabout 可闻道路转盘，heehills 混鞋跟与山丘。中文保鞋跟与掉头。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "gordon-iii2-447-448-traffic"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-448-astonished",
+      "lemma": "jushed astunshed",
+      "kind": "wordplay",
+      "text": "just、astonished 均改音，后词也回响上页 Aston’s。译文带停顿。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "gordon-iii2-447-448-traffic"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-448-mud",
+      "lemma": "durn weel topcoated with kakes of slush",
+      "kind": "wordplay",
+      "text": "泥浆糊成外套，kakes 与下句 jam 带糕点音。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "gordon-iii2-447-448-traffic"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-448-blackwalls",
+      "lemma": "the mush jam of the cross and blackwalls traffic",
+      "kind": "wordplay",
+      "text": "糊、堵与果酱同声。第15层用 blockwalls，底本作 blackwalls，未落实为码头。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "gordon-iii2-447-448-traffic",
+        "jjda-iii2-qad15-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-448-capels",
+      "lemma": "See Capels and then fly. Show me that complaint book here.",
+      "kind": "wordplay",
+      "text": "电车路牌确有 Capel St.。飞走立刻转成索投诉簿，保两道短令。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "dublin-dutc-1910-448",
+        "gordon-iii2-447-448-traffic"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-448-kate",
+      "lemma": "Cowtends Kateclean, the woman with the muckrake?",
+      "kind": "wordplay",
+      "text": "称名合料理牛群、清扫与粪耙。Catherine Strong 主管过都柏林街道清扫，可作历史对照。muckrake 亦有揭丑义。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "tcd-strong-448",
+        "gordon-iii2-447-448-traffic"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-448-troia",
+      "lemma": "the W.D. face of our sow muckloved d'lin, the Troia of towns and Carmen of cities",
+      "kind": "wordplay",
+      "text": "城市缩名挤进母猪与爱泥。Troia、Carmen 与镇城对仗，W.D. 暂不释。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "gordon-iii2-447-448-traffic"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-448-lavage",
+      "lemma": "mendiants in perforated clothing, get its wellbelavered white like l'pool and m'chester?",
+      "kind": "wordplay",
+      "text": "衣破穿孔，mendiants 有法语乞者义。wellbelavered 可听洗刷与费力。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "gordon-iii2-447-448-traffic"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-448-houspill",
+      "lemma": "grandnational goldcapped dupsydurby houspill",
+      "kind": "wordplay",
+      "text": "赛马、医院和药丸挤在一起。Gordon 提出医院赛马彩票，IFI 档案可核该彩票历史背景。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "gordon-iii2-447-448-traffic",
+        "ifi-irish-sweep-387"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-448-vomit",
+      "lemma": "vomitives for our mothers-in-load and stretchers for their devitalised males",
+      "kind": "wordplay",
+      "text": "vomitives 说催吐，mothers-in-load 动了 in-law 的尾音，担架另带伸展声。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "gordon-iii2-447-448-traffic"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-448-speed",
+      "lemma": "freedom of speed but who'll disasperaguss Pope's Avegnue or who'll uproose the Opian Way?",
+      "kind": "wordplay",
+      "text": "speed 替 speech 声。芦笋、教宗、阿庇亚与鸦片叠进两道路名，未坐实工程。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "gordon-iii2-447-448-traffic"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-448-bray",
+      "lemma": "brighton Brayhowth and bait the Bull Bailey and never despair of Lorcansby",
+      "kind": "wordplay",
+      "text": "brighton 同听照亮与地名，Brayhowth 亦合 Bray 与 Howth。bait 仍带引逗公牛声。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "gordon-iii2-447-448-traffic"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-448-weed",
+      "lemma": "'Tis an ill weed blows no poppy good.",
+      "kind": "wordplay",
+      "text": "改写 ill wind 俗谚，以 weed、poppy 接杂草与鸦片。译文偏唱口令，保风与草纠缠。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "gordon-iii2-447-448-traffic"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-448-job",
+      "lemma": "Oil for meed and toil for feed and a walk with the band for Job Loos.",
+      "kind": "wordplay",
+      "text": "oil／toil、meed／feed 两两押声，Job Loos 可闻 jobless 与约伯。随乐队步行仍算所得。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "gordon-iii2-447-448-traffic"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-448-charity",
+      "lemma": "If I hope not charity what profiteers me? Nothing!",
+      "kind": "wordplay",
+      "text": "问句串慈善与牟利，答语一文没有。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-448-wolf",
+      "lemma": "knobs of hardshape for it isagrim tale, keeping the father of curls from the sport of oak.",
+      "kind": "wordplay",
+      "text": "hardshape 兼形硬与困苦声。isagrim 同说苦故事，也近狼名 Isegrim。卷发之父与橡木游戏待核。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "gordon-iii2-447-448-traffic"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iii2-450-01": [
