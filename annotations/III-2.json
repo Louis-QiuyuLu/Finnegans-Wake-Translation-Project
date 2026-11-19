@@ -1403,11 +1403,12 @@
       "id": "fw-iii2-434-01-n06",
       "lemma": "olt Pannonia",
       "kind": "allusion",
-      "text": "原文写来客来自此地。古罗马行省范围与现代地名对应尚待外核，不能坐实来客国籍或教师身分。",
+      "text": "匈牙利国家博物馆罗马藏品页确认古潘诺尼亚行省名。olt 拟作「老」。古地名无法定来客今世国籍、族裔或职业。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "mnm-pannonia-437"
       ],
-      "certainty": "uncertain"
+      "certainty": "supported"
     },
     {
       "id": "iii2-434-party",
@@ -3089,6 +3090,217 @@
         "jjda-iii2-l39qa-429"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "iii2-437-perfume",
+      "lemma": "Your Punt's Perfume's",
+      "kind": "wordplay",
+      "text": "所有格和香水叠响，Gordon 另听粗话。正文保拟名，品牌未定。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-437-438-lodgers"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-437-hatpinny",
+      "lemma": "the hatpinny shop beside the reek of the rawny",
+      "kind": "wordplay",
+      "text": "帽针藏在小铺里，臊气对香水。Gordon 随 McHugh 将 rawny 读作女子，词典未直核。正文留拟音。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-437-438-lodgers"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-437-air-correction",
+      "lemma": "It's more important than air—I mean than eats—air",
+      "kind": "syntax",
+      "text": "先把空气放在比较项，再改口比吃食，随后空气又闯入。译保自绊。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-437-mymouth",
+      "lemma": "Oop, I never open momouth but I pack mefood in it",
+      "kind": "sound",
+      "text": "momouth、mefood 各把自称挤进嘴与饭。中文复说「我」。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "gordon-iii2-437-438-lodgers"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-437-natural-emotion",
+      "lemma": "promotes that natural emotion",
+      "kind": "wordplay",
+      "text": "emotion 可拆出身体的 motion，Gordon 将这句连到上段身体节律。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-437-438-lodgers"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-437-egg-stamp",
+      "lemma": "Stamp out bad eggs.",
+      "kind": "wordplay",
+      "text": "坏蛋可踩，也可清剿；后接布丁，Gordon 又听鸡蛋坏或鸡蛋少。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-437-438-lodgers"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-437-food-title",
+      "lemma": "as Dietician says, in Creature Comforts Causeries",
+      "kind": "allusion",
+      "text": "三个大写 C 连响像书名。Gordon 又听 Diocletian。正文用「食律师」保膳食与律令，未定真实刊本。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-437-438-lodgers",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-437-beet-teeth",
+      "lemma": "fatten on the elizabeetons we wouldn't have teeth like the hippopotamians.",
+      "kind": "wordplay",
+      "text": "Elizabethans 词形长甜菜，河马后半近 Mesopotamian。正文让两组音形都碰上。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-437-438-lodgers"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-437-envelope-shirt",
+      "lemma": "if I were in your envelope shirt",
+      "kind": "wordplay",
+      "text": "Gordon 并听设身处地和信封式衫。第15层 unvelope，底本 envelope。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-437-438-lodgers",
+        "jjda-iii2-qad15-429",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-437-weather-eye",
+      "lemma": "my weathereye well cocked open",
+      "kind": "wordplay",
+      "text": "weather eye 兼察风与戒备。cocked 又挨风信鸡，正文保望风和撑眼。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-437-438-lodgers"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-437-furnished-lodgers",
+      "lemma": "your furnished lodgers paying for their feed on tally with company and piano tunes",
+      "kind": "wordplay",
+      "text": "带家具本修饰住房，却移来形容房客。Gordon 又听 famished；饭账可用作伴和弹琴抵。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-437-438-lodgers",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-437-stuprifying",
+      "lemma": "Only stuprifying yourself!",
+      "kind": "wordplay",
+      "text": "形似 stupefying，又有玷辱声。正文用「自醉自污」保昏蒙及自辱。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-437-mazourika",
+      "lemma": "Mazourikawitch or some other sukinsin of a vitch",
+      "kind": "wordplay",
+      "text": "前半擦过 mazurka，尾声可听 witch 或拟姓 -vitch，并接拧过的骂语。曲类可核，国籍未定。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-437-438-lodgers",
+        "nifc-mazurka-437"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-437-porpoise",
+      "lemma": "on this porpoise",
+      "kind": "allusion",
+      "text": "purpose 与 porpoise 拧在一处。Gordon 回联 434.27 海豚；《历史》1.23–24 可核阿里翁故事，借用属拟读。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-437-438-lodgers",
+        "chs-herodotus-arion-437"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-437-articles",
+      "lemma": "whom sue stooderin about the maul and femurl artickles",
+      "kind": "wordplay",
+      "text": "Gordon 读学生钻研阴阳性冠词，同时听 maul 抓扯、femur 股骨、articles 物件。保拟口吃。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-437-438-lodgers",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-437-ivory",
+      "lemma": "at home mid the musik and spanks the ivory",
+      "kind": "wordplay",
+      "text": "在音乐中像在自家，象牙承接琴键，拍击又可打身体。外人身分只留说话者语态。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-437-438-lodgers",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-437-melosiosus",
+      "lemma": "your Mistro Melosiosus MacShine MacShane",
+      "kind": "sound",
+      "text": "Mistro 偏 maestro，Melosiosus 拟旋律，两个 Mac 姓换声。第15层此处少 your，底本保称呼。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-437-438-lodgers",
+        "jjda-iii2-qad15-429",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-437-rain-lap",
+      "lemma": "basking in his loverslowlap, inordinately clad, moustacheteasing,",
+      "kind": "wordplay",
+      "text": "loverslowlap 连情郎、慢与膝；衣饰只说失度，不能定衣服脱了几件。末逗号接锁门句。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-437-438-lodgers",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iii2-438-01": [
@@ -3096,11 +3308,12 @@
       "id": "fw-iii2-438-01-n01",
       "lemma": "malbongusta",
       "kind": "wordplay",
-      "text": "括号紧随接吻描写，后面自释为 it’s not the thing。正文按不雅理解；世界语词源待核，不以未查词典的拆词作定论。",
+      "text": "《Modernism/modernity》论文注39列作世界语，义近品味差。括号随即换英语评举止，中文兼存味觉字眼与训斥。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "modernism-esperanto-438"
       ],
-      "certainty": "uncertain"
+      "certainty": "supported"
     },
     {
       "id": "fw-iii2-438-01-n02",
@@ -3151,6 +3364,127 @@
         "joyce-fp"
       ],
       "certainty": "uncertain"
+    },
+    {
+      "id": "iii2-438-closed-hands",
+      "lemma": "when closehended together behind locked doors",
+      "kind": "wordplay",
+      "text": "亲昵紧贴并有 hand 声。第15层 closeheaded，底本 closehended。译保手身相贴，续前段。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-438-calf",
+      "lemma": "the calfloving selfseeker",
+      "kind": "wordplay",
+      "text": "calf 可指小腿和小牛。Gordon 近读作从小腿着手，正文留两义。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-437-438-lodgers"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-438-influence",
+      "lemma": "under the influence of woman, inching up to you",
+      "kind": "wordplay",
+      "text": "把酒意套进受女人影响的短语。下一拍写寸寸蹭近。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-437-438-lodgers",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-438-forte-paws",
+      "lemma": "disarranging your modesties and fumbling with his forte paws in your bodice",
+      "kind": "wordplay",
+      "text": "modesties 既矜持又遮羞物。forte 强音，paws 为爪；上页拍完琴，强音闯进胸衣。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-437-438-lodgers",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-438-billy-doos",
+      "lemma": "your billy doos twy as a first go off",
+      "kind": "wordplay",
+      "text": "billy doos 近 billets-doux（情笺），twy 近 two 与 try。落字「试上两回」，不定信有两封。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-437-438-lodgers",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-438-piggly",
+      "lemma": "get thick and play pigglywiggly",
+      "kind": "wordplay",
+      "text": "get thick 可亲密可笨拙，猪声贴猥亵游戏。正文补拱声，不定具体手法。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-437-438-lodgers",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-438-neck-stutter",
+      "lemma": "bilgetalking like a ditherer, gougouzoug,",
+      "kind": "wordplay",
+      "text": "bilge 是舱底水也指胡话。MacArthur 记校样添 gougouzoug，联布列塔尼语 gouzoug（颈），对首音叠入存疑。",
+      "source_ids": [
+        "joyce-fp",
+        "gjs-macarthur-lavariant-431",
+        "gordon-iii2-437-438-lodgers",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-438-raspberries",
+      "lemma": "your glad neck and the round globe and the white milk and the red raspberries",
+      "kind": "wordplay",
+      "text": "颈、球、奶与覆盆子逐层列出，可入身体隐喻。正文保明物。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-437-438-lodgers",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-438-past-lives",
+      "lemma": "chance his lucky arm with his pregnant questions up to our past lives.",
+      "kind": "wordplay",
+      "text": "chance his arm 试运，pregnant 兼怀孕和话里有话，past lives 可听前生。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-437-438-lodgers",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-438-caught-to-sing",
+      "lemma": "What has that caught to sing with him?",
+      "kind": "wordplay",
+      "text": "caught 近 got，sing 替泛问关联的 do。译句保唱声，下一句另转话头。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-437-438-lodgers",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iii2-442-01": [
