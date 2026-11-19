@@ -7637,11 +7637,13 @@
       "id": "fw-iii1-425-01-n03",
       "lemma": "pibrook",
       "kind": "sound",
-      "text": "词尾 brook 可见，邻近 creppt、donkness、reek，声息随远行渐弱。与 pibroch 的语源关系待核；风笛只是试读。",
+      "text": "pibrook 近苏格兰风笛乐 pibroch，词典可核曲义。乔伊斯又在末尾露 brook，风笛声顺溪流爬。风笛也可牵上文 keelrow 的舞曲联想。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "gordon-iii1-427-lamp-farewell",
+        "dsl-pibroch-427"
       ],
-      "certainty": "uncertain"
+      "certainty": "proposal"
     },
     {
       "id": "fw-iii1-425-01-n04",
@@ -8497,6 +8499,242 @@
         "gordon-iii1-426-427-roll"
       ],
       "certainty": "uncertain"
+    },
+    {
+      "id": "iii1-427-stellas",
+      "lemma": "And the stellas were shinings.",
+      "kind": "allusion",
+      "text": "stellas 既如群星，也回听上一段 vanesshed 对出的 Stella。传记核埃丝特·约翰逊之别名。shinings 多一重尾音，中文用「亮着呢」让星光延续。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-427-lamp-farewell",
+        "dib-van-homrigh-427"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-427-earthnight",
+      "lemma": "the earthnight strewed aromatose.",
+      "kind": "wordplay",
+      "text": "earthnight 是地上夜色，也容 Gordon 所读夜土。aromatose 拼香气与迷醉状态，下一句 reek 仍可刺鼻。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-427-lamp-farewell"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-427-crept",
+      "lemma": "His pibrook creppt mong the donkness.",
+      "kind": "sound",
+      "text": "creppt 与 mong 吞错声，donkness 在 darkness 中夹驴音。风笛声缓爬，也可听到一串破响。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-427-lamp-farewell"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-427-reek",
+      "lemma": "A reek was waft on the luftstream.",
+      "kind": "wordplay",
+      "text": "reek 可是烟气、浓气味，既能臭也能承下一句香。luftstream 是空气流的混辞，waft 仍是随风漂。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-427-lamp-farewell"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-427-ours",
+      "lemma": "He was ours, all fragrance. And we were his for a lifetime.",
+      "kind": "structure",
+      "text": "他归咱，咱归他。两次所有格反转，末尾一生时长只在后句落下。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-427-lamp-farewell"
+      ],
+      "certainty": "supported"
+    },
+    {
+      "id": "iii1-427-taboccoo",
+      "lemma": "O dulcid dreamings languidous! Taboccoo!",
+      "kind": "sound",
+      "text": "甜与倦叠成梦声，Taboccoo 念岔 tobacco；中文留末词拟音并补烟。第15层在梦与倦之间顿了一下。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-427-lamp-farewell",
+        "jjda-iii1-pdd15-421",
+        "jjda-iii1-l39pd-419"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-427-sharming",
+      "lemma": "It was sharming! But sharmeng!",
+      "kind": "wordplay",
+      "text": "charming 沾 sham 的假，次句同词变口。第15层有 scharmeng，刊文和底本 sharmeng。中文让第二声再糊一点。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-427-lamp-farewell",
+        "jjda-iii1-pdd15-421",
+        "jjda-iii1-l39pd-419"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-427-lamp",
+      "lemma": "the lamp went out as it couldn't glow on burning, yep, the lmp wnt out for it couldn't stay alight.",
+      "kind": "sound",
+      "text": "熄灯重复一遍，lmp、wnt 抽元音，像灯火和声音同时收缩。译文第二遍以「丁」薄化灯字，压短节拍。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-427-lamp-farewell",
+        "jjda-iii1-pdd15-421",
+        "jjda-iii1-l39pd-419"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-427-thylike",
+      "lemma": "how dire do we thee hours when thylike fades!",
+      "kind": "wordplay",
+      "text": "thy likeness 的影貌黯下去，又可听 thy light。dire 时辰承熄灯，括号插说者的急叹。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-427-lamp-farewell"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-427-robe",
+      "lemma": "mine bruder, able Shaun, with a twhisking of the robe",
+      "kind": "allusion",
+      "text": "bruder 保兄弟称谓，able 可听 Abel；Gordon 将抖袍对读弥尔顿《利西达斯》诗尾。第15层 twhisting，底本 twhisking。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-427-lamp-farewell",
+        "loc-milton-lycidas-427",
+        "jjda-iii1-pdd15-421",
+        "jjda-iii1-l39pd-419"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-427-water",
+      "lemma": "beyond cods' cradle and porpoise plain, from carnal relations undfamiliar faces",
+      "kind": "wordplay",
+      "text": "鳕鱼的摇篮与江豚的平原都是以海物作海域名字，后半再离骨肉和半熟半生的面孔。第15层把离亲放在水路之前，并写 and familiar。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-427-lamp-farewell",
+        "jjda-iii1-pdd15-421",
+        "jjda-iii1-l39pd-419"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-427-tusk",
+      "lemma": "the inds of Tuskland where the oliphants scrum till the ousts of Amiracles where the toll stories grow proudest",
+      "kind": "wordplay",
+      "text": "Tuskland 有长牙国，inds 近 Indies；Amiracles 合 America 与 miracle，toll stories 又像 tall stories 和楼层。故用牙国、阿美奇迹与通天大话，地点保持拟名。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-427-lamp-farewell"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-427-many",
+      "lemma": "manomano and myriamilia even to mulimuli",
+      "kind": "sound",
+      "text": "三个数语般的词层层延长。Gordon 用萨摩亚语千与末尾对读。中文保千、万、末的叠声，外语拆分先存推测。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-427-lamp-farewell"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-427-old",
+      "lemma": "it is hardly we in the country of the old, Sean Moy, can part you",
+      "kind": "wordplay",
+      "text": "故国与老者之国并叠，Sean Moy 像拟地名，也唤肖恩。句口绕折，仍说难以同他分开。紧随其后的 oleypoe 暂保拟声。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-427-lamp-farewell"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii1-427-salus",
+      "lemma": "tootoo too stayer, the graced of gods and pittites and the salus of the wake.",
+      "kind": "wordplay",
+      "text": "tootoo too 把太、再和哭腔挤一处。pittites 可听剧院池座观众，salus 能指安康或救护。神、观众同列，使圣徒也像登场人。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-427-lamp-farewell"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-427-face",
+      "lemma": "Countenance whose disparition afflictedly fond Fuinn feels.",
+      "kind": "sound",
+      "text": "先提脸，再说芬恩感其消失，f 声从 fond 连到 Fuinn、feels。Fuinn 也可撞爱尔兰芬恩和英语文学的 Finn；此处照声音留名。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-427-lamp-farewell"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-427-games",
+      "lemma": "Winner of the gamings, primed at the studience, propredicted from the storybouts, the choice of ages wise!",
+      "kind": "wordplay",
+      "text": "连排赞辞，从赛会、学堂到故事预卜。ages wise 又近 ancient eyes，故写历世慧眼。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-427-lamp-farewell"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-427-spokes",
+      "lemma": "Spickspookspokesman of our specturesque silentiousness!",
+      "kind": "sound",
+      "text": "spick、spook 和 spokesman 三拍相挤。specturesque 把如画揉进鬼影，silentiousness 把长声推向沉默。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-427-lamp-farewell"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-427-scholars",
+      "lemma": "Musha, beminded of us out there in Cockpit, poor twelve o'clock scholars",
+      "kind": "allusion",
+      "text": "Musha 可比爱尔兰语 muise 的叹声。Cockpit 可听斗鸡场，也可能是拟地名。twelve o’clock 回响章首午夜报钟；钟点照译，不定成正午。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-427-lamp-farewell",
+        "teanglann-muise-427"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-427-biddy",
+      "lemma": "Wisha, becoming back to us way home in Biddyhouse one way or either anywhere we miss your smile.",
+      "kind": "wordplay",
+      "text": "Wisha 以叹声续恳求。Biddyhouse 像比迪家，也可因 Biddy 是母鸡名而听成鸡屋。第15层 one way or the other，底本 either。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-427-lamp-farewell",
+        "jjda-iii1-pdd15-421",
+        "jjda-iii1-l39pd-419",
+        "teanglann-muise-427"
+      ],
+      "certainty": "proposal"
     }
   ]
 }
