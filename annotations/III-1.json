@@ -4095,6 +4095,234 @@
         "joyce-fp"
       ],
       "certainty": "uncertain"
+    },
+    {
+      "id": "iii1-415-scarab",
+      "lemma": "Grouscious me and scarab my sahul!",
+      "kind": "wordplay",
+      "text": "感叹语里插入甲虫，sahul 近 soul，又使整句带丧葬语色。「甲护我魂」保动作与虫，不指定古埃及词源。",
+      "source_ids": [
+        "joyce-fp",
+        "navarrete-franco-egypt-415"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-415-bag",
+      "lemma": "What a bagateller it is! Libelulous! Inzanzarity!",
+      "kind": "wordplay",
+      "text": "bagateller 近小事，也像称呼。Libelulous 可听诽谤声和蜻蜓拟形，Inzanzarity 像发疯与闹剧叠音。暂依三个短促怒拍。",
+      "source_ids": [
+        "joyce-fp"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii1-415-goths",
+      "lemma": "Pou! Pschla! Ptuh! What a zeit for the goths!",
+      "kind": "sound",
+      "text": "三声短喷后接 zeit（时世）；goths 也让耳朵听成 gods。译文让哥特、诸神同现。",
+      "source_ids": [
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-415-sommer",
+      "lemma": "not being a sommerfool, was thothfolly",
+      "kind": "wordplay",
+      "text": "summer 混 fool，thoughtfully 里混 Thoth 和 folly。先讥夏傻子，再摆智慧架势。",
+      "source_ids": [
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-415-sphex",
+      "lemma": "making chilly spaces at hisphex affront of the icinglass of his windhame",
+      "kind": "wordplay",
+      "text": "spaces 可带 faces 的做脸声，hisphex 亦可读 his face 和 Sphex（细腰蜂属名）。icinglass 混冰与 isinglass，windhame 处夹窗和家，不把冰写成材质判定。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-415-416-ondt"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-415-nix",
+      "lemma": "cold antitopically Nixnixundnix",
+      "kind": "wordplay",
+      "text": "cold 又近 called。德语口语 nix 即 nichts，三次否定经 und 相连。antitopically 夹蚁、反向及地处字样；中文旧屋名保留。",
+      "source_ids": [
+        "joyce-fp",
+        "duden-nix",
+        "knuth-ting-414"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-415-lopp",
+      "lemma": "We shall not come to party at that lopp's, he decided possibly, for he is not on our social list.",
+      "kind": "wordplay",
+      "text": "lopp 擦过丹麦语 loppe，又近 that lot。社交名册语气侵入虫宴，possibly 给断然拒绝打个折。第12层草稿的 that lopp’s party 较顺，通行文本特意挪动语序。",
+      "source_ids": [
+        "joyce-fp",
+        "ddo-loppe-415",
+        "gordon-iii1-415-416-ondt",
+        "jjda-iii1-pcd12-415"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-415-ba",
+      "lemma": "Nor to Ba's berial nether, thon sloghard",
+      "kind": "allusion",
+      "text": "叠 burial、neither 及下界声。Navarrete Franco 据 Budge 将 Ba 连丧葬灵魂观；另有其他拟名解释。正文保留巴与葬仪。",
+      "source_ids": [
+        "joyce-fp",
+        "navarrete-franco-egypt-415",
+        "gordon-iii1-415-416-ondt"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-415-khul",
+      "lemma": "this oldeborre's yaar ablong as there's a khul on a khat",
+      "kind": "wordplay",
+      "text": "丹麦语 oldenborre 指金龟子一类，yaar 近年。Gordon 读猫胎帽，Navarrete Franco 联系 khat 尸身。正文先留猫，另一路入注。",
+      "source_ids": [
+        "joyce-fp",
+        "ddo-oldenborre",
+        "gordon-iii1-415-416-ondt",
+        "navarrete-franco-egypt-415"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-415-ovi",
+      "lemma": "Nefersenless, when he had safely looked up his ovipository",
+      "kind": "wordplay",
+      "text": "Nefersenless 近 nevertheless，又带古埃及名声。looked up 擦过 locked up；ovipository 兼及产卵与存放。译作「锁好卵库」，不固定为翁特自身器官。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-415-416-ondt"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-415-hails",
+      "lemma": "he loftet hails and prayed",
+      "kind": "wordplay",
+      "text": "loftet 使致礼带上抬举动作。Gordon 还听到近代政治礼声，所指尚属释读。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-415-416-ondt"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-415-hatup",
+      "lemma": "May he me no voida water! Seekit Hatup!",
+      "kind": "allusion",
+      "text": "void water 保排水的身体口吻。Navarrete Franco 读作 Sekhet-hetepet，又听见 seek it 与昂首动作；正文两声取拟音。",
+      "source_ids": [
+        "joyce-fp",
+        "navarrete-franco-egypt-415"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-415-hotup",
+      "lemma": "May no he me tile pig shed on! Suckit Hotup!",
+      "kind": "allusion",
+      "text": "tile 旁叠猪与排泄。Budge 述丧葬仪式用未遭猪等踩踏的泥瓦作画；原文把图像近声扭成脏话。Suckit Hotup 又可听 suck it hot up，与上一声并押。",
+      "source_ids": [
+        "joyce-fp",
+        "budge-osiris-tile-415",
+        "navarrete-franco-egypt-415"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-415-beppy",
+      "lemma": "As broad as Beppy's realm shall flourish my reign shall flourish!",
+      "kind": "allusion",
+      "text": "reign 可转听 rain。Navarrete Franco 将贝皮祷句联系佩皮王名、名号兴盛及丧葬祈愿。并列两次 flourish。",
+      "source_ids": [
+        "joyce-fp",
+        "navarrete-franco-egypt-415",
+        "gordon-iii1-415-416-ondt"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-416-haine",
+      "lemma": "As high as Heppy's hevn shall flurrish my haine shall hurrish!",
+      "kind": "wordplay",
+      "text": "haine 法语为恨；与 heaven、happy 近声所带喜乐相对。hurrish 叠 hurry 与 flourish，保恨意疯长。",
+      "source_ids": [
+        "joyce-fp",
+        "cambridge-haine-416",
+        "gordon-iii1-415-416-ondt"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-416-shall",
+      "lemma": "Shall grow, shall flourish! Shall hurrish! Hummum.",
+      "kind": "sound",
+      "text": "三拍祷词从长、盛到急盛，结尾押回含混鼻音。",
+      "source_ids": [
+        "joyce-fp",
+        "navarrete-franco-egypt-415"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-416-welt",
+      "lemma": "a weltall fellow, raumybult and abelboobied",
+      "kind": "wordplay",
+      "text": "Weltall 是寰宇，weltall 又近 well tall。raumybult 接德语空间声和 roomy built；胸部拟词存疑。",
+      "source_ids": [
+        "joyce-fp",
+        "duden-weltall-416",
+        "gordon-iii1-415-416-ondt"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-416-copper",
+      "lemma": "bynear saw altitudinous wee a schelling in kopfers",
+      "kind": "wordplay",
+      "text": "Gordon 以铜板叠成一先令释身量微小。altitudinous 撑高，wee 再缩，译文用「矮高」保冲突；旧译另加挣钱说，此处无相应动词。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-415-416-ondt"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-416-psyche",
+      "lemma": "sair sair sullemn and chairmanlooking when he was not making spaces in his psyche",
+      "kind": "wordplay",
+      "text": "庄肃声重复，spaces 近做脸；psyche 先有心灵义，Gordon 另连蝶翼普绪刻。保留心／眼和主席／副主席两组对举。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-415-416-ondt"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-416-ikey",
+      "lemma": "but, laus! when he wore making spaces on his ikey, he ware mouche mothst secred and muravyingly wisechairmanlooking.",
+      "kind": "wordplay",
+      "text": "laus 可听拉丁赞声及德语虱；mouche、mothst 带苍蝇和蛾音。muravyingly 让人联想蚁，也近 marvelously；wisechairmanlooking 可并听英明与 vice-chairman。",
+      "source_ids": [
+        "joyce-fp",
+        "duden-laus-416",
+        "gordon-iii1-415-416-ondt"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iii1-417-01": [
