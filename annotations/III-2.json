@@ -4075,6 +4075,347 @@
         "jjda-iii2-qad15-429"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "iii2-439-poof",
+      "lemma": "Poof! There's puff for ye, begor, and planxty of it",
+      "kind": "wordplay",
+      "text": "噗气、吹捧、乐曲一起冒出。planxty 拧入 plenty，也确有曲名用例。第15层 begorra，底本 begor。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-439-440-voices",
+        "itma-planxty-397",
+        "jjda-iii2-qad15-429",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-439-breadth",
+      "lemma": "all abound me breadth",
+      "kind": "sound",
+      "text": "abound 让 around 鼓大，breadth 擦到 breath。中文把宽和气塞在一起。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-439-440-voices",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-439-glor",
+      "lemma": "Glor galore and glory be!",
+      "kind": "sound",
+      "text": "三组 gl／g 抽改赞颂语，把光荣喊得过满。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-439-440-voices",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-439-lung",
+      "lemma": "As broad as its lung and as long as a line!",
+      "kind": "wordplay",
+      "text": "Gordon 读宽长同样的习语，lung 挤入肺，line 又像诗行。中文保持按宽长自夸。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-439-440-voices"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-439-vousdem",
+      "lemma": "The valiantine vaux of Venerable Val Vousdem.",
+      "kind": "allusion",
+      "text": "vaux 可听 voice，valiantine 擦过 Valentine。Gordon 联 Val Vousden；国家图书馆另存同名表演者朗诵集。正文保改形，不钉定个人。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-439-440-voices",
+        "nli-val-vousden-439"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-439-brass",
+      "lemma": "If my jaws must brass away like the due drops on my lay.",
+      "kind": "wordplay",
+      "text": "像 pass away 又响 brass，due／dew 叠到歌 lay 上。Gordon 旁听桶箍，中文保铜响与露滴。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-439-440-voices",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-439-invoice",
+      "lemma": "the topnoted delivery you'd expected be me invoice!",
+      "kind": "wordplay",
+      "text": "delivery 兼交货与发声。invoice 含 in voice，合并账单与高音，中文「声账单」留两层。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-439-440-voices",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-439-dunnohoo",
+      "lemma": "Theo Dunnohoo's warning from Daddy O'Dowd.",
+      "kind": "sound",
+      "text": "Dunnohoo 兼拟姓与不知道谁。warning 后马上问 Whoo，前人的声音谁在传仍疑。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-439-medium",
+      "lemma": "Whoo? What I'm wondering to myselfwhose for there's a strong tendency, to put it mildly, by making me the medium.",
+      "kind": "syntax",
+      "text": "开头问谁，接 myselfwhose 又问属于谁。后面借把人当灵媒续，语法故意岔开。草稿少夹语两边逗号。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-439-itchery",
+      "lemma": "spirts of itchery outching out",
+      "kind": "wordplay",
+      "text": "spirts 像喷射与 spirits，itchery 将痒、巫与欲缠住，outching 夹痛叫及往外喷。Gordon 接上桶板渗漏。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-439-440-voices",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-439-sludgehummer",
+      "lemma": "the sludgehummer's force in my hand",
+      "kind": "wordplay",
+      "text": "sledgehammer 因换音有泥浆与哼声，接木桶木工。Gordon 又听巫术文献《女巫之锤》，只作旁读。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-439-440-voices"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-439-darkens",
+      "lemma": "the darkens alone knows what'll who'll be saying of next.",
+      "kind": "syntax",
+      "text": "仿「天知道」，darkens 将暗凝成人，又让 what、who 同争发话位置。中文保迷问。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-439-register",
+      "lemma": "my upperotic rogister",
+      "kind": "wordplay",
+      "text": "声区 register 滑向 erotic，也像上层登册，会计、歌唱和情欲仍并行。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-439-perfect-leave",
+      "lemma": "Dear Sister, in perfect leave",
+      "kind": "allusion",
+      "text": "Gordon 在 leave／love 听《约翰一书》4:18 的 perfect love。正文连离别与爱，经文本身并无 leave。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-439-440-voices",
+        "kjv-1john-4-18-439"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-439-broker",
+      "lemma": "take a brokerly advice and keep it to yourself",
+      "kind": "wordplay",
+      "text": "经纪劝告竟只许私藏，建议像有价又免费，承接账单腔。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "gordon-iii2-439-440-voices"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-439-receptacles",
+      "lemma": "we, Jaun, first of our name here now make all receptacles of, free of price.",
+      "kind": "syntax",
+      "text": "以王号自称「我等若昂」，随后 of 像未说完就断到 free of price。Gordon 联餐前感谢所领之物；正文不加擅赠器具的情节。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-439-440-voices"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-439-tingle",
+      "lemma": "if they tingle you either say nothing or nod.",
+      "kind": "wordplay",
+      "text": "tingle 可指发麻也可指刺耳。Gordon 循上文 receptacles 推作耳朵，只列可读。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-439-440-voices",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-439-cheek",
+      "lemma": "No cheekacheek with chipperchapper, you and your last mashboy",
+      "kind": "sound",
+      "text": "cheek、chipper、chapper 贴脸也贴音。last mashboy 以前任相好处理，句中关系不加整齐。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-439-440-voices",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-439-pulpbox",
+      "lemma": "the padre in the pulpbox enumerating you his nostrums",
+      "kind": "wordplay",
+      "text": "讲坛 pulpit 走成匣子，似也藏告解间。nostrums 是兜售的灵方；Gordon 另听身体隐喻。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-439-440-voices",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-439-belave",
+      "lemma": "Be vacillant over those vigilant who would leave you to belave black on white.",
+      "kind": "wordplay",
+      "text": "vacillant 与 vigilant 对摇摆和警醒。belave 将 believe、lave 贴在白纸黑字上，正文兼信字和洗白。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-439-440-voices",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-439-hijiniks",
+      "lemma": "psychical hijiniks as well but fight shy of mugpunters",
+      "kind": "wordplay",
+      "text": "灵异或心灵游戏旁带 hijinks，mugpunters 可听傻赌客。第15层 hijinks，底本 hijiniks。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-439-bompyre",
+      "lemma": "an allassundrian bompyre that would suffragate Tome Plyfire or Zolfanerole",
+      "kind": "wordplay",
+      "text": "亚历山大声和轰鸣闯进火堆。Sandulescu 卷十106页以 suffocate 释 suffragate。Tome Plyfire 可读芬恩 Tom Playfair 变体；Zolfanerole 可旁听萨沃纳罗拉，馆藏判决只证史名与死刑。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-439-440-voices",
+        "jjda-iii2-l39qa-429",
+        "sandulescu-unenglish-416",
+        "nd-finn-tom-playfair-439",
+        "uffizi-savonarola-439"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-439-perousse",
+      "lemma": "Perousse instate your Weekly Standerd",
+      "kind": "wordplay",
+      "text": "Perousse 近 peruse，Gordon 又听 Larousse。instate 似 instead 又像隆重展示遗体；草稿 Weakly，底本 Weekly，报题保错音。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-439-440-voices",
+        "jjda-iii2-qad15-429",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-439-ethelred",
+      "lemma": "our verile organ that is ethelred by all pressdom.",
+      "kind": "wordplay",
+      "text": "机关报也作器官，verile 擦过 virile、verity。ethelred 能听读报、不觉准备，也近芬恩书题 Ethelred Preston。句跨439、440页。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-439-440-voices",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "nd-finn-tom-playfair-439"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-439-verilatest",
+      "lemma": "Apply your five wits to the four verilatest.",
+      "kind": "wordplay",
+      "text": "五智和四项相撞，Gordon 听报刊 very latest。附近说教也容四终末声，正文合「真末快讯」。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-439-440-voices",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-439-arsdiken",
+      "lemma": "The Arsdiken's An Traitey on Miracula or Viewed to Death by a Priest Hunter",
+      "kind": "wordplay",
+      "text": "Arsdiken 可同时听副主教名衔和粗话。拟书名从神迹题转猎教士，看死句可含谁猎谁的摇摆。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-439-440-voices",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-439-castlebar",
+      "lemma": "still first in the field despite the castle bar",
+      "kind": "allusion",
+      "text": "field 是场上也可战场，castle bar 可作城堡禁制或 Castlebar 地名。地方资料可核1798年战事，只作联想。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-439-440-voices",
+        "mayo-castlebar-440"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-439-archer",
+      "lemma": "William Archer's a rompan good cathalogue and he'll give you a riser on the route to our nazional labronry.",
+      "kind": "allusion",
+      "text": "耶鲁书信目录列 William Archer。手提册 cathalogue 有 Catholic 声，rompan 蹭 Rome。riser 是上一步，labronry 近 library。正文不假定名录确由此人所编。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-439-440-voices",
+        "yale-archer-440",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iii2-442-01": [
