@@ -7098,41 +7098,50 @@
       "id": "fw-iii2-446-01-n03",
       "lemma": "Saint Jamas Hanway",
       "kind": "allusion",
-      "text": "名号同 Gamp、lapidated 连写。旧注援引乔纳斯·汉威与撑伞史，尚无外证，不列生卒年或「最早」断言。",
+      "text": "国家肖像馆记 Jonas Hanway 是英格兰用伞的先驱。Gordon 经 McHugh 提醒本句拟祷文可对读〈喀耳刻〉伞下礼仪。Jamas 保拟圣名，石刑只属本句措辞。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "npg-hanway-449",
+        "gordon-iii2-449-450-night",
+        "jjda-iii2-l39qa-429"
       ],
-      "certainty": "uncertain"
+      "certainty": "proposal"
     },
     {
       "id": "fw-iii2-446-01-n04",
       "lemma": "Saint Grouseus",
       "kind": "culture",
-      "text": "圣徒状名字含 grouse，句中鸟类词不断。松鸡射猎季与八月十二日之说待核，原文未直接列历日。",
+      "text": "Grouseus 含 grouse 松鸡声，也仿圣徒名。Gordon 将吠声牵到猎季，底本只明说吠、戴胜与时辰。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "gordon-iii2-449-450-night",
+        "jjda-iii2-l39qa-429"
       ],
-      "certainty": "uncertain"
+      "certainty": "proposal"
     },
     {
       "id": "fw-iii2-446-01-n05",
       "lemma": "moor park",
       "kind": "allusion",
-      "text": "重复呼声夹在林间鸟鸣中。是否特指斯威夫特居所须外证，不以同形地名直接认定。",
+      "text": "林中重复的 Moor Park 据论文转引可听 more pork 鸣声，也可能指斯威夫特旧居。译文留音以容两读，不判定鸟种与地点。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "gjs-pipette-night-mail-449",
+        "gordon-iii2-449-450-night"
       ],
-      "certainty": "uncertain"
+      "certainty": "proposal"
     },
     {
       "id": "fw-iii2-446-01-n06",
       "lemma": "nocturnal goosemother",
       "kind": "wordplay",
-      "text": "goose 与 mother 连写，后句转到下金蛋。正文保留鹅妈妈；星宿天空母神的身分尚属推测。",
+      "text": "夜鹅妈妈跨页接新金雌蛋，须连读完句。她与鹅卵可呼应上一行卵状橄榄月，神话原型待核。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "gordon-iii2-449-450-night",
+        "jjda-iii2-qad15-429"
       ],
-      "certainty": "uncertain"
+      "certainty": "proposal"
     },
     {
       "id": "iii2-446-multipede",
@@ -8620,6 +8629,265 @@
         "gordon-iii2-448-449-nocturne"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "iii2-449-tin",
+      "lemma": "stay where I am, with my tinny of brownie's tea",
+      "kind": "wordplay",
+      "text": "tinny 铃响般叠 tin，器具可读小锡罐。brownie 兼棕色与民间小精灵声，未指定茶叶或铜壶。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "gordon-iii2-449-450-night"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-449-lapidated",
+      "lemma": "servant of Gamp, lapidated, and Jacobus a Pershawm, intercissous, for my thurifex",
+      "kind": "wordplay",
+      "text": "拟祷文叠挨石、截断、奉香。第15层写 Jacobus A’Pershawm，两个名字与死亡方式均未作传记事实。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "gordon-iii2-449-450-night",
+        "jjda-iii2-qad15-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-449-boozum",
+      "lemma": "Peter Roche, that frind of my boozum, leaning on my cubits",
+      "kind": "wordplay",
+      "text": "boozum 兼胸怀与酒，cubits 兼肘与长度。Peter Roche 保姓名，不指定传记人物。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "gordon-iii2-449-450-night"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-449-option",
+      "lemma": "by localoption in the birds' lodging",
+      "kind": "wordplay",
+      "text": "local option 是地方自选权，也可指决定禁酒。它接酒胸之后，鸟舍前仍保地方自选字样。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "gordon-iii2-449-450-night"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-449-dwealth",
+      "lemma": "I'll dreamt that I'll dwealth mid warblers' walls",
+      "kind": "wordplay",
+      "text": "时态拧接，dwealth 并闻 dwell 与 wealth。啭鸟与墙押头韵，正文以「住富」补。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "gordon-iii2-449-450-night"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-449-throstles",
+      "lemma": "when throstles and choughs to my sigh hiehied",
+      "kind": "sound",
+      "text": "歌鸫、山鸦接叹气，hiehied 重复赶奔声。未限定山鸦亚种。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "gordon-iii2-449-450-night"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-449-hares",
+      "lemma": "me hares standing up well and me longlugs dittoes",
+      "kind": "wordplay",
+      "text": "hares 与 hairs 近，竖起的又是长耳。野兔和人身警觉并存。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "gordon-iii2-449-450-night"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-449-fox-row",
+      "lemma": "a maurdering row, the fox! has broken at the coward sight",
+      "kind": "wordplay",
+      "text": "杀嚷与临见胆怯相接。第15层把狐狸插话放在括号，底本突作感叹。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "gordon-iii2-449-450-night",
+        "jjda-iii2-qad15-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-449-jewels",
+      "lemma": "beausome of the exhaling night, pinching stopandgo jewels",
+      "kind": "wordplay",
+      "text": "beausome 兼美与胸怀，夜在呼气。stop／go 可配红绿，正文保颜色拟想而不指天然宝石。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "gordon-iii2-449-450-night"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-449-wagger",
+      "lemma": "dimtop brilliants on the tip of my wagger",
+      "kind": "wordplay",
+      "text": "brilliants 可读钻光，wagger 可闻摆尾、舌或赌注。正文暂用摇梢。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "gordon-iii2-449-450-night"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-449-owl",
+      "lemma": "owledclock (fast cease to it!) has just gone twoohoo the hour",
+      "kind": "sound",
+      "text": "钟名并听老钟与鸮钟，twoohoo 兼两点与鸮鸣。第15层分写 owled clock。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "gordon-iii2-449-450-night",
+        "jjda-iii2-qad15-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-449-wind",
+      "lemma": "yen breezes zipping round by Drumsally do be devils to play fleurt.",
+      "kind": "wordplay",
+      "text": "兜转风声带风魔和 flirt，fleurt 又可闻 fleur。Drumsally 先留拟地名。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "gordon-iii2-449-450-night"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-449-horizon",
+      "lemma": "till heoll's hoerrisings, laughing lazy at the sheep's lightning",
+      "kind": "wordplay",
+      "text": "heoll 可听 hell 或日头，hoerrisings 拉近 horizon。羊与闪电原已同句，不改为普通曙光。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "gordon-iii2-449-450-night"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-449-snipers",
+      "lemma": "a widamost ear dreamily to the drummling of snipers",
+      "kind": "wordplay",
+      "text": "鼓隆卷着 drumlin 的地形声，snipers 又可能听出 snipe 沙锥。中文兼鸟与枪声。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "gordon-iii2-449-450-night"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-449-aerial",
+      "lemma": "the wireless harps of sweet old Aerial and the mails across the nightrives",
+      "kind": "wordplay",
+      "text": "Aerial 同时能闻空中天线与 Ariel。夜河上的邮件可听夜车或无线电。论文转引 Gilbert 据夜邮车读，无线读法另见 Gordon。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "gordon-iii2-449-450-night",
+        "gjs-pipette-night-mail-449"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-449-peepet",
+      "lemma": "(peepet! peepet!) and whippoor willy in the woody",
+      "kind": "sound",
+      "text": "论文列笔记的夜间汽笛与校样拟声。Cornell 可核 whip-poor-will 鸟名随鸣叫形塑；两份资料不能锁定本段声源。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "gjs-pipette-night-mail-449",
+        "cornell-whippoorwill-449"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-449-hippo",
+      "lemma": "as peacefed as a philopotamus",
+      "kind": "wordplay",
+      "text": "peacefed 说以和平喂饱，也近平静。philopotamus 用 philo- 改河马名，正文试保好和平与河马。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "gordon-iii2-449-450-night"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-449-frogs",
+      "lemma": "crekking jugs at the grenoulls",
+      "kind": "sound",
+      "text": "crekking 含嘎声，grenoulls 近法语 grenouilles，罐声与蛙鸣相答。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "gordon-iii2-449-450-night"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-449-belleeks",
+      "lemma": "leaving tealeaves for the trout and belleeks for the wary",
+      "kind": "wordplay",
+      "text": "茶底给鳟鱼，Belleek 可作瓷名，wary 也与器皿 ware 近声。保两种赠物。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "belleek-porcelain-449",
+        "gordon-iii2-449-450-night"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-449-scope",
+      "lemma": "my upfielded neviewscope the rugaby moon",
+      "kind": "wordplay",
+      "text": "upfielded 像举高视场，neviewscope 兼 night、view 与新视界，rugaby 又可闻 rugby 与摇篮歌。译文留镜、月与球。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "gordon-iii2-449-450-night"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-449-scrum",
+      "lemma": "cumuliously godrolling himself westasleep amuckst the cloudscrums",
+      "kind": "wordplay",
+      "text": "聚云如橄榄球争球，amidst 染 muck。月自滚、自睡，底本 godrolling，第15层作 goarolling。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "gordon-iii2-449-450-night",
+        "jjda-iii2-qad15-429"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iii2-450-01": [
@@ -8682,6 +8950,19 @@
         "joyce-fp"
       ],
       "certainty": "uncertain"
+    },
+    {
+      "id": "iii2-450-sheegg",
+      "lemma": "her new golden sheegg for me down under in the shy orient.",
+      "kind": "wordplay",
+      "text": "she-egg 与前文公鸡蛋、橄榄月对读。down under 可指底下，也带澳洲别称。东西方在跨页句中折返，地理仍未坐实。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "gordon-iii2-449-450-night",
+        "jjda-iii2-qad15-429"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iii2-455-01": [
