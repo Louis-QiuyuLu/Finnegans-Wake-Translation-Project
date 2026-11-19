@@ -6717,6 +6717,271 @@
         "loc-aesop-ant-grasshopper"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "iii1-423-mine",
+      "lemma": "it is partly my own, isn't it? and you may, ought and welcome",
+      "kind": "syntax",
+      "text": "partly 只认一份，回应前文追问。may、ought、welcome 连排，省去同一个动作，许可里又添催促。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-422-423-authorship",
+        "jjda-iii1-pdd15-421",
+        "jjda-iii1-l39pd-419"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-423-hat",
+      "lemma": "as his hunger got the bitter of him, a hearty bite out of the honeycomb of his Braham and Melosedible hat",
+      "kind": "wordplay",
+      "text": "got the bitter 扭转 got the better，与蜂巢甜味相冲。Gordon 另提「吃帽子」誓语。第15层把姓称与可吃分开写，刊文合成 Melosedible，译文把梅洛、蜜味和可食放在一顶帽上。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-422-423-authorship",
+        "jjda-iii1-pdd15-421",
+        "jjda-iii1-l39pd-419"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-423-triune",
+      "lemma": "tryone, tryon and triune",
+      "kind": "sound",
+      "text": "从试一个、试戴拐进三位一体，同一串 tr 音兼作叫卖与神学术语。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-422-423-authorship"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-423-wunkum",
+      "lemma": "Ann wunkum. Sure, I thunkum",
+      "kind": "sound",
+      "text": "Gordon 将 Ann wunkum 听作含满嘴再说 and welcome。中文把「欢迎」塞进一声「唔」，后接同样含混的「琢摸」。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-422-423-authorship"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-423-honorey",
+      "lemma": "honorey causes, through thelemontary channels long agum",
+      "kind": "wordplay",
+      "text": "honorey 撮合 honour 和 honey，可听荣誉头衔惯用语 honoris causa。thelemontary 同时挨近 elementary 与 alimentary，渠道又成消化道。agum 含 ago、gum，译文留在含混口吻。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-422-423-authorship",
+        "jjda-iii1-pdd15-421",
+        "jjda-iii1-l39pd-419"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-423-bees",
+      "lemma": "the Baden bees of Saint Dominoc's",
+      "kind": "allusion",
+      "text": "蜂承蜂巢与蜜誉。Gordon 把 Baden 联系古蜂化石，又提圣者引蜂传说。正文保留地名、圣名和夸古声，具体地方故事留待核实。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-422-423-authorship"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii1-423-nelson",
+      "lemma": "as commonpleas now to allus pueblows and bunkum as Nelson his trifulgurayous pillar",
+      "kind": "allusion",
+      "text": "都柏林萨克维尔街纳尔逊纪念柱可见馆藏街景。commonpleas 又碰民事法庭名，pueblows 近西语 pueblo，bunkum 是空话；trifulgurayous 带三数与闪光。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-422-423-authorship",
+        "ngi-nelson-pillar-422"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-423-knoll",
+      "lemma": "Beerman's bluff was what begun it, Old Knoll and his borrowing",
+      "kind": "structure",
+      "text": "Gordon 听见公园山丘及开篇 knock 声。草稿 barrowing 带土丘或手车声，刊文与底本作 borrowing，中文取借债并把丘留在人名里。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-422-423-authorship",
+        "jjda-iii1-pdd15-421",
+        "jjda-iii1-l39pd-419"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-423-veldt",
+      "lemma": "the liliens of the veldt, Nancy Nickies and Folletta Lajambe",
+      "kind": "wordplay",
+      "text": "草稿 lilies 给出百合，刊文 liliens 可在草原语境听成 lions。两人名依原形音译，Lajambe 兼见法语腿字 jambe。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-422-423-authorship",
+        "jjda-iii1-pdd15-421",
+        "jjda-iii1-l39pd-419"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-423-jack",
+      "lemma": "Then mem and hem and the jaquejack.",
+      "kind": "wordplay",
+      "text": "mem、hem 扭曲 me、him 一类代词。雅克与杰克挤成一名，可分别唤起 James、John。三项顺列，谁对应谁仍无定指。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-422-423-authorship"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-423-wucherer",
+      "lemma": "Wucherer and righting his name for him",
+      "kind": "wordplay",
+      "text": "德语 Wucherer 指放高利贷者，大小写也容它像姓名。righting 与 writing 同音，故译「写正」，保两读；谁教谁写名，句中未指实。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-422-423-authorship",
+        "duden-wucherer-422"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-423-bed",
+      "lemma": "after laying out his litterery bed, for two days she kept squealing down for noisy priors",
+      "kind": "wordplay",
+      "text": "litterery 连文字、散乱与一窝幼崽，bed 因而又像产床。Gordon 在 priors 里听见接生钳 pliers，字面仍留院长；分词 laying 的施事从略。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-422-423-authorship"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-423-shemish",
+      "lemma": "her jameymock farceson in Shemish",
+      "kind": "allusion",
+      "text": "Gordon 听见 James Macpherson。1762 年《Fingal》扉页称译自盖尔语。farce 和 son 仍在拼词内；Shemish 把谢姆写成一门话，也可牵闪族语。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-422-423-authorship",
+        "nls-macpherson-fingal-385"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-423-inca",
+      "lemma": "a mouther of the incas with a garcielasso",
+      "kind": "allusion",
+      "text": "mouther 在 mother 上添嘴。1605 年《La Florida del Inca》扉页见 Garcilasso 与印加自称，可证声形所近；此段的「印加口妈」另保口述色彩。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-422-423-authorship",
+        "loc-garcilaso-423"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-423-anonymous",
+      "lemma": "huw Ananymus pinched her tights",
+      "kind": "wordplay",
+      "text": "huw 近 how。Ananymus 外形像人名，又近 anonymous。tights 既可指紧身袜，也贴绷紧感。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-422-423-authorship"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-423-balt",
+      "lemma": "the Balt with the markshaire parawag and his loyal divorces, when he feraxiously shed ovas in Alemaney",
+      "kind": "wordplay",
+      "text": "Balt 可见波罗的海；markshaire 留标记与头发，parawag 挨近坏小子。loyal 与 divorces 互扯，ovas 留生卵。Alemaney 可听 Alemania，中文暂按拟名。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-422-423-authorship"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii1-423-clack",
+      "lemma": "tse tse, all the tell of the tud with the bourighevisien backclack",
+      "kind": "sound",
+      "text": "啧声在前，舌响收尾。tud 可碰 Tudor；bourighevisien 可挤进 bourgeois 与 Bolshevism 一类政治音，正文保叠音。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-422-423-authorship",
+        "jjda-iii1-pdd15-421",
+        "jjda-iii1-l39pd-419"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-423-bibber",
+      "lemma": "the cribibber like an ambitrickster, aspiring like the decan's",
+      "kind": "wordplay",
+      "text": "crib 可指抄袭，bibber 是饮者。Gordon 又听 crybaby。ambitrickster 把两手灵巧转成耍诈，aspiring 同时往吸气和求升伸展。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-422-423-authorship"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-423-sixth",
+      "lemma": "fast aslooped in the intrance to his polthronechair with his sixth finger between his catseye and the index",
+      "kind": "wordplay",
+      "text": "aslooped 留熟睡和套圈，intrance 近入口和恍惚，polthronechair 把懦夫 poltroon 塞上宝椅。Gordon 试读第六指为笔；猫眼可作弹珠，正文保留异象。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-422-423-authorship"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-423-byron",
+      "lemma": "his pillgrimace of Childe Horrid",
+      "kind": "allusion",
+      "text": "拜伦题名 Childe Harold’s Pilgrimage 与 Horrid、grimace 照面。第15层作 Child，刊文回到 Childe；中文让哈罗德和恶童同现。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-422-423-authorship",
+        "jjda-iii1-pdd15-421",
+        "jjda-iii1-l39pd-419",
+        "loc-byron-childe-harold-423"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-423-glossary",
+      "lemma": "engrossing to his ganderpan what the idioglossary he invented under hicks hyssop",
+      "kind": "wordplay",
+      "text": "engrossing 有誊清义，ganderpan 可兼鹅笔与鹅脑袋，idioglossary 拼私语和词汇表。hyssop 留植物与仪式声影。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-422-423-authorship",
+        "jjda-iii1-pdd15-421",
+        "jjda-iii1-l39pd-419"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-423-imitator",
+      "lemma": "Hock! Ickick gav him that toock, imitator!",
+      "kind": "sound",
+      "text": "Gordon 把此处还原为「那也是我给他的」，接转述与抄袭争执。稿层保留 gave，刊文转 gav；Ickick 也能听见德语 ich 与踢击。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-422-423-authorship",
+        "jjda-iii1-pdd15-421",
+        "jjda-iii1-l39pd-419"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iii1-425-01": [
