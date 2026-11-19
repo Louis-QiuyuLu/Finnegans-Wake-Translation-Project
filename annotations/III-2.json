@@ -7215,6 +7215,323 @@
         "jjda-iii2-l39qa-429"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "iii2-446-survive",
+      "lemma": "How I shall, should I survive",
+      "kind": "sound",
+      "text": "shall、should、survive 连转，叠承诺与存活假设。后文远行、归来兼具从军与情书口吻。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-446-vow",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-446-umi",
+      "lemma": "uniter of U.M.I. hearts",
+      "kind": "wordplay",
+      "text": "合心者像受请托的结合者。U.M.I. 与后文 I.R.U. 成对，Gordon 试听 you am I，译文留字母。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-446-vow"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-446-hands",
+      "lemma": "replacing mig wandering handsup in yawers so yeager for mitch",
+      "kind": "wordplay",
+      "text": "mig、yawers 使 my、yours 走音，yaw 又可说航向摇摆。mitch 可近偷溜，谁想偷溜暂未定。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-446-vow",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-446-chicks",
+      "lemma": "the two pure chicks of your comely plumpchake",
+      "kind": "wordplay",
+      "text": "chicks 兼小雏、cheeks；plumpchake 圆鼓而部位未定，正文保「雏颊」，注留脸与臀两读。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-446-vow"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-446-sugar",
+      "lemma": "zuccherikissings",
+      "kind": "wordplay",
+      "text": "糖词近意大利语 zucchero，与 kissings 黏合。正文叠糖保音。",
+      "source_ids": [
+        "joyce-fp",
+        "treccani-zucchero-446",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-446-gong",
+      "lemma": "hong, kong, and so gong",
+      "kind": "sound",
+      "text": "钟锣拟声同时映出 Hong Kong 拼合，尾词还贴 so long 的送别音。未把地名写进旅程。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-446-vow",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-446-ivfry",
+      "lemma": "the bats out of the ivfry one of those puggy mornings",
+      "kind": "wordplay",
+      "text": "ivfry 可听 ivy 与 belfry，蝙蝠随锣响。第15层用 muggy，底本作 puggy；中文保闷与哼声。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-446-vow",
+        "jjda-iii2-qad15-429",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-446-rantin",
+      "lemma": "by my rantandog and daddyoak",
+      "kind": "allusion",
+      "text": "《The Rantin Dog the Daddie O’t》反复唤到孩子父亲。此处将两段咏唱扭成起誓，还带 dog 与 oak。",
+      "source_ids": [
+        "joyce-fp",
+        "nls-burns-rantin-446",
+        "gordon-iii2-446-vow"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-446-coming",
+      "lemma": "I will, become come coming",
+      "kind": "sound",
+      "text": "become 不断崩回 come；说归来，也留情色语感，正文保期期复沓。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-446-vow",
+        "jjda-iii2-qad15-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-446-waters",
+      "lemma": "the mingling of our meeting waters, wish to wisher",
+      "kind": "wordplay",
+      "text": "水汇与情愿相叠。wish to wisher 以相近的声部来回应和。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-446-vow"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-446-mountains",
+      "lemma": "like massive mountains to part no more",
+      "kind": "structure",
+      "text": "山并在一起，承接水汇及相聚誓。Gordon 接爱尔兰谚语，底本仍写 part，不调成 meet。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-446-vow",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-446-rainkiss",
+      "lemma": "ouryour soft accord, rainkiss on me back",
+      "kind": "wordplay",
+      "text": "our 与 your 缀成 ouryour。rainkiss 把吻写作落雨，背部仍在。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-446-vow",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-446-arms",
+      "lemma": "for full marks with shouldered arms",
+      "kind": "wordplay",
+      "text": "满分和上肩枪同列，marks 可兼记号。正文留操练口气。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-446-vow"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-446-iru",
+      "lemma": "in that united I.R.U. stade",
+      "kind": "wordplay",
+      "text": "stade 可兼 state、场地，I.R.U. 亦和 U.M.I. 对举。第15层作 state，正文保字母及赛场意味。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-446-vow",
+        "jjda-iii2-qad15-429",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-446-touf",
+      "lemma": "when I come (touf! touf!) wildflier's fox",
+      "kind": "sound",
+      "text": "两声吐气接快速归返，wildflier 同时含野与飞。狐保在隐喻中，不定实际坐骑。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-446-vow"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-446-greengeese",
+      "lemma": "into my own greengeese again",
+      "kind": "wordplay",
+      "text": "自家、返回、绿鹅三者并存。第15层分写 green geese。正文不指定故乡坐标。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-qad15-429",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-446-smugs",
+      "lemma": "swap sweetened smugs, six of one for half a dozen of the other",
+      "kind": "wordplay",
+      "text": "六个和半打相抵，交换偷亲也像讨价。Gordon 联到《画像》开篇 smugging，互文仍暂拟。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-446-vow"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-446-derby",
+      "lemma": "they'll bet we're the cuckoo derby",
+      "kind": "wordplay",
+      "text": "赌与 derby 把两人也说作赛局，cuckoo 布谷还可能有痴狂声；未认定确有该赛事。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-446-vow",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-446-cherries",
+      "lemma": "when cherries next come back to Ealing",
+      "kind": "structure",
+      "text": "樱桃回到伊灵，与人归来套在一起。原文只说樱桃，未另写花开。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-446-vow",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-446-musted",
+      "lemma": "as come they must, as they musted in their past",
+      "kind": "sound",
+      "text": "must 反复，又扭出过去式，并可听成 musty，中文补陈霉感。Gordon 另举莎剧声影。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-446-vow",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-446-season",
+      "lemma": "as they must for my pressing season",
+      "kind": "wordplay",
+      "text": "pressing 有迫切或挤压，season 保时节并牵樱桃。译文用「紧赶的榨季」容二义。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-446-vow"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-446-chirry",
+      "lemma": "as hereinafter must they chirrywill immediately suant on my",
+      "kind": "wordplay",
+      "text": "hereinafter 像契约措辞，chirrywill 命令里带樱桃，suant 可听 pursuant。复沓之后才落到平安归返。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-446-vow",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-446-bliss",
+      "lemma": "safe return to ignorance and bliss",
+      "kind": "wordplay",
+      "text": "归到无知与福气，两项并列，可听出 ignorance is bliss 的拆转。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-446-coppal",
+      "lemma": "in my horseless Coppal Poor",
+      "kind": "wordplay",
+      "text": "horseless 与 Coppal 的马声冲撞。Ó Dónaill 词典核 capall 的马义；正文保拟名与无马，未指定车型。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-446-vow",
+        "teanglann-capall-446"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-446-suirnore",
+      "lemma": "through suirland and noreland",
+      "kind": "wordplay",
+      "text": "地名库有 Suir、Nore 两条河；拟地名又近南地、北地。水名可证，实际归程仍待核。",
+      "source_ids": [
+        "joyce-fp",
+        "logainm-suir-nore-446",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-446-counties",
+      "lemma": "kings country and queens",
+      "kind": "wordplay",
+      "text": "Offaly 县档案说明 King’s County 与 Queen’s County 分别为 Offaly、Laois 旧名。底本用 country 并省后词，正文保「乡」及末字悬空。",
+      "source_ids": [
+        "joyce-fp",
+        "offaly-king-queen-446",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-446-knowme",
+      "lemma": "my ropes of pearls for gamey girls the way ye'll hardly. Knowme.",
+      "kind": "sound",
+      "text": "rope 使珍珠成粗索，girls 与 pearls 押声，gamey 可带胆大或野味。末尾句点横劈 hardly 与 Knowme，中文也在认出之前断开。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iii2-450-01": [
