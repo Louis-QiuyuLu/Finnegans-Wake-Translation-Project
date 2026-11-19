@@ -2393,6 +2393,380 @@
         "jjda-iii2-l39qa-429"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "iii2-436-paunchon",
+      "lemma": "acquire a paunchon",
+      "kind": "wordplay",
+      "text": "paunchon 近 penchant，又拖出肚腹声。Gordon 读作故作讲究的腔调，正文以偏嗜带出癖好。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-435-436-curfew"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-436-fagbutt",
+      "lemma": "that alltoocommon fagbutt habit",
+      "kind": "wordplay",
+      "text": "fagbutt 是烟头，三个词连紧又像讥人。Gordon 旁联《尤利西斯》「欧迈俄斯」，此处先保烟头。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-435-436-curfew"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-436-hallways",
+      "lemma": "the braces of couples in Mr Tunnelly's hallways (smash it)",
+      "kind": "wordplay",
+      "text": "braces 与 couples 都数成双成对；Tunnelly 让姓氏像隧道。砸掉它可指坏习气，也可跌出整句。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "gordon-iii2-435-436-curfew"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-436-wriggling",
+      "lemma": "wriggling with lowcusses and cockchafers and vamps and rodants",
+      "kind": "wordplay",
+      "text": "人虫混列。Gordon 将 lowcusses 读作受咒的下流人，cockchafers 兼金龟子与身体双关。vamps 与 rodants 也留两边响。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-435-436-curfew"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-436-indecency",
+      "lemma": "interstipital indecency as between twineties and tapegarters",
+      "kind": "wordplay",
+      "text": "夹缝式拟罪名，twineties 近 twenties，又缠入 twin 与 twine；贴着袜带未必只说年龄。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "gordon-iii2-435-436-curfew"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-436-fingerpats",
+      "lemma": "fingerpats on fondlepets",
+      "kind": "sound",
+      "text": "finger、fondle 扣指触与抚弄，pats、pets 换元音复拍。正文留指拍与亲昵。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-436-couvrefeu",
+      "lemma": "under the couvrefeu act",
+      "kind": "allusion",
+      "text": "法语 couvre-feu 指熄灯信号或宵禁。act 转成法条腔；Gordon 另联已婚妇女财产受制旧例，此处未定某项法规。",
+      "source_ids": [
+        "joyce-fp",
+        "tlf-couvre-feu-436",
+        "gordon-iii2-435-436-curfew"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-436-wedge",
+      "lemma": "It's the thin end; wedge your steps!",
+      "kind": "wordplay",
+      "text": "thin end 牵出楔尖，也像劝人堵住坏习气开端。Gordon 兼听楔跟鞋。底本分号、叹号，第15层用逗号、句号。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-435-436-curfew"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-436-hoyden",
+      "lemma": "ramping through a whole suite of smokeless husbands",
+      "kind": "wordplay",
+      "text": "suite 可听一套也可听房间，ramping 擦过 romping。第15层作 vamping；两种稿形都牵动前列 vamps。丈夫并无明确人数。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-435-436-curfew"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-436-count",
+      "lemma": "Three minutes I'm counting you. Woooooon. No triching now!",
+      "kind": "sound",
+      "text": "限时与报一数叠在一起。一的拖腔近哀鸣，triching 近 tricking。第15层的叹号在底本改作句号。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-436-ladra",
+      "lemma": "Ragazza ladra!",
+      "kind": "wordplay",
+      "text": "意大利语姑娘、女贼并叫，-azza、-adra 押口。中文压作三字喝骂。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-436-apples",
+      "lemma": "smuggling his madam's apples up?",
+      "kind": "wordplay",
+      "text": "明有太太的苹果和向上偷塞，语境挑逗。Gordon 联偷摸与后文，旧译添禁果与窟穴，正文收回。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-435-436-curfew"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-436-begor",
+      "lemma": "Gee wedge! Begor, I like the way they're half cooked.",
+      "kind": "sound",
+      "text": "wedge 接前楔子，Begor 是爱尔兰口头惊语。苹果半熟忽转喜爱，后句剥烤接响。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "gordon-iii2-435-436-curfew"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-436-kissing",
+      "lemma": "that laney feeling for kosenkissing disgenically",
+      "kind": "wordplay",
+      "text": "laney 有窄巷声，kosenkissing 叠亲吻。disgenically 借生育、劣生话语转入添丁拟名。第15层作 dysgenically。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-436-peg",
+      "lemma": "Population Peg on a hint or twim",
+      "kind": "wordplay",
+      "text": "添丁佩格与诱惑汤姆构成双名；hint or twim 拐过 one or two、twin。第15层作 twin，底本保 twim。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-436-nursemagd",
+      "lemma": "atkings questions in barely and snakking svarewords like a nursemagd",
+      "kind": "wordplay",
+      "text": "问话近 asking，却添拟姓声；barely 可听 barley，snakking 又像说话或嚼。Gordon 并听奶工与粗话。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-435-436-curfew",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-436-menawar",
+      "lemma": "While there's men-a'war on the say there'll be loves-o'women on the do.",
+      "kind": "sound",
+      "text": "兵船入海，女人之爱接岸上动作。Gordon 兼听 sea／say、say／do 及 a／o 对音。JJDA 1939 文本此处写 o，工程底本留 a。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-435-436-curfew",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-436-cistern",
+      "lemma": "Love through the usual channels, cisternbrothelly",
+      "kind": "wordplay",
+      "text": "水槽、妓院与 sister and brother 三声搅在一起。Gordon 指同一处听似兄妹也像出入妓院，正文用短迭句铺开。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-435-436-curfew"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-436-neat",
+      "lemma": "taken neat in the generable way upon retiring to roost",
+      "kind": "wordplay",
+      "text": "neat 还是酒不掺水。generable 擦过 generally 又近生养，roost 将上床说作鸡鸟回窝。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-435-436-curfew"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-436-apposite",
+      "lemma": "a husband-in-law or other respectable relative of an apposite sex",
+      "kind": "wordplay",
+      "text": "丈夫加姻亲后缀；apposite 是合宜，又抵近 opposite。译取「正对路」，保训导腔。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "gordon-iii2-435-436-curfew"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-436-foresmellt",
+      "lemma": "love that leads by the nose as I foresmellt",
+      "kind": "wordplay",
+      "text": "牵鼻原是受支配，foresmellt 将预见折成预闻；canalised 则把规矩拉回水渠。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-435-436-curfew",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-436-slugger",
+      "lemma": "suspiciously if he has a slugger's liver",
+      "kind": "wordplay",
+      "text": "suspiciously 替进 especially 一类期待，slugger 将 sluggish liver 变作拳手懒肝。这里只释拟医学腔。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-435-436-curfew"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-436-lessions",
+      "lemma": "after the lessions of experience",
+      "kind": "wordplay",
+      "text": "经验教训 lessons 添伤痕 lesions。正文同写教训及疤，接下句灵感。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-435-436-curfew",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-436-prurities",
+      "lemma": "fetid spirits is the thief of prurities",
+      "kind": "wordplay",
+      "text": "酒精 spirits 和馊臭相接；prurities 可听 purity 与 prurience，贞洁与欲念同遭偷。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-435-436-curfew"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-436-twenty-rod",
+      "lemma": "twenty rod cherrywhisks",
+      "kind": "wordplay",
+      "text": "保二十与竿，cherrywhisks 混樱桃、威士忌与搅拌声。Gordon 提杆／锥细胞互响，译句未加定量酒谱。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-435-436-curfew",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-436-pubs",
+      "lemma": "At the Cat and Coney or the Spotted Dog. And at 2bis Lot's Road.",
+      "kind": "culture",
+      "text": "两处酒馆式招牌加一门牌；bis 指同号附号。草稿把五月月亮插在此处，底本移到周日算账以后。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-436-tight",
+      "lemma": "When parties get tight for each other they lose all respect together.",
+      "kind": "wordplay",
+      "text": "tight 既醉又贴紧，together 反扣上半。正文把喝紧和贴紧并排。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-435-436-curfew"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-436-drab",
+      "lemma": "the stench of her fizzle and the glib of her gab",
+      "kind": "sound",
+      "text": "臭气与口舌对拍，fizzle 还擦过脸与放气声。后文 Dublin drab、draggletail 咬住 d，落在拖污裙尾。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-435-436-curfew"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-436-sumday",
+      "lemma": "each bally sorraday night every billing sumday morning",
+      "kind": "wordplay",
+      "text": "Saturday 与 sorrow，Sunday 与 sum、bill 互换。周六欠账周日清算，翌日才偿。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-435-436-curfew",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-436-navan",
+      "lemma": "We won't meeth in Navan till you try to give the Kellsfrieclub the goby.",
+      "kind": "wordplay",
+      "text": "郡议会列 Kells、Navan 同在 Meath。meeth 叠 meet 与郡名；底本 frie，草稿 fire。保火字，不给团体指定史实。",
+      "source_ids": [
+        "joyce-fp",
+        "meath-districts-436",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-436-hull",
+      "lemma": "Hill or hollow, Hull or Hague!",
+      "kind": "sound",
+      "text": "两组处境和地名叠 h；山丘、山坳接赫尔、海牙。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-436-wedding",
+      "lemma": "your wedding driving home from your wake.",
+      "kind": "allusion",
+      "text": "婚礼、驾车与自家守灵席挤成反常画面，driving 的牵连仍可摇摆。Gordon 旁联布莱克《伦敦》末句婚礼灵车，原诗可核这一意象。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-435-436-curfew",
+        "blake-london-436"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iii2-438-01": [
