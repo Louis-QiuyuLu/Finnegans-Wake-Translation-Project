@@ -8943,21 +8943,27 @@
     },
     {
       "id": "fw-iii2-450-01-n05",
-      "lemma": "doxologers",
+      "lemma": "the young gloria's gang voices the old doxologers",
       "kind": "wordplay",
-      "text": "紧接 young gloria’s gang voices，确有年轻合唱与老声部的对应。占星者语源未核，不将天国长者身分坐实。",
+      "text": "Gloria 与 doxology 都有颂荣声；voices 让年轻班替旧颂唱人发声。正文不增定长者身份。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-454-455-reply"
       ],
       "certainty": "uncertain"
     },
     {
       "id": "fw-iii2-450-01-n06",
-      "lemma": "scorchhouse",
+      "lemma": "our snug eternal retribution's reward (the scorchhouse)",
       "kind": "wordplay",
-      "text": "置于 eternal retribution’s reward 后的括号中，scorch 可试听灼烧。教堂、法庭复合链尚待外证，正文仅保留焦灼惩戒语气。",
+      "text": "Gordon 读到都柏林酒馆 Scotch House，又保 scorch 的烧灼。snug 可作舒适处，也能通向酒馆小间；正文用「舒舒服服」对「灼屋」，酒馆仍是可疑联想。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-454-455-reply"
       ],
       "certainty": "uncertain"
     },
@@ -11222,6 +11228,136 @@
         "gordon-iii2-454-laugh-turn"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "iii2-454-apparting",
+      "lemma": "A word apparting and shall the heart's tone be silent.",
+      "kind": "wordplay",
+      "text": "apparting 近 a parting，又带 apart 的分离；heart’s tone 可合听成 hearthstone，接453.21炉旁的留座。英文虽有问句语序，却以句号收，正文也留下。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-454-455-reply"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-454-beseal",
+      "lemma": "Engagements, I'll beseal you! Fare thee well, fairy well!",
+      "kind": "wordplay",
+      "text": "Engagements 可读婚约与约会，beseal 可听加封或 be seeing you。fairy 把再见唱回精灵声；正文用「别得仙灵」，既应告别，又保突兀。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-454-455-reply"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-454-sorellies",
+      "lemma": "All I can tell you is this, my sorellies.",
+      "kind": "sound",
+      "text": "sorellies 可近意大利语 sorelle（姊妹），又挤进 sore 的苦声；「苦亲妹」保住呼唤与苦声。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-454-layers",
+      "lemma": "prayers in layers all the thumping time, begor",
+      "kind": "sound",
+      "text": "prayers 与 layers 押韵，祷声叠层；thumping 一面拍打，一面加强语气。begor 另作口头誓词。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-454-455-reply"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-454-suburrs",
+      "lemma": "in the suburrs of the heavenly gardens",
+      "kind": "wordplay",
+      "text": "suburrs 近 suburbs，双 r 也容 burr 的粗刺声，前文453.16才有栗蓬 burrs。正文保天园外郊。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-454-derby",
+      "lemma": "once we shall have passed, after surceases, all serene through neck and necklike Derby and June",
+      "kind": "wordplay",
+      "text": "passed 可指渡过去或过世。neck and neck 近齐头并驰，配 Derby 可听出赛马，也近成对的 Darby and Joan。Gordon 又联《尤利西斯》〈太阳神的牛〉病名 Derbyshire neck。第15层移 snug 到 all serene 后，正文照底本放到奖赏处。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-454-455-reply",
+        "ulysses-oxen-derby-neck-454"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-454-shunt",
+      "lemma": "Shunt us! shunt us! shunt us!",
+      "kind": "allusion",
+      "text": "调车口令三叠。Gordon 联系《荒原》末行三次 Shantih；可比声形与位置。随后 be parked，又把移车接到停住。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-454-455-reply",
+        "uvalib-eliot-shantih-454"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-454-felixed",
+      "lemma": "If you want to be felixed come and be parked. Sacred ease there!",
+      "kind": "wordplay",
+      "text": "felixed 可听拉丁语 felix（有福），也像 Felix 名号或 fixed 的变形。parked 续调车。Gordon 从 Sacred ease 听出 Socrates；正文保「圣安」，人名仍待考。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-454-455-reply"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-454-seanad",
+      "lemma": "The seanad and pobbel queue's remainder.",
+      "kind": "wordplay",
+      "text": "爱尔兰国会导读可核 Seanad 即参议院。pobbel queue 可读庶民队列，连 seanad 又可能带罗马元老院及民众称式。第15层写大写 Seanad 和连写 pobbelqueue。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "oireachtas-seanad-guide-454"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-454-seekit",
+      "lemma": "To it, to it! Seekit headup!",
+      "kind": "sound",
+      "text": "正文连写催行、寻它与抬头。Gordon 从末句另听德语政治口号；在这里仅落脚为声形假设。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-454-455-reply"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iii2-455-01": [
@@ -11247,11 +11383,14 @@
     },
     {
       "id": "fw-iii2-455-01-n03",
-      "lemma": "Toussaint's wakeswalks",
+      "lemma": "the fulldress Toussaint's wakeswalks",
       "kind": "allusion",
-      "text": "wakes 与 walks 合成，句中有盛装巡行。法语诸圣节及具体宗教民俗的对应待核，不凭原文确认礼仪史。",
+      "text": "Toussaint 是法国诸圣节的称呼，也像杜桑·卢维杜尔名。Gordon 从 wakeswalks 听出守灵步行和 cakewalk 舞步；正文并用「诸圣守灵步舞」，不把两种身份和节俗坐实。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-454-455-reply"
       ],
       "certainty": "uncertain"
     },
@@ -11284,6 +11423,72 @@
         "joyce-fp"
       ],
       "certainty": "uncertain"
+    },
+    {
+      "id": "iii2-455-cohort",
+      "lemma": "hurricanes in our Cohortyard, no cupahurling nor apuckalips",
+      "kind": "wordplay",
+      "text": "hurricanes 承上页 homemade。Cohortyard 在 courtyard 内塞进 cohort（队列、兵团）；cupahurling 同带扔杯与爱尔兰球戏，apuckalips 让 apocaly(p)se 粘上 puck 的球类声。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-454-455-reply"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-455-puncheon",
+      "lemma": "nor no puncheon jodelling nor no nothing.",
+      "kind": "wordplay",
+      "text": "puncheon 可读酒桶，连 jodelling 又近 Punch and Judy；反复 nor no 将否定叠得快要翻面。正文保「桶嗓朱蒂调」和「更不是什么也没有」。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-454-455-reply"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-455-byrns",
+      "lemma": "With the Byrns which is far better and eve for ever your idle be.",
+      "kind": "allusion",
+      "text": "《腓立比书》1:23 写离世与基督同在好得多，本句也用同在和好得多相连。Byrns 仍作拟姓，Gordon 另怀疑 Tyburn 和 Byron。eve 与 ever 相撞，idle 近 idol，译「夏娃永永远远作你的闲偶」。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-454-455-reply",
+        "philippians-1-23-usccb-455"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-455-bustle",
+      "lemma": "You will hardly reconnoitre the old wife in the new bustle and the farmer shinner in his latterday paint.",
+      "kind": "wordplay",
+      "text": "第15层作 reconnaitre，底本 reconnoitre 兼侦察。bustle 可指裙撑或忙乱；farmer shinner 也近 former sinner，后接末日般的新涂层，正文留下「旧农人闪罪汉」。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-454-455-reply"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-455-horrus",
+      "lemma": "experdition after a bail motion from the chamber of horrus.",
+      "kind": "wordplay",
+      "text": "experdition 近 expedition，又可拆 ex 与 perdition。保释动议接脱劫，但未写谁表决。horrus 在恐怖厅之中也带 Horus 的声形，正文写作霍鲁斯恐厄厅。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-454-455-reply"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iii2-460-01": [
