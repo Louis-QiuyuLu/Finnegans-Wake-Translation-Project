@@ -4416,6 +4416,375 @@
         "jjda-iii2-l39qa-429"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "iii2-440-denti",
+      "lemma": "Through Hell with the Papes (mostly boys) by the divine comic Denti Alligator",
+      "kind": "allusion",
+      "text": "神喜剧家与地狱并列，容易听但丁。Denti 还带齿，Papes 近教宗、教徒。mostly boys 可读对象，又对得上芬恩书题。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-440-books",
+        "nd-finn-tom-playfair-439",
+        "princeton-dante-440"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-440-index",
+      "lemma": "exsponging your index",
+      "kind": "wordplay",
+      "text": "expunge 擦抹挤入 sponge 海绵。index 可为书目或禁书目录；第15层存 exspoarging／exsponging。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-440-quire",
+      "lemma": "a quip in a quire arisus aream",
+      "kind": "sound",
+      "text": "quip／quire 同起声，后半把笑和一令纸叠放。Gordon 读纸越多仍少笑话。保帖、令，不硬换成页数。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-440-books",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-440-bastardtitle",
+      "lemma": "from bastardtitle to fatherjohnson",
+      "kind": "wordplay",
+      "text": "bastard title 可作简题页，字面又是私生子。fatherjohnson 接神父，装帧和亲属路程可并读。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-440-pious",
+      "lemma": "Swear aloud by pious fiction",
+      "kind": "wordplay",
+      "text": "按虔诚书起誓，fiction 又明说虚构。Gordon 旁听 pious fraud。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-440-books"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-440-lentil",
+      "lemma": "Lentil Lore by Carnival Cullen",
+      "kind": "wordplay",
+      "text": "Lentil 同时触发 Lent，Carnival 又把狂欢放在斋期前。正文留豆、经与狂欢。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-440-books",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-440-percy",
+      "lemma": "Percy Wynns of our S. J. Finn's",
+      "kind": "allusion",
+      "text": "芬恩卷首列 Percy Wynn，底本多出 s；S. J. 交代耶稣会。其他姓名联想暂留。",
+      "source_ids": [
+        "joyce-fp",
+        "nd-finn-tom-playfair-439",
+        "gordon-iii2-440-books",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-440-pease",
+      "lemma": "Pease in Plenty by the Curer of Wars",
+      "kind": "wordplay",
+      "text": "pease 说豌豆也像 peace，与疗战者相扣。正文兼写豆与太平。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-440-books",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-440-censered",
+      "lemma": "licensed and censered",
+      "kind": "wordplay",
+      "text": "许可证旁响 censor 和 censer，中文写熏香、审香。并无实在批文可核。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-440-books",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-440-prelates",
+      "lemma": "Their Graces of Linzen and Petitbois, bishops of Hibernites",
+      "kind": "wordplay",
+      "text": "拟名可听扁豆与 petits pois 小豌豆，又像地望。不指实在的两位主教。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-440-books",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-440-licet",
+      "lemma": "licet ut lebanus, for expansion on the promises",
+      "kind": "allusion",
+      "text": "licet 带许可，lebanus 可照黎巴嫩。武加大《诗篇》91:13 有黎巴嫩香柏繁茂，措辞有别。promises 又挨 premises，像店内告示。",
+      "source_ids": [
+        "joyce-fp",
+        "vulgate-ps91-440",
+        "gordon-iii2-440-books",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-440-luckiest",
+      "lemma": "the two best sells on the market this luckiest year",
+      "kind": "wordplay",
+      "text": "原句列三项却说两本。this luckiest year 近旧书目所列 His Luckiest Year。不替原句归并书目。",
+      "source_ids": [
+        "joyce-fp",
+        "loc-finn-luckiest-440",
+        "jjda-iii2-qad15-429",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-440-gills",
+      "lemma": "set up by Gill the father, put out by Gill the son and circulating disimally at Gillydehooly's Cost.",
+      "kind": "wordplay",
+      "text": "依次排印、刊行、流通。吉尔传记核父子商号，Gillydehooly 仍为拟名。Cost 可指支出。",
+      "source_ids": [
+        "joyce-fp",
+        "dib-gill-440",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-440-horse-authors",
+      "lemma": "Mrs Trot, senior, and Manoel Canter, junior, and Loper de Figas,",
+      "kind": "wordplay",
+      "text": "trot、canter、lope 并列马步，Canter、Loper 又像康德及洛佩·德·维加。正文保拟名与步态。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-440-books",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-440-nates",
+      "lemma": "nates maximum",
+      "kind": "wordplay",
+      "text": "nates 可读臀部，maximum 仿拉丁夸大，词尾故作不合。中文保突兀一拍。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-440-liddlelambe",
+      "lemma": "Mary Liddlelambe's flitsy tales",
+      "kind": "allusion",
+      "text": "Hale 校歌集载玛丽小羊诗。拟名变小羊为讲故事的人，flitsy 又轻又飘。",
+      "source_ids": [
+        "joyce-fp",
+        "rpo-hale-marys-lamb-440",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-440-scentaminted",
+      "lemma": "espicially with the scentaminted sauce",
+      "kind": "sound",
+      "text": "scent 与 mint 混进酱料，又可听 sentimental。薄荷在段末回响。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-440-sifted",
+      "lemma": "Sifted science will do your arts good.",
+      "kind": "wordplay",
+      "text": "筛料挤进科学，所益的是 arts。译文保筛与艺，接上句酱料。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-440-former",
+      "lemma": "Egg Laid by Former Cock",
+      "kind": "wordplay",
+      "text": "Former 可听 Farmer，又明写原先的公鸡。Gordon 联食谱，译文保公鸡下蛋。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-440-books"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-440-flageolettes",
+      "lemma": "With Flageolettes in Send Fanciesland",
+      "kind": "wordplay",
+      "text": "名字能听同名短笛和豆类。Gordon 又联圣方济各与抽打声。正文写豆笛，具体读物未定。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-440-books",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-440-chiefly",
+      "lemma": "Chiefly girls.",
+      "kind": "structure",
+      "text": "接前面的 mostly boys。第15层标增补，也可听作芬恩同名近题的性别反拨。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "nd-finn-tom-playfair-439"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-440-saucerdotes",
+      "lemma": "sacramental tea into the long lives of our saints and saucerdotes",
+      "kind": "wordplay",
+      "text": "茶碟插入司铎名，下午茶与圣餐相换。长传随后剪短。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-440-books",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-440-bittermint",
+      "lemma": "instructual primers by those in authority for the bittermint of your soughts",
+      "kind": "wordplay",
+      "text": "bittermint 翻动 betterment 与苦薄荷，soughts 接所求与思想。苦味回扣前文薄荷酱。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-440-books",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-440-forfet",
+      "lemma": "Forfet not the palsied.",
+      "kind": "wordplay",
+      "text": "Forfet 挨 forget 也近 forfeit。palsied 可写颤抖或瘫痪，病因未定。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-440-balmoil",
+      "lemma": "Contrabally and send some balmoil for the schizmatics.",
+      "kind": "wordplay",
+      "text": "点火之后送膏油。Gordon 兼听分裂教派与哮喘者，Contrabally 留拟名。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-440-books",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-440-hemd",
+      "lemma": "A hemd in need is aye a friendly deed.",
+      "kind": "wordplay",
+      "text": "荷兰语 hemd 指衣衫，Gordon 又听 helping hand。中文并写援手与递衫。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-440-books",
+        "dbnl-weiland-hemd-440"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-440-powder",
+      "lemma": "Remember, maid, thou dust art powder but Cinderella thou must return",
+      "kind": "allusion",
+      "text": "圣灰礼记人是尘、归于尘。这里尘成妆粉，归处变灰姑娘，礼文和童话相接。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-440-books",
+        "vatican-ashes-436"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-440-ruby",
+      "lemma": "what are you robbing her sleeve for, Ruby? And pull in your tongue, Polly!",
+      "kind": "sound",
+      "text": "robbing／Ruby 贴声，pull／Polly 再敲一拍。祷词忽断，转而喊人。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-440-cog",
+      "lemma": "Cog that out of your teen times, everyone.",
+      "kind": "wordplay",
+      "text": "cog 可听齿轮或骗术。正文用「咬进齿轮」兼记住的训诫，确义仍存疑。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-440-breaches",
+      "lemma": "The lad who brooks no breaches lifts the lass that toffs a tailor.",
+      "kind": "wordplay",
+      "text": "brooks 是容许，breaches 是破约，也贴 breeches 裤。toffs 近 doffs，tailor 使衣与人一起可脱。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-440-books",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-440-mouthshine",
+      "lemma": "laughing out of your mouthshine at the lack of that?",
+      "kind": "wordplay",
+      "text": "Gordon 听见化妆后的亮唇。中文留亮嘴与反问，所缺之物留作前句回指。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-440-books",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iii2-442-01": [
