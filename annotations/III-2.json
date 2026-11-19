@@ -1325,6 +1325,19 @@
         "jjda-iii2-l39qa-429"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "iii2-434-beware-seam",
+      "lemma": "Especially beware",
+      "kind": "structure",
+      "text": "印刷页与项目稿段都把劝语拆开。下句 please of being 续其所戒；第15层在 beware 后留逗号，中文把逗顿落在下一稿段。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-433-434-harlotte",
+        "jjda-iii2-qad15-429",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iii2-434-01": [
@@ -1332,9 +1345,10 @@
       "id": "fw-iii2-434-01-n01",
       "lemma": "Bessy Sudlow",
       "kind": "allusion",
-      "text": "人名连着 breeches parts、pantos，原文确有反串与舞台衣装语境；演员生平与婚配关系待核。",
+      "text": "Gordon 在裤装与哑剧马中读舞台戏份。Bessy Sudlow 依底本作拟名，尚未用当时报刊坐实具体演员。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "gordon-iii2-433-434-harlotte"
       ],
       "certainty": "uncertain"
     },
@@ -1342,21 +1356,24 @@
       "id": "fw-iii2-434-01-n02",
       "lemma": "Harlotte Quai",
       "kind": "wordplay",
-      "text": "可见 harlot 与 quay 的叠形，邻句明确叙述送葬。具体对应夏洛特码头与人物身世待核。",
+      "text": "Harlotte 可听 harlot 与 Charlotte，Quai 又把人名拖到码头。Gordon 并读都柏林河岸和人物绰号，正文不定哪座码头。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "gordon-iii2-433-434-harlotte"
       ],
-      "certainty": "uncertain"
+      "certainty": "proposal"
     },
     {
       "id": "fw-iii2-434-01-n03",
       "lemma": "Marie Maudlin",
       "kind": "wordplay",
-      "text": "人名同 feast 连用，可听 maudlin 的伤感语气。抹大拉玛利亚及具体瞻礼的对应待核，正文未据此确定历日。",
+      "text": "Marie Maudlin 拼抹大拉的玛利亚与伤感痛哭之声。教会法令核纪念日；旧有把圣者认作卖淫女子的读法不作生平事实。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "gordon-iii2-433-434-harlotte",
+        "vatican-magdalene-434"
       ],
-      "certainty": "uncertain"
+      "certainty": "proposal"
     },
     {
       "id": "fw-iii2-434-01-n04",
@@ -1387,6 +1404,170 @@
         "joyce-fp"
       ],
       "certainty": "uncertain"
+    },
+    {
+      "id": "iii2-434-party",
+      "lemma": "please of being at a party to any demoralizing home life. That saps a chap.",
+      "kind": "wordplay",
+      "text": "party 是聚会也是有份参与；please 跨页，从强劝忽作央告。saps／chap 连音，想象家居会耗掉年轻人的气力。第15层 demoralising，底本 z。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-433-434-harlotte",
+        "jjda-iii2-qad15-429",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-434-virtues",
+      "lemma": "Keep cool faith in the firm, have warm hoep in the house and begin frem athome to be chary of charity.",
+      "kind": "wordplay",
+      "text": "信、望、爱挪到商号和家屋。cool／warm 一冷一热；hoep、frem、athome 走音，chary of charity 则让慈悲带上吝惜。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-433-434-harlotte"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-434-supper",
+      "lemma": "nobler in the main to supper than the boys and errors of outrager's virtue",
+      "kind": "wordplay",
+      "text": "supper／suffer 以及 boys and errors／bows and arrows 互响，搅动《哈姆雷特》忍受命运弓箭的语调。正文保晚饭和苦、男孩和箭，罪与德仍拧着。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-433-434-harlotte",
+        "folger-hamlet-3-1"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-434-gloves",
+      "lemma": "stolen kisses; restaure those allcotten glooves.",
+      "kind": "wordplay",
+      "text": "把吻与手套像赃物一样退回。restaure 兼归还及修好音，glooves 加长手套声，也挨 love。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-433-434-harlotte"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-434-pearls",
+      "lemma": "the yella perals that all too often beset green gerils, Rhidarhoda and Daradora",
+      "kind": "sound",
+      "text": "perals 给 pearls 套上 perils，yella 与 green 写色又写声。两拟名成对，Rhoda／Dora 声影留在音译。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-433-434-harlotte"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-434-horse",
+      "lemma": "once they gethobbyhorsical, playing breeches parts for Bessy Sudlow in fleshcoloured pantos",
+      "kind": "wordplay",
+      "text": "木马既可骑也可指成癖，breeches parts 常指女演员扮男角。Gordon 另联两人共穿的哑剧马衣。第15层 get hobbyhorsical 分开；pantos 可听戏种也可听裤装。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-433-434-harlotte",
+        "jjda-iii2-qad15-429",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-434-coal",
+      "lemma": "earthing down in the coalhole trying to boil the big gun's dinner.",
+      "kind": "wordplay",
+      "text": "钻地、煤窖与煮饭一气而下。big gun 既大炮也大人物，草稿用大写拟姓 Gunne，底本小写。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-433-434-harlotte",
+        "jjda-iii2-qad15-429",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-434-wicket",
+      "lemma": "Leg-before-Wicked lags-behind-Wall where here Mr Whicker whacked a great fall.",
+      "kind": "allusion",
+      "text": "板球术语 leg before wicket 改成 Wicked，将球门变邪门。前后方位和 whack 声接跌倒，Gordon 又听 Earwicker 和童谣式大跌。规则仅证术语。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-433-434-harlotte",
+        "mcc-lbw-434"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-434-egg",
+      "lemma": "Femorafamilla feeled it a candleliked but Hayes, Conyngham and Erobinson sware it's an egg.",
+      "kind": "wordplay",
+      "text": "Femorafamilla 可同时听腿、女性与家庭。摸着像蜡烛，三人坚持是蛋；原句靠两种判断冲撞，先保名与物，不定所指。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-433-434-harlotte"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii2-434-forgive",
+      "lemma": "Forglim mick aye! Stay, forestand and tillgive it!",
+      "kind": "sound",
+      "text": "连四个停／站／饶的变词。mick 或重唤迈克，前后也绕 forgive。中文保命令和拖延声，原指仍疑。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-433-434-harlotte"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii2-434-grave",
+      "lemma": "the biter's bitters I shed the vigil I buried our Harlotte Quai from poor Mrs Mangain's of Britain Court",
+      "kind": "wordplay",
+      "text": "咬、苦与流泪互叠；vigil 夹守夜、前夕与葬时。Mrs Mangain 和 Britain Court 作拟人地名，不凭此断定确切城巷。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-433-434-harlotte"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-434-halter",
+      "lemma": "who would wipe her weeper dry and lead her to the halter?",
+      "kind": "wordplay",
+      "text": "weeper 可作哭物、泪巾，也有服丧带义。halter 与 altar 差一声，婚坛和绞索同在。第15层写 haltar，底本 halter。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-433-434-harlotte",
+        "jjda-iii2-qad15-429",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-434-straw",
+      "lemma": "Sold in her heyday, laid in the straw, bought for one puny petunia.",
+      "kind": "wordplay",
+      "text": "heyday 在 straw 回音里可听 hay，买卖之间只隔干草一铺。Gordon 旁听 penny 和拉丁 pecunia，正文保瘦小花朵和微价。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-433-434-harlotte"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-434-henna",
+      "lemma": "if you can't point a lily get to henna out of here!",
+      "kind": "wordplay",
+      "text": "point a lily 将指点和 paint 的涂妆弄混；henna 既染料，也擦过 Gehenna 与赶人话。正文把染料和地狱拼在同声。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-433-434-harlotte"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iii2-438-01": [
