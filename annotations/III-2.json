@@ -8930,11 +8930,14 @@
     },
     {
       "id": "fw-iii2-450-01-n04",
-      "lemma": "gimlets",
+      "lemma": "with his gimlets blazing rather sternish (how black like thunder!)",
       "kind": "wordplay",
-      "text": "形容转身时发亮的目光，按小手钻试译锐眼。洞穿心扉是修辞推测，不添入叙事。",
+      "text": "gimlet 是小钻，亦见锐眼的比法，译「钻子眼」。sternish 续前文 starnly，黑雷与闪光同现，保留冲撞；未添加另一次打雷。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-454-laugh-turn"
       ],
       "certainty": "proposal"
     },
@@ -10981,6 +10984,242 @@
         "jjda-iii2-l39qa-429",
         "jjda-iii2-qad15-429",
         "gordon-iii2-453-454-toast"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-454-sidesplitting",
+      "lemma": "Something of a sidesplitting nature",
+      "kind": "wordplay",
+      "text": "惯用语即笑得肋侧都要裂开。Gordon 又联系说话者的桶身，桶板在大笑中绷裂；上文 452.24 才有 cask。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-454-laugh-turn"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-454-westminstrel",
+      "lemma": "westminstrel Jaunathaun",
+      "kind": "allusion",
+      "text": "Westminster 中挤进 minstrel（吟游者）；Gordon 并读《尤利西斯》〈塞壬〉说到西部吟游少年。Jaunathaun 保留若昂名的拉长声。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-454-laugh-turn",
+        "joyce-ulysses-sirens-359"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-454-stenorious",
+      "lemma": "a grand big blossy hearty stenorious laugh",
+      "kind": "sound",
+      "text": "stenorious 接洪声 stentorian，又含 tenor（男高音）。blossy 近红润与开花声形，不给笑声另添乐曲。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-454-laugh-turn"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-454-drudge",
+      "lemma": "even Drudge that lay doggo thought feathers fell",
+      "kind": "wordplay",
+      "text": "lay doggo 可指伏着不动，又露出 dog 的声音。Drudge 可作苦役或仆人，也作为拟名。羽毛只落在他的误认里。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-454-laugh-turn"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-454-deepfield",
+      "lemma": "hopped out of his woolly's throat like a ball lifted over the head of a deep field",
+      "kind": "allusion",
+      "text": "笑声蹦出如一球挑高越过深外场守员；deep field 也可听作远处场地。《尤利西斯》〈涅斯托尔〉另有咳笑球从喉中蹦出，动作可比。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-454-laugh-turn",
+        "ulysses-nestor-coughball-454"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-454-whoop",
+      "lemma": "at the bare thought of how jolly they'd like to be trolling his whoop",
+      "kind": "wordplay",
+      "text": "troll 可说拖腔唱，whoop 是呼号，也近百日咳的叫声。Gordon 另将这一串联系滚环等身体动作；正文先让叫声与拖唱连起来。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-454-laugh-turn"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-454-massness",
+      "lemma": "all of them truetotypes in missammen massness",
+      "kind": "wordplay",
+      "text": "truetotypes 近 true to type，亦有活样版的声形；missammen massness 让小姐聚成群，也像进弥撒。Gordon 按在场女子成群读。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-454-laugh-turn"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-454-spladher",
+      "lemma": "spladher splodher with the jolly magorios",
+      "kind": "sound",
+      "text": "spladher、splodher 彼此泼溅，Gordon 联系 430.09 的水鸟动作，又提出男女嬉闹一路。magorios 暂作拟称，未核实谁到场。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-454-laugh-turn"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii2-454-hicky",
+      "lemma": "hicky hecky hock, huges huges huges, hughy hughy hughy",
+      "kind": "sound",
+      "text": "前组三音可听成拉丁指示代词 hic、haec、hoc，后两组又各三声。454.07 的 Huck 与这里相撞。中文保留三组各三声及其节拍。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-454-laugh-turn"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-454-geepy",
+      "lemma": "O Jaun, so jokable and so geepy, O,",
+      "kind": "sound",
+      "text": "jokable 明带玩笑；geepy 可听作 gippy 一类怪音，身姿与品格尚不能坐实。第15层把两个 so 短语移到括号之后，底本放在之前。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii2-454-responses",
+      "lemma": "Thou pure! Our virgin! Thou holy! Our health! Thou strong! Our victory!",
+      "kind": "allusion",
+      "text": "你与咱的交替近轮答，称呼可和罗莱托连祷的贞女、病人之健康并读；原句的所有格、凯旋及称呼排列依原作。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "vatican-litany-loreto-en"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-454-strokest",
+      "lemma": "Sustain our firm solitude, thou who thou well strokest! Hear, hairy ones!",
+      "kind": "sound",
+      "text": "thou 堆了两次，咱的孤处后面忽来触摸，说完又带 Hear／hairy 近音。中文保留触摸与毛发，无从坐实抚慰谁。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-454-sued",
+      "lemma": "We have sued thee but late. Beauty parlous!",
+      "kind": "wordplay",
+      "text": "sue 可作向人求告。parlous 可读险，Gordon 从美而险读出宫廷情爱套式。正文保留两句突转。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-454-laugh-turn"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-454-starnly",
+      "lemma": "when suddenly (how like a woman!), swifter as mercury he wheels right round starnly on the Rizzies suddenly",
+      "kind": "wordplay",
+      "text": "原文两用 suddenly。starnly 让严厉带上 stern 船尾；Gordon 从 Rizzies 听见 ritzy，但未必指丽兹饭店。mercury 同时可指水银、墨丘利和水星。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-454-laugh-turn"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-454-loose",
+      "lemma": "to see what's loose",
+      "kind": "syntax",
+      "text": "动作后落到「有什么松了」。此处没有写明哪件物或谁松脱，中文留作问句式的空位。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-454-soufered",
+      "lemma": "(and how ill soufered!)",
+      "kind": "allusion",
+      "text": "soufered 含受苦，又近 sulphur。Gordon 将其与前面 mercury 及后面 salt 连读；McIntyre 转述帕拉塞尔苏斯的三物确为盐、硫、汞。《尤利西斯》〈食莲人〉另有布卢姆戏解 I.H.S. 为 I have suffered。译「硫苦」保声词，互文留作提议。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-454-laugh-turn",
+        "ulysses-lotus-ihs-454",
+        "mcintyre-bruno-paracelsus-454"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-454-salt",
+      "lemma": "(the salt of the earth!)",
+      "kind": "allusion",
+      "text": "《马太福音》5:13 有地上之盐。此处贴着几乎哭出来，盐又可来自泪，兼收前文汞与硫的回声。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-454-laugh-turn",
+        "usccb-matthew-salt-454"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-454-pondered",
+      "lemma": "after which he pondered and finally he replied:",
+      "kind": "wordplay",
+      "text": "pondered 通常指思量，也可带上重量的读路，译「掂量」。保留冒号，将下段直接交给答话。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-454-laugh-turn"
       ],
       "certainty": "proposal"
     }

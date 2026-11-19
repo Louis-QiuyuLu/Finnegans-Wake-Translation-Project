@@ -372,6 +372,7 @@
 - 2026-11-19 修订 III.2 452.21后半至453.03前半，核维科路、卢坎领主、赌语、冰与尾波，补14注。续核453.03同行 I don't want yous to be billowfighting，见 reports/reviews/2026-11-19-iii2-452-21-453-03.r0.md。
 - 2026-11-19 修订 III.2 453.03后半至453.21前半，核浪枕仗、缝纫茶会、林间拟名与曲舌誓辞，补20注。续核453.21同行 Just a plain shays by the fire，见 reports/reviews/2026-11-19-iii2-453-03-21.r0.md。
 - 2026-11-19 修订 III.2 453.21后半至454.07，核炉旁留座、拟弥撒祝酒、戒指和邮差署名，补21注。续核454.08 Something of a sidesplitting nature，见 reports/reviews/2026-11-19-iii2-453-21-454-07.r0.md。
+- 2026-11-19 修订 III.2 454.08至454.25，核男高笑、拉丁变格、拟祷文与汞硫盐，补18注、订1注。续核454.26 There is some thing more，见 reports/reviews/2026-11-19-iii2-454-08-25.r0.md。
 
 ## 下次如何继续
 
