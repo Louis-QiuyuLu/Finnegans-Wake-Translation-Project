@@ -4689,11 +4689,12 @@
       "id": "iii1-baile-atha-cliath",
       "lemma": "Baile-Atha-Cliath",
       "kind": "allusion",
-      "text": "原文把它列在地址及日期之间。旧注的爱尔兰语释义须另核地名资料；不以「永恒退信邮戳」概括全部地址。",
+      "text": "Baile Átha Cliath 是 Dublin 的爱尔兰语地名，汉译保留音写与通用地名。稿段连字符和 1132 日期照录。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "ungegn-baile-atha-cliath"
       ],
-      "certainty": "uncertain"
+      "certainty": "supported"
     },
     {
       "id": "iii1-culex",
@@ -4746,7 +4747,7 @@
       "id": "iii1-miss-take",
       "lemma": "Miss Take",
       "kind": "wordplay",
-      "text": "连在 Opened by 之后，字面是小姐姓名，连读又近 mistake。译作错失小姐，保留误拆信与人名两层。",
+      "text": "Opened by 后像小姐署名，连读又是 mistake。译作「误拆小姐」，保误拆批语和人名。",
       "source_ids": [
         "joyce-fp"
       ],
@@ -5945,6 +5946,170 @@
         "carleton-eggshells-420"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "iii1-420-carried",
+      "lemma": "Letter, carried of Shaun, son of Hek, written of Shem, brother of Shaun, uttered for Alp, mother of Shem, for Hek, father of Shaun.",
+      "kind": "syntax",
+      "text": "先携，次写，再替／给发话、收信。of 与 for 的归属均有游移；译文保各人亲属身份。第11层尚无 uttered。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-420-421-postal",
+        "jjda-iii1-pdd11-419",
+        "jjda-iii1-l39pd-419"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-420-gee",
+      "lemma": "Initialled. Gee. Gone. 29 Hardware Saint.",
+      "kind": "wordplay",
+      "text": "Gee 既像惊声又读 G，接 Gone。Hardware Saint 借 St. 混街与圣，短戳分开。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-420-421-postal"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-420-date",
+      "lemma": "31 Jan. 1132 a.d. Here Commerces Enville.",
+      "kind": "wordplay",
+      "text": "保完整日期。Commerces 混 commerce 与 commences，Enville 近法语城内。第11层日期为 31 Jun, 11.32，通行形改月及数字。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-pdd11-419",
+        "jjda-iii1-l39pd-419",
+        "gordon-iii1-420-421-postal"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-420-gallows",
+      "lemma": "Tried Apposite House. 13 Fitzgibbets.",
+      "kind": "wordplay",
+      "text": "Tried 兼试投、审判；Apposite 近 opposite。Fitzgibbets 擦过 Fitzgibbon 姓及 gibbet 绞架，保门牌和刑具声。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-420-421-postal"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-420-postabbr",
+      "lemma": "Tax 9d. B.L. Guineys, esqueer. L.B.",
+      "kind": "wordplay",
+      "text": "9d. 依旧币为九便士，B.L. 与 L.B. 保倒置。Guineys 同听几尼、人名，esqueer 叠绅士称谓与奇怪。",
+      "source_ids": [
+        "joyce-fp",
+        "royal-mint-lsd-418",
+        "jjda-iii1-l39pd-419"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-420-nave",
+      "lemma": "12 Norse Richmound. Nave unlodgeable.",
+      "kind": "wordplay",
+      "text": "Norse 夹 North，Richmound 听 Richmond。Nave 兼教堂中殿与 knave，故将无处借宿两路并列。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-420-421-postal"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-420-exbelled",
+      "lemma": "Finn's Hot. Exbelled from 1014 d. Pulldown.",
+      "kind": "allusion",
+      "text": "Exbelled 混驱逐与钟声。1014 可照克朗塔夫战年；正文保数字和拟地，具体被驱者存疑。",
+      "source_ids": [
+        "joyce-fp",
+        "nmi-clontarf-1014-376",
+        "gordon-iii1-420-421-postal"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-420-fearview",
+      "lemma": "Fearview. Opened by Miss Take. 965 nighumpledan sextiffits.",
+      "kind": "wordplay",
+      "text": "Fearview 近地名 Fairview；误拆之后接九百六十五和夜间拟证书。数字照录，sextiffits 形源待核。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pd-419"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii1-420-dunlop",
+      "lemma": "Shout at Site. Roofloss. Fit Dunlop and Be Satisfied.",
+      "kind": "structure",
+      "text": "场址、失顶与广告口号相接。Dunlop 牌名保留，博物馆藏充气轮胎可证品牌业务，句内商品仍容别解。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-420-421-postal",
+        "nms-dunlop-394"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-420-ded",
+      "lemma": "At sea. D.E.D. Place scent on. Clontalk.",
+      "kind": "wordplay",
+      "text": "D.E.D. 可听 dead，scent 近 cent 且为气味。Clontalk 以 talk 扭写附近 Clontarf，地名释读置于注。",
+      "source_ids": [
+        "joyce-fp",
+        "logainm-clontarf-353",
+        "gordon-iii1-420-421-postal"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-420-march",
+      "lemma": "P.V. Arrusted. J.P. Converted to Hospitalism. Ere the March past of Civilisation.",
+      "kind": "wordplay",
+      "text": "缩记留原样，Arrusted 混逮捕与生锈。march past 可指列队经过，又带文明进程及三月声。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pd-419",
+        "gordon-iii1-420-421-postal"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-420-milch",
+      "lemma": "2 Milchbroke. Wrongly spilled. Traumcondraws. Now Bunk of England's.",
+      "kind": "wordplay",
+      "text": "Milch 带奶，spilled 兼洒与 spelled。Traum 带梦，Bunk 近 Bank，译文保提款、银行与空铺。街址所指存疑。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-420-421-postal"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii1-420-laffey",
+      "lemma": "Drowned in the Laffey. Here. The Reverest Adam Foundlitter.",
+      "kind": "wordplay",
+      "text": "Laffey 兼笑与利菲，Foundlitter 兼拾信、拾弃，并可连 Findlater，保两个拟语。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-420-421-postal"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-420-buy",
+      "lemma": "Since Cabranke. Seized of the Crownd. Well, Sir Arthur. Buy",
+      "kind": "structure",
+      "text": "Cabranke 听见候车处；Crownd 同听王冠及人群。Buy 是跨页广告的首字，需与下一稿段 Patersen’s Matches 连读。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-420-421-postal",
+        "jjda-iii1-l39pd-419"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iii1-421-01": [
@@ -6007,6 +6172,143 @@
         "joyce-fp"
       ],
       "certainty": "uncertain"
+    },
+    {
+      "id": "iii1-421-patersen",
+      "lemma": "Patersen's Matches. Unto his promisk hands.",
+      "kind": "structure",
+      "text": "上一稿段 Buy 与此处牌名合成广告。promisk 近 promise 和 promiscuous，下一批语保两层。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-420-421-postal",
+        "jjda-iii1-l39pd-419"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-421-male",
+      "lemma": "Search Unclaimed Male. House Condamned by Ediles.",
+      "kind": "wordplay",
+      "text": "邮务未领邮件与无人认领男子叠合。危房公告紧接，保市政官口吻。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-420-421-postal"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-421-repeers",
+      "lemma": "Closet for Repeers. 60 Shellburn. Key at Kate's. Kiss.",
+      "kind": "wordplay",
+      "text": "Repeers 同听 repairs 和 re-pee。门牌、钥匙、亲吻连写，后两项还回响凯特保钥。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-420-421-postal"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-421-butt",
+      "lemma": "Isaac's Butt, Poor Man. Dalicious arson.",
+      "kind": "allusion",
+      "text": "巴特人名、利菲河巴特桥和屁股成串，arson 又近 arse。桥档案仅核地点；此处仍留纵火与拟称。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-420-421-postal",
+        "niah-dublin-butt-bridge"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-421-kain",
+      "lemma": "Justiciated. Kainly forewarred.",
+      "kind": "allusion",
+      "text": "拟法办批记之后，kindly／Cain、forewarned／war 抢声，回到该隐兄弟冲突。",
+      "source_ids": [
+        "joyce-fp",
+        "bible-genesis-4-usccb",
+        "gordon-iii1-420-421-postal"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-421-red",
+      "lemma": "All reddy berried. Hollow and eavy.",
+      "kind": "wordplay",
+      "text": "already buried 同红莓错响；后组既是中空、沉重，又似圣诞冬青与常春藤。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-420-421-postal"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-421-postage",
+      "lemma": "Overwayed. Understrumped. Back to the P.O. Kaer of.",
+      "kind": "wordplay",
+      "text": "超重、欠票、退邮局依序排。Kaer of 近 care of，并照开篇凯特转钥声。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-420-421-postal"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-421-soiled",
+      "lemma": "Too Let. To Be Soiled. Cohabited by Unfortunates.",
+      "kind": "wordplay",
+      "text": "招租、出售广告变成厕所和污物，住户语含困厄与同居两层。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-420-421-postal"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-421-bouf",
+      "lemma": "His Bouf Toe is Frozen Over.",
+      "kind": "wordplay",
+      "text": "肥胀脚趾旁听 beef tea。保冻住的脚趾及牛汤近声。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-420-421-postal"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-421-pd",
+      "lemma": "31 Jun. 13, 12. P.D. Razed. Lawyered. Vacant. Mined.",
+      "kind": "wordplay",
+      "text": "六月三十一日不可能，数字故依见证分写。Razed／Lawyered 可听 raised／lowered，又转拆楼与司法。P.D. 留缩记。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-420-421-postal",
+        "jjda-iii1-l39pd-419"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-421-bay",
+      "lemma": "Here's the Bayleaffs. Step out to Hall out of that, Ereweaker, with your Bloody Big Bristol.",
+      "kind": "sound",
+      "text": "Bayleaffs 同月桂叶和执行法警，Ereweaker 近 Earwicker 又耳弱。Bristol 可接酒桶等读法，正文顺下文桶塞声。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-420-421-postal"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii1-421-stop",
+      "lemma": "Bung. Stop. Bung. Stop. Cumm Bumm. Stop. Came Baked to Auld Aireen. Stop.",
+      "kind": "sound",
+      "text": "同有桶塞、叩门和电报 STOP，末组兼 back、baked、醉返。五组拟节奏贴四次「止」。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-420-421-postal",
+        "jjda-iii1-l39pd-419"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iii1-425-01": [
