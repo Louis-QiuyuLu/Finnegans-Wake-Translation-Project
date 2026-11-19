@@ -3266,11 +3266,13 @@
       "id": "iii1-hegelstomes",
       "lemma": "hegelstomes",
       "kind": "wordplay",
-      "text": "此词处在六月雪与暴风描写中；可试听 hailstones，并留意 Hegel 字形。墓石与黑格尔体系之说待核，不坐实哲学埋葬寓意。",
+      "text": "Bonheim 对照德语 Hegel 与 Hagel（冰雹）；Gordon 另听 tomes（大部头），厚、密接风雪。译文留黑格尔、雹和著作声。墓碑仅属可能联想。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "bonheim-german-416-417",
+        "gordon-iii1-416-417-storm"
       ],
-      "certainty": "uncertain"
+      "certainty": "proposal"
     },
     {
       "id": "iii1-412-paykelt",
@@ -4565,6 +4567,121 @@
         "knuth-ting-414"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "iii1-416-stroll",
+      "lemma": "He took a round stroll and he took a stroll round and he took a round strollagain",
+      "kind": "sound",
+      "text": "三回拖同一脚步，round 和 stroll 互换，末回黏住 again。译文三个分句轮换「绕」「溜达」。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-416-417-storm"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-416-leivnits",
+      "lemma": "the grillies in his head and the leivnits in his hair",
+      "kind": "wordplay",
+      "text": "grillies 听似蟋蟀，leivnits 叠虱卵和 Leibniz。莱布尼茨《新论》前言用小浪累成海涛声说明微知觉，可邻读下句海声；此处直接引述关系待证。",
+      "source_ids": [
+        "joyce-fp",
+        "leibniz-new-essays-preface-416"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii1-416-tossmania",
+      "lemma": "made him thought he had the Tossmania",
+      "kind": "wordplay",
+      "text": "Tossmania 近 Tasmania，又使 toss 与 mania 呼应转圈、头晕。译成「塔斯颠狂」，地名补注。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-416-417-storm",
+        "tasmania-winter-416"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-416-twicycled",
+      "lemma": "Had he twicycled the sees of the deed and trestraversed their revermer?",
+      "kind": "wordplay",
+      "text": "twicycled 同听二次和双轮，trestraversed 带三次；sees of the deed 近 Dead Sea，revermer 可听 river、mer 及倒转感。Gordon 另提罗马 Trastevere，正文未定精确行程。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-416-417-storm",
+        "jjda-iii1-l39pc-416"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-416-hull",
+      "lemma": "Was he come to hevre with his engiles or gone to hull with the poop?",
+      "kind": "allusion",
+      "text": "hevre 兼勒阿弗与 heaven，hull 兼船壳与 hell，engiles 擦过 angels 与 engines，poop 兼艉楼和 pope。两问留航境与审判之声。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-416-417-storm",
+        "le-havre-port-416"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-416-june",
+      "lemma": "The June snows was flocking in thuckflues",
+      "kind": "wordplay",
+      "text": "六月雪接塔斯拟名，当地六月入冬。flocking 可写雪结团，也牵出絮屑；flues 可指烟道。译文保雪团、烟道。",
+      "source_ids": [
+        "joyce-fp",
+        "tasmania-winter-416",
+        "gordon-iii1-416-417-storm"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-416-feet",
+      "lemma": "millipeeds of it and myriopoods",
+      "kind": "wordplay",
+      "text": "millipede、myriapod 作雪的计量，像把千足、万足直接搓作数量。译文以雪为主，留虫足。",
+      "source_ids": [
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-416-tournedos",
+      "lemma": "a lugly whizzling tournedos, the Boraborayellers",
+      "kind": "sound",
+      "text": "whizzling 添风啸，tournedos 可听 tornado 及法语菜名；Boraborayellers 把波拉波拉与嚷声绞在一起。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pc-416"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-416-roof",
+      "lemma": "blohablasting tegolhuts up to tetties and ruching sleets off the coppeehouses",
+      "kind": "wordplay",
+      "text": "爆吹瓦屋，扯下冰霰／屋板。Gordon 听 sleets 兼 slates，coppee 兼铜；咖啡屋声与铜屋料同在。tetties 词源存疑，正文先取顶尖。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-416-417-storm",
+        "bonheim-german-416-417"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii1-416-rag",
+      "lemma": "ragnowrock rignewreck",
+      "kind": "allusion",
+      "text": "Ragnarök 连诸神覆亡，第二拍又带 rig 与 wreck，遂从宇宙末日回到翻船。校读剧情参考《女先知的预言》目录说明。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-416-417-storm",
+        "myndir-voluspa-416"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iii1-417-01": [
@@ -4623,6 +4740,121 @@
       "lemma": "Miss Take",
       "kind": "wordplay",
       "text": "连在 Opened by 之后，字面是小姐姓名，连读又近 mistake。译作错失小姐，保留误拆信与人名两层。",
+      "source_ids": [
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-417-spuk",
+      "lemma": "penetrant, siphonopterous spuk.",
+      "kind": "wordplay",
+      "text": "跨页 irritant／penetrant 同押，随后把虹吸声与蚤目混成鬼响。Bonheim 释 Spuk 为闹鬼、喧嚣，Gordon 另听喷气的虹吸管。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-416-417-storm",
+        "bonheim-german-416-417",
+        "itis-siphonaptera-417"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-417-opr",
+      "lemma": "Grausssssss! Opr! Grausssssss! Opr!",
+      "kind": "sound",
+      "text": "Bonheim 读 Graus（惊骇）、Oper（歌剧），Gordon 还听出大歌剧。重叠两拍，延长嘶尾。",
+      "source_ids": [
+        "joyce-fp",
+        "bonheim-german-416-417",
+        "gordon-iii1-416-417-storm"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-417-bat",
+      "lemma": "blind as batflea",
+      "kind": "wordplay",
+      "text": "瞎蝙蝠俗喻揉进跳蚤。紧随 not a leetle beetle 的甲虫声，省略量级反衬识虫本领。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-416-417-storm"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-417-entymology",
+      "lemma": "his good smetterling of entymology",
+      "kind": "wordplay",
+      "text": "smetterling 近 smattering（粗通）及 Schmetterling（蝶），entymology 把昆虫学与词源学绞合。正文「虫词学」留学问双向，蝶音留注。",
+      "source_ids": [
+        "joyce-fp",
+        "bonheim-german-416-417",
+        "gordon-iii1-416-417-storm"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-417-lice",
+      "lemma": "asped nissunitimost lous nor liceens",
+      "kind": "wordplay",
+      "text": "asped、lous、liceens 可擦过 asked、虱、license；否定又带连番塞音。具体拆词待核，中文暂作不问虱、不讨虱照。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-pcd12-415"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii1-417-vico",
+      "lemma": "in the vico, phthin and phthir, on top of his buzzer",
+      "kind": "wordplay",
+      "text": "vico 留小巷和人物名声。phthin／phthir 贴薄、虱的拟音。Gordon 读 buzzer 为嗡响的头，并联倒栽。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-416-417-storm"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-417-aluck",
+      "lemma": "wheer would his aluck alight or boss of both appease",
+      "kind": "wordplay",
+      "text": "三重近音问幸运落在何处，怎样讨好那位管两边的。Gordon 也对照 I.1 捣蛋女的门前提问。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-416-417-storm"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-417-aquinas",
+      "lemma": "makes the aquinatance of the Ondt",
+      "kind": "allusion",
+      "text": "aquinatance 将 acquaintance 和 Aquinas 靠在一起。Gordon 联翁特主教相；正文用「阿奎那识」接再会。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-416-417-storm"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-417-ensemble",
+      "lemma": "these mouschical umsummables",
+      "kind": "wordplay",
+      "text": "mouschical 近 musical，umsummables 又可听嗡鸣、合奏与不可相加。第12层写 theirselves，稿段所录版本写 themselves。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-416-417-storm",
+        "bonheim-german-416-417",
+        "jjda-iii1-pcd12-415"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-417-differents",
+      "lemma": "motylucky if he will beheld not a world of differents.",
+      "kind": "wordplay",
+      "text": "motylucky 牵蛾、蝶与幸运；differents 并听差别、微分，摇摆在两个虫声世界之间。保留否定，以「要是见不出」落句。",
       "source_ids": [
         "joyce-fp"
       ],
