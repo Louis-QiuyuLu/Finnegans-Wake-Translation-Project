@@ -3210,11 +3210,13 @@
       "id": "iii1-cadenus-and-goat",
       "lemma": "cadenus and goat",
       "kind": "allusion",
-      "text": "两词紧随 kidding、totether，牵动山羊与捆绑的语感。与斯威夫特诗题的联系待核；不把人物情史带入正文。",
+      "text": "Swift 原诗题为 Cadenus and Vanessa。此处 Vanessa 位置换成 goat，并紧邻 kidding（逗弄、小羊声）及 totether（拴在一起）。Gordon 将此问接上段啃信纸的羊。中文保留卡德努斯、玩笑、拴绳及山羊。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "swift-cadenus-gutenberg-413",
+        "gordon-iii1-413-dedication"
       ],
-      "certainty": "uncertain"
+      "certainty": "proposal"
     },
     {
       "id": "iii1-gracehoper",
@@ -3276,6 +3278,212 @@
         "joyce-fp",
         "jjda-iii1-l39pa-403",
         "gordon-iii1-412-post"
+      ]
+    },
+    {
+      "id": "iii1-413-disgrace",
+      "lemma": "To the Very Honourable The Memory of Disgrace, the Most Noble",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "献辞堆尊称，Disgrace 却将 His Grace 的尊称扭成耻辱。用「辱下遗念」，保留尊号与辱字同列。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-413-dedication"
+      ]
+    },
+    {
+      "id": "iii1-413-sweepyard",
+      "lemma": "Sometime Sweepyard at the Service of the Writer. Salutem dicint.",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Sometime 可指昔日任职，Sweepyard 把身份压作扫院差。Gordon 另听 sweetheart。Salutem 带拉丁书信致安，dicint 保留变形，中文用短促问安接悼辞。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-413-dedication"
+      ]
+    },
+    {
+      "id": "iii1-413-loyd",
+      "lemma": "the Loyd insure her!",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "insure 留保险动作。Lloyd’s 自述沿革，说明这家的保险语境；句法又像替亡者祈求。译用保险祝愿，保留戏拟悼词。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "lloyds-market-history-413"
+      ]
+    },
+    {
+      "id": "iii1-413-easther",
+      "lemma": "both mudical dauctors from highschoolhorse and aslyke as Easther's leggs.",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "mudical、dauctors 可听 medical doctors 与 daughters，并露 mud；highschoolhorse 将学校和高马挤在一起。Easther’s leggs 近 Easter eggs，亦唤 Esther。译用蛋腿留拼词，身份仍悬。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-413-dedication"
+      ]
+    },
+    {
+      "id": "iii1-413-letters",
+      "lemma": "a wellteached nonparty woman that I ever acquired her letters",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "相对从她收信，Gordon 另读识字学文字。nonparty 与教养并列，译文保留识字及来函，两读不限定同一动作。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-413-dedication"
+      ]
+    },
+    {
+      "id": "iii1-413-bottle",
+      "lemma": "she shuk the bottle and tuk the medascene all times a day.",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "shuk／tuk 押短声，摇药瓶和喝药也可听成给婴儿摇奶瓶。medascene 搭戏景声，译并药和场面。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-413-dedication"
+      ]
+    },
+    {
+      "id": "iii1-413-pilgarlick",
+      "lemma": "had tastes of the poetics, me having stood the pilgarlick a fresh at sea",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "Gordon 对照 a touch of the rheumatics，诗趣添病痛。pilgarlick 带秃头、受窘之人，亦写得近 garlic，译用秃蒜倒霉汉。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-413-dedication"
+      ]
+    },
+    {
+      "id": "iii1-413-brooch",
+      "lemma": "P.L.M. Mevrouw von Andersen was her whogave me a muttonbrooch, stakkers for her begfirst party.",
+      "kind": "wordplay",
+      "certainty": "uncertain",
+      "text": "P.L.M. 原样保留，未证是祷词缩写。姓氏从 Sanders、Shunders 再变 Andersen，muttonbrooch 并羊肉和胸针。stakkers、begfirst 的报酬或宴名细节未定。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403"
+      ]
+    },
+    {
+      "id": "iii1-413-farmer",
+      "lemma": "Honour thy farmer and my litters.",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "《出埃及记》20.12 命敬父母。这里改成你的 farmer 与我的 litters；litters 又近 letters，折回儿崽、信件。译作「信崽」。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "usccb-exodus-honour-413",
+        "gordon-iii1-413-dedication"
+      ]
+    },
+    {
+      "id": "iii1-413-intesticle",
+      "lemma": "my last will intesticle wrote off in the strutforit",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "遗嘱套语 last will and testament 向 intestate（无遗嘱）和 testicle（睾丸）折转。strutforit 容径直写下及昂首走。译「睾证遗嘱」保留法律与身体笑话。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-413-dedication"
+      ]
+    },
+    {
+      "id": "iii1-413-tuffet",
+      "lemma": "what squaton a toffette",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "动作是蹲坐，toffette 近 tuffet（矮座），也有童谣语感。译「蹲坐在小脚凳」，未给童谣人物另添出场。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403"
+      ]
+    },
+    {
+      "id": "iii1-413-air",
+      "lemma": "her skin was exposed to the air",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "字面露在空气中。Gordon 又听 air／heir，和遗嘱见证一带相照。正文保留露肤，继承一层入注。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-413-dedication"
+      ]
+    },
+    {
+      "id": "iii1-413-ptpt",
+      "lemma": "two little ptpt coolies worth twenty thousand quad",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "校样留 ptpt；《致斯黛拉书简》有 Ppt、MD 等昵称。两个小苦力及两万均照录，quad 暂音译，未坐实币种或性别。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "jjda-iii1-pad11-403",
+        "swift-journal-stella-365"
+      ]
+    },
+    {
+      "id": "iii1-413-maddlemass",
+      "lemma": "herewitdnessed with both's maddlemass wishes to Pepette for next match",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "见证词与佩佩特、下场配对相连。Gordon 听出 Christmas、Michaelmas；maddle 又显疯乱，译「疯弥撒」。具体节令未定。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-413-dedication",
+        "jjda-iii1-pad11-403"
+      ]
+    },
+    {
+      "id": "iii1-413-drought",
+      "lemma": "May doubling drop of drooght!",
+      "kind": "sound",
+      "certainty": "proposal",
+      "text": "Gordon 从 doubling 听出 Dublin，并听 my darling 和 drought 的饥渴。译以都柏林、双倍和渴倒并响。缩写保留，不释签署人身份。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-413-dedication"
+      ]
+    },
+    {
+      "id": "iii1-413-biggerstiff",
+      "lemma": "Two venusstas! Biggerstiff! Qweer but gaon!",
+      "kind": "allusion",
+      "certainty": "proposal",
+      "text": "Gordon 把这句连回两位 Esther 与 Swift。Swift 的1708年拟预言署 Isaac Bickerstaff，Biggerstiff 容笔名及更大更硬的叠读；拟呼暂随音。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "swift-bickerstaff-413",
+        "gordon-iii1-413-dedication"
+      ]
+    },
+    {
+      "id": "iii1-413-trouz",
+      "lemma": "Be trouz and wholetrouz!",
+      "kind": "wordplay",
+      "certainty": "proposal",
+      "text": "扭动真话、全句真话的作证套语，重复 trouz 接先前遗嘱见证。译保留两次真。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pa-403",
+        "gordon-iii1-413-dedication"
       ]
     }
   ],
