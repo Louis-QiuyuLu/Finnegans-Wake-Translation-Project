@@ -1390,11 +1390,14 @@
       "id": "fw-iii2-434-01-n05",
       "lemma": "twelffinger bowel",
       "kind": "wordplay",
-      "text": "按字面是十二指的肠，正文试作十二指肠。德语直译之说尚未查词典；保留医学词汇闯入训辞的突兀。",
+      "text": "字面为十二指长的肠，Gordon 兼听十二指肠及逗说排便。第15层作 twelfinger，底本 twelffinger。中文保医学名词，未定挪借德语。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "gordon-iii2-436-437-wheels",
+        "jjda-iii2-qad15-429",
+        "jjda-iii2-l39qa-429"
       ],
-      "certainty": "uncertain"
+      "certainty": "proposal"
     },
     {
       "id": "fw-iii2-434-01-n06",
@@ -2765,6 +2768,325 @@
         "joyce-fp",
         "gordon-iii2-435-436-curfew",
         "blake-london-436"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-437-ashens",
+      "lemma": "Mades of ashens",
+      "kind": "allusion",
+      "text": "Mades 听似 maids，也像 made。Gordon 联圣灰日；教会礼句提醒人从尘土来、归尘土。正文让姑娘从灰里生。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-436-437-wheels",
+        "vatican-ashes-436"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-437-shirt",
+      "lemma": "spoil the lad but spare his shirt!",
+      "kind": "wordplay",
+      "text": "Gordon 听到饶杖坏孩子的俗谚翻面，这里反而坏小子、饶衬衫。下句身相挨，旧衣与身体可分。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-436-437-wheels",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-437-lily",
+      "lemma": "Lay your lilylike long his shoulder",
+      "kind": "syntax",
+      "text": "lilylike 抢了名词位置，long 挨 along。Gordon 拟补舞伴的手；中文留「你那百合似的」而省其所指。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-436-437-wheels"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-437-buck",
+      "lemma": "buck back if he buts bolder",
+      "kind": "sound",
+      "text": "buck、back、buts、bolder 一连四拍。Gordon 兼听后弹与顶回。第15层 butts，底本 buts。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-436-437-wheels",
+        "jjda-iii2-qad15-429",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-437-hop",
+      "lemma": "hep your homely hop and heed no horning",
+      "kind": "sound",
+      "text": "hep、homely、hop、heed、horning 一口 h。乡下舞步挨着硬角声，Gordon 另听情欲，中文留角。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-436-437-wheels"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-437-cancan",
+      "lemma": "raise cancan and rouse commotion",
+      "kind": "wordplay",
+      "text": "康康舞带起骚动，Gordon 又听 raise Cain（闹事）。头部念头转到下句的屁股。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-436-437-wheels",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-437-tail",
+      "lemma": "flail that tail for you till it's borning",
+      "kind": "sound",
+      "text": "flail／tail 抽响尾韵，borning 把惩戒拖到重生般离奇。borning 甩到次页行首。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-436-437-wheels",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-437-ladle",
+      "lemma": "the love ladleliked at the eye",
+      "kind": "wordplay",
+      "text": "眼神舀情，ladle 与 liked 连在一起。第15层的 lore／lyc 到底本成 love／eye。中文保勺、眼与情，不替这团词定语法。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-qad15-429",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-437-gym",
+      "lemma": "girde your gastricks in the gym",
+      "kind": "wordplay",
+      "text": "束腰的习语转到胃肠。Gordon 将 gym、jazz 并听名字，又读体操与舞厅对照。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-436-437-wheels",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-437-kick",
+      "lemma": "jazz jiggery and kick starts",
+      "kind": "wordplay",
+      "text": "抖脚一头接舞，一头接车辆脚踏起动，拧盖反来压住两者。草稿接成一串，底本另起比赛。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-436-437-wheels",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-437-races",
+      "lemma": "Bumping races on the flat and point to point over obstacles.",
+      "kind": "culture",
+      "text": "Gordon 把平地赛与障碍赛对举。英国赛马管理局证 point-to-point 的越障马赛用语。这里随后转骑车，正文不定赛具。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-436-437-wheels",
+        "bha-point-to-point-437"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-437-rutland",
+      "lemma": "Ridewheeling that acclivisciously up windy Rutland Rise",
+      "kind": "wordplay",
+      "text": "acclivisciously 把坡与令人不安的声影缀在一起，Rutland、Rise 在中文保地名及上坡。Gordon 联都柏林地形，街位未定。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-436-437-wheels",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-437-northers",
+      "lemma": "insighting rebellious northers before the saunter",
+      "kind": "wordplay",
+      "text": "insighting 可听 inciting，也有 sight；northers 能说北风，也能拟北人。底本用 before，第15层用 in。中文保风与探看。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-436-437-wheels",
+        "jjda-iii2-qad15-429",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-437-dunlob",
+      "lemma": "the city of Dunlob",
+      "kind": "allusion",
+      "text": "Gordon 并听 Dublin 与 Dunlop。馆藏可证邓洛普实用充气轮胎，只给骑车声作名物对照。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-436-437-wheels",
+        "nms-dunlop-394"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-437-brereton",
+      "lemma": "breretonbiking on the free",
+      "kind": "wordplay",
+      "text": "骑轮与自由滑行前后拼出 freewheeling。第15层用 breretonbiking，MacArthur 所引校样用 bretonbiking；拟音可擦过布列塔尼，具体姓氏未定。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-436-437-wheels",
+        "jjda-iii2-qad15-429",
+        "gjs-macarthur-lavariant-431"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-437-air",
+      "lemma": "your airs of go-be-dee and your heels upon the handlebars",
+      "kind": "sound",
+      "text": "airs 兼曲调与架子，go-be-dee 可听 G、B、D，脚跟明搁车把。中文保拟声，未补「放开手」。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-436-437-wheels",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-437-berrboel",
+      "lemma": "Berrboel brazenness!",
+      "kind": "wordplay",
+      "text": "MacArthur 依校样记此处增入 Berrboel，联布列塔尼语 berrboell 的冒失轻浮义。Gordon 并听车铃及厚脸皮。第15层双 l，底本单 l；未直查手迹。",
+      "source_ids": [
+        "joyce-fp",
+        "gjs-macarthur-lavariant-431",
+        "gordon-iii2-436-437-wheels",
+        "jjda-iii2-qad15-429",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-437-corselage",
+      "lemma": "your corselage rib is decartilaged",
+      "kind": "wordplay",
+      "text": "胸衣撑条叠身体肋骨，去软骨的拟动词接内脏下垂。Gordon 另联夏娃的肋骨。此处只释训辞比喻。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-436-437-wheels",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-437-ptossis",
+      "lemma": "visceral ptossis",
+      "kind": "sound",
+      "text": "ptossis 将 ptosis 的 s 重写。第15层为单 s，底本双 s。中文「垂垂」稍存重声。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-436-437-wheels",
+        "jjda-iii2-qad15-429",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-437-fads",
+      "lemma": "the fads of your weak abdominal wall and your liver asprewl",
+      "kind": "wordplay",
+      "text": "第15层写 facts、asprawl，底本 fads、asprewl。事实错到风尚，器官摊开如人，中文保腹墙赶时髦的怪搭配。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-436-437-wheels",
+        "jjda-iii2-qad15-429",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-437-vinvin",
+      "lemma": "vinvin, vinvin, or should you feel, in shorts",
+      "kind": "sound",
+      "text": "Gordon 听车铃，又读 in short 与运动短裤。中文写「嗡嗡」及「短裤／长话短说」，声源留疑。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-436-437-wheels",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-437-exorcise",
+      "lemma": "healthy physicking exorcise to flush your kidneys",
+      "kind": "wordplay",
+      "text": "physicking 把医药话带进来，exorcise 挤到 exercise 身边，驱邪兼操练。此句属若昂戏拟医嘱。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-436-437-wheels",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-437-threadworm",
+      "lemma": "threadworm inhibitating it",
+      "kind": "wordplay",
+      "text": "inhibitating 兼 inhabit 和 inhibit。线虫既住也阻住，中文用「住在里面碍事」。所指物种不细分。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-436-437-wheels",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-437-lector",
+      "lemma": "lict your lector in the lobby",
+      "kind": "sound",
+      "text": "三词连撞 l，lict 的具体动作仍疑。中文用「给讲师点颜色」保喝令，外加一层俚语。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-436-437-wheels",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-437-ostiary",
+      "lemma": "out you go by the ostiary on to the dirt track and skip!",
+      "kind": "wordplay",
+      "text": "Gordon 并读门卫、泥地跑道与下消化道，skip 带跳步与跳绳声。底本多 why、以叹号催出门。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-436-437-wheels",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-437-monthlies",
+      "lemma": "Deal with Nature the great greengrocer and pay regularly the monthlies.",
+      "kind": "wordplay",
+      "text": "向菜贩结月账，也可听女性每月身体节律。Gordon 另联得墨忒耳，正文保月账，不点定神名。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-436-437-wheels",
+        "jjda-iii2-l39qa-429"
       ],
       "certainty": "proposal"
     }
