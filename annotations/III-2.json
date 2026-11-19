@@ -12175,6 +12175,217 @@
         "gordon-iii2-456-food-and-rounds"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "iii2-456-platform",
+      "lemma": "and my next item's platform",
+      "kind": "wordplay",
+      "text": "platform 可指纲领或讲台，也邻上一句的 Terminus 邮路。正文用「台上纲领」，保说话人另起一项。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-456-postages",
+      "lemma": "collect my extraprofessional postages",
+      "kind": "wordplay",
+      "text": "extraprofessional 在职业之外，postages 仍是邮钱。Gordon 以 457.02 明说 blackmail 反读账外报酬，正文先保邮差自称。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-456-457-post-and-oath"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-456-kelly",
+      "lemma": "Thaddeus Kellyesque Squire, dr, for nondesirable printed matter",
+      "kind": "wordplay",
+      "text": "Kellyesque Squire 让 Kelly, Esquire 浮现，也像 Kelly-esque 再带乡绅。dr 可听医生，也像账目借方，原位保留。印件具体内容及寄收角色未写死。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-456-457-post-and-oath"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii2-456-marshalsea",
+      "lemma": "The Jooks and the Kelly-Cooks have been milking turnkeys and sucking the blood out of the marshalsea",
+      "kind": "allusion",
+      "text": "turnkey 可指掌钥匙的狱卒，按挤奶与吸血原比喻译。都柏林档案确有债务人监狱 Four Courts Marshalsea，故保监牢名；另处同名及诸拟姓未锁定。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "iaa-dublin-marshalsea-456"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-456-offenders",
+      "lemma": "since the act of First Offenders.",
+      "kind": "allusion",
+      "text": "1887 年确有题名含 First Offenders 的法案，允许特定初犯有条件获释。Gordon 又从 first 听出最初犯戒者。此处小写 act 连法令与所作所为，译「《初犯》一出」。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-456-457-post-and-oath",
+        "uk-probation-first-offenders-1887-456"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-456-pains",
+      "lemma": "Great pains off him I'll take and that'll be your redletterday calendar, window machree!",
+      "kind": "allusion",
+      "text": "pains 近 panes，接 window。Gordon 并读塞缪尔·洛弗《Widow Machree》；原歌在守灵宴上唱向寡妇求偶。词典证 mo chroí 可作亲昵称呼。正文用「痛窗」「窗儿我心肝」，未改小说的 window 为 widow。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-456-457-post-and-oath",
+        "lover-widow-machree-456",
+        "teanglann-croi-456"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-456-knock",
+      "lemma": "I'll knock it out of him! I'll stump it out of him! I'll rattattatter it out of him",
+      "kind": "sound",
+      "text": "三次都从他身上弄出同一个 it，敲声由一拍长到 rattattatter。末词还近 rattle 与 tatter；译「哒哒哒扯」，保动作和声。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-457-con",
+      "lemma": "the doorstep of old Con Connolly's residence!",
+      "kind": "syntax",
+      "text": "doorstep 接在页末，业主名跨页才出现。底本作 Connolly，Gordon 提醒另一候选姓写作 Conolly。译音依原形，宅邸未定。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-456-457-post-and-oath"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-457-collopys",
+      "lemma": "By the horn of twenty of both of the two Saint Collopys,",
+      "kind": "allusion",
+      "text": "horn 单数，twenty 和 both of the two 却挤来修饰。Gordon 联斋前的 Collop Monday；历史词条可核节日词，无法定哪两位圣人。译文保数量和句法摇摆。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-456-457-post-and-oath",
+        "york-collop-monday-457"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii2-457-ferdinand",
+      "lemma": "blackmail him I will in arrears or my name's not penitent Ferdinand!",
+      "kind": "wordplay",
+      "text": "blackmail 把勒索放进邮件语场，in arrears 仍带欠付。结尾以名字押注，penitent 是悔罪者，拟名不据此改作君主人物。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-457-ameal",
+      "lemma": "daily and hourly I'll nurse him till he pays me fine fee. Ameal.",
+      "kind": "wordplay",
+      "text": "nurse 写时时伺候、纠缠。fine 同时像好一笔与罚金，fee 是费用。Ameal 既像 a meal 又像祷词 Amen 的歪尾，译「阿餐」。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-456-457-post-and-oath"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-457-toast",
+      "lemma": "Well, here's looking at ye!",
+      "kind": "syntax",
+      "text": "句口近举杯时对着在座人祝酒。没有另写举杯动作，译由「这杯」带出祝辞口气，仍直视听话人。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-456-457-post-and-oath"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-457-stave",
+      "lemma": "If I never leave you biddies till my stave is a bar I'd be tempted rigidly to become a passionate father.",
+      "kind": "wordplay",
+      "text": "stave 可作手杖或谱表，bar 可作硬栏或小节。Gordon 对读《画像》第二章电报杆把奔驰音符分进小节。passionate father 又可使受难会称名浮现，受难会名称可核，角色身份仍未坐实。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-456-457-post-and-oath",
+        "passionists-name-457",
+        "joyce-portrait-hearth-452"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-457-hungkung",
+      "lemma": "Me hunger's weighed. Hungkung! Me anger's suaged! Hangkang!",
+      "kind": "sound",
+      "text": "两句话分写饥与怒，称重和缓解互牵，Gordon 合听 hunger assuaged。两个拟声各用两节，译「饿哐」「气哐」；其他拟地名声形未定。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-456-457-post-and-oath"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-457-lay",
+      "lemma": "Ye can stop as ye are, little lay mothers, and wait in wish and wish in vain",
+      "kind": "wordplay",
+      "text": "lay 可指俗职或非修道身份，贴着 mothers。两次 wish 修饰等待，Gordon 还听出爱尔兰口语 wisha。正文保空等、两叠及俗母。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-456-457-post-and-oath"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-457-reaper",
+      "lemma": "the grame reaper draws nigh, with the sickle of the sickles, as a blessing in disguise.",
+      "kind": "wordplay",
+      "text": "grame 让 Grim Reaper 走音，接镰中之镰，赐福却穿了伪装。译文保靠近与正反相撞。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-456-457-post-and-oath"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iii2-460-01": [
