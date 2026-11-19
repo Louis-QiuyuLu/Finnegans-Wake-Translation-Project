@@ -15435,6 +15435,320 @@
         "jjda-iii2b-qb10-462"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "iii2-464-crozier-chorus-01",
+      "lemma": "the highest of respect of annyone in my oweand smooth way",
+      "kind": "wordplay",
+      "text": "annyone 留 anyone 也可听 Anny，oweand 让 own／owe 相邻。译文分出最高敬意与说话人自家圆滑方式，顺带留下欠债。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "gordon-iii2-464-crozier-chorus"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-464-crozier-chorus-02",
+      "lemma": "that intellectual debtor (Obbligado!) Mushure David R. Crozier.",
+      "kind": "allusion",
+      "text": "Obbligado 踩着葡语 obrigado 的致谢义，又挨 obligation 与 obbligato。Glasheen 认谢姆并读戴维与牧杖，译保 David R. 和拟法语敬称。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "glasheen-crozier-464"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-464-crozier-chorus-03",
+      "lemma": "the closest of chems",
+      "kind": "wordplay",
+      "text": "chems 让亲近的 chums 挨化学词头。译用「化伙」，让称友与人工合成联想共存。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-464-crozier-chorus-04",
+      "lemma": "Mark my use of you, cog! Take notice how I yemploy, crib! Be ware as you, I foil, coppy!",
+      "kind": "wordplay",
+      "text": "cog 可作齿轮，crib 是抄本或偷抄，foil 可挫败也指金属箔，coppy 重字母生复写声。Gordon 连到才智欠债。译保叫名与三段命令。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "gordon-iii2-464-crozier-chorus"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-464-crozier-chorus-05",
+      "lemma": "It's a pity he can't see it for I'm terribly nice about him.",
+      "kind": "syntax",
+      "text": "从向你说转为议论他；see 可见也可领会，夸自己好夹着挖苦。Gordon 又联作者视力，正文保看不见。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "gordon-iii2-464-crozier-chorus"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-464-crozier-chorus-06",
+      "lemma": "Canwyll y Cymry, the marmade's flamme!",
+      "kind": "allusion",
+      "text": "威尔士语书题可译威尔士人的灯。威尔士国家图书馆存同题 Rhys Prichard 1770 年本。后半保美人鱼与火焰，未定具体篇目。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "nlw-canwyll-1929-464"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-464-crozier-chorus-07",
+      "lemma": "A leal of the O'Looniys, a Brazel aboo!",
+      "kind": "wordplay",
+      "text": "leal 取忠诚，aboo 作助威，姓与名各保呼喊。Brazel 的具体指涉未定，译按词形作布雷泽尔。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "gordon-iii2-464-crozier-chorus"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii2-464-crozier-chorus-08",
+      "lemma": "The most omportent man! Shervos!",
+      "kind": "wordplay",
+      "text": "omportent 可在全能、无能和要紧之间滑换，Shervos 似服务式招呼。译让有能与无能在同一声赞语里相抵。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "gordon-iii2-464-crozier-chorus"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-464-crozier-chorus-09",
+      "lemma": "be the holy snakes, someone has shaved his rough diamond skull",
+      "kind": "wordplay",
+      "text": "誓词去向圣蛇，粗钻保未琢与头形。Gordon 从蛇、钻花头及削发连响，正文不定蛇种与剃头者。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "gordon-iii2-464-crozier-chorus"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-464-crozier-chorus-10",
+      "lemma": "Nuntius' piedish! The burnt out mesh and the matting and all!",
+      "kind": "allusion",
+      "text": "Nuntius 可听使节，piedish 叠饼盘。Gordon 又联彼拉多洗手，参《马太福音》27.24；残网、毡结也可接剃下的发。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "gordon-iii2-464-crozier-chorus",
+        "usccb-matthew27-pilate-464"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-464-crozier-chorus-11",
+      "lemma": "Thunderweather, khyber schinker escapa sansa pagar!",
+      "kind": "wordplay",
+      "text": "khyber 可听开伯尔，schinker 贴近德语火腿，后句让逃与付款贴在一起。初版转录在 pagar 后用句号，底本叹号。译保多语换腔。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-464-crozier-chorus-12",
+      "lemma": "He's the spatton spit, so he is, scaly skin and all",
+      "kind": "wordplay",
+      "text": "spitting image 的极像，借真吐与鳞皮相接。正文还保 so he is 的再确认。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "gordon-iii2-464-crozier-chorus"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-464-crozier-chorus-13",
+      "lemma": "his blackguarded eye and the goatsbeard in his buttinghole",
+      "kind": "wordplay",
+      "text": "blackguard 可指恶汉，guarded eye 可见护眼，black 又有黑眼。后词把山羊顶撞与扣眼连缀。译保黑眼、胡尖和扣洞。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "gordon-iii2-464-crozier-chorus"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-464-crozier-chorus-14",
+      "lemma": "Shemuel Tulliver, me grandsourd, the old cruxader",
+      "kind": "allusion",
+      "text": "Shemuel 带 Shem 也近 Lemuel；Tulliver 与 Eliot 小说同姓，Swift 人名为 Lemuel Gulliver。grandsourd 可让祖父称呼沾聋音，cruxader 另有谜结。正文保谢缪尔·塔利弗。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "eliot-tulliver-464",
+        "swift-lemuel-464",
+        "gordon-iii2-464-crozier-chorus"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-464-crozier-chorus-15",
+      "lemma": "he off with his paudeen!",
+      "kind": "syntax",
+      "text": "off with 明示摘去；Gordon 经 McHugh 连 caubeen 帽型，下句说让后排看清。译用帕丁帽，帽型仍待考。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "gordon-iii2-464-crozier-chorus"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii2-464-crozier-chorus-16",
+      "lemma": "the Flu Flux Fans behind him see me proper",
+      "kind": "sound",
+      "text": "三个大写 F 排成帮派口号，听到流感、流动和拥护者，Gordon 在邻近骨响处又联 Klan 音。译保流、弗卢和迷群，谁露面照原文仍是我。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "gordon-iii2-464-crozier-chorus"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-464-crozier-chorus-17",
+      "lemma": "Brother Intelligentius",
+      "kind": "wordplay",
+      "text": "智慧词带拉丁化尾音而接修会弟兄式称呼。译保「智慧弟兄」，同下句走神形成讥讽。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-464-crozier-chorus-18",
+      "lemma": "absintheminded, with his Paris addresse",
+      "kind": "wordplay",
+      "text": "absinthe 与 absent-minded 拼叠，addresse 混合英法拼法。译保苦艾与走神。2010 栏写 adresse，底本仍拼 addresse。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "gordon-iii2-464-crozier-chorus"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-464-crozier-chorus-19",
+      "lemma": "Holdhard till you'll ear him clicking his bull's bones! Some toad klakkin!",
+      "kind": "sound",
+      "text": "ear 充作动词，牛骨响接 c、k 拟声，toad 可同时带蛤蟆及 loud 近声。译留耳听、骨击、蛙口。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "gordon-iii2-464-crozier-chorus"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-464-crozier-chorus-20",
+      "lemma": "You're welcome back, Wilkins, to red berries in the frost!",
+      "kind": "syntax",
+      "text": "欢迎语仍直呼威尔金斯，霜与红果是归来所见。JJDA 1939 转录将 Wilkins 附在欢迎之后另断，底本在同一句内。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-464-crozier-chorus-21",
+      "lemma": "the butter exchange to pfeife and dramn ye",
+      "kind": "allusion",
+      "text": "RTÉ 存科克黄油交易所管乐队演奏记录。pfeife、dramn 可做笛鼓，也像烟斗与一口酒。译保交易所、笛鼓和呷酒，场址仍待考。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "rte-cork-butter-band-464",
+        "gordon-iii2-464-crozier-chorus"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-464-crozier-chorus-22",
+      "lemma": "a bawlful of the Moulsaybaysse",
+      "kind": "allusion",
+      "text": "Gordon 听出 Marseillaise；bawlful 又带碗量和大嗓门。词尾也可听 bouillabaisse。译「一嗓碗马赛鱼汤歌」，让歌、碗与汤同时响。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "elysee-marseillaise-464",
+        "gordon-iii2-464-crozier-chorus"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-464-crozier-chorus-23",
+      "lemma": "yunker doodler wanked to wall awriting off his phoney",
+      "kind": "wordplay",
+      "text": "yunker doodler 可听 Yankee Doodle，笛鼓可参国会图书馆题图。后半叠涂写、自慰及假物，动作和对象不顺成伪造文书。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "loc-yankee-fife-464",
+        "gordon-iii2-464-crozier-chorus"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-464-crozier-chorus-24",
+      "lemma": "I'm tired hairing of you.",
+      "kind": "sound",
+      "text": "hairing 挨 hearing，也让刚才剃去的发再入耳。译用「头毛话」，留听腻与头发两层。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "gordon-iii2-464-crozier-chorus"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iii2-465-01": [
