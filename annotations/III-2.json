@@ -877,6 +877,228 @@
         "gordon-iii2-431-432-sermon"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "iii2-433-above",
+      "lemma": "From above. The most eminent bishop titular of Dubloonik to all his purtybusses in Dellabelliney.",
+      "kind": "wordplay",
+      "text": "上头既是天上，也可指神父或上一级教权。开场像上对下公文，领衔主教为职衔；两地名都可听都柏林，purtybusses 又像俏丽、亲吻和党头。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-432-433-missal"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-433-damsels",
+      "lemma": "Comeallyedimseldamsels, siddle down and lissle all!",
+      "kind": "sound",
+      "text": "开头像民歌 come all ye，继而将姑娘、昏暗、挨坐、细听全挤在一句。第15层分写并经过 listle、lissle；底本用连缀。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-432-433-missal",
+        "jjda-iii2-qad15-429",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-433-saries",
+      "lemma": "Follow me close! Keep me in view! Understeady me saries!",
+      "kind": "sound",
+      "text": "接三声命令，第三句缠住 understand 与 steady；me saries 留呼人之口，所指无定论。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-432-433-missal"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-433-sisters",
+      "lemma": "all practising massoeurses from a preaching freer",
+      "kind": "wordplay",
+      "text": "massoeurses 含弥撒和法语 sœur 一类姐妹声；freer 改 friar，也让修士口吻自称自由。草稿 massoeuses 少 r。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-432-433-missal",
+        "jjda-iii2-qad15-429",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-433-duster",
+      "lemma": "a gentleman without a duster before a parlourmade without a spitch",
+      "kind": "wordplay",
+      "text": "duster 可听防尘罩衣或拂尘布，parlourmade 改 maid，也有装成之声。spitch 可挨 speech 与 stitch；衣裳和话语各缺一层。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-432-433-missal"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-433-apse",
+      "lemma": "our brief apsence from this furtive feugtig season",
+      "kind": "wordplay",
+      "text": "apsence 将 absence 挪到 apse，离开之际闪出教堂后殿。feugtig 近潮湿词形，furtive 又写偷溜；第15层该句在 Doremous! 之后，底本移前。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-432-433-missal",
+        "jjda-iii2-qad15-429",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-433-rules",
+      "lemma": "the ten commandments touching purgations and indulgences",
+      "kind": "wordplay",
+      "text": "十诫与涤罪、大赦串成一条命令，前面还说能守多少守多少。后面 path 与 right of way 把正道说成通行权。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-432-433-missal"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-433-first",
+      "lemma": "Where the lisieuse are we and what's the first sing to be sung?",
+      "kind": "wordplay",
+      "text": "lisieuse 可挨法国 Lisieux 地名，也像错念礼仪场上的疑问词；sing 先当名词又当动词，中文保第一唱。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-432-433-missal"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii2-433-colours",
+      "lemma": "rubrics, mandarimus, pasqualines, or verdidads is in it, or the bruiselivid indecores of estreme voyoulence",
+      "kind": "wordplay",
+      "text": "Gordon 听礼仪时令与颜色混读。rubrics 有红字规条声，mandarimus 可听命令与橘色，pasqualines 近复活节，verdidads 夹绿色与真实。青紫皮伤接衣色，不按正统色表拆。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-432-433-missal",
+        "jjda-iii2-qad15-429",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-433-feast",
+      "lemma": "for the lover of lithurgy, bekant or besant, where's the fate's to be wished for?",
+      "kind": "wordplay",
+      "text": "lithurgy 在礼仪中似添 lith- 石声；fate’s 近法语 fête 节庆。Gordon 将 besant 联系金币 bezant；bekant 近「熟知」声，只作试读。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-432-433-missal"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii2-433-sack",
+      "lemma": "Several sindays after whatsintime. I'll sack that sick server the minute I bless him.",
+      "kind": "sound",
+      "text": "罪 sin 叠主日，哪时哪日四处含混。sack／sick／server 连响，才祝福就开除，礼仪窘境落到辅祭身上。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-432-433-missal"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-433-grape",
+      "lemma": "That's the mokst I can do for his grapce.",
+      "kind": "wordplay",
+      "text": "grapce 合神恩与葡萄，Gordon 连圣餐酒；mokst 比 most 多拗一转。旁边 his 保祈福对象。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-432-433-missal"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-433-colander",
+      "lemma": "Economy of movement, axe why said. I've a hopesome's choice if I chouse of all the sinkts in the colander.",
+      "kind": "wordplay",
+      "text": "问读 ask 又像 axe；hopesome’s choice 可听盼有一选，也疑借 Hobson 声。saints 在 calendar 里又落进厨房滤盆 colander，中文并作「滤历」。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-432-433-missal"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-433-proper",
+      "lemma": "From the common for ignitious Purpalume to the proper of Francisco Ultramare",
+      "kind": "allusion",
+      "text": "通用与专用祷文可查弥撒术语。拟名另唤依纳爵与方济各·沙勿略；紫光、海蓝保颜色音。教会资料证明名形与语域，不替小说确立某日礼色。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-432-433-missal",
+        "usccb-girm-common-proper-433",
+        "jesuits-ignatius-433",
+        "jesuits-xavier-433"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-433-snow",
+      "lemma": "last of scorchers, third of snows, in terrorgammons howdydos.",
+      "kind": "wordplay",
+      "text": "Gordon 将热月末、雪月初三并读两位圣者的纪念日。terror、gammon 和 howdy-do 搅成恐声、火腿与问候；日历关系只作读法。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-432-433-missal"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-433-bell",
+      "lemma": "Here she's, is a bell, that's wares in heaven, virginwhite, Undetrigesima, vikissy manonna.",
+      "kind": "allusion",
+      "text": "is a bell 可念作 Isabelle，也仍是一口钟。Undetrigesima 带第二十九的拟拉丁序数；vikissy 和 manonna 含伊西、吻和圣母声。第15层作 belle，刊本和底本 bell。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-432-433-missal",
+        "jjda-iii2-qad15-429",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-433-diet",
+      "lemma": "within the affianced dietcess of Gay O'Toole and Gloamy Gwenn du Lake (Danish spoken!)",
+      "kind": "wordplay",
+      "text": "dietcess 合饮食和教区声，与订婚、丹麦话公告排在一句。gay 对 gloamy，欢快转暮暗；名字依原形，不落实为历史婚约。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-432-433-missal"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-433-monday",
+      "lemma": "from Manducare Monday up till farrier's siesta in china dominos.",
+      "kind": "wordplay",
+      "text": "Manducare 可按拉丁语咀嚼，也改换 Maundy 的礼日声。farrier 是钉蹄匠，siesta 是午休；dominos 又牵骨牌和礼服样式，瓷牌只保可见一面。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-432-433-missal"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-433-ink",
+      "lemma": "my sweet assistance, from the sufferant pen of our jocosus inkerman militant of the reed behind the ear.",
+      "kind": "wordplay",
+      "text": "assistance 兼助祭者，墨客和作战身份相套。Gordon 将耳芦并读书吏和托特，也联 Eckermann；译文留耳后芦笔，没坐实是哪位作者。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-432-433-missal"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iii2-434-01": [
