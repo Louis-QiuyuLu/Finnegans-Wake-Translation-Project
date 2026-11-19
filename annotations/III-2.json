@@ -1379,9 +1379,10 @@
       "id": "fw-iii2-434-01-n04",
       "lemma": "Scenta Clauthes",
       "kind": "wordplay",
-      "text": "可听 Santa Claus，又近 scent、clothes。长袜与心被塞满 temptiness，译文保留礼物与诱惑的混杂；语源链属试读。",
+      "text": "Santa Claus 叠 scent、clothes，圣诞塞袜也成香衣挑逗。Gordon 另联《尤利西斯》「瑙西卡」满袜一语。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "gordon-iii2-434-fashion"
       ],
       "certainty": "proposal"
     },
@@ -1566,6 +1567,256 @@
       "source_ids": [
         "joyce-fp",
         "gordon-iii2-433-434-harlotte"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-434-swell-foot",
+      "lemma": "Put your swell foot foremost",
+      "kind": "wordplay",
+      "text": "Gordon 兼听秀脚与跺脚，swell 既说漂亮，也说肿胀。他转述 McHugh 联俄狄浦斯；此处联系未定。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-434-fashion"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-434-shirtwaist",
+      "lemma": "foulardy pneumonia shertwaists",
+      "kind": "wordplay",
+      "text": "薄绸 foulard 擦过 foolhardy。「肺炎衫」依 Gordon 所说，讥低领衣式；走音的 shirtwaists 又添男式衬衫联想。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-434-fashion"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-434-reservation",
+      "lemma": "irriconcilible with true fiminin risirvition and ribbons of lace",
+      "kind": "syntax",
+      "text": "第15层在 risirvition 后有逗号，底本和 JJDA 1939 刊文无逗号。缎带另顿，可同受讥，也可继续牵在「不相容」后。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-434-fashion",
+        "jjda-iii2-qad15-429",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-434-lace",
+      "lemma": "limenick's disgrace",
+      "kind": "allusion",
+      "text": "蕾丝后接 limenick，容易听出 Limerick；「脸丢尽」保话中讥意，地名含义未定。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-434-fashion"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-434-holes",
+      "lemma": "only holes tied together",
+      "kind": "wordplay",
+      "text": "本该由线围成孔，倒说孔与孔打结。Gordon 兼听用料少与过分透亮。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-434-fashion"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-434-lola",
+      "lemma": "transparent washingtones to make Languid Lola's lingery longer?",
+      "kind": "sound",
+      "text": "washingtones 让洗衣声擦过拟名；Languid Lola、lingery longer 一路叠 l。保「懒洛拉」与内衣长度，织物品类未定。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-434-fashion"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-434-temptiness",
+      "lemma": "stiffstuffs your hose and heartsies full of temptiness",
+      "kind": "wordplay",
+      "text": "stiff 与 stuff 同塞袜与心；temptiness 一边近 tempt，一边近 emptiness。「塞满」撞上空虚。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-434-fashion"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-434-vanity",
+      "lemma": "Vanity flee and Verity fear!",
+      "kind": "sound",
+      "text": "两组 v／f 对拍，可对人发令，也可向虚荣喊退。快逃、要怕对举。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-434-fashion"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-434-diobell",
+      "lemma": "Diobell!",
+      "kind": "wordplay",
+      "text": "MacArthur 依校样转录提出布列塔尼语 diboell，义近狂乱、愚昧，并附意大利语神之美的读法。试译「癫神」，未直查手迹。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-434-fashion",
+        "gjs-macarthur-lavariant-431"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-434-busk",
+      "lemma": "Whalebones and buskbutts may hurt you (thwackaway thwuck!)",
+      "kind": "sound",
+      "text": "鲸须与 busk 俱入胸衣硬撑，butts 又响到身体。拟声夹在劝辞中，衣撑刺痛滑向鞭击。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-434-fashion"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-434-secret",
+      "lemma": "lay bare your breast secret (dickette's place!)",
+      "kind": "wordplay",
+      "text": "开胸衣、露胸脯、吐心事叠在一句。Gordon 从 dickette 并听私处与 Dickens，译文以「小狄克儿」保戏腔。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-434-fashion"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-434-jonas",
+      "lemma": "to joy a Jonas in the Dolphin's Barncar",
+      "kind": "allusion",
+      "text": "Gordon 在 Jonas 并听狄更斯角色与约拿，又将海豚联到阿里翁；Barncar 近 bar car。狄更斯原著序言可核 Jonas Chuzzlewit，借名关系仍待定。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-434-fashion",
+        "dickens-martin-chuzzlewit-434"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-434-fan",
+      "lemma": "your meetual fan",
+      "kind": "wordplay",
+      "text": "mutual 中挤进 meet；fan 可是扇，也擦过爱慕者。Gordon 试读扇子递会面暗号。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-434-fashion"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-434-covet",
+      "lemma": "Doveyed Covetfilles",
+      "kind": "wordplay",
+      "text": "Gordon 兼听鸽眼、追慕与法语 filles，可当向女孩献殷勤的拟名。正文保鸽眼和追逐。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-434-fashion"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-434-payne",
+      "lemma": "comepulsing paynattention spasms",
+      "kind": "wordplay",
+      "text": "Gordon 从 comepulsing 听见编写、心跳与抽搐；pay attention 撞 pain，求注意的话变成一阵阵疼颤。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-434-fashion"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-434-advert",
+      "lemma": "averthisment for Ulikah's wine",
+      "kind": "wordplay",
+      "text": "advertisement 中又可听 avert、this，既劝看又转开眼。尤利卡依拟名，所指酒庄未定。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-434-fashion"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-434-pulldoors",
+      "lemma": "a pair of pulldoors of the old cupiosity shape",
+      "kind": "wordplay",
+      "text": "1939 刊文和底本用 pulldoors，第15层用 pulldoons。Gordon 又读 pull-on drawers；cupiosity 叠好奇与欲念。正文保门和欲奇，内裤声靠注补。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-434-fashion",
+        "jjda-iii2-qad15-429",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-434-darkled",
+      "lemma": "your eyes darkled on the autocart of the bringfast cable",
+      "kind": "wordplay",
+      "text": "autocart 兼车与 autocrat 声，cable 可入电报语汇，bringfast 急带消息。暗眼与下文相视起对照。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-434-fashion"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-434-face",
+      "lemma": "here till youre martimorphysed please sit still face to face",
+      "kind": "allusion",
+      "text": "Gordon 读婚姻变形，又听 Martin Chuzzlewit。darkled 对 face to face，呼应《哥林多前书》暗观与相见。底本 youre 无撇号，第15层用 you're。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-434-fashion",
+        "bible-kjv-1cor13-355",
+        "jjda-iii2-qad15-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-434-skorth",
+      "lemma": "the shorth of your skorth falls down to his knees",
+      "kind": "sound",
+      "text": "shorth／skorth 咬住短与裙。falls 与 rises 对跌起，裙摆与人可能共用同一高度。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-434-fashion"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-434-rises",
+      "lemma": "how wrong will he look till he rises?",
+      "kind": "wordplay",
+      "text": "先问看去有多不对劲，再问几时起来。Gordon 兼听直起身体与性兴奋，男子姿势未定。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-434-fashion"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-434-gravesend",
+      "lemma": "Not before Gravesend is commuted.",
+      "kind": "wordplay",
+      "text": "Gravesend 可读地名、坟与末日，commuted 兼转变、减刑与通勤。Gordon 旁听 grave sin is committed 与为格莱斯顿改宗祈祷一事。正文取悬置的「改判」，不设具体刑案。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-434-fashion"
       ],
       "certainty": "proposal"
     }
