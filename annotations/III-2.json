@@ -7532,6 +7532,321 @@
         "jjda-iii2-l39qa-429"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "iii2-446-slum",
+      "lemma": "Slim ye, come slum with me and rally rats' roundup!",
+      "kind": "sound",
+      "text": "slim、slum 前后换音。slum 可指访陋巷，慈善与寻欢两种动机并存。召集与围捕同押 r，正文保鼠队口号。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-446-447-civic",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-446-post",
+      "lemma": "'Tis post purification we will",
+      "kind": "wordplay",
+      "text": "可读净化之后，也可听净化邮递。Gordon 转引笔记，连到邮务审查。译文用「净邮礼之后」保两层。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-446-447-civic"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-446-sale",
+      "lemma": "sales of work and social service",
+      "kind": "structure",
+      "text": "sale of work 可说募款义卖，service 接社会服务。说话从回乡情誓折向公益排程。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-446-447-civic",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-446-abelite",
+      "lemma": "our Abelite union by the adoptation of fosterlings",
+      "kind": "allusion",
+      "text": "奥古斯丁第87节记该派夫妇守节并收养继嗣。adoptation 近 adoption 又带 adaptation，正文保寄养转收养。",
+      "source_ids": [
+        "joyce-fp",
+        "augustine-haeresibus-87-446",
+        "gordon-iii2-446-447-civic"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-446-euphonia",
+      "lemma": "Embark for Euphonia!",
+      "kind": "wordplay",
+      "text": "拟邦名可闻 euphony、euphoria，正文先取悦耳义，不定为实际目的港。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-446-447-civic",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-446-warders",
+      "lemma": "Up Murphy, Henson and O'Dwyer, the Warchester Warders!",
+      "kind": "sound",
+      "text": "点三名又喊守卫队，Warchester 可听 war chest，又像地名。暂保人名与队名。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-446-447-civic",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-446-shirtshift",
+      "lemma": "I'll put in a shirt time if you'll get through your shift",
+      "kind": "wordplay",
+      "text": "shirt time 偏转 short time，shift 是班次也可指罩衫。译文以班／衫对搭。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-446-447-civic",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-446-slaves",
+      "lemma": "between us in our shared slaves",
+      "kind": "wordplay",
+      "text": "slaves 近 sleeves，也可指同受役使。第15层作 betwine us，底本作 between。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-446-447-civic",
+        "jjda-iii2-qad15-429",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-446-braces",
+      "lemma": "brace to brassiere and shouter to shunter",
+      "kind": "wordplay",
+      "text": "背带对乳罩，喊号的对调车的。名词配对把衣着、车场与用工缀在一处。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-446-447-civic",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-446-pull",
+      "lemma": "we'll pull off our working programme",
+      "kind": "wordplay",
+      "text": "pull off 说办成，也留下扯脱的动作，承接衣服隐语。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-446-447-civic"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-446-garden",
+      "lemma": "Come into the garden guild and be free of the gape athome!",
+      "kind": "allusion",
+      "text": "丁尼生《莫德》复唱邀恋人入园。此处加 guild，情邀和行会口号相撞；gape athome 另留窝家张嘴。",
+      "source_ids": [
+        "joyce-fp",
+        "poetryfoundation-maud-446",
+        "gordon-iii2-446-447-civic",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-446-civicise",
+      "lemma": "We'll circumcivicise all Dublin country.",
+      "kind": "wordplay",
+      "text": "circum- 围一圈，civicise 拉进市民教化，也听见 circumcise。译文把割礼与绕城并说。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-446-447-civic",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-446-aposcals",
+      "lemma": "Let us, the real Us, all ignite in our prepurgatory grade as aposcals",
+      "kind": "wordplay",
+      "text": "Us 重抬团体名，prepurgatory 把炼狱又推迟一级。aposcals 近 apostles、rascals，姑译「使徒痞子」。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-446-447-civic",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-447-utensils",
+      "lemma": "and be instrumental to utensilise, help our Jakeline sisters",
+      "kind": "wordplay",
+      "text": "instrumental 兼出力与器具，utensilise 把器皿转成动词。第15层无逗号及 help，保底本助人句。姊妹称号不定会籍。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-446-447-civic",
+        "jjda-iii2-qad15-429",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-447-ginger",
+      "lemma": "clean out the hogshole and generally ginger things up",
+      "kind": "wordplay",
+      "text": "先掏猪洞再用 ginger 振作，提劲也有姜味。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-446-447-civic",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-447-meliorism",
+      "lemma": "Meliorism in massquantities, raffling receipts and sharing sweepstakes",
+      "kind": "wordplay",
+      "text": "改良口号与买卖数量连写，收据抽彩、分奖另列。暂不把抽彩等同某次历史募款。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-446-447-civic",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-447-wheel",
+      "lemma": "navel, spokes and felloes hum like hymn",
+      "kind": "sound",
+      "text": "navel 是脐，也作轮毂；felloes 指轮圈分段，hum 与 hymn 近音。人体、机械与颂歌同鸣。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-446-447-civic",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-447-coals",
+      "lemma": "Burn only what's Irish, accepting their coals.",
+      "kind": "wordplay",
+      "text": "排他口号又接 their coals，指代悬着。coals 还可听成 calls，正文先留煤。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-447-iron",
+      "lemma": "soothe the cokeblack bile that's Anglia's and touch Armourican's iron core",
+      "kind": "wordplay",
+      "text": "焦炭与黑胆汁叠合，Anglia、Armourican 把地域拟人。后名可闻盔甲、Armorica 与 America，译文试作「铠美里卡」。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-446-447-civic",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-447-essayes",
+      "lemma": "Write me your essayes, my vocational scholars, but corsorily",
+      "kind": "sound",
+      "text": "essayes 和 corsorily 都偏拼。Gordon 还从 essayes 听出《哈姆雷特》的雏鹰声，正文先保作文和草草书写。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-446-447-civic",
+        "jjda-iii2-qad15-429",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-447-nose",
+      "lemma": "dipping your nose in it, for Henrietta's sake",
+      "kind": "structure",
+      "text": "用鼻蘸，接在只许草草写后。Henrietta 是叫学生写作的缘由，暂不指定人物。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-446-447-civic",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-447-mortinatality",
+      "lemma": "mortinatality in the life of jewries",
+      "kind": "wordplay",
+      "text": "mort- 与 natality 把死、生挤进同一词，又对后面的 life。底本作 in，第15层作 or，两层联系不同。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-qad15-429",
+        "jjda-iii2-l39qa-429",
+        "gordon-iii2-446-447-civic"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-447-sludge",
+      "lemma": "the sludge of King Haarington's at its height, running boulevards over the whole of it.",
+      "kind": "structure",
+      "text": "淤泥涨高，路铺其上，另可听笔在题面跑。Gordon 并提矿渣、厕所及王名联想。底本所有格未交代对象，实指待核。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-446-447-civic",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-447-mown",
+      "lemma": "by mownself if I only had here of my jolly young watermen",
+      "kind": "wordplay",
+      "text": "mownself 近 my own self。Gordon 提出爱尔兰语 mún 的尿义，字典证词义，不能用来坐实墨水来源。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-446-447-civic",
+        "teanglann-mun-447",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-447-eggs",
+      "lemma": "the provincial's bananas peels and elacock eggs",
+      "kind": "wordplay",
+      "text": "保香蕉皮与拟公鸡蛋。elacock 细义未定，既无白垩，也未写破壳。第15层写 provincials’ bananas。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-446-447-civic",
+        "jjda-iii2-qad15-429",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-447-jubilee",
+      "lemma": "drawadust jubilee along Henry, Moore, Earl and Talbot Streets.",
+      "kind": "sound",
+      "text": "drawadust 以扬灰冲淡庆典庄严，四处街名仍依次落下。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iii2-450-01": [
