@@ -12820,6 +12820,229 @@
         "gordon-iii2-457-458-nosepaper"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "iii2-458-levret",
+      "lemma": "And, since levret bounds and larks is soaring, don't be all the night.",
+      "kind": "sound",
+      "text": "levret 近 leveret（小野兔），bounds 和 soaring 分写地跃与上飞。复数 larks 接 is，声口未求齐整；正文用急促的「别耗上一夜」。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-458-joke",
+      "lemma": "And this, Joke, a sprig of blue speedwell",
+      "kind": "wordplay",
+      "text": "Joke 像亲昵称呼，也可听笑话及 Joyce 的声影，暂写乔克；sprig 是一枝。RHS 所列 Veronica 属有蓝花 speedwell 例证，小说未指定品种。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-458-speedwell-letter",
+        "rhs-veronica-speedwell-458"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-458-veronique",
+      "lemma": "a spell of floralora so you'll mind your veronique",
+      "kind": "allusion",
+      "text": "floralora 联花语、传说和咒词。veronique 又接 Veronica 花名及拭面传统，圣座第六站可核后一路。正文记住韦罗妮克，未细指赴难行程。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-458-speedwell-letter",
+        "rhs-veronica-speedwell-458",
+        "vatican-veronica-station-458"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-458-mercy",
+      "lemma": "I know you know who sends it, presents that please, mercy",
+      "kind": "wordplay",
+      "text": "I know you know 双层递进，who 并未实名。mercy 可作怜悯，也让法语 merci 浮现。译「谢悯」，保礼与谢声。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-458-speedwell-letter"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-458-waters",
+      "lemma": "on the face of the waters like that film obote",
+      "kind": "allusion",
+      "text": "水面可并读《创世记》1:2；face 又接上一句韦罗妮克。film 同时可想成影片和薄膜，obote 有船及漂浮声义，特定影片未对定。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-458-speedwell-letter",
+        "bible-genesis-1-usccb"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-458-charmig",
+      "lemma": "awfly charmig of course, but it doesn't do her justice",
+      "kind": "sound",
+      "text": "awfly、charmig 两词少写字母。第15层在后半把 in the magginbottle 放到影片之后，这里照底本放到句末。说的是描画没照全她，未替她确定身份。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-458-maggin",
+      "lemma": "apart from her cattiness, in the magginbottle.",
+      "kind": "wordplay",
+      "text": "猫脾气、瓶和人名声影挤在一起，暂用「玛金漂瓶」。确切物件与漂流信件的关系待考。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-458-speedwell-letter"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii2-458-utterly",
+      "lemma": "leave your little bag of doubts, inquisitive, behind you unto your utterly thine",
+      "kind": "wordplay",
+      "text": "身后留下疑问袋，也让存疑推迟到信尾「绝对归你」。Gordon 听出 inquisitive 的诘问劲，正文保长句绕递。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-458-speedwell-letter"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-458-pneu",
+      "lemma": "forward it back by return pigeon's pneu to the loving",
+      "kind": "wordplay",
+      "text": "by return 可指即刻回邮，又让信鸽回飞。pneu 近气动邮递的短称，正文合「回鸽气递」，去向仍是有情人。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-458-speedwell-letter"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-458-funforall",
+      "lemma": "in case I couldn't think who it was or any funforall happens",
+      "kind": "wordplay",
+      "text": "funforall 像众人取乐，又近 funeral。Gordon 对读第111页 funferall。正文「丧欢大会」保死讯可能性，未坐死应验。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-458-speedwell-letter"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-458-tablotts",
+      "lemma": "Homesworth breakfast tablotts",
+      "kind": "wordplay",
+      "text": "Gordon 并读 Harmsworth 与小报，又听出早餐片剂。正文暂译「早餐小报片」，保报纸与入口之片，未定现实版名。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-458-speedwell-letter"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-458-etherways",
+      "lemma": "as I'll know etherways by pity bleu if it's good for my system",
+      "kind": "wordplay",
+      "text": "etherways 可听 eitherways，也让以太管传递。pity bleu 摇摆于怜悯与法语蓝色的小信语形，system 照身体与系统两边留余地。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-458-speedwell-letter"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-458-buttons",
+      "lemma": "what exquisite buttons, gorgiose, in case I don't hope to soon hear from you.",
+      "kind": "sound",
+      "text": "gorgiose 近 gorgeous，也让 Giorgio 姓名声出现；纽扣横插回信条件。don't hope 的突兀照留，不顺成毫无否定的盼信套语。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-458-speedwell-letter"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-458-ten",
+      "lemma": "And thanks ever so many for the ten and the one with nothing at all on.",
+      "kind": "wordplay",
+      "text": "数目保 ten 与 one，后者什么也没挂。Gordon 猜为十镑一先令零便士；正文保数字与没穿戴声，不确定币制或物件。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-458-speedwell-letter"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-458-string",
+      "lemma": "tie a knot in my stringamejip to letter you with my silky paper",
+      "kind": "wordplay",
+      "text": "绳结可作提醒写信，stringamejip 把绳和小玩意儿写乱。letter 作动词。silky 明写丝感，未据此确定纸张种类。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-458-speedwell-letter"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-458-special",
+      "lemma": "it will be worth my price in money one day so don't trouble to ans unless sentby special",
+      "kind": "wordplay",
+      "text": "my price 在物价中插入自身身价；ans 截断答复，sentby 连缀，special 近特递。第15层另有 smthg special，正文按底本。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-458-speedwell-letter"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-458-kinkless",
+      "lemma": "I can live simply and solely for my wonderful kinkless and its loops of loveliness.",
+      "kind": "wordplay",
+      "text": "kinkless 听来没有扭结，随后偏写一圈圈绮丽。以发为候选，译保无绊与环弯；未规定人的形貌。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-458-speedwell-letter"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iii2-460-01": [
