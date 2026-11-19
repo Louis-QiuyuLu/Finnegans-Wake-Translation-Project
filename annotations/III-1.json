@@ -3244,11 +3244,12 @@
       "id": "iii1-book-of-breathings",
       "lemma": "Book of Breathings",
       "kind": "allusion",
-      "text": "原文出现书名状词组，并以 bed him 连接。具体古埃及文献版本、用途及本文关系待核，不能只凭原著证明丧葬史实。",
+      "text": "都灵埃及博物馆藏 Petamenophis《呼吸之书》，列明此类文本丧葬用途。书名接虫棺与醒来；具体见证仍待核。bed him 近 bade him，又藏卧床。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "museoegizio-breathings-415"
       ],
-      "certainty": "uncertain"
+      "certainty": "proposal"
     },
     {
       "id": "iii1-tingsomingenting",
@@ -3851,6 +3852,249 @@
         "jjda-iii1-c0yd-414"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "iii1-415-funereels",
+      "lemma": "funny funereels with Besterfarther Zeuts, the Aged One",
+      "kind": "wordplay",
+      "text": "funeral 和 reel 叠在滑稽曲舞里。「殡轮曲」留丧仪和回转。Zeuts 贴近 Zeus。早稿 Besterfather 少一个 r，通行文还能听到 farther。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-c0yd-414"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-415-collars",
+      "lemma": "wigeared corollas, albedinous and oldbuoyant",
+      "kind": "wordplay",
+      "text": "花冠也近衣领，wigeared 可听假发和翼耳。Gordon 将 albedinous 连天体反照率，oldbuoyant 连旧人和浮力。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-414-415-dance"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-415-casket",
+      "lemma": "inscythe his elytrical wormcasket",
+      "kind": "wordplay",
+      "text": "inscythe 近 inside，又露镰刀。elytrical 叠鞘翅与电气。Gordon 提出蝉壳及电棺联想，译文留虫棺泛称。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-414-415-dance"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-415-nymphs",
+      "lemma": "Dehlia and Peonia, his druping nymphs, bewheedling him",
+      "kind": "wordplay",
+      "text": "两名近大丽花和芍药。nymph 兼仙女、若虫；druping 近低垂，bewheedling 近哄诱。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-414-415-dance"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-415-hornitose",
+      "lemma": "compound eyes on hornitosehead",
+      "kind": "wordplay",
+      "text": "复眼位于角质头壳，hornitose 又近 horny。旁置语关系松动，译文仅留形貌。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-414-415-dance"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-415-letitia",
+      "lemma": "Auld Letty Plussiboots to scratch his cacumen and cackle his tramsitus",
+      "kind": "wordplay",
+      "text": "搔头尖与咯咯送行并行。tramsitus 近 transitus（过渡、离世），又可听到电车。老莱蒂后半拟名待核。",
+      "source_ids": [
+        "joyce-fp"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii1-415-recipe",
+      "lemma": "seven bolls of sapo, a lick of lime, two spurts of fussfor, threefurts of sulph, a shake o'shouker, doze grains of migniss and a mesfull of midcap pitchies",
+      "kind": "wordplay",
+      "text": "草稿写 soap 与 madcap pitchies，译文据此读皂、疯帽，壶近 pitcher。保留拟计量与舐、喷、摇。配方用途存疑。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-pcd12-415",
+        "gordon-iii1-414-415-dance"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-415-boubou",
+      "lemma": "The whool of the whaal in the wheel of the whorl of the Boubou from Bourneum",
+      "kind": "sound",
+      "text": "whole、whale／wall、wheel、whorl 连转。布布与布尔尼厄姆留拟名。Gordon 联想到 Barnum 展演，所指存疑。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-414-415-dance"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii1-415-castanets",
+      "lemma": "tambarins and cantoridettes soturning",
+      "kind": "wordplay",
+      "text": "鼓铃旁有 cantor 歌声和 cantharides 斑蝥近响；soturning 叠旋转与 Saturn。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-414-415-dance"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-415-rockcoach",
+      "lemma": "eggshill rockcoach their dance McCaper in retrophoebia",
+      "kind": "allusion",
+      "text": "rockcoach 拆换 cockroach 声序，又是一辆车。Gordon 读出蹦跳虫舞及菲比；NASA 证实菲比逆行公转，本文用字仍属释读。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-414-415-dance",
+        "nasa-phoebe-415"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-415-dancers",
+      "lemma": "beck from bulk, like fantastic disossed and jenny aprils",
+      "kind": "wordplay",
+      "text": "beck from bulk 近 back from bulk，所指未定。disossed 可读去骨；Gordon 听出舞者 Jane Avril，正文留拟名。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-414-415-dance"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii1-415-boxing",
+      "lemma": "a mutter and doffer duffmatt baxingmotch",
+      "kind": "wordplay",
+      "text": "母女、喃语和聋哑拳赛声影相叠。早稿已有 mutter & deffer baxing motch，后增 duffmatt。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-414-415-dance",
+        "jjda-iii1-c0yd-414"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-415-myrmidins",
+      "lemma": "myrmidins of pszozlers pszinging",
+      "kind": "sound",
+      "text": "myrmidins 可听蚁群或密尔弥冬人，pszozlers 似醉鬼，pszinging 带嗡音。",
+      "source_ids": [
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-415-saturday",
+      "lemma": "Satyr's Caudledayed Nice",
+      "kind": "wordplay",
+      "text": "拟曲名近 Saturday night，又把萨堤尔与热奶酒搅入。草稿已有此名，保留夜晚、睡前饮。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-414-415-dance",
+        "jjda-iii1-pcd12-415"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-415-humpty",
+      "lemma": "Hombly, Dombly Sod We Awhile",
+      "kind": "allusion",
+      "text": "开头近 Humpty Dumpty，整句近童谣坐墙句；sod 又引向土中睡伏。与上文蛋丘并读。",
+      "source_ids": [
+        "joyce-fp",
+        "loc-humpty-dumpty-317",
+        "gordon-iii1-414-415-dance"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-415-tim",
+      "lemma": "Ho, Time Timeagen, Wake!",
+      "kind": "allusion",
+      "text": "Time 重叠同时引出 Tim Finnegan 和醒转、守灵。三支拟曲从周六夜、暂歇唱到再醒。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-414-415-dance"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-415-science",
+      "lemma": "sciencium (what's what) can mute uns nought, 'a thought",
+      "kind": "wordplay",
+      "text": "叠否定，uns 近 us，mute 可听静默或低语。吐不出一念，与下句艺术唱声呼应。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-414-415-dance"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-415-boss",
+      "lemma": "the Great Sommboddy within the Omniboss",
+      "kind": "wordplay",
+      "text": "Sommboddy 近 somebody（有号人物），Omniboss 同听 omnibus 与 boss。译文留车和大人物。",
+      "source_ids": [
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-415-ring",
+      "lemma": "the Little Newbuddies that ring his panch",
+      "kind": "wordplay",
+      "text": "新伙伴、新芽与小人物近声。ring 既围绕又报声，panch 近 paunch 肚腩。Gordon 提出土星环读法。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-414-415-dance"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-415-tide",
+      "lemma": "A high old tide for the barheated publics and the whole day as gratiis",
+      "kind": "wordplay",
+      "text": "high tide 与尽欢时节叠合，publics 可连 public houses，gratiis 留免费口吻。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-414-415-dance"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-415-cronione",
+      "lemma": "O'Cronione lags acrumbling in his sands but his sunsunsuns still tumble on",
+      "kind": "allusion",
+      "text": "Gordon 将拟姓联系克罗诺斯及土星。sunsunsuns 同闻太阳与儿孙，译文叠写两声；沙与踢拍承时间。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-414-415-dance"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-415-kick-time",
+      "lemma": "so as everwhy, sham or shunner, zeemliangly to kick time",
+      "kind": "wordplay",
+      "text": "kick time 将时间踢回脚跟脚趾拍。sham／shunner 可听作佯装／规避，具体声源与评价对象待核。",
+      "source_ids": [
+        "joyce-fp"
+      ],
+      "certainty": "uncertain"
     }
   ],
   "fw-iii1-417-01": [
