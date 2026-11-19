@@ -11695,6 +11695,254 @@
         "exodus-i-am-455"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "iii2-455-tail",
+      "lemma": "in the tail of the cow",
+      "kind": "wordplay",
+      "text": "tail 是尾，也近 tale。中文留母牛尾梢，接下句所讲的世相；具体歌谣或俗语留疑。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii2-455-humpty",
+      "lemma": "what a humpty daum earth looks our miseryme heretoday",
+      "kind": "wordplay",
+      "text": "humpty daum 近童谣名 Humpty Dumpty。第15层连作 humptydaum。正文保拟名、苦声和今此，蛋形留作联想。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-455-gaieties",
+      "lemma": "the Hereweareagain Gaieties of the Afterpiece",
+      "kind": "allusion",
+      "text": "Here we are again 可读再次上场时的招呼；Gordon 另联都柏林 Gaiety 剧院与圣诞哑剧。afterpiece 即正场之后的加演，场次与剧院均未对定。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-455-456-stage-meal",
+        "vam-harlequinade-455"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-455-revolver",
+      "lemma": "the Royal Revolver of these real globoes lets regally fire of his mio colpo",
+      "kind": "wordplay",
+      "text": "Revolver 既是转动者也是转轮枪，globoes 保球形。mio colpo 唤起 mea culpa，同时 colpo 可指击打。正文用『我的罪击』，保枪响与认罪撞声；神学阐释留在注中。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-455-456-stage-meal"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-455-harlequin",
+      "lemma": "the chrisman's pandemon to give over and the Harlequinade to begin properly",
+      "kind": "allusion",
+      "text": "chrisman's 近 Christmas，pandemon 近喧乱与群魔。V&A 所述 Harlequinade 是丑角追逐戏，常与英国 pantomime 同场。这里让前戏退场，另戏接上。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-455-456-stage-meal",
+        "vam-harlequinade-455"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-455-spquear",
+      "lemma": "SPQueaRking Mark Time's Finist Joke.",
+      "kind": "wordplay",
+      "text": "SPQueaRking 中显 SPQR，承上页参议院与民众式样，又可听尖叫。Mark Time 可作原地踏步、标记时间，又近 Mark Twain；Finist 把末一场和最出色相撞。第15层在 SPQueaRking 后另断句。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-455-456-stage-meal"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-455-notshall",
+      "lemma": "Putting Allspace in a Notshall.",
+      "kind": "allusion",
+      "text": "《哈姆雷特》2.2 将坚果壳与无限空间连说。Allspace 又近 allspice，Notshall 则把 nutshell 拧成否定意志。译「全空间」与「不许壳」，香料声留注。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-455-456-stage-meal",
+        "folger-hamlet-nutshell-455"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-455-veg",
+      "lemma": "the slice and veg joint's well in its way, and so is a ribroast and jackknife as sporten dish",
+      "kind": "wordplay",
+      "text": "Gordon 从 joint 读肉片青菜馆，又能让 joint 贴肉块。jackknife 按折刀，sporten 与运动或狩猎相连；第15层作 sportan diet。中文仍将馆食与家常比较。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-455-456-stage-meal"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-455-mustard",
+      "lemma": "Mountains good mustard",
+      "kind": "allusion",
+      "text": "JJDA 记事转录作 mountain is / good mustard，编者引 O’Rahilly 谚语释山上活动使人开胃。第15层作 Mountain's，底本 Mountains。正文用「山是好芥末」。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-455-456-stage-meal",
+        "jjda-via-mustard-455"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-455-lickfings",
+      "lemma": "with the helpings of ladies' lickfings and gentlemen's relish, I've eaten a griddle.",
+      "kind": "wordplay",
+      "text": "lickfings 可听舔手指，也可近残食；第15层 lickfigs。gentlemen's relish 与之成对。末尾吃下鏊子是原话的夸张，读本留器具。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-455-456-stage-meal"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-455-stewhard",
+      "lemma": "I fill twice as stewhard what I felt before when I'm after eating a few natives.",
+      "kind": "wordplay",
+      "text": "fill 与 felt 颠倒填饱与感觉；stewhard 叠炖煮及硬，Gordon 从 natives 听出本地牡蛎并提出艳意。正文留「本地货」，牡蛎只列可读项。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-455-456-stage-meal"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-455-crackling",
+      "lemma": "The crisp of the crackling is in the chawing.",
+      "kind": "sound",
+      "text": "crisp、crackling 与 chawing 让食物在口中响，后者是 chew 的走样。Gordon 还听见 chawbacon 的乡下口吻。译文重说脆，再用嚼落地。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-455-456-stage-meal"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-455-scald",
+      "lemma": "Give us another cup of your scald. Santos Mozos! That was a damn good cup of scald!",
+      "kind": "sound",
+      "text": "scald 直指烫与灼。高喊 Santos Mozos 像把南欧语音塞进喝烫饮的赞叹，未定人物。正文留烫与骂声。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-455-456-stage-meal"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii2-456-mouse",
+      "lemma": "You could trot a mouse on it.",
+      "kind": "syntax",
+      "text": "trot 在这里可作使役，耗子能在饮品上小跑，是说话人的夸张。浓稠、浮膜等成因未写。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-456-ingoyed",
+      "lemma": "I ingoyed your pick of hissing hot luncheon fine, I did, than' awfully, (sublime!).",
+      "kind": "wordplay",
+      "text": "ingoyed 近 enjoyed 又显出 goy 的声形；pick 先读所选餐点。1939 转录与第15层作 thanks awfully，底本 than' awfully 又短了一截。中文「异享」「谢得慌」分别补怪音。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-455-456-stage-meal"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-456-bully",
+      "lemma": "Tenderest bully ever I ate with the boiled protestants (allinoilia allinoilia!)",
+      "kind": "wordplay",
+      "text": "bully 可读罐制咸牛肉。Gordon 转述 protestants 近爱尔兰语 prátaí（土豆）一路，底本明写新教徒；allinoilia 又挤进油和哈利路亚。正文留信徒，释义另记。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-455-456-stage-meal"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-456-psalty",
+      "lemma": "your peas again was a taste tooth psalty to carry flavour with my godown",
+      "kind": "wordplay",
+      "text": "peas 可听豌豆与 peace；tooth 后的 psalty 同时含 salty 与 psalm 词形。godown 贴着下一句 return 可读下咽与回上，中文保齿、盐、诗、下肚。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-455-456-stage-meal"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-456-return",
+      "lemma": "and hereby return with my best savioury condiments and a penny in the plate for the jemes.",
+      "kind": "wordplay",
+      "text": "套用回信客套句，Gordon 又想到底下咽后返味；savioury 使鲜味碰上救主。盘中便士可作餐后钱或捐款，jemes 取音，去向未定。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-455-456-stage-meal"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-456-okay",
+      "lemma": "O.K. Oh Kosmos! Ah Ireland! A.I.",
+      "kind": "sound",
+      "text": "两组字母夹住呼向宇宙和爱尔兰的声口，K 音与 Kosmos 相应。A.I. 亦可听哀叹，具体出处未定。正文按序留字母。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-455-456-stage-meal"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iii2-460-01": [
