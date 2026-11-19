@@ -3319,11 +3319,13 @@
       "id": "fw-iii2-438-01-n02",
       "lemma": "Peter Paragraph",
       "kind": "allusion",
-      "text": "与 Paulus Puff 并列，二人明列在 presswritten epics 的写作者中。富特剧作的具体出处未核，暂不列人物起源。",
+      "text": "Paragraph 可作短讯，与 Paulus Puff 的捧吹稿配对。Gordon 在《尤利西斯》「埃俄罗斯」旁听短讯替人造势；人物原型仍未核。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "gordon-iii2-438-press-trial",
+        "jjda-iii2-l39qa-429"
       ],
-      "certainty": "uncertain"
+      "certainty": "proposal"
     },
     {
       "id": "fw-iii2-438-01-n03",
@@ -3482,6 +3484,322 @@
       "source_ids": [
         "joyce-fp",
         "gordon-iii2-437-438-lodgers",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-438-fling",
+      "lemma": "The next fling",
+      "kind": "wordplay",
+      "text": "fling 可指一阵胡闹、短情或跳舞，承接上一问 sing，中文用「一撒欢」。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-438-squitting",
+      "lemma": "you'll be squitting on the Tubber Nakel",
+      "kind": "wordplay",
+      "text": "squitting 可听 squat 和 squirt。Tubber Nakel 可听 tabernacle，正文保拟名与井上的动作；Gordon 另联蹲身生产，未当既成剧情。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-438-press-trial",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-438-pitchers",
+      "lemma": "pouring pitchers to the well",
+      "kind": "allusion",
+      "text": "井和壶触发常往井边终破壶的俗谚。Gordon 又联利百加汲水，正文先还倒水方向。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-438-press-trial"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-438-gloatsdane",
+      "lemma": "old Gloatsdane's glorification",
+      "kind": "sound",
+      "text": "gloat、glorification 连敲 g，Gordon 旁听 Gladstone 和老山羊。正文保老者拟名，不定其人。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-438-press-trial"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-438-postequities",
+      "lemma": "the postequities of the Black Watch",
+      "kind": "wordplay",
+      "text": "postequities 可近 posterity、equities 与 equites。正文试把身后与骑绩叠起。陆军博物馆证 Black Watch 军团名，人物军籍仍待定。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-438-press-trial",
+        "nam-black-watch-438",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-438-peeping",
+      "lemma": "peeping private from the Bush and Rangers",
+      "kind": "wordplay",
+      "text": "peeping 是窥，private 是隐私也可指列兵。Bush、Rangers 既像草丛巡游，也可拼合 bushrangers。Gordon 将所望连到公园丑闻。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-438-press-trial",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-438-bragk",
+      "lemma": "our local busybody, talker-go-bragk.",
+      "kind": "sound",
+      "text": "可绕回 Éirinn go Brách，也可听 talker 与 brag。第15层存逗号写法及问号，底本连字符、句号。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-438-press-trial",
+        "jjda-iii2-qad15-429",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-438-priars",
+      "lemma": "Off of that praying fan on to them priars!",
+      "kind": "wordplay",
+      "text": "Gordon 并听 fan／fane 及 priors／pliers，教堂、折扇、修院职衔和钳子互挤。是否产钳仍存疑。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-438-press-trial"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-438-whorable",
+      "lemma": "a whorable state of affairs",
+      "kind": "wordplay",
+      "text": "horrible 添 whore 声，state of affairs 既局面也挨情事。正文用「婊怕」拖入骂腔。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-438-columns",
+      "lemma": "the redcolumnists of presswritten epics",
+      "kind": "wordplay",
+      "text": "column 指报栏也能排军队，epics 把报文夸成史诗。第15层 red columnists 分写，底本连写。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-438-press-trial",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-438-paulus",
+      "lemma": "Paulus Puff",
+      "kind": "wordplay",
+      "text": "Puff 既吹捧又鼓气，下一句泡框与报上捧场并响。Paul 名源及人物原型未核。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-438-press-trial",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-438-keepsoaking",
+      "lemma": "(I'm keepsoaking them to cover my concerts)",
+      "kind": "wordplay",
+      "text": "cover 可指报道也可遮盖，keepsoaking 又近 keepsake。Gordon 并读笼络与收藏好评，不坐实给钱。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-438-press-trial",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-438-balloons",
+      "lemma": "for their balloons and shoot you private by surprise",
+      "kind": "wordplay",
+      "text": "balloons 可作漫画泡框，shoot 可用相机或枪。private 又接隐私与列兵，以刊物和伏击两面推读。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-438-press-trial"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-438-oil-age",
+      "lemma": "the marriage slump that's on this oil age",
+      "kind": "wordplay",
+      "text": "婚配低迷借市场语。oil age 可拟油财时代，又贴躯体与油光，具体买卖另留。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-438-press-trial"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-438-pulexes",
+      "lemma": "pulexes three shillings a pint",
+      "kind": "wordplay",
+      "text": "pulex 是跳蚤声，Gordon 另听 pullet。三先令一品脱用酒量计价，未定在黑市实售何物。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-438-press-trial",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-438-sixes",
+      "lemma": "wives at six and seven",
+      "kind": "wordplay",
+      "text": "Gordon 同时听价钱和 at sixes and sevens（颠乱）。正文补便士与先令作一层拟读。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-438-press-trial"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-438-market",
+      "lemma": "domestic calamities belame par and newlaids bellow mar",
+      "kind": "wordplay",
+      "text": "拍卖、股票或赛场的标准值漂进家事。newlaids 可听新下蛋、新婚或才同床；bellow 又像叫喊。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-438-press-trial",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-438-thwealthy",
+      "lemma": "the twenty twotoosent time thwealthy took thousands",
+      "kind": "sound",
+      "text": "第15层 twenty two toosent 分写，底本合并后两词。thwealthy 可听 the wealthy，也贴零乱数声。中文留数价的滑口。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-qad15-429",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-438-slack-march",
+      "lemma": "in the slack march of civilisation",
+      "kind": "wordplay",
+      "text": "文明行军放慢，续上列兵与队伍。Gordon 又听 black market，底本仍写松懈的 march。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-438-press-trial"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-438-unleckylike",
+      "lemma": "becoming guilty of unleckylike intoxication",
+      "kind": "wordplay",
+      "text": "有失淑女风度与不走运叠碰，再接 guilty 的定罪话头。中文短贴「不淑不幸」。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-438-vows",
+      "lemma": "to have and to hold, to pig and to pay",
+      "kind": "allusion",
+      "text": "《公祷书》结婚誓词用前半；后半插猪滚与付款，将婚誓、床事和账钱拼成四拍。",
+      "source_ids": [
+        "joyce-fp",
+        "bcp-matrimony-318",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-438-intervener",
+      "lemma": "direct connection, qua intervener",
+      "kind": "wordplay",
+      "text": "qua 是「以……身分」，介入者与直接联系假充法条或公文。草稿此处省内逗号。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-438-vice-squad",
+      "lemma": "a prominent married member of the vicereeking squad",
+      "kind": "wordplay",
+      "text": "vice squad 管风化，reeking 让队名发臭。married 有明确意义，正文保已有配偶。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-438-subpenas",
+      "lemma": "in consequence of the thereinunder subpenas",
+      "kind": "wordplay",
+      "text": "subpenas 近传票 subpoenas，内听 pena／penis 的旁音。Gordon 记相关手稿释义，本注未直接检原笔记。第15层 hereinunder，底本 thereinunder。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-438-press-trial",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-438-companykeeper",
+      "lemma": "be flummoxed to the second degree by becoming a detestificated companykeeper",
+      "kind": "wordplay",
+      "text": "second degree 借罪等级又量昏头。detestificated 兼 detest、testify、certificated，Gordon 又联睾丸声。正文保坐实与遭嫌。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-438-press-trial",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-438-dammymonde",
+      "lemma": "the dammymonde of Lucalamplight",
+      "kind": "wordplay",
+      "text": "demimonde 半上流社交圈挨 dammy；Lucalamplight 中的灯光照到圈子，也像人地拟名，所指未定。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-438-gold",
+      "lemma": "for the fear and love of gold!",
+      "kind": "allusion",
+      "text": "敬畏、爱神的套话换成敬畏、爱金；婚礼仪文可对读敬畏神的词组。正文保复句，不另补贪欲动机。",
+      "source_ids": [
+        "joyce-fp",
+        "bcp-matrimony-318",
         "jjda-iii2-l39qa-429"
       ],
       "certainty": "proposal"
