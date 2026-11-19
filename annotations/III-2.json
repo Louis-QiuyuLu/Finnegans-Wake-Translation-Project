@@ -318,6 +318,269 @@
         "jjda-iii2-l39qa-429"
       ],
       "certainty": "uncertain"
+    },
+    {
+      "id": "iii2-431-hat",
+      "lemma": "doffed a hat with a reinforced crown and bowed",
+      "kind": "wordplay",
+      "text": "脱帽、鞠躬是一套礼。crown 先是帽顶，Gordon 又联桶顶钢箍，点头也可像桶身俯仰。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-430-431-encounter"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-431-bees",
+      "lemma": "on their best beehiviour who all they were girls all rushing sowarmly for the post as buzzy as sie could bie",
+      "kind": "sound",
+      "text": "behaviour 混蜂箱 beehive，sowarmly 有暖、群涌两读，buzzy 牵嗡声。post 可是邮差或邮筒；sie／bie 不另坐实为方言。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-430-431-encounter"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-431-hands",
+      "lemma": "to read his kisshands, kittering all about",
+      "kind": "wordplay",
+      "text": "吻手可以看、可以读，保读信般的动词；kittering 声近 tittering 又透小猫音。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-430-431-encounter"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-431-fuss",
+      "lemma": "girlsfuss over him pellmale, their jeune premier and his rosyposy smile",
+      "kind": "wordplay",
+      "text": "pellmale 把纷乱 pell-mell 推向男角 male，也可联 Pall Mall。法语 jeune premier 是当红男青年角色；笑带玫瑰、小花束及叠声。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-430-431-encounter"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-431-curls",
+      "lemma": "his frizzy hair and the golliwog curls of him",
+      "kind": "allusion",
+      "text": "词借厄普顿童书人物及玩偶形象。伦敦博物馆指出其来自对黑人表演者的种族刻板描画。中文用拟名保历史指涉；头发仍是若昂的头发。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-430-431-encounter",
+        "londonmuseum-golliwogg-430",
+        "jjda-iii2-qad15-429",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-431-finfria",
+      "lemma": "all, but that one; Finfria's fairest, done in loveletters like a trayful of cloudberry tartlets",
+      "kind": "wordplay",
+      "text": "只有一人不加入前面那阵揉头发。Finfria 带 fair 声影；第15层作 Findrina，刊文及底本 Finfria。云莓小塔将情书同甜点视觉叠放，且给末尾叫卖留声。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-430-431-encounter",
+        "jjda-iii2-qad15-429",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-431-pairs",
+      "lemma": "smilingly smelling, pair and pair about, broad by bread and slender to slimmer",
+      "kind": "sound",
+      "text": "笑、嗅相邻，二人成双。broad 与 bread 背靠背，兼宽、面包和俚语。slender 至 slimmer 加一转细。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-430-431-encounter"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-431-smell",
+      "lemma": "the nice perfumios that came cunvy peeling off him (nice!)",
+      "kind": "wordplay",
+      "text": "perfumios 在香气上添变调，peeling 让香气如层层剥落。第15层 apeeling，底本 peeling；也可隐听 appealing。cunvy 确切所指待核。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-430-431-encounter",
+        "jjda-iii2-qad15-429",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii2-431-crumbs",
+      "lemma": "savouring of wild thyme and parsley jumbled with breadcrumbs (O nice!)",
+      "kind": "structure",
+      "text": "野百里香、欧芹、面包屑的食气接云莓小塔，也为下一笔胖袋、摇响铺出感官节奏。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-430-431-encounter"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-431-pouch",
+      "lemma": "feeling his full fat pouch for him so tactily and jingaling his jellybags",
+      "kind": "wordplay",
+      "text": "pouch 可作邮袋，也带身体双关。tactily 合触感和得体，jingaling 犹铃声。第15层在此前另有花蕊动作，刊文和底本删去。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-430-431-encounter",
+        "jjda-iii2-qad15-429",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-431-sixtine",
+      "lemma": "a young chapplie of sixtine",
+      "kind": "wordplay",
+      "text": "chapplie 可听小伙和小教士，sixtine 可有十六、六十的近声。表面年少与紧随的 manhood 并置。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-430-431-encounter"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-431-kindness",
+      "lemma": "the killingest ladykiller all by kindness",
+      "kind": "wordplay",
+      "text": "ladykiller 本是俘获芳心的称谓；killingest 又重发一次 kill。kindness 把所谓好意拖进同一串夸话。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-430-431-encounter"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-431-dolly",
+      "lemma": "after their howareyous at all with those of their dollybegs",
+      "kind": "wordplay",
+      "text": "问候 how are you 名词化、复数化，也问到小娃或小袋。Gordon 联 dolly-bag 小手提袋，中文合为小娃袋。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-430-431-encounter"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-431-animals",
+      "lemma": "where's Agatha's lamb? and how are Bernadetta's columbillas? and Juliennaw's tubberbunnies? and Eulalina's tuggerfunnies?",
+      "kind": "allusion",
+      "text": "四组逐项发问。羊羔传统可联系阿涅斯，小说仍说阿加莎；columbillas 带小鸽声，盆兔、扯趣物保拟词。最后一组跨页；草稿 Julienna，刊文及底本 Juliennaw。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-430-431-encounter",
+        "vaticannews-agnes-lamb-430",
+        "jjda-iii2-qad15-429",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-431-clothes",
+      "lemma": "their tight kittycasques and their smart frickyfrockies",
+      "kind": "wordplay",
+      "text": "casque 兼古盔与贴头帽联想，kitty 添小猫声；frickyfrockies 在裙装加褶与变声。底本印刷断字不入章稿连续词形。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-430-431-encounter"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-431-legends",
+      "lemma": "asking coy one after sloy one had she read Irish legginds",
+      "kind": "wordplay",
+      "text": "读爱尔兰传奇，也可从 read／red、legginds／leggings 听红袜裤。coy 到 sloy 连换柔声，译文给腿和传奇并存。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-430-431-encounter"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-431-hooks",
+      "lemma": "the ham of her hom could be seen below her hem and whispering another aside, as lavariant, that the hook of her hum was open a bittock at her back",
+      "kind": "wordplay",
+      "text": "裙边、臀肉、扣钩各归各处，hom／hem／hum 收在清嗓声。MacArthur 在所引校样定位 lavariant，释作友善地；bittock 兼一点与 buttock 声。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-430-431-encounter",
+        "gjs-macarthur-lavariant-431",
+        "jjda-iii2-qad15-429",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-431-form",
+      "lemma": "just to fill up a form out of pure human kindness and in a sprite of fun",
+      "kind": "wordplay",
+      "text": "自辩只是表格例行和善意玩笑。sprite 碰 spirit，也像淘气小精灵；与上文劝诫相拗。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-430-431-encounter"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-431-creation",
+      "lemma": "from Sampson's tyke to Jones's sprat and from the King of all Wrenns down to infuseries",
+      "kind": "wordplay",
+      "text": "两列从人物称号到微物，也容小崽、小鱼、小鸟的读法。Wrenns 像鹪鹩也似人名，infuseries 近 infusoria。第15层作 infewseries。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-430-431-encounter",
+        "jjda-iii2-qad15-429",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-431-eros",
+      "lemma": "after those few prelimbs made out through his eroscope the apparition of his fond sister Izzy",
+      "kind": "wordplay",
+      "text": "prelimbs 在前奏塞进四肢；eroscope 合爱欲之神与窥镜。apparition 保从人群中显影，也像幻象。译名沿用伊佐德，原文短称 Izzy。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-430-431-encounter",
+        "jjda-iii2-qad15-429",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-431-proof",
+      "lemma": "her waves of splabashing and she showed him proof by her way of blabushing",
+      "kind": "sound",
+      "text": "她泼起水浪，他凭此认出她；她以涨红泄出证据。blabushing 合 blush 与 blab。第15层作 blubushing。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-430-431-encounter",
+        "jjda-iii2-qad15-429",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-431-buy",
+      "lemma": "he was brotherbesides her benedict godfather and heaven knows he thought the world and his life of her sweet heart could buy",
+      "kind": "syntax",
+      "text": "兄长以外另是教父，benedict 带祝福声。末句爱重之语勾缠甜心与街头叫卖，又回响云莓小塔。Gordon 不把标点补成完整叫卖句；中文用断拍留两路。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-430-431-encounter"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iii2-434-01": [
