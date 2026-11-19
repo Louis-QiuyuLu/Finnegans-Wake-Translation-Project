@@ -10448,6 +10448,266 @@
         "gmu-pinafore-libretto-453"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "iii2-453-billow",
+      "lemma": "I don't want yous to be billowfighting",
+      "kind": "wordplay",
+      "text": "billow 是浪涌，又近 pillow-fighting；上一句刚用船尾水痕。译「浪枕仗」，并把 yous 读成呼众人。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-453-wake-list"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-453-biddy",
+      "lemma": "your biddy moriarty duels, gobble gabble",
+      "kind": "allusion",
+      "text": "《Irish Wit and Humor》收比迪·莫里亚蒂与奥康奈尔对骂的轶闻，写她在都柏林河岸摆摊，以口舌应战。本句只借双人骂战名声；gobble 与 gabble 又像吞咽与呱噪转声。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "pg-irish-wit-biddy-453"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-453-stout",
+      "lemma": "till you spit stout, you understand, after soused mackerel",
+      "kind": "wordplay",
+      "text": "stout 可读黑啤，也带浓劲；soused 既可说浸腌，也可听作酒醉。吃鱼在吐酒之前，译文先保原句爆发处，再补食物。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-453-wake-list"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-453-clambake",
+      "lemma": "sniffling clambake to hering",
+      "kind": "wordplay",
+      "text": "clambake 可读蛤蜊宴；hering 让 herring（鲱鱼）与 hearing（听审）相近。译作「蛤蜊宴闹到鲱鱼听审」，鼻音另译。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-453-barney",
+      "lemma": "impudent barney, braggart of blarney",
+      "kind": "sound",
+      "text": "barney 可指争吵，blarney 可听作花言巧语；braggart 则直指吹牛。原声同起同落，译作「巴尼嘴仗、布拉尼吹大牛」。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-453-lemoncholic",
+      "lemma": "ugly lemoncholic gobs o'er the hobs in a sewing circle",
+      "kind": "wordplay",
+      "text": "lemoncholic 近忧郁 melancholic，也像 Gordon 所说，把喝柠檬饮料的人套进 alcoholic 的词模。gobs、hobs 押韵，让围炉者成一圈嘴脸。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-453-wake-list"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-453-oddments",
+      "lemma": "stopping oddments in maids' costumes at sweeping reductions",
+      "kind": "wordplay",
+      "text": "oddments 可指落单零头；sweeping reductions 既像大减价，也让扫帚入声。stopping 暂按缝纫补塞读，正文用「扫价剩下的零头」。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-453-wake-list"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-453-ohs",
+      "lemma": "wearing out your ohs by sitting around your ahs",
+      "kind": "wordplay",
+      "text": "哦与啊首先是闲谈的叹声；Gordon 又听成 O 的嘴形或身体暗语、omega 与 alpha。正文保留声形与坐姿，其余层次留注。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-453-wake-list"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-453-areekeransy",
+      "lemma": "making areekeransy round where I last put it",
+      "kind": "wordplay",
+      "text": "areekeransy 中可听见 reek（烟气、臭气），整词未定。旧译所称行囊和长跪均无明文；正文留「它」，只暂译哀嚎及烟呛感。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii2-453-painters",
+      "lemma": "with the painters in too, curse luck, with your rags up, exciting your mucuses",
+      "kind": "wordplay",
+      "text": "字面有油漆匠、破布上撩与黏液。Gordon 转述经期隐语，也提出手帕、拭鼻或哭泣等读法。正文保留身体动作，具体所指待审。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-453-wake-list"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-453-soupirs",
+      "lemma": "turning breakfarts into lost soupirs and salon thay",
+      "kind": "wordplay",
+      "text": "breakfarts 塞屁声入早餐。lost soupirs 兼近法语叹息与 Last Supper，salon thay 添茶会。第15层把 salonthay 挪到后组座椅旁；正文从底本。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-453-wake-list"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-453-bluemoondag",
+      "lemma": "you flabbies on your groaning chairs over Bollivar's troubles of a bluemoondag",
+      "kind": "wordplay",
+      "text": "椅子也发呻吟。bluemoondag 可听成蓝月与星期一相撞，尚有其他语源解释。Bollivar 暂存作波利瓦尔，未据名字写成传记情节。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-453-wake-list"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii2-453-dyspeptist",
+      "lemma": "steamin your damp ossicles, praying Holy Prohibition and Jaun Dyspeptist",
+      "kind": "wordplay",
+      "text": "ossicles 是小骨，此处可读耳小骨，给蒸汽和耳语留共同部位。禁酒令与消化不良的若昂列作祷告对象，正文沿拟圣名写。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-453-wake-list"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-453-ole-clo",
+      "lemma": "Ole Clo goes through the wood with Shep togather",
+      "kind": "wordplay",
+      "text": "Ole Clo 可听作 old clothes 的叫卖声；Shep 可连 sheep，togather 又使 together 带收集或聚拢。「老衣佬」和「谢普」是拟名。Gordon 另提醒前者在历史语境可带贬义。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-453-wake-list"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-453-sommers",
+      "lemma": "touting in the chesnut burrs for Goodboy Sommers and Mistral Blownowse hugs his kindlings",
+      "kind": "wordplay",
+      "text": "栗蓬、引火柴和后文纸叶接上林地物象。Gordon 把 Sommers 连到夏季，把 Mistral 连到冷风及擤鼻、bluenose。正文留拟名，未指认特定曲目或人物。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-453-wake-list"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-453-voiceyversy",
+      "lemma": "when voiceyversy it's my gala bene fit",
+      "kind": "wordplay",
+      "text": "voiceyversy 近 vice versa，又让 voice 凸出来，译「倒过嗓来」。gala bene fit 像盛大义演，底本把 benefit 拆开，原位保留。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-453-wake-list"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-453-taletold",
+      "lemma": "robbing leaves out of my taletold book",
+      "kind": "allusion",
+      "text": "leaf 是书页，也接森林落叶；take a leaf out of someone's book 可指效法。Gordon 联想到霍桑《Twice-Told Tales》，档案可核书名，借用关系仍作提议。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-453-wake-list",
+        "loc-hawthorne-twice-told-453"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-453-tune",
+      "lemma": "May my tune fester if ever I see such a miry lot of maggalenes!",
+      "kind": "allusion",
+      "text": "Faded Page 作 tune，故正文译曲子。JJDA 1939 转录与第15层作 tunc；Gordon 从 tunc 联系 I.5 所提《凯尔经》Tunc 叶，又从诅咒句式想到《诗篇》137:5–6 对手与舌的发誓。正文保留底本，三个读法分记。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-453-wake-list",
+        "tcd-kells-tunc-124r",
+        "bible-psalm-137-usccb"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-453-maggalenes",
+      "lemma": "such a miry lot of maggalenes",
+      "kind": "sound",
+      "text": "miry 泥泞，近 merry，也可听成 Mary；maggalenes 则像 Magdalene。译「泥嬉玛加大拉」，不替说话人添罪名。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-453-wake-list"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-453-blather",
+      "lemma": "Once upon a drunk and a fairly good drunk it was and the rest of your blatherumskite!",
+      "kind": "wordplay",
+      "text": "童话开头把 time 换作 drunk。blatherumskite 近 blather 与 blatherskite，将余话一概拨进废叨叨；底本用叹号收束。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-453-wake-list"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iii2-455-01": [
