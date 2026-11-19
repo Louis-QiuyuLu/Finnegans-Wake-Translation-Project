@@ -6137,21 +6137,25 @@
       "id": "iii1-tcd",
       "lemma": "TCD",
       "kind": "allusion",
-      "text": "它紧随 leave your libber，缩写未在此展开。圣三一学院的解释及宗教教育对照待核，不凭原著证明校史。",
+      "text": "Gordon 解作都柏林三一学院，医学院沿革可查。缩写夹在肝脏和上菜之间，学医、解剖与吃食的联想并存。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "gordon-iii1-423-424-expulsion",
+        "tcd-medicine-history-424"
       ],
-      "certainty": "uncertain"
+      "certainty": "proposal"
     },
     {
       "id": "iii1-cecilias-treat",
       "lemma": "Cecilia's treat",
       "kind": "allusion",
-      "text": "此处同 pick up Galen 连写。医学院地点与乔伊斯就学经历须另据生平资料核实；原著本身不能证明。",
+      "text": "Cecilia’s treat 听如 Cecilia Street，街上曾设天主教大学医学院，有校史可查。treat 另作款待，solo 接圣塞西莉娅与音乐联想。两所医校的名称见各自资料，不由此断言谢姆就读经过。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "gordon-iii1-423-424-expulsion",
+        "tcd-parkes-cecilia-424"
       ],
-      "certainty": "uncertain"
+      "certainty": "proposal"
     },
     {
       "id": "iii1-jon-jacobsen",
@@ -7186,6 +7190,207 @@
         "joyce-fp",
         "gordon-iii1-423-accusations",
         "lewis-short-nego-423"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-424-pushed",
+      "lemma": "pusched out of Thingamuddy's school by Miss Garterd, for itching",
+      "kind": "wordplay",
+      "text": "pusched 留推出，也碰 Putsch。Gordon 参照慕尼黑啤酒馆政变；历史文献只证该事件。丁嘎泥留随口代名与泥，Garterd 也近吊袜带；逐出缘由仍是痒。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-423-424-expulsion",
+        "ushmm-beer-hall-putsch-423"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-424-society",
+      "lemma": "caught the europicolas and went into the society of jewses.",
+      "kind": "wordplay",
+      "text": "caught 带染病口吻，europicolas 露欧洲声，病名未定。jewses 同时招来 Jews 与 Society of Jesus 的相近音；用「犹耶会」保混成和指斥口气。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-423-424-expulsion"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-424-brothers",
+      "lemma": "With Bro Cahlls and Fran Czeschs and Bruda Pszths and Brat Slavos.",
+      "kind": "sound",
+      "text": "四项跨页，不漏后两名。Bro、Bruda、Brat 近兄弟称谓，Fran 可听修会称呼或人名，Czeschs、Slavos 可唤民族名；整组不落实为真实会众。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-423-424-expulsion",
+        "jjda-iii1-l39pd-419"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-424-foiled",
+      "lemma": "One temp when he foiled to be killed",
+      "kind": "wordplay",
+      "text": "temp 近 time，foiled 折入 failed。to be killed 仍是未能遇死，谁动手、是否求死都没有说实。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-423-424-expulsion",
+        "jjda-iii1-pdd15-421",
+        "jjda-iii1-l39pd-419"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-424-times",
+      "lemma": "his bilingual head intentionally through the Ikish Tames",
+      "kind": "allusion",
+      "text": "Gordon 并读 The Irish Times、Thames 与英语排犹绰号。正文以报名字形为主，保留头伸穿的动作；原句没有电车或玻璃。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-423-424-expulsion",
+        "irish-times-archive-424"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-424-terrier",
+      "lemma": "join the clericy as a demonican skyterrier",
+      "kind": "wordplay",
+      "text": "demonican 把 demon 推入 Dominican；skyterrier 把 Skye terrier 转作天梗犬，也留入会和入天的声音。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-423-424-expulsion"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-424-dust",
+      "lemma": "Throwing dust in the eyes of the Hooley Fermers!",
+      "kind": "wordplay",
+      "text": "扬尘进眼兼欺人套语。Hooley 可以是姓氏，也似喧闹聚会，Fermers 近 farmers；中文暂把前部当作拟名。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-423-424-expulsion"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii1-424-ban",
+      "lemma": "avowdeed as he ought to be vitandist.",
+      "kind": "allusion",
+      "text": "avowdeed 同时挨近 avowed、deed、dead。第15层 vitandust，刊文 vitandist；旧法典第2258条区分应避与容忍的绝罚者，小说变音不能认成正式判词。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-423-424-expulsion",
+        "jjda-iii1-pdd15-421",
+        "jjda-iii1-l39pd-419",
+        "vatican-cic-2258-424"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-424-squeak",
+      "lemma": "For onced I squeaked by twyst I'll squelch him.",
+      "kind": "sound",
+      "text": "squeaked by 可指险险混过，也保细声；squelch 反手压声。onced、twyst 形成一回两回，Gordon 另听 I’ll 的三画形，正文主要保吱声与压声。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-423-424-expulsion"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-424-galen",
+      "lemma": "on his solo to pick up Galen",
+      "kind": "wordplay",
+      "text": "solo 可独行，也可独唱。pick up Galen 像接人，又带学医或拿读物的语域；不据此安排他进某间医馆。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-423-424-expulsion",
+        "tcd-parkes-cecilia-424"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-424-ink",
+      "lemma": "Asbestopoulos! Inkupot! He has encaust in the blood.",
+      "kind": "wordplay",
+      "text": "Asbestopoulos 擦过石棉与希腊姓尾，Inkupot 可听墨壶。encaust 可联系墨、烧入色料与刻薄；中文用焦墨承血液。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-423-424-expulsion"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-424-conshy",
+      "lemma": "Shim! I have the outmost contempt for. Prost bitten! Conshy!",
+      "kind": "sound",
+      "text": "for 后对象空着，前置的 Shim 顶出谢姆音。Prost bitten 可听 frostbitten。Conshy 可能讥用 conscientious objector 的简称，不作乔伊斯本人兵役史的证明。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-423-424-expulsion"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-424-tiberia",
+      "lemma": "Tiberia is waiting on you, arestocrank!",
+      "kind": "wordplay",
+      "text": "Tiberia 可同时靠近 Tiberius 与 Siberia；arestocrank 叠逮捕、贵族与怪脾气。Gordon 听作放逐讥语，仍非具体历史案。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-423-424-expulsion"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-424-ticket",
+      "lemma": "Chaka a seagull ticket at Gattabuia and Gabbiano's!",
+      "kind": "allusion",
+      "text": "单程票 single 与 seagull 嘎碰，Gordon 并提契诃夫戏名和 Cheka。意语店名两头各是牢狱、海鸥；「单鸥票」留剧票与放逐并叠。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-423-424-expulsion",
+        "treccani-gattabuia-424",
+        "treccani-gabbiano-424"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-424-liver",
+      "lemma": "Go o'er the sea, haythen, from me and leave your libber to TCD.",
+      "kind": "wordplay",
+      "text": "haythen 近 heathen，libber 可听 liver；转头接上菜、填食，肝脏由此入译。1939 网本分写 T C D，章稿照底本连写。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-423-424-expulsion",
+        "jjda-iii1-l39pd-419",
+        "tcd-medicine-history-424"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-424-cooked",
+      "lemma": "Your puddin is cooked! You're served, cram ye!",
+      "kind": "wordplay",
+      "text": "拿布丁改煮熟的鹅一类完蛋套话。served 可上菜，也可送达文书或指活该；cram 是硬塞，接肝脏也可想填鹅。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-423-424-expulsion"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-424-ex",
+      "lemma": "Fatefully yaourth . . . Ex. Ex. Ex. Ex.",
+      "kind": "structure",
+      "text": "敬辞由 faithfully 歪作 fatefully，your(s) 也走音。Ex. 四次，既可听书信尾的吻声 X，也牵驱逐或成为前任、故去；正文保字形与次数。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-423-424-expulsion",
+        "jjda-iii1-l39pd-419"
       ],
       "certainty": "proposal"
     }
