@@ -5332,6 +5332,211 @@
         "gordon-iii1-418-opening"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "iii1-418-aquileone",
+      "lemma": "Has Aquileone nort winged to go syf",
+      "kind": "wordplay",
+      "text": "意语 aquilone 兼北风与风筝；Gordon 从 Aquileone 听出鹰与狮，nort 朝北，go syf 可能拐向南去。译名留狮翼和南北反向。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-418-419-song",
+        "treccani-aquilone-418"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-418-gwyfyn",
+      "lemma": "Since the Gwyfyn we were in his farrest drewbryf",
+      "kind": "wordplay",
+      "text": "Gordon 将 Gwyfyn 连 gryphon，又把末语听成 first drew breath。译文留格威芬拟音和同处一息的句态，拟名语源未定。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-418-419-song"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii1-418-accident",
+      "lemma": "And that Accident Man not beseeked where his story ends",
+      "kind": "wordplay",
+      "text": "Accident 可连偶事，也贴 Occident，与后文东方相对。疑问保留故事尽头，暂不指定哪一人。",
+      "source_ids": [
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-418-orience",
+      "lemma": "Since longsephyring sighs sought heartseast for their orience?",
+      "kind": "sound",
+      "text": "西风 zephyr 与长忍叹气兼在；heartseast 近 heart’s-ease，又带心与东。orience 将东方、方向摆在句末。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-418-419-song"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-418-wastenot",
+      "lemma": "We are Wastenot with Want, precondamned, two and true,",
+      "kind": "wordplay",
+      "text": "不浪费便不缺用的谚语拆成两名，节俭与贫缺并肩；precondamned 添预先定罪，two and true 仍留双数。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-418-419-song"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-418-bruneyes",
+      "lemma": "Till Nolans go volants and Bruneyes come blue.",
+      "kind": "allusion",
+      "text": "Nolans／Bruneyes 可并听诺拉、棕眼和诺拉城人布鲁诺；Stanford 词条仅核布鲁诺籍贯。译文留诺兰、翱翔及棕眼转蓝。",
+      "source_ids": [
+        "joyce-fp",
+        "sep-bruno-nola-418",
+        "gordon-iii1-418-419-song"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-418-mocks",
+      "lemma": "Ere those gidflirts now gadding you quit your mocks for my gropes",
+      "kind": "allusion",
+      "text": "mocks 和 gropes 既分讥嘲、摸索，也回响 I.6 始于 152 页的 Mookse 与 Gripes。gidflirts、gadding 保轻佻走动。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-418-419-song"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-418-extense",
+      "lemma": "An extense must impull, an elapse must elopes,",
+      "kind": "wordplay",
+      "text": "广延向内收，流逝又成私奔。第12层草稿句尾为句点，稿段沿通行文逗点，接下句清点与报时。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-pcd12-415",
+        "jjda-iii1-l39pc-416",
+        "gordon-iii1-418-419-song"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-418-tectucs",
+      "lemma": "Of my tectucs takestock, tinktact, and ail's weal;",
+      "kind": "sound",
+      "text": "查存货的 takestock 和几声滴答同排，尾语叠 ail、weal 与 all’s well。Gordon 听作报时人的口令。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-418-419-song"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-418-hale",
+      "lemma": "As I view by your farlook hale yourself to my heal.",
+      "kind": "wordplay",
+      "text": "farlook 可听远视，hale 兼健壮与牵拽，heal 兼治与脚跟 heel。Gordon 联雅各抓脚跟，正文先保远望、拖、治的动作。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-418-419-song",
+        "usccb-genesis-25-jacob-414"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-419-blink",
+      "lemma": "Partiprise my thinwhins whiles my blink points unbroken on",
+      "kind": "wordplay",
+      "text": "Partiprise 可读分担、偏向，thinwhins 兼消瘦与低哀声。blink 一闪又要 unbroken，保凝视之矛盾。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-418-419-song"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-419-token",
+      "lemma": "Your whole's whercabroads with Tout's trightyright token on.",
+      "kind": "wordplay",
+      "text": "whole、where、abroad 铺开全身与广处，Tout 亦近托特名。第12层写 whereabroads、tightyright，稿段沿 whercabroads、trightyright。信物具体所指存疑。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-pcd12-415",
+        "jjda-iii1-l39pc-416"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii1-419-risible",
+      "lemma": "My in risible universe youdly haud find",
+      "kind": "wordplay",
+      "text": "in risible 可听可笑、不可见，以及 in my universe 的倒置。译文将两层视听同留。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-418-419-song"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-419-veal",
+      "lemma": "Sulch oxtrabeeforeness meat soveal behind.",
+      "kind": "wordplay",
+      "text": "beef、veal 夹进 before、behind。前后既是肉身空间，也可牵时间；meat 又贴德语 mit。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-418-419-song"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-419-volumes",
+      "lemma": "Your feats end enormous, your volumes immense,",
+      "kind": "wordplay",
+      "text": "feats／feet 与 volumes 的成就、脚步、卷帙、体积、音量互照；「脚也大」「嗓门更大」补足歌者口吻。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-418-419-song"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-419-graces",
+      "lemma": "May the Graces I hoped for sing your Ondtship song sense!",
+      "kind": "allusion",
+      "text": "Graces 加 hoped for 回写 Gracehoper，兼有恩惠与女神群像；颂他唱出道理，紧挨节拍反问。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-418-419-song"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-419-salt",
+      "lemma": "Your genus its worldwide, your spacest sublime! But, Holy Saltmartin, why can't you beat time?",
+      "kind": "wordplay",
+      "text": "genus、spacest 夹属种名与空间；意语 saltamartino 是跳虫方言名，也拼入 Martino。末问既问打拍子，也问能否赢过时间，译文合为一声。",
+      "source_ids": [
+        "joyce-fp",
+        "treccani-saltamartino-419",
+        "gordon-iii1-418-419-song"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-419-allmen",
+      "lemma": "In the name of the former and of the latter and of their holocaust. Allmen.",
+      "kind": "allusion",
+      "text": "三项奉名呼应《马太福音》28.19 的礼式，第三项转向全燔祭。Allmen 合众人与 Amen，译「众门」。",
+      "source_ids": [
+        "joyce-fp",
+        "usccb-matthew-baptism-419",
+        "jjda-iii1-l39pc-416"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iii1-421-01": [
