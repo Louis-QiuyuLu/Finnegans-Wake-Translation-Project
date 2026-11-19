@@ -10264,6 +10264,190 @@
         "museoegizio-ramses-xi-452"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "iii2-452-vico",
+      "lemma": "The Vico road goes round and round to meet where terms begin.",
+      "kind": "allusion",
+      "text": "达尔基海岸实有 Vico Road，郡档案据十九世纪目录载此路。路绕回各期开头，又可比维科历史论中 ricorso 后进程再起。正文保留路和两次转动，terms 的词语义留在注中。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "dlr-vico-road-452",
+        "sep-vico-ricorso-452"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-452-recoursers",
+      "lemma": "Still onappealed to by the cycles and unappalled by the recoursers",
+      "kind": "wordplay",
+      "text": "onappealed 近 unappealed，也听如呼请或上诉；recoursers 接循环，又像循回的人。第15层一度并排 from by，底本作 by。中文留诉与未诉的摇摆，再接不受惊吓。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "sep-vico-ricorso-452"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-452-cask",
+      "lemma": "as regards our dutyful cask",
+      "kind": "wordplay",
+      "text": "Gordon 听见 dutiful task，也把 cask 当桶，与下句胀起来的体宽相接。正文用「尽责的桶」，让职责落到容器上。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-452-453-vico-wake"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-452-breezed",
+      "lemma": "Full of my breadth from pride I am (breezed be the healthy same!)",
+      "kind": "wordplay",
+      "text": "breadth 近 breath，后句 breezed 又像送入一阵风，也能听成祝颂语。身宽与气满都在，接前文的桶。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-452-453-vico-wake"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-452-everynight",
+      "lemma": "not an everynight king, nenni, by gannies",
+      "kind": "sound",
+      "text": "everynight 改了 everyday 惯用声，Gordon 还听出 overnight。nenni 近法语否定词；by gannies 像誓词走样。「祖宗作证」暂取其中亲属回声。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-452-453-vico-wake"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-452-overking",
+      "lemma": "the overking of Hither-on-Thither Erin himself, pardee, I'm saying",
+      "kind": "wordplay",
+      "text": "overking 带统摄之意，Hither-on-Thither 让地名两头来去；第15层可见拆写及加连字符两种形态。pardee 近 par Dieu 誓词，正文顺着夸辞落下。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-452-lucan",
+      "lemma": "Before there was patch at all on Ireland there lived a lord at Lucan.",
+      "kind": "allusion",
+      "text": "第15层有 a patch，底本省冠词。Karrfalt 的索引摘录联系卢坎伯爵帕特里克·萨斯菲尔德；传记可核该爵号及家族产业。正文仍写「卢坎一位领主」，留俗谚语势与身份歧义。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "karrfalt-lucan-452",
+        "dib-sarsfield-lucan-452"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-452-watery",
+      "lemma": "as sure of anything in this watery world as we are of everything in the newlywet fellow that's bound to follow",
+      "kind": "wordplay",
+      "text": "anything 与 everything 不等。Gordon 另从 newlywet 听出 newly met；还可能擦过 newlywed，承前面的成家话头。正文用「新湿伙计」保留水意，fellow 与 follow 的近音留在注中。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-452-453-vico-wake"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-452-guinea",
+      "lemma": "I'll lay you a guinea for a hayseed now.",
+      "kind": "allusion",
+      "text": "拿几尼对一粒草籽，赌注悬殊。《尤利西斯》〈太阳神的牛〉末段以一几尼对一颗醋栗下赌，可并读。Gordon 还从 hayseed 听出半便士及乡巴佬。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-452-453-vico-wake",
+        "ulysses-oxen-guinea-452"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-452-old-one",
+      "lemma": "Tell mother that. And tell her tell her old one. 'Twill amuse her.",
+      "kind": "syntax",
+      "text": "原句有两道传话，从听话人到母亲，再从她到自家老人。old one 没写明性别，末个 her 的指向亦可摇摆，正文保留。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-452-453-vico-wake"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-452-annanmeses",
+      "lemma": "to the figends of Annanmeses with the wholeabuelish business!",
+      "kind": "wordplay",
+      "text": "figends 叠 fig 与 fiends；wholeabuelish 可听见 whole 与西班牙语 abuelo（祖父）。Annanmeses 在第15层作 Annamneses，候选有法老拟名与 anamnesis（回想）；两说尚难裁定。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii2-452-sunsick",
+      "lemma": "For I declare to Jeshuam I'm beginning to get sunsick! I'm not half Norawain for nothing.",
+      "kind": "wordplay",
+      "text": "Jeshuam 可同时听见耶稣式誓语与 Shem 的部分声形。Gordon 从 sunsick 听出日晒与晕船，又把 Norawain 连到挪威；拼形也容 Nora。正文串起太阳与晕船，半分归属仍随夸口。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-452-453-vico-wake"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-452-congealed",
+      "lemma": "The fine ice so temperate of our, alas, those times are not so far off as you might wish to be congealed.",
+      "kind": "syntax",
+      "text": "跨页的 of our 未顺接，冰突转年月。第15层用 these，底本用 those。Gordon 从 fine ice 听出 finish、finis，又从 temperate 听见温度与暂时。谁或什么冻住仍多解。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-452-453-vico-wake"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-453-primmafore",
+      "lemma": "let ye create no scenes in my poor primmafore's wake",
+      "kind": "allusion",
+      "text": "Gordon 联想到《皇家海军围裙号》。1878 年波士顿剧本目录可核歌剧题名；小说此处是否借具体曲词未定。wake 同时是守灵、船尾水痕，正文把两层叠在同一句。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-452-453-vico-wake",
+        "gmu-pinafore-libretto-453"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iii2-455-01": [
