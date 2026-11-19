@@ -9205,6 +9205,256 @@
         "londonmuseum-sixpence-450"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "iii2-450-solmisation",
+      "lemma": "I give, a king, to me, she does, alone, up there, yes see, I double give",
+      "kind": "wordplay",
+      "text": "Gordon 听出一轮唱名，开头以意语 do（我给）、re（王）引入，再经 me／mi、fa、sola、là、sì 回到 do。原句人称和断续仍保。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "gordon-iii2-450-singing"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-450-spinney",
+      "lemma": "the spinney all eclosed asong with them",
+      "kind": "wordplay",
+      "text": "spinney 是小树林，又近 spinet 小键琴。eclosed 有开出之势，asong 又染上歌声。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "gordon-iii2-450-singing"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-450-give",
+      "lemma": "I give to me alone I trouble give!",
+      "kind": "structure",
+      "text": "给者、受者轮回到同一个人。trouble give 像给自己惹麻烦，正文延续短句打顿。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-450-forte",
+      "lemma": "lamagnage the forte bits like the pianage",
+      "kind": "wordplay",
+      "text": "第15层用 tamagnage。forte 说强音，pianage 兼琴与弱奏，正文保强音段落和弹琴层。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-450-singing"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-450-key",
+      "lemma": "you can't cadge me off the key",
+      "kind": "wordplay",
+      "text": "cadge 可指讨取，off the key 是离调，亦可闻 quay 码头。译文用拐离调门，码头声留注。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "gordon-iii2-450-singing"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-450-mario",
+      "lemma": "a voicical lilt too true. Nomario!",
+      "kind": "allusion",
+      "text": "自夸旋律准，too true 又像反过来承认自己唱不成 Mario。肖像馆可核艺名，〈埃俄罗斯〉稿本中另有两者并置。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "npg-mario-450",
+        "jjda-aeolus-mario-450",
+        "gordon-iii2-450-singing"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-450-accidentals",
+      "lemma": "And bemolly and jiesis!",
+      "kind": "wordplay",
+      "text": "bemolly、jiesis 可听降号 bémol、升号 dièse，也带 Molly 与 Jesus。〈埃俄罗斯〉稿本可核 Mario 紧接耶稣比较。正文试把变音写入两名。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "cnrtl-diese-450",
+        "jjda-aeolus-mario-450",
+        "gordon-iii2-450-singing"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-450-mccormack",
+      "lemma": "a whatyoumacormack in the latcher part of my throughers",
+      "kind": "wordplay",
+      "text": "what-you-may-call-it 与姓 McCormack 相挤。喉、裤与锁扣交错，第15层作 throushers。档案只核歌手存在。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "loc-mccormack-tenor",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-450-singing"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-450-lark",
+      "lemma": "the lark that I let fly (olala!)",
+      "kind": "sound",
+      "text": "lark 可兼云雀与玩乐，olala 让欢叫出声，回应前段吹笛。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "gordon-iii2-450-singing"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-450-fork",
+      "lemma": "cockful of funantics as it's tune to my fork",
+      "kind": "wordplay",
+      "text": "cockful 动了 chockful，funantics 将玩闹和狂热缀合。fork 可闻音叉，也唤岔口形。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "gordon-iii2-450-singing"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-450-register",
+      "lemma": "lower register me as diserecordant",
+      "kind": "wordplay",
+      "text": "register 兼声区与登记，diserecordant 带失谐与记录声。第15层作 diskrecordant，未换入正文。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-450-singing"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-450-killarney",
+      "lemma": "I'm athlone in the lillabilling of killarnies",
+      "kind": "allusion",
+      "text": "athlone 近 alone，又是地名。可与 Benedict 歌剧 The Lily of Killarney 题名并读。黏词仍带歌声，未认定实际唱段。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "imslp-lily-killarney-450",
+        "gordon-iii2-450-singing"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-450-flat",
+      "lemma": "That's flat. Yet ware the wold, you!",
+      "kind": "wordplay",
+      "text": "flat 既可降音，也可说话落定。后面 sharp 回应，插一句当心荒野，ware 与 wary 相临。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "gordon-iii2-450-singing"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-450-gorse",
+      "lemma": "What's good for the gorse is a goad for the garden.",
+      "kind": "sound",
+      "text": "good、gorse、goad、garden 押硬音，荒地荆豆对花园。语势近鹅与公鹅的成语，动作变为刺。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "gordon-iii2-450-singing"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-450-hemlock",
+      "lemma": "Lethals lurk heimlocked in logans.",
+      "kind": "wordplay",
+      "text": "heimlocked 有 hemlock 与锁住声，拟凹地不钉地名，也不定植物种类。第15层作 hemlocked。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-450-singing"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-450-deathcup",
+      "lemma": "Loathe laburnums. Dash the gaudy deathcup!",
+      "kind": "structure",
+      "text": "两短令各独立，金链花与拟死亡杯相连。deathcup 是否特指一种菌，仍未定。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-450-belladama",
+      "lemma": "Bryony O'Bryony, thy name is Belladama!",
+      "kind": "wordplay",
+      "text": "bryony 可作植物俗名，Belladama 近 bella dama 与 belladonna。叫植物如叫人，兼留美貌与危险。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "kew-bryony-450",
+        "gordon-iii2-450-singing"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-450-gossip",
+      "lemma": "enough of greenwood's gossip. Birdsnests is birdsnests.",
+      "kind": "wordplay",
+      "text": "林间闲话可闻后台 greenroom，鸟窝句重复且数不相配。中文保突断与叠说。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "gordon-iii2-450-singing"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-450-wage",
+      "lemma": "Thine to wait but mine to wage. And now play sharp to me.",
+      "kind": "wordplay",
+      "text": "wait／wage 与下一句 sharp 接成短令，wage 可说挣、也可说打。sharp 回应 flat，兼催机敏。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "gordon-iii2-450-singing"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-450-hoops",
+      "lemma": "Doublefirst I'll head foremost through all my examhoops.",
+      "kind": "wordplay",
+      "text": "double first 可读双项一等。人头扎过考圈，把应考说成过障碍，听得见自夸。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "gordon-iii2-450-singing",
+        "jjda-iii2-qad15-429"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iii2-455-01": [
