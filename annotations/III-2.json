@@ -14765,6 +14765,354 @@
         "jjda-iii2b-qb10-462"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "iii2-463-dave-enters-01",
+      "lemma": "link him, me O treasauro, as often as you learn",
+      "kind": "syntax",
+      "text": "link 可接触、牵手或结连；learn 与后面 lessontimes 连成课业场景。treasauro 同时带珍宝与外语尾音，译留唤语和金宝。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii2-463-dave-enters-02",
+      "lemma": "a plain deal table",
+      "kind": "culture",
+      "text": "deal 在桌具中是常见软木板料，也可听交易。译「素木桌」留朴素和板木，未规定树种及尺寸。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-463-dave-enters-03",
+      "lemma": "cry lessontimes over Leperstown",
+      "kind": "allusion",
+      "text": "lessontimes 直接接学课声。Leperstown 可借都柏林 Leopardstown 的旧称，地名数据库说明爱尔兰语地名与麻风病者有关。译成「癞镇」，以地名口吻保存旧义。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "logainm-leperstown-462"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-463-dave-enters-04",
+      "lemma": "Do mailstanes mumble? Lumtum lumtum!",
+      "kind": "sound",
+      "text": "mail、mile 和 mill 可听在石头前。Gordon 偏向磨石咕哝并接隆咚声，正文保邮、里程石和拟声，磨石义入注。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "gordon-iii2-462-463-dave"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-463-dave-enters-05",
+      "lemma": "The froubadour! I fremble!",
+      "kind": "sound",
+      "text": "troubadour、tremble 都换到 fr 起音，游吟与发颤紧接。译「游吟惊郎／发颤」保活动和惊声。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-463-dave-enters-06",
+      "lemma": "Talk of wolf in a stomach by all that's verminous!",
+      "kind": "wordplay",
+      "text": "狼在肚子里可听出饥饿或紧张，verminous 又落到寄生虫。1939／2010 比较在 stomach 后有标点异处，底本连说。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-463-dave-enters-07",
+      "lemma": "Eccolo me! The return of th'athlate!",
+      "kind": "wordplay",
+      "text": "Eccolo 有意大利语指示声，Gordon 又听到 Ecce。athlate 保 athlete 并显 late，译「迟来的健将」；妥当与否留到下文脚步再核。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "gordon-iii2-462-463-dave"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-463-dave-enters-08",
+      "lemma": "Who can secede to his success!",
+      "kind": "wordplay",
+      "text": "secede 是脱离，却朝 success 去，又把 succeed 挤进来。译让退出与接续共句，保自相冲撞。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "gordon-iii2-462-463-dave"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-463-dave-enters-09",
+      "lemma": "Jaunstown, Ousterrike, the small place after all?",
+      "kind": "culture",
+      "text": "Jaunstown 先存若昂与镇，Ousterrike 近 Österreich。Mink 两项分记，译作若昂镇、奥斯特尔赖克，暂不把前者定成庄园。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "mink-gazetteer-460"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii2-463-dave-enters-10",
+      "lemma": "the garlic leek! Why, bless me swits",
+      "kind": "sound",
+      "text": "蒜与葱相邻，Gordon 把葱连威尔士，swits 又可借 wits 和 Swiss。译保「蒜葱」「瑞士脑筋」，不从线索认定戴夫国籍。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "gordon-iii2-462-463-dave"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-463-dave-enters-11",
+      "lemma": "the catoninelives just in time",
+      "kind": "wordplay",
+      "text": "九命猫还让 cat-o’-nine-tails 隐约入耳，Gordon 在后页的裂鞭笑话回读这一层。译保九命、及时，鞭声入注。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "gordon-iii2-462-463-dave"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-463-dave-enters-12",
+      "lemma": "coming home to mourn mountains from his old continence",
+      "kind": "allusion",
+      "text": "mourn 音近 Mourne，地名位于唐郡一带；continence 可作节欲，又近 continent。译兼哀悼莫恩与旧陆节欲。Gordon 的方位叙述有误，地理按 DAERA。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "daera-mourne-coast-462",
+        "gordon-iii2-462-463-dave"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-463-dave-enters-13",
+      "lemma": "not on one foot either or on two feet aether",
+      "kind": "sound",
+      "text": "one、two 连数，aether 换写 either 且接太空意象。译保脚步和以太，前文落下并不等于从真实宇宙坠来。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-463-dave-enters-14",
+      "lemma": "quinquisecular cycles after his French evolution",
+      "kind": "wordplay",
+      "text": "quinqui- 与世纪声、cycles 连读，轮回兼交通；evolution 保演变，又近 Revolution。译「五世纪的轮回」「法国变革」，不坐实某次革命。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-463-dave-enters-15",
+      "lemma": "a blindfold passage by the 4.32",
+      "kind": "wordplay",
+      "text": "带定冠词小数式时间，可读 4:32 班次；Gordon 兼提公元432年。正文保数字原形与蒙眼，未指定海峡或行程终点。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "gordon-iii2-462-463-dave"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii2-463-dave-enters-16",
+      "lemma": "the pork's pate in his suicide paw",
+      "kind": "wordplay",
+      "text": "pate 可指头，近 pâté 肉酱；Gordon 另联 porkpie hat。译造猪头馅帽，保肉、头与帽，手仍写爪。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "gordon-iii2-462-463-dave"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-463-dave-enters-17",
+      "lemma": "the gulls laughing lime on his natural skunk",
+      "kind": "wordplay",
+      "text": "laughing 与 gulls 可凑成鸟名声响，lime 接抛洒白色；skunk 同时冲着臭鼬和臭汉。译保鸥笑、白灰和臭鼬皮，未指定鸟种。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-463-dave-enters-18",
+      "lemma": "blushing like Pat's pig, begob!",
+      "kind": "allusion",
+      "text": "Pat 可为人名，也可能牵爱尔兰套语或圣帕特里克。Gordon 列数层；译保帕特家的猪和叹词。1939 初印转录用句号，底本叹号。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "gordon-iii2-462-463-dave"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii2-463-dave-enters-19",
+      "lemma": "not too timtom well ashamed to carry out onaglibtograbakelly",
+      "kind": "sound",
+      "text": "timtom 与羞怯词汤响相接，onaglibtograbakelly 近 glib、grab、Kelly 连滑，也保可能的人名声。译以音取形，不先落实为真实人名或机器。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii2-463-dave-enters-20",
+      "lemma": "his showman's sinister the testymonicals he gave his twenty annis orf",
+      "kind": "wordplay",
+      "text": "sinister 指左，也带不祥；testymonicals 可近证明文书和钱声。annis 可听年岁或安纳，印度旧币制16安纳合1卢比。2010 栏把 orf 换 for，底本保持悬转。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "rbi-anna-463",
+        "gordon-iii2-462-463-dave"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii2-463-dave-enters-21",
+      "lemma": "showing the three white feathers",
+      "kind": "allusion",
+      "text": "Mason 小说先寄三根白羽，后添第四根。书中把三根认作怯懦指控。Gordon 以其对读；互文归属仍待考。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "mason-four-feathers-463",
+        "gordon-iii2-462-463-dave"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-463-dave-enters-22",
+      "lemma": "a home cured emigrant in Paddyouare far below on our sealevel",
+      "kind": "wordplay",
+      "text": "home cured 可凑归乡，也像家腌肉，接前面猪食料；Paddyouare 可听帕多瓦与 Paddy you are。帕大学术档案确有 1912 年英语教师资格考试记录，地名互文仍属候选。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "unipd-rejoyce-463",
+        "gordon-iii2-462-463-dave"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-463-dave-enters-23",
+      "lemma": "Bearer may leave the church, signed, Figura Porca, Lictor Magnaffica.",
+      "kind": "translation",
+      "text": "仿持件准许语。Figura Porca 带猪形，Lictor 像罗马执束官又蹭 lector；Magnaffica 保夸大。译不把署名定成现实考官。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "unipd-rejoyce-463",
+        "gordon-iii2-462-463-dave"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-463-dave-enters-24",
+      "lemma": "me altar's ego in miniature and every Auxonian aimer's ace",
+      "kind": "wordplay",
+      "text": "altar’s ego 把 alter ego 移上祭坛；Auxonian 似 Oxonian，又与瞄准和王牌挤在一起。译作「祭坛小分身」「牛津瞄爱王牌」。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-463-dave-enters-25",
+      "lemma": "for ever cracking quips on himself, that merry, the jeenjakes",
+      "kind": "allusion",
+      "text": "cracking quips 是打趣，还让鞭响潜入。Gordon 把 jeenjakes 联到 Jean-Jacques Rousseau；《忏悔录》第一卷写童年受朗贝西埃小姐管教，该场景不应改作瓦朗夫人施罚。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "gordon-iii2-462-463-dave",
+        "rousseau-lambercier-463"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-463-dave-enters-26",
+      "lemma": "mother's roses mid bedewing tears under those wild wet lashes onto anny living girl's laftercheeks",
+      "kind": "wordplay",
+      "text": "lashes 兼睫毛与鞭，laftercheeks 可藏笑脸与后颊，玫瑰可随红晕或鞭痕生。译保妈妈、泪和叠义，不规定哪一姑娘在哭。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "gordon-iii2-462-463-dave"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-463-dave-enters-27",
+      "lemma": "That's his little veiniality. And his unpeppeppediment.",
+      "kind": "wordplay",
+      "text": "veiniality 叠血脉与轻罪，unpeppeppediment 在通畅处结巴。2010 作 impeppeppediment，换了起首。译「血脉罪」「畅碍」，保重复停顿。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "gordon-iii2-462-463-dave"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iii2-465-01": [
