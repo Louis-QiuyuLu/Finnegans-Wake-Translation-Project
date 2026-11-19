@@ -15749,6 +15749,240 @@
         "gordon-iii2-464-crozier-chorus"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "iii2-465-clasp-intro-01",
+      "lemma": "Hat yourself!",
+      "kind": "structure",
+      "text": "戴帽命令对照 464.14 摘帽让旁人看清说话者。两处动作相反，先后都译出。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "gordon-iii2-464-465-clasp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-465-clasp-intro-02",
+      "lemma": "dyed dextremity",
+      "kind": "wordplay",
+      "text": "dyed 可指染色，dextremity 缀 dexter 与 extremity，保右侧与肢端。Gordon 另读墨染的书写手，译「右手尖子」。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "gordon-iii2-464-465-clasp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-465-clasp-intro-03",
+      "lemma": "frother, the Claddagh clasp!",
+      "kind": "allusion",
+      "text": "frother 可把 brother 和 father 挤成一声。馆藏克拉达戒指图案是双手扣一颗冠心；clasp 也可写当下握手。正文译「这么一扣」，未让人物去扣一枚戒指锁件。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "galway-claddagh-464",
+        "gordon-iii2-464-465-clasp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-465-clasp-intro-04",
+      "lemma": "I met with dapper dandy and he shocked me big the hamd.",
+      "kind": "wordplay",
+      "text": "shocked me big the hamd 近 shook me by the hand，另带惊骇、手大或笨手。hamd 沾火腿 ham，译用「火腿手」；谁手大仍待考。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "gordon-iii2-464-465-clasp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-465-clasp-intro-05",
+      "lemma": "Where's your watch keeper?",
+      "kind": "syntax",
+      "text": "可指守更者，也保手表和报时。译「守更人」，身份留空，与前握手、下文旅行分列。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii2-465-clasp-intro-06",
+      "lemma": "marauding about the moppamound",
+      "kind": "wordplay",
+      "text": "moppamound 可借 mappa mundi 世界地图，也像土丘。Gordon 偏向跑遍世界。译「天下土丘到处闯」，保地形与地图声。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "gordon-iii2-464-465-clasp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-465-clasp-intro-07",
+      "lemma": "How's the cock and the bullfight?",
+      "kind": "wordplay",
+      "text": "cock 与 bullfight 各自成问，可兼鸡斗牛斗，也近 cock-and-bull 荒唐话的连缀。小说未明说斗鸡，译保公鸡与斗牛两物。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "gordon-iii2-464-465-clasp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-465-clasp-intro-08",
+      "lemma": "old Auster and Hungrig",
+      "kind": "wordplay",
+      "text": "Auster、Hungrig 可听出 Austria、Hungary，也让德语 hungrig 的饥饿声入列；译把旧称、两人式并列和饿都留下。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "gordon-iii2-464-465-clasp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-465-clasp-intro-09",
+      "lemma": "the Beer and Belly and the Boot and Ball",
+      "kind": "sound",
+      "text": "四个大写 B 同起音，两组并列推进行旅问话。Gordon 另联啤酒肚与德国；译保啤酒、肚皮、靴和球。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "gordon-iii2-464-465-clasp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-465-clasp-intro-10",
+      "lemma": "the oils of greas under that turkey in julep",
+      "kind": "wordplay",
+      "text": "greas 近 grease 与 Greece，turkey 则肉食与地名两面，julep 留杯中饮。Gordon 连匈牙利、希腊、土耳其菜名笑话。译保希腊油脂与火鸡，未给出固定菜谱。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "gordon-iii2-464-465-clasp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-465-clasp-intro-11",
+      "lemma": "Father Freeshots Feilbogen in his rockery garden with the costard",
+      "kind": "allusion",
+      "text": "名字可保 free shots 枪声，也近德语 Freischütz。Gordon 提 Siegmund Feilbogen；当下未核雇佣档案，不把身份写进译文。costard 可指大苹果，也可听 custard，译缀苹果奶冻。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "gordon-iii2-464-465-clasp"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii2-465-clasp-intro-12",
+      "lemma": "Peadhar the Grab",
+      "kind": "wordplay",
+      "text": "Gordon 听作 Peter the Great，Grab 又带攫取。译「抓地彼得」保称号改口，未指定具体征伐。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "gordon-iii2-464-465-clasp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-465-clasp-intro-13",
+      "lemma": "Tower Geesyhus",
+      "kind": "allusion",
+      "text": "Sandulescu 将整词对到 Turgesius；也可拆塔字与近 Jesus 尾声。译「吉西赫斯塔」留悬，不指定是哪座塔。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "sandulescu-geesyhus-464"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii2-465-clasp-intro-14",
+      "lemma": "Mona, my own love, no bigger than she should be",
+      "kind": "wordplay",
+      "text": "Mona 可同曼岛旧称相听，也照情人呼名说。比较 no better than she should be 的风评口吻，bigger 仍写身体大小或岛的大小。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "gordon-iii2-464-465-clasp"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii2-465-clasp-intro-15",
+      "lemma": "in her bestbehaved manor when you made your breastlaw and made her",
+      "kind": "wordplay",
+      "text": "manor 与 manner 并响；breastlaw 可有胸脯立法，也近 Breslau。made 两次，一次立法，一次得手，主体都是你；保庄园、规矩和动作。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "gordon-iii2-464-465-clasp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-465-clasp-intro-16",
+      "lemma": "the landskip from Lambay",
+      "kind": "wordplay",
+      "text": "landskip 近 landscape 亦显 skip。兰贝是都柏林外海岛。译用「跳眼的景色」保跳声与海岛名。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "npws-lambay-464"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-465-clasp-intro-17",
+      "lemma": "I'm better pleased than ten guidneys!",
+      "kind": "wordplay",
+      "text": "guidneys 明显贴十基尼，也可听 kidneys。基尼旧值二十一先令。译保基尼与比较，肾音入注。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "mint-guinea-464"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-465-clasp-intro-18",
+      "lemma": "french davit!",
+      "kind": "wordplay",
+      "text": "davit 可指船上吊艇架，尾声也近 David。译「法国吊臂戴夫」，接行旅与名字。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "gordon-iii2-464-465-clasp"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iii2-465-01": [
@@ -15811,6 +16045,94 @@
         "joyce-fp"
       ],
       "certainty": "uncertain"
+    },
+    {
+      "id": "iii2-465-clasp-intro-19",
+      "lemma": "Be introduced to yes!",
+      "kind": "sound",
+      "text": "yes 可作应声，也可近 yez，即第二人称复数读法。译保各位与应声。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "gordon-iii2-464-465-clasp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-465-clasp-intro-20",
+      "lemma": "me aunt Julia Bride, your honour",
+      "kind": "wordplay",
+      "text": "保口语 me、名字 Julia 和 Bride 新娘义。aunt 只泛称姑姨辈，中文暂用姨妈；your honour 接庭上敬称，又可作一般客套。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "gordon-iii2-464-465-clasp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-465-clasp-intro-21",
+      "lemma": "languish to scandal in her bosky old delltangle",
+      "kind": "wordplay",
+      "text": "languish to scandal 可近 language of scandal；dell 是谷，另带 tangled 的纠缠。译保憔悴、闲话、老林谷三项。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "gordon-iii2-464-465-clasp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-465-clasp-intro-22",
+      "lemma": "You don't reckoneyes him?",
+      "kind": "sound",
+      "text": "recognize 借重新计算 reckon 与眼睛 eyes 的表面词形，译「眼认」。him 原样保男性转换。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-465-clasp-intro-23",
+      "lemma": "Jackot the Horner who boxed in his corner",
+      "kind": "allusion",
+      "text": "童谣小杰克坐角落吃派。小说换成 boxed，又可听拳击、关入箱与角落的擂台。译保霍纳、角落、打拳，童谣动作另见出处。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "greenaway-jack-horner-465"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-465-clasp-intro-24",
+      "lemma": "jilting no fewer than three female bribes. That's his penals.",
+      "kind": "wordplay",
+      "text": "jilting 是抛弃；bribes 近 brides，贿赂与新娘叠字。译「姑娘新贿」存两层，数量保至少三，penals 先作罚条。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-465-clasp-intro-25",
+      "lemma": "You haven't seen her since she stepped into her drawoffs.",
+      "kind": "wordplay",
+      "text": "drawoffs 接 drawers 衬裤，也可听脱下，stepped into 却明写穿进。译「套上脱脱裤」保一进一脱及 her 的换称。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iii2-469-01": [
