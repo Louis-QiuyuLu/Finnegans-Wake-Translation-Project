@@ -5559,6 +5559,323 @@
         "gordon-iii2-441-442-password"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "iii2-442-quary",
+      "lemma": "Quary? Guess! Call'st thou?",
+      "kind": "sound",
+      "text": "query 扭成 Quary，问答一换口又用古式 Call’st。译文留短促喝问。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-442-443-call"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-442-muffed",
+      "lemma": "Muffed! The wrong porridge. You are an ignoratis!",
+      "kind": "wordplay",
+      "text": "muff 可指漏接或失手，接粥端错，又挨一句拟拉丁语骂。原文未说何种粥。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-442-443-call"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-442-shaunway",
+      "lemma": "dumb well soon show him what the Shaun way is like how we'll go a long way",
+      "kind": "sound",
+      "text": "dumb well 有 damn well 的声影，Shaun way 又接 long way，路数和路程互换。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-442-443-call"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-442-outsider",
+      "lemma": "breaking his outsider's face for him for making up to you",
+      "kind": "structure",
+      "text": "for him 一转，再用 for 说动手缘由。make up to 在这里可指讨好、献殷勤。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-442-443-call"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-442-gaylad",
+      "lemma": "bringthee balm of Gaylad",
+      "kind": "allusion",
+      "text": "《耶利米书》问基列岂无香膏。Gaylad 也可拆出 gay lad，正文音译并保黏接的送膏口吻。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-442-443-call",
+        "kjv-jeremiah-822-442"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-442-arupee",
+      "lemma": "singthee songs of Arupee",
+      "kind": "sound",
+      "text": "把 sing thee 黏作歌调前缀，与送膏并列。Arupee 可听成 a rupee，歌调来历待核。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-442-443-call"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-442-chancetry",
+      "lemma": "chancetrying my ward",
+      "kind": "wordplay",
+      "text": "chancetrying 带 chancery 和 trying。Gordon 同时指出拳术语 in chancery，本文暂借「衡平拳」，不落实招式。第15层作 and chancerying。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-442-443-call",
+        "jjda-iii2-qad15-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-442-sanctuary",
+      "lemma": "my ward's head into sanctuary",
+      "kind": "structure",
+      "text": "入圣所的是受监护者的头，连着拳术读法，也牵出法律保护。底本未明说性别。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-442-443-call"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-442-dimensions",
+      "lemma": "feeling with his two dimensions for your nuptial dito",
+      "kind": "wordplay",
+      "text": "two dimensions 保留「两维」。dito 可听 ditto，像婚配记载里的复写。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-442-443-call"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-442-blonderboss",
+      "lemma": "Blonderboss",
+      "kind": "allusion",
+      "text": "Gordon 回指 429.18 的金发人物。译作「金发头头」，人物同一性待核。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-442-443-call"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-442-dualman",
+      "lemma": "gooandfrighthisdualman",
+      "kind": "sound",
+      "text": "go、and、fright 等挤成一口气，末尾仍可听出 dual man。本文不断定那双身各是谁。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-442-443-call"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-442-compensation",
+      "lemma": "to be sicker instead of compensation",
+      "kind": "allusion",
+      "text": "sicker 可听作更重，也容「更稳妥」之意。Gordon 连下文敲门读成〈寄宿舍〉回声，原作写以婚姻补偿声誉损害。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-442-443-call",
+        "joyce-boarding-house-442"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-442-mouth",
+      "lemma": "We'll he'll burst our his mouth like Leary to the Leinsterface",
+      "kind": "wordplay",
+      "text": "we／he 与 our／his 连撞。Leary、Leinsterface 叠地名和脸，保重复的口齿。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-442-443-call"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-442-liniments",
+      "lemma": "he'll we'll ournhisn liniments to a poolp",
+      "kind": "wordplay",
+      "text": "两组代词倒换，ournhisn 再黏一次。liniments 可指搽剂，又近脸部轮廓 lineaments，末尾一汪浆兼闻 pulp。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-442-443-call"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-442-door",
+      "lemma": "Open the door softly, somebody wants you, dear!",
+      "kind": "allusion",
+      "text": "〈寄宿舍〉中母亲请波莉下楼，说多兰有话同她说。此处语气骤柔，第15层用句点。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-442-443-call",
+        "jjda-iii2-qad15-429",
+        "joyce-boarding-house-442"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-442-call",
+      "lemma": "hear him calling you, bump, like a blizz",
+      "kind": "allusion",
+      "text": "Gordon 提及歌曲 I Hear You Calling Me。砰声、暴雪接宣礼，本文保留三重听感。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-442-443-call",
+        "loc-mccormack-calling-442"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-442-turkest",
+      "lemma": "muezzin of the turkest night",
+      "kind": "sound",
+      "text": "muezzin 是宣礼人，turkest 可把 Turk 推为最高级，也压近最黑的夜。译文保两层。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-442-443-call"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-442-reed",
+      "lemma": "pillarbox! I'll stiffen your scribeall, broken reed!",
+      "kind": "wordplay",
+      "text": "pillarbox 是街边邮筒，scribeall 可听出 scribble 与 scribe。芦苇已断，stiffen 仍说挺直，不再折一回。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-442-443-call"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-442-operoar",
+      "lemma": "grand operoar style",
+      "kind": "sound",
+      "text": "grand opera 突出 roar，歌剧变歌吼。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-442-443-call"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-442-ogpu",
+      "lemma": "sleuts of hogpew and cheekas",
+      "kind": "wordplay",
+      "text": "Gordon 听出苏联警务机构缩写 OGPU 与 Cheka。sleuts 近 sleuths，hog 与 cheeks 又牵出猪和脸颊。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-442-443-call"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-442-coomb",
+      "lemma": "coomb the brash of the libs round Close Saint Patrice",
+      "kind": "wordplay",
+      "text": "comb、brush 与清理乱丛相叠，Coombe 也可作都柏林地名联想。圣帕特里斯一名尚不能钉定街巷。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-442-443-call"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-442-solitar",
+      "lemma": "louseboob on his behaitch like solitar",
+      "kind": "wordplay",
+      "text": "louseboob 不落实为手套，behaitch 可听出字母 H 和后身。solitar 有 solitaire 声影，第15层另作 like Toss，未换入正文。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-442-443-call",
+        "jjda-iii2-qad15-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-443-alleye",
+      "lemma": "We are all eyes.",
+      "kind": "sound",
+      "text": "齐睁眼，可与齐声赞成的 ayes 同听。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-442-443-call"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-443-quoram",
+      "lemma": "quoram of images all on my retinue, Mohomadhawn Mike",
+      "kind": "wordplay",
+      "text": "quoram 近 quorum，可指法定足数。retinue 与 retina 相挤，图像在说话者眼底，迈克是受话人。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-442-443-call"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-443-brass",
+      "lemma": "Brassup!",
+      "kind": "sound",
+      "text": "第15层分写 Brass up，底本黏合。brass 可带钱币、铜器等语感，正文先保喝令。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-442-443-call",
+        "jjda-iii2-qad15-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-443-brother",
+      "lemma": "giving the brotherkeeper into custody",
+      "kind": "wordplay",
+      "text": "brotherkeeper 可听成兄弟的看守，也可听 brothel-keeper。收押句加重警务声部，不能据此定其职业。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-442-443-call"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-443-dora",
+      "lemma": "police bubby cunstabless of Dora's Diehards",
+      "kind": "wordplay",
+      "text": "bubby 有 bobby 声影，cunstabless 将 constable 转成戏拟阴性词。Dora 与 1914 年英国防卫法简称 DORA 同形，这里未证实有同名警队。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-442-443-call",
+        "uk-dora-1914-443"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-443-follopon",
+      "lemma": "follopon.",
+      "kind": "sound",
+      "text": "可听 follow upon，也拖出 fallopian 的尾音。动作暂译「撞上」。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-442-443-call"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iii2-446-01": [
