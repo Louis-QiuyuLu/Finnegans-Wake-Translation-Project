@@ -5537,6 +5537,195 @@
         "jjda-iii1-l39pc-416"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "iii1-419-explosition",
+      "lemma": "How good you are in explosition!",
+      "kind": "wordplay",
+      "text": "exposition 和 explosion 同起，评歌一开口即爆。正文「爆讲」留讲述和炸声。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-419-languages"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-419-volapuk",
+      "lemma": "How farflung is your fokloire and how velktingeling your volupkabulary!",
+      "kind": "wordplay",
+      "text": "民俗、词汇、叮铃与欲感并连。Gordon 听 volupkabulary 夹 Volapük，国家图书馆另核语种背景。中文保沃拉普克近声。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-419-languages",
+        "onb-esperanto-volapuk-419"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-419-sparanto",
+      "lemma": "Qui vive sparanto qua muore contanto.",
+      "kind": "wordplay",
+      "text": "意大利谚语有「怀希望而活，唱着歌而死」的采录变体。Joyce 拧写 vive、sparanto、contanto；sparanto 近 Esperanto，亦可听射击。译文留断裂口令和拟音。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-419-languages",
+        "gallesano-proverbs-419",
+        "onb-esperanto-volapuk-419"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-419-foibler",
+      "lemma": "O foibler, O flip, you've that wandervogl wail withyin!",
+      "kind": "wordplay",
+      "text": "foibler 听得寓言讲者与小毛病；flip 可取轻嘴。wandervogl 叠游鸟名声，withyin 保哭声在内。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-419-languages"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-419-treacle",
+      "lemma": "It falls easily upon the earopen and goes down the friskly shortiest like treacling tumtim with its tingtingtaggle.",
+      "kind": "sound",
+      "text": "耳开便进，向下滑成喝糖浆和肚内节拍。Gordon 另联 036 页的 Frisky Shorty 与 Treacle Tom，后者留「糖浆汤姆」一声。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-419-languages"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-419-corney",
+      "lemma": "The blarneyest blather in all Corneywall!",
+      "kind": "wordplay",
+      "text": "blarney 连花言、blather 连胡扯，Corneywall 将 Cornwall 谐成俚声。「康尼沃尔」留地名偏音。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-419-languages"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-419-lettrechaun",
+      "lemma": "decent Lettrechaun, we knew (to change your name of not your nation) while still in the barrel",
+      "kind": "wordplay",
+      "text": "Lettrechaun 合信字与小妖，话还扣着桶中人。第11层写 if not，稿段见证用 of not。括语仍保姓名与国族对照。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-419-languages",
+        "jjda-iii1-pdd11-419",
+        "jjda-iii1-l39pd-419"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-419-anaglyptics",
+      "lemma": "read the strangewrote anaglyptics of those shemletters patent for His Christian's Em?",
+      "kind": "wordplay",
+      "text": "anaglyptics 指凸纹，Shem 与 letters 同在；letters patent 可借听专利诰书，Em 的全称未定。正文留作拟称。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-419-languages",
+        "jjda-iii1-l39pd-419"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii1-419-greek",
+      "lemma": "—Greek! Hand it to me!",
+      "kind": "structure",
+      "text": "Greek 后紧接索信，中间无叙述插话；希腊语也可作难懂话。Gordon 另接 glyph 的希腊词根。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-419-languages",
+        "jjda-iii1-l39pd-419"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-419-quill",
+      "lemma": "plosively pointing to the cinnamon quistoquill behind his acoustrolobe",
+      "kind": "sound",
+      "text": "plosively 兼爆破音，cinnamon 是桂皮色，quistoquill 留鹅笔和拟问音，acoustrolobe 贴听觉与耳垂。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-419-languages"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-419-pope",
+      "lemma": "as afterdusk nobly Roman as pope and water could christen me",
+      "kind": "wordplay",
+      "text": "入暮罗马身分借教皇和水洗来，pope 也擦声 soap，把洗礼拉到洗澡。中文留教皇加水。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-419-languages"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-419-larynx",
+      "lemma": "Look at that for a ridingpin! I am, thing Sing Larynx, letter potent",
+      "kind": "wordplay",
+      "text": "ridingpin 可听 writing pen，唱嗓接写笔。第11层合写 letterpotent，稿段分写；Sing Larynx 留叫名和歌喉。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-pdd11-419",
+        "jjda-iii1-l39pd-419"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-419-oscan",
+      "lemma": "play the sem backwards like Oscan wild",
+      "kind": "allusion",
+      "text": "sem 近 Shem、same，又可与右向左书写并读。Oscan wild 兼王尔德拟名与 Oscan 语言声。Helen Sword 将邻近讥语联系通灵出版物；此处直接引用关系未定。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-419-languages",
+        "nli-psychic-wilde-419",
+        "sword-dowden-wilde-419"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-419-otherman",
+      "lemma": "in shunt Persse transluding from the Otherman or off the Toptic",
+      "kind": "wordplay",
+      "text": "Persse、Otherman、Toptic 擦过波斯、奥斯曼和科普特。第11层明写 Ottoman，可核演变；transluding 将翻译混游戏，暂译「译戏」。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-419-languages",
+        "jjda-iii1-pdd11-419",
+        "jjda-iii1-l39pd-419"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-419-types",
+      "lemma": "off the types of my finklers in the draught or with buttles, with my oyes thickshut and all.",
+      "kind": "wordplay",
+      "text": "types 连字模、finklers 近 fingers，draught 可听草稿又可同瓶装对读。闭紧双眼仍能弄字，照录那股自夸。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-419-languages",
+        "jjda-iii1-l39pd-419"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-419-hellas",
+      "lemma": "But, hellas, it is harrobrew bad on the corns and callouses.",
+      "kind": "wordplay",
+      "text": "hellas 兼叹声 alas 与希腊；harrobrew 近 Hebrew、harrow 和 brew。难懂语言落到脚上鸡眼硬茧，中文留咯痛。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-419-languages"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iii1-421-01": [
