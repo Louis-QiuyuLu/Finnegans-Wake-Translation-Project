@@ -12583,6 +12583,243 @@
         "gordon-iii2-457-voices"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "iii2-457-meesh",
+      "lemma": "—Meesh, meesh, yes, pet.",
+      "kind": "sound",
+      "text": "mise 是爱尔兰语第一人称强调式。Meesh 两叠既可作「我呀，我呀」，也回应前段拟声及 003.10 的 mishe。第15层第二声后另有叹号及大写 Yes。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-457-458-nosepaper",
+        "teanglann-mise-457"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-457-drawher",
+      "lemma": "I understand but listen, drawher nearest,",
+      "kind": "wordplay",
+      "text": "drawher 接上段 drawhure 兄弟呼语，也像叫对方靠过来。正文写挨近兼呼哥哥；底本 understand 后不加逗号。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-457-458-nosepaper"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-457-dove",
+      "lemma": "Tizzy intercepted, flushing but flashing from her dove and dart eyes",
+      "kind": "sound",
+      "text": "Tizzy 像慌乱劲，也近 Issy 名字；flushing 与 flashing 互换元音，dove 与 dart 把鸽与箭贴到眼睛。译文留抢话、涨红与闪亮。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-457-458-nosepaper"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-457-corrispondee",
+      "lemma": "as she tactilifully grapbed her male corrispondee to flusther sweet nunsongs in his quickturned ear",
+      "kind": "wordplay",
+      "text": "tactilifully 可让触感、机巧及 Gordon 所说的 dactyl 同听。corrispondee 又像通信人或法律语词 co-respondent。第15层 grabbed、fluster，底本保怪拼。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-457-458-nosepaper"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-457-whish",
+      "lemma": "I know, benjamin brother, but listen, I want, girls palmassing, to whisper my whish.",
+      "kind": "sound",
+      "text": "benjamin 保拟称。palmassing 汇 palm 与 mass，手掌和聚集同声；whish 同时是 wish 与送气的私语。译「嘘嘘说我的嘘愿」。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-457-458-nosepaper"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-457-thoud",
+      "lemma": "(She like them like us, me and you, had thoud he n'er it would haltin so lithe when leased is tacitempust tongue).",
+      "kind": "syntax",
+      "text": "底本 She 后少逗号，第15层在 She 后加逗、括号内收句。thoud 容 thought 与用 thou 称人；Gordon 并读《尤利西斯》以 thou 和 thee 称人。he 与 it、舌头静默与租放并排，中文留错接。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-457-458-nosepaper",
+        "joyce-ulysses-absit-452"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-457-engine",
+      "lemma": "Of course, engine dear, I'm ashamed for my life (I must clear my throttle)",
+      "kind": "wordplay",
+      "text": "engine dear 可成爱称，也让 engineer 浮现，throttle 是发动机关节又近喉口动作。正文把焦急清嗓与机车留在同一个比喻。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-457-458-nosepaper"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-457-nosepaper",
+      "lemma": "this lost moment's gift of memento nosepaper",
+      "kind": "wordplay",
+      "text": "memento 是纪念，跟 moment 近声。nosepaper 是擤鼻纸，也可作承载信字的薄物，先保纸，后文才写 linenhall。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-457-458-nosepaper"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-457-allathome",
+      "lemma": "allathome I with grief can call my own",
+      "kind": "structure",
+      "text": "allathome 连作一词。Gordon 对读第111页的 allathome's health；「家里能叫作自己的就这点」保家庭与自有双义，未加闺房。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-457-458-nosepaper"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-457-mite",
+      "lemma": "accept this witwee's mite, though a jennyteeny witween piece",
+      "kind": "wordplay",
+      "text": "witwee 近 widow，也可听 wee（小）；mite 有极小钱币或一丁点物义。jennyteeny 与 witween 又叠小音。第15层跨页写 witweeny，底本作 witween。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-457-458-nosepaper"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-458-valentino",
+      "lemma": "torn in one place from my hands in second place of a linenhall valentino",
+      "kind": "wordplay",
+      "text": "一处、二处可以算撕与交手，也可读替代或降为第二选择。linenhall 的声形同时近亚麻、堂所，valentino 像情人、情人节笺。正文保手、两处及麻布堂，未认定具体建筑。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-457-458-nosepaper"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-458-crosses",
+      "lemma": "with my fondest and much left to tutor. X.X.X.X.",
+      "kind": "structure",
+      "text": "Gordon 对读 111 页所说最深的亲爱及四个交叉吻。此处字面四个 X 由点相间，正文原样留下；tutor 也可能挨着法语用 tu 亲称。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-457-458-nosepaper"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-458-parriage",
+      "lemma": "It was heavily bulledicted for young Fr Ml, my pettest parriage priest",
+      "kind": "wordplay",
+      "text": "bulledicted 可听教宗诏令、祝福或禁令。第15层作 balledicted。parriage 叠 parish 与 marriage，译「堂婚」。Fr Ml 不展开成确定姓名。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-457-458-nosepaper"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-458-forty",
+      "lemma": "and you know who between us by your friend the pope, forty ways in forty nights",
+      "kind": "syntax",
+      "text": "保 you know who 的匿名与 your 的归属；forty 两回，各带方式与夜数，勿将祝礼固定为一个传递场景。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-457-458-nosepaper"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-458-ratty",
+      "lemma": "that's the beauty of it, look, scene it, ratty.",
+      "kind": "allusion",
+      "text": "scene 可作场，也近签字声。Gordon 将 ratty 连到庇护十一世，圣座资料可核俗名 Achille Ratti；语气也可能是亲口挖苦。正文留签场与拟名。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-457-458-nosepaper",
+        "vatican-pius-xi-ratti-458"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-458-fiancy",
+      "lemma": "now do enhance me, oblige my fiancy and bear it with you morn till life's e'en",
+      "kind": "wordplay",
+      "text": "fiancy 在 fancy（心愿）和 fiancé（婚约）间摆动；morn、e'en 先是早晚，又让一生分早暮。正文随身携带，未写明佩系方式。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-457-458-nosepaper"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-458-galways",
+      "lemma": "when never you make usage of it, listen, please kindly think galways again or again, never forget, of one absendee not sester Maggy.",
+      "kind": "wordplay",
+      "text": "when never 将何时与从不相撞，galways 近 always 又带 Galway。absendee 既是缺席者，也像收信方，sester 或含姊妹、Esther。译文仍以否定隔开玛吉。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-457-458-nosepaper"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-458-ahim",
+      "lemma": "Ahim. That's the stupidest little cough. Only be sure you don't catch your cold and pass it on to us.",
+      "kind": "sound",
+      "text": "Ahim 可作清嗓或咳声，Gordon 另以法语 à 加英语 him 听作给他。第15层可见 Ahim that's 改写为两句。正文留拟声与传染的玩笑。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2-l39qa-429",
+        "jjda-iii2-qad15-429",
+        "gordon-iii2-457-458-nosepaper"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iii2-460-01": [
