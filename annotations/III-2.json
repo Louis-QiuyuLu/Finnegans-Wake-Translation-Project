@@ -581,6 +581,302 @@
         "gordon-iii2-430-431-encounter"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "iii2-432-delivery",
+      "lemma": "delivered himself with express cordiality, marked by clearance of diction and general delivery",
+      "kind": "wordplay",
+      "text": "发表言辞亦像快信发递。clearance 有清楚、许可与清关声，general delivery 可指言谈投送，也像邮递术语。开口礼数与邮差脚色重叠。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-431-432-sermon"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-432-leave",
+      "lemma": "take leave of his scolastica at once so as to gain time with deep affection",
+      "kind": "wordplay",
+      "text": "立刻告别是抢时间，却还郑重说深情。scolastica 以学校语域称女学生，也似女圣名。第15层 scholastica，底本少 h。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-431-432-sermon",
+        "jjda-iii2-qad15-429",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-432-soeur",
+      "lemma": "we honestly believe you sorely will miss us the moment we exit",
+      "kind": "sound",
+      "text": "sorely 有痛切义；第15层 soeurly 让法语 sœur 的姐妹声浮出。1939 转录同底本作 sorely，正文保退场与思念。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-431-432-sermon",
+        "jjda-iii2-qad15-429",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-432-duty",
+      "lemma": "we feel as a martyr to the dischurch of all duty",
+      "kind": "wordplay",
+      "text": "dischurch 在 discharge 的卸职声里露出 church。中文合写「卸教堂一应差事」，同时保留说话人自比殉道者的夸张。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-431-432-sermon"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-432-harry",
+      "lemma": "by Great Harry, we would shove off to stray on our long last journey",
+      "kind": "allusion",
+      "text": "誓词暂保大哈里；Gordon 联系 by the Lord Harry 的魔鬼誓声。shove off 可撑船离开，也可只是走开；last journey 带人生终途的重音。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-431-432-sermon"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-432-proceeds",
+      "lemma": "This is the gross proceeds of your teachings in which we were raised",
+      "kind": "wordplay",
+      "text": "把受教养成写成账目总进账。gross 另有粗大之义，译文主要落财务腔。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-431-432-sermon"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-432-presentation",
+      "lemma": "the exceeding nice letters for presentation and would be telling us anun",
+      "kind": "wordplay",
+      "text": "presentation 是呈递或引荐；anun 可听 anon 和 a nun。Gordon 另联 Presentation Convent。这里保反复讲述，不凭这句话认定她的身份。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-431-432-sermon",
+        "jjda-iii2-qad15-429",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-432-tales",
+      "lemma": "thy oldworld tales of homespinning and derringdo and dieobscure and daddyho",
+      "kind": "sound",
+      "text": "四项尾音接成歌拍，从家纺、壮举，改唱暗中死去和爹的喊声；不补完整的传奇情节。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-431-432-sermon"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-432-heart",
+      "lemma": "these tales which reliterately whisked off our heart",
+      "kind": "wordplay",
+      "text": "reliterately 反复重讲、又把 literate 导入；whisked off 作飞快卷走心。草稿此处 those 与 oft，底本用 these 与 off。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-431-432-sermon",
+        "jjda-iii2-qad15-429",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-432-class",
+      "lemma": "our pet pupil of the whole rhythmetic class and the mainsay of our erigenal house",
+      "kind": "wordplay",
+      "text": "rhythmetic 用 rhythm 穿 arithmetic；mainsay 近 mainstay 又牵发话与支持。erigenal 拧 original，保家族根基。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-431-432-sermon"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-432-twain",
+      "lemma": "we younkers twain were fairly tossing ourselves (O Phoebus! O Pollux!)",
+      "kind": "allusion",
+      "text": "两少年并卧，却先呼福玻斯，再呼双子中的波吕克斯。荷马资料可核卡斯托耳、波吕克斯并列；第一位求名的替换留作小说用法。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-431-432-sermon",
+        "perseus-castor-pollux-418"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-432-oil",
+      "lemma": "Castor's oil on the Parrish's syrup (the night we will remember)",
+      "kind": "wordplay",
+      "text": "药名 castor oil 可闻卡斯托耳，补回上一页双生声。Parrish’s 是糖浆物名音，也贴 on the parish。草稿说 well remember，底本 will；保晚间记忆与药苦药甜。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-431-432-sermon",
+        "perseus-castor-pollux-418",
+        "jjda-iii2-qad15-429",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-432-suite",
+      "lemma": "our hard suite of affections",
+      "kind": "wordplay",
+      "text": "suite 可作一套、组曲，也可撞 suit 的求爱或诉讼声。此处承床上共受的辛苦，不能一律还原成普通病情。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-431-432-sermon"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-432-introit",
+      "lemma": "I rise, O fair assemblage! Andcommincio. Now then, after this introit of exordium",
+      "kind": "wordplay",
+      "text": "起身像登台，Andcommincio 接英语 and 和意大利语开场声。introit 是进堂礼，exordium 又是演说开端，两个门槛叠在一起。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-431-432-sermon",
+        "jjda-iii2-qad15-429",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-432-hen",
+      "lemma": "quiproquo of directions to henservants",
+      "kind": "wordplay",
+      "text": "置换、错会和对仆役发指令，hen 又把女仆拐成母鸡。语气承听众一群姑娘，职称仍是拟讥。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-431-432-sermon"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-432-doctor",
+      "lemma": "on the strict T.T. from Father Mike, P.P., my orational dominican and confessor doctor, C.C.D.D.",
+      "kind": "culture",
+      "text": "T.T. 可听绝对戒酒，P.P. 可作本堂神父。orational 合祈祷与演说；C.C.D.D. 本句不展开，中文照刻缩写。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-431-432-sermon"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-432-peas",
+      "lemma": "yerked me under the ribs sermon in an offrand way and confidence petween peas",
+      "kind": "wordplay",
+      "text": "戳肋与布道挤成一句。offrand 一头是随手，一头预现奉献；petween peas 把彼此说成豆，Gordon 也对读 P.P.。草稿 pees。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-431-432-sermon",
+        "jjda-iii2-qad15-429",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-432-nuncup",
+      "lemma": "in soandso many nuncupiscent words",
+      "kind": "wordplay",
+      "text": "nuncupiscent 可听口宣词 nuncupative、修女 nun 和欲念 concupiscence。正文用「口宣心馋」，不把私语还原成单一法律术语。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-431-432-sermon"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-432-cake",
+      "lemma": "confarreating teat-a-teat with two viragos intactas",
+      "kind": "allusion",
+      "text": "盖尤斯记以谷饼行礼的罗马婚式。此处与 tête-à-tête 近形，teat 又带乳音，亲谈、婚礼和教士私语相挤；仍保两位悍妇拟称。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-431-432-sermon",
+        "gaius-confarreation-390"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-432-geld",
+      "lemma": "poorish priced, uttering mass for a coppall of geldings",
+      "kind": "wordplay",
+      "text": "coppall 近两数，geldings 字面骟马，又可能借 guilders 币名。念弥撒的穷价同时可数马、可数钱。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-431-432-sermon"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-432-consomme",
+      "lemma": "a consommation with an effusion",
+      "kind": "wordplay",
+      "text": "婚礼圆成、耗用和倾泻同时进场，跟前面的穷价、后面的锅食相碰。中文用「成礼消费」留碰撞。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-431-432-sermon"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-432-pignat",
+      "lemma": "by all the manny larries ate pignatties, how, hell in tunnels",
+      "kind": "sound",
+      "text": "起誓连着许多拉里和锅食。hell in tunnels 留地狱声，草稿却写 tummies；确切套语或菜名仍存疑。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-431-432-sermon",
+        "jjda-iii2-qad15-429",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii2-432-marry",
+      "lemma": "he'd marry me any old buckling time as flying quick as he'd look at me",
+      "kind": "syntax",
+      "text": "marry me 既像与我结婚，也可由神父口中读替我主持婚礼。正文暂译「替我打上婚结」，配 buckling 扣合，关系仍不写死。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-431-432-sermon"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-432-offertory",
+      "lemma": "I am giving youth now again in words of style byaway of offertory hisand mikeadvice",
+      "kind": "wordplay",
+      "text": "youth 既对你也对青年；offertory 把复述作奉献。hisand mikeadvice 听他的、我的，又保迈克；草稿 his and 分写。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-431-432-sermon",
+        "jjda-iii2-qad15-429",
+        "jjda-iii2-l39qa-429"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-432-verbs",
+      "lemma": "an it place the person, as ere he retook him to his cure, those verbs he said to me.",
+      "kind": "wordplay",
+      "text": "an it place 近古式 if it please；cure 可听牧灵与治疗。verbs 把神父的话硬改成动词，为下一句上方引言张口。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii2-431-432-sermon"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iii2-434-01": [
