@@ -5726,6 +5726,225 @@
         "gordon-iii1-419-languages"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "iii1-419-theodicy",
+      "lemma": "from theodicy re'furloined notepaper",
+      "kind": "allusion",
+      "text": "theodicy 是神义论，又贴 The Odyssey；Gordon 以失窃信笺联 Poe 题名。furloined 另带卷束，保「卷走」和「失窃」。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-419-420-accusations",
+        "poe-purloined-letter-419"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-419-pay-gay",
+      "lemma": "for indeed I am, pay Gay, in juxtaposition",
+      "kind": "wordplay",
+      "text": "pay Gay 可听字母 P.G.。Gordon 引 McHugh 作邮务总长联想，并读出地位声。正文拟人名，兼留所在位子。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-419-420-accusations"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-419-cabbis",
+      "lemma": "It is a pinch of scribble, not wortha bottle of cabbis.",
+      "kind": "wordplay",
+      "text": "pinch 使潦草字成一撮，cabbis 近卷心菜。Gordon 读 bottle 可指扎起的一束，旧译残汁欠据。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-419-420-accusations"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-419-overdrawn",
+      "lemma": "Overdrawn! Puffedly offal tosh!",
+      "kind": "sound",
+      "text": "透支也像过度描摹。puffedly、offal、tosh 等声逐拍喷出；末标点稿段依 Faded Page 的叹号，JJDA 1939 转录为点号。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-419-420-accusations",
+        "jjda-iii1-l39pd-419"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-419-auction",
+      "lemma": "Besides its auctionable, all about crime and libel!",
+      "kind": "wordplay",
+      "text": "auctionable 近拍卖，亦擦过 actionable（可起诉）；两路接估价及诽谤。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-419-420-accusations",
+        "jjda-iii1-l39pd-419"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-419-secondclass",
+      "lemma": "Nothing beyond clerical horrors et omnibus to be entered for the foreign as secondclass matter.",
+      "kind": "wordplay",
+      "text": "clerical 可指教士或文书，拉丁状补语添分类语气；secondclass 同落邮类与品级。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-419-420-accusations"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-419-lucan",
+      "lemma": "The fuellest filth ever fired since Charley Lucan's.",
+      "kind": "allusion",
+      "text": "多枚 f 起声，fuellest 使污物宜燃。Charley Lucan 近 Charles Lucas；《爱尔兰传记辞典》记其文字曾公开焚烧。正文留拟名与焚文，具体指涉仍属读法。",
+      "source_ids": [
+        "joyce-fp",
+        "dib-esdall-lucas-fire-419",
+        "gordon-iii1-419-420-accusations"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-420-flummery",
+      "lemma": "Flummery is what I would call it if you were to ask me to put it on a single dimension",
+      "kind": "wordplay",
+      "text": "flummery 兼糊状食物、空话。single dimension 把评语压成一线；后连 pronounced、orally，维持肖恩口述姿态。",
+      "source_ids": [
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-420-unnamed",
+      "lemma": "the mother and Mr Unmentionable (O breed not his same!) has reduced to writing without making news out of my sootynemm.",
+      "kind": "wordplay",
+      "text": "两位写下废料，括语咒再生同种。sootynemm 带煤灰、名字，亦可听城市名。早稿见 sootyname，后层改 sootynemm。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-419-420-accusations",
+        "jjda-iii1-pdd9-420",
+        "jjda-iii1-pdd11-419"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-420-couch",
+      "lemma": "When she slipped under her couchman.",
+      "kind": "wordplay",
+      "text": "couchman 让 couch 和 coachman 重叠。保她滑到身底，译文以「卧榻车夫」留两具场景。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-419-420-accusations"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-420-peep",
+      "lemma": "And where he made a cat with a peep.",
+      "kind": "wordplay",
+      "text": "片语压短，以猫与窥眼拼动作。具体牵出何种人物或俗语仍存疑。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-l39pd-419"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii1-420-madges",
+      "lemma": "How they wore two madges on the makewater. And why there were treefellers in the shrubrubs.",
+      "kind": "wordplay",
+      "text": "madges 擦过 badges 和女名，makewater 可读放水，treefellers 带砍树者、三汉及三叶草。保二三相继及灌丛，删旧译自行增写的溺水。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-419-420-accusations",
+        "jjda-iii1-l39pd-419"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-420-handmud",
+      "lemma": "Then he hawks his handmud figgers from Francie to Fritzie down in the kookin.",
+      "kind": "wordplay",
+      "text": "hawks 是兜售，handmud figgers 可作手泥人、图画或手势。保从弗朗西到弗里茨及灶下方位。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-419-420-accusations",
+        "jjda-iii1-pdd9-420"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-420-parents",
+      "lemma": "Phiz is me mother and Hair's me father. Bauv Betty Famm and Pig Pig Pike.",
+      "kind": "wordplay",
+      "text": "phiz 指脸相，Hair 可听毛发与 Herr。Gordon 另提画师 Phiz 与《画像》开头毛脸父亲。后两名保拟音及 Pig 的重唱，不坐实身分。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-419-420-accusations"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-420-stayne",
+      "lemma": "Their livetree (may it flourish!) by their ecotaph (let it stayne!).",
+      "kind": "structure",
+      "text": "活树与拟碑邻立，ecotaph 擦过 cenotaph、epitaph 和回声。Knuth 释 stayne 作留立，与活树祝愿对排。",
+      "source_ids": [
+        "joyce-fp",
+        "knuth-stayne-420",
+        "gordon-iii1-419-420-accusations"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-420-comme",
+      "lemma": "With balsinbal bimbies swarming tiltop. Comme bien, Comme bien! Feefeel! Feefeel!",
+      "kind": "sound",
+      "text": "balsinbal／bimbies 连唇声，先写成群上梢。Comme bien 近问价，Feefeel 可听费用或嫌恶。译文保叠唱，各字根仍待核。",
+      "source_ids": [
+        "joyce-fp",
+        "knuth-stayne-420"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii1-420-barec",
+      "lemma": "And the Dutches dyin loffin at his pon peck de Barec.",
+      "kind": "wordplay",
+      "text": "Dutches 近 duchess，又有 Dutch 声；dyin loffin 可听笑死。第9层稿见 Baree，刊文 Barec，先依音留称呼。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii1-pdd9-420",
+        "jjda-iii1-l39pd-419"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii1-420-wot",
+      "lemma": "And all the mound reared. Till he wot not wot to begin he should.",
+      "kind": "sound",
+      "text": "先拱起土丘，再两挫 wot。他不知从何说起，译文复写两遍「不晓得」。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-419-420-accusations"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii1-420-eggs",
+      "lemma": "An infant sailing eggshells on the floor of a wet day would have more sabby.",
+      "kind": "allusion",
+      "text": "Gordon 举 Carleton 叙儿童在潮湿地板放蛋壳船为对照，已核扫描所载动作。sabby 近 savvy，保小孩胜一筹的讥评。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii1-419-420-accusations",
+        "carleton-eggshells-420"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iii1-421-01": [
