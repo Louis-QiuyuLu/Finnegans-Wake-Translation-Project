@@ -18763,6 +18763,304 @@
         "gordon-iii2-469-takeoff"
       ],
       "certainty": "uncertain"
+    },
+    {
+      "id": "iii2-470-choir-01",
+      "lemma": "Jaun the Boast's last fireless words of postludium",
+      "kind": "structure",
+      "text": "fireless 回应上一句要人看烟，postludium 是演说后的尾奏。保肥皂箱上那点夸口，不把烟落实为火车。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "gordon-iii2-470-choir"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-470-choir-02",
+      "lemma": "of his soapbox speech ending in'sheaven",
+      "kind": "sound",
+      "text": "soapbox 同街头即兴演说相连，in’sheaven 压印成一串，似可回听 seventh heaven。底本 in’sheaven，2010 栏拆作 in’s heaven。正文「上了天堂」保升高口气。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-470-choir-03",
+      "lemma": "twentyaid add one",
+      "kind": "wordplay",
+      "text": "twenty-eight 压进援助声 aid，再添一。后文二月女儿让人数可对读闰日。Gordon 转引露西亚代笔致 Budgen 信，说明二十八与闰日少女之联系；本批查转引，未核手稿。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "gordon-iii2-470-choir"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-470-choir-04",
+      "lemma": "with a flirt of wings were pouring to his bysistance",
+      "kind": "sound",
+      "text": "flirt 既是翅一挑，又带调情。bysistance 可听援助，也挨着 bystander。正文让姑娘一拥而来助阵。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "gordon-iii2-470-choir"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-470-choir-05",
+      "lemma": "could they snip that curl of curls to lay with their gloves and keep the kids bright!",
+      "kind": "wordplay",
+      "text": "想剪一绺发卷挨着手套存下。kids 可接小山羊皮，也仍可听孩子。中文取小羊皮，孩子义留注。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "gordon-iii2-470-choir"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-470-choir-06",
+      "lemma": "prepared to cheer him should he leap or to curse him should he fall",
+      "kind": "syntax",
+      "text": "两条后果并举，欢呼和咒骂皆未发生。leap 紧挨闰日说也可双听。译保两个条件。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-470-choir-07",
+      "lemma": "their biga triga rheda rodeo",
+      "kind": "sound",
+      "text": "biga、triga 带二马、三马，rheda 接车，rodeo 又把马术赛拖进来。中文列车、马两层，无需坐实竞速场地。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "ls-bigae-469",
+        "ls-triga-470"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-470-choir-08",
+      "lemma": "the cherubs in the charabang",
+      "kind": "sound",
+      "text": "cherubs／charabang 近声，后者让人想到 charabanc 长凳车。底本为复数 cherubs，2010 栏作 cherub’s。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-470-choir-09",
+      "lemma": "set down here and sedan chair",
+      "kind": "sound",
+      "text": "设坐口令与 sedan chair 轿子绞声。底本 set down 分写，2010 栏并写。译用「坐这儿，坐轿儿」。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "gordon-iii2-470-choir"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-470-choir-10",
+      "lemma": "don't you wish you'd a yoke or a bit in your mouth",
+      "kind": "allusion",
+      "text": "yoke 是轭，bit 是嚼子，in your mouth 可听只扣到末项，也可把两件挤到一起。Gordon 参读《死者》观众卸马、亲拉马车之语。正文保诱问与拉车物件。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "gordon-iii2-470-choir",
+        "joyce-dead-carriage-469"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-470-choir-11",
+      "lemma": "repulsing all attempts at first hands on, as no es nada",
+      "kind": "syntax",
+      "text": "跨页后仍接伸手。按 Gordon 读法让姑娘拒人上手；若昂的动作从后半句另起，原句悬接保留。no es nada 是西语「没什么」。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "gordon-iii2-470-choir"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii2-470-choir-12",
+      "lemma": "our greatly misunderstood one we perceived",
+      "kind": "syntax",
+      "text": "we perceived 是叙述者所见，our … one 才是下文戳自己与坐直的人。译保观察者和动作人。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-470-choir-13",
+      "lemma": "some sort of a hermetic prod or kick",
+      "kind": "wordplay",
+      "text": "hermetic 可指隐秘术，也可连 Hermes，prod 或 kick 都是让自己坐直的动作。Gordon 提神杖候选。正文留「似的」及或然。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "gordon-iii2-470-choir"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-470-choir-14",
+      "lemma": "the phalanx of daughters of February Filldyke",
+      "kind": "allusion",
+      "text": "爱尔兰民俗档案转录记二月雪雨填沟谚。小说以月份作女儿来处，再让泪水及膝。译「二月满沟」，保方阵；档案不能证明乔伊斯读过该采录。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "duchas-february-filldyke-470",
+        "gordon-iii2-470-choir"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-470-choir-15",
+      "lemma": "embushed and climbing, ramblers and weeps",
+      "kind": "sound",
+      "text": "伏丛、攀爬和漫游接着哭，ramblers／weeps 也能听植物的蔓延与垂头。译兼人行和丛影，未确定具体花种。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "gordon-iii2-470-choir"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-470-choir-16",
+      "lemma": "dropping kneedeep in tears",
+      "kind": "allusion",
+      "text": "drop 可从跪落或落进泪水读，kneedeep 让泪成水深。Gordon 提《爱丽丝》自落自己泪池，文本核到该场面，联系仍属对读。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "gordon-iii2-470-choir",
+        "carroll-tears-470"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-470-choir-17",
+      "lemma": "their concelebrated meednight sunflower, piopadey boy",
+      "kind": "wordplay",
+      "text": "concelebrated 有合祭，meednight 贴午夜，也可猜 mead 的蜜声。Gordon 另听 Peep of Day Boys 的天光读法。译用「宵蜜」「曙啼」，保昼夜撞合，具名暗指仍待考。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "gordon-iii2-470-choir"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii2-470-choir-18",
+      "lemma": "their solase in dorckaness",
+      "kind": "allusion",
+      "text": "darkness 与 Dorcas 叠声，solase 近安慰。Gordon 提多加；《使徒行传》同时写哭泣与多加坐起。「暗夜」保明暗，姓名放注。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "gordon-iii2-470-choir",
+        "kjv-acts-dorcas-470"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-470-choir-19",
+      "lemma": "splattering together joyously the plaps of their tappyhands",
+      "kind": "sound",
+      "text": "splattering 是溅，plaps 和 tappyhands 有拍击。译保手拍、水花与欢喜，下一句才转真悲。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "gordon-iii2-470-choir"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-470-choir-20",
+      "lemma": "so prettly prattly pollylogue",
+      "kind": "sound",
+      "text": "形音相缠，漂亮、絮叨、多声与鹦鹉均可听。正文用短叠音，避免单读为多语长篇。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-470-choir-21",
+      "lemma": "they viewed him, the just one, their darling, away.",
+      "kind": "syntax",
+      "text": "away 留在远去的他身上；义人、心肝同为称呼。译带目送，未说明去往何处。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-470-choir-22",
+      "lemma": "A dream of favours, a favourable dream.",
+      "kind": "structure",
+      "text": "两半以 dream 和 favour 颠倒回旋，译让「一梦」「蒙恩」互换。Gordon 提丁尼生题名候选，未据以补内容。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "gordon-iii2-470-choir"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-470-choir-23",
+      "lemma": "They know how they believe that they believe that they know. Wherefore they wail.",
+      "kind": "structure",
+      "text": "know 和 believe 层层嵌套，首尾都说知道。wherefore 明给因果，谈完知道又哭。译保整条回环。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "gordon-iii2-470-choir"
+      ],
+      "certainty": "proposal"
     }
   ]
 }
