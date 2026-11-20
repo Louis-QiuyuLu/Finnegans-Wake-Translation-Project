@@ -19874,6 +19874,343 @@
         "jjda-iii2c-qc10-468"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "iii2-472-valediction-01",
+      "lemma": "Sickerson, that borne of bjoerne",
+      "kind": "allusion",
+      "text": "Sickerson 可近 Sackerson，《温莎的风流娘儿们》1.1 确有这头熊。bjoerne 又带北欧熊名词形。译留变形人名和熊生声，未给人物定身份。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "gordon-iii2-471-472-valediction",
+        "folger-merry-wives-sackerson-471"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-472-valediction-02",
+      "lemma": "la garde auxiliaire she murmured",
+      "kind": "syntax",
+      "text": "法语短语写辅助卫队。she murmured 指向随后出现的乌苏琳卡，西克森可以是低声所念的名。译采取后读，2010 栏添逗号。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-472-valediction-03",
+      "lemma": "hellyg Ursulinka, full of woe",
+      "kind": "allusion",
+      "text": "hellyg 可听 holy，Ursulinka 又似小熊与乌苏拉。Gordon 把 full of woe 与圣母祷词中恩宠充盈对读。正文保哀愁，未把人物判定为圣徒化身。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "gordon-iii2-471-472-valediction"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-472-valediction-04",
+      "lemma": "goodboy's hand be shook",
+      "kind": "wordplay",
+      "text": "goodboy 把好孩子黏成一词，又像称名；2010 栏首字大写。译保牵手作问。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-472-valediction-05",
+      "lemma": "the warmin of her besom that wrung his swaddles",
+      "kind": "wordplay",
+      "text": "warmin 像温暖，也可听 woman。besom 是扫帚，又挨着 bosom 怀胸；拧襁褓让照料动作还有人的手。正文「暖怀扫帚娘」试留两层，哺乳一说仍待考。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "gordon-iii2-471-472-valediction"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii2-472-valediction-06",
+      "lemma": "Where maggot Harvey kneeled till bags?",
+      "kind": "sound",
+      "text": "Sandulescu 页126 以丹麦语 Hvor meget har vi tilbage? 对读，意近还剩多少。表层仍有 Harvey、跪、袋。译把两种听法挨在一起，未把问句说成找人。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "sandulescu-scandinavian-471"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii2-472-valediction-07",
+      "lemma": "Ate Andrew coos hogdam farvel!",
+      "kind": "sound",
+      "text": "Sandulescu 听作「大概又一艘蒸汽货船」，保与前文 packet 的呼应。Gordon 还辨 Andrew 低唱及猪国告别。译保货汽船、安德鲁咕咕和再会，无需写吞吃鸽子。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "sandulescu-scandinavian-471",
+        "gordon-iii2-471-472-valediction"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii2-472-valediction-08",
+      "lemma": "Wethen, now, may the good people speed you, rural Haun",
+      "kind": "wordplay",
+      "text": "旧式起声后祝路。good people 可暗指仙灵，也可平读好人；Haun 与 Jaun 变形，正文另音写豪恩。底本 Wethen，2010 栏 Whethen。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "gordon-iii2-471-472-valediction"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-472-valediction-09",
+      "lemma": "export stout fellow that you are",
+      "kind": "wordplay",
+      "text": "stout 兼壮与黑啤，挨 export 就像出口酒名。译「出口壮汉」，酒标义和前页黄签相接。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "gordon-iii2-471-472-valediction",
+        "guinness-buff-oval-label-470"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-472-valediction-10",
+      "lemma": "the crooner born with sweet wail of evoker, healing music",
+      "kind": "sound",
+      "text": "471.36 的 sweet 跨页接 wail，再接招魂者与疗愈乐声。crooner 低唱，邻哀鸣；译保天生会唱和甜哀。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "gordon-iii2-471-472-valediction"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-472-valediction-11",
+      "lemma": "heart in hand of Shamrogueshire!",
+      "kind": "wordplay",
+      "text": "heart in hand 写手捧心，也可唤起 hat in hand。Shamrogueshire 叠三叶草、流氓、郡名；译保三叶贼郡。Gordon 提克拉达戒图式，正文不添戒指。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "gordon-iii2-471-472-valediction"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-472-valediction-12",
+      "lemma": "The googoos of the suckabolly in the rockabeddy",
+      "kind": "sound",
+      "text": "googoos 是儿语，吃奶、肚与摇床叠音，可听摇篮歌。译保短叠、儿语与摇动。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "gordon-iii2-471-472-valediction"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-472-valediction-13",
+      "lemma": "the copiosity of wiseableness of the friarylayman in the pulpitbarrel",
+      "kind": "wordplay",
+      "text": "假学术尾缀把聪明夸足，friarylayman 把修会与平信徒相叠，pulpitbarrel 又扣讲坛与桶。译维持双重身份及桶形。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "gordon-iii2-471-472-valediction"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-472-valediction-14",
+      "lemma": "May your bawny hair grow rarer and fairer",
+      "kind": "sound",
+      "text": "rarer、fairer 押韵，稀疏和美好并祝，可以带褪色。bawny 的身形或毛发声未定，译先保粗毛。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "gordon-iii2-471-472-valediction"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-472-valediction-15",
+      "lemma": "our own only wideheaded boy!",
+      "kind": "wordplay",
+      "text": "wideheaded 指头宽，还可听 whiteheaded。正文保头形，呼应前句越稀越亮；不改成智力评价。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "gordon-iii2-471-472-valediction"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-472-valediction-16",
+      "lemma": "Rest your voice! Feed your mind!",
+      "kind": "structure",
+      "text": "两个短令分别给声音休息、喂养心思，后接两声字母玩笑。正文保短拍。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-472-valediction-17",
+      "lemma": "Mint your peas! Coax your qyous!",
+      "kind": "wordplay",
+      "text": "可听 mind your p’s and q’s。Gordon 又读便士、英镑、铸币与薄荷豌豆。译「便士豆」「丘镑」保币与豆的叠听，q 的字母层留注。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "gordon-iii2-471-472-valediction"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-472-valediction-18",
+      "lemma": "Come to disdoon blarmey",
+      "kind": "wordplay",
+      "text": "底本分写，2010 栏作 Lisdoonblarney。地名式拼合之外，Gordon 另听 disdain blarney。正文译作来某处，未指定景点。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "gordon-iii2-471-472-valediction"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii2-472-valediction-19",
+      "lemma": "the sweet rockelose",
+      "kind": "wordplay",
+      "text": "可兼 rocking 的摇与教堂 close 院界，也让人想到 recluse。2010 栏改 rockclose。译「摇石圈」保摇与界。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "gordon-iii2-471-472-valediction"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-472-valediction-20",
+      "lemma": "you hymned O Ciesa Mea!",
+      "kind": "sound",
+      "text": "hymned 是唱圣歌。底本 O Ciesa Mea，2010 栏 O Chiesa Mia；近意大利语「哦，我的教堂」。按底本位置译歌声，不指定现成曲目。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-472-valediction-21",
+      "lemma": "and touch the light theorbo!",
+      "kind": "culture",
+      "text": "theorbo 为加长颈并有低音弦的鲁特琴。touch 连乐器动作，light 还可近轻盈舞步，译让轻落在拨弦上。底本与 2010 栏标点和大小写有别。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "gordon-iii2-471-472-valediction",
+        "lsa-theorbo-472"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-472-valediction-22",
+      "lemma": "Songster, angler, choreographer! Piper to prisoned!",
+      "kind": "sound",
+      "text": "歌、钓、编舞三项连排，再突喊替囚徒吹乐的人。保持节拍，也不把 piper 硬定为某一种管乐器。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "gordon-iii2-471-472-valediction"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-472-valediction-23",
+      "lemma": "Musicianship made Embrassador-at-Large!",
+      "kind": "wordplay",
+      "text": "Embrassador 叠 ambassador 与 embrace，at-large 近不驻一地。译「四方拥抱大使」，承祝颂也带拥抱。Gordon 提麦科马克作对读。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "gordon-iii2-471-472-valediction"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-472-valediction-24",
+      "lemma": "Good by nature and natural by design, had you but been spared to us, Hauneen lad",
+      "kind": "syntax",
+      "text": "nature／natural 叠反，中间切到 design。had you but 保未遂的愿望，Hauneen 带昵称语气。译用「要是……就好了」。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-472-valediction-25",
+      "lemma": "where's the use my talking quicker when I know you'll hear me all astray?",
+      "kind": "syntax",
+      "text": "说得更快与听走岔仍有错拍，反问落在说话人自己。译保转口与听岔。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-472-valediction-26",
+      "lemma": "My long farewell I send to you, fair dream of sport and game and always something new.",
+      "kind": "allusion",
+      "text": "Gordon 指向乔伊斯歌赛曲 A Long Farewell。馆藏说明核歌赛，曲名关联据注读；中文让长别与好梦同在，未加永诀和新奇迹。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "gordon-iii2-471-472-valediction",
+        "joyce-tower-feis-ceoil-472"
+      ],
+      "certainty": "proposal"
     }
   ]
 }
