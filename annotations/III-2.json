@@ -18182,9 +18182,13 @@
       "id": "fw-iii2-469-01-n01",
       "lemma": "Jehusalem's wall",
       "kind": "allusion",
-      "text": "词形近 Jerusalem，紧接借路腾飞。嚎叫与奔驰的具体词源拆分待核，正文保留地名而不扩写尘世边界。",
+      "text": "Jehusalem 可听 Jerusalem，前一词尾接快叫，后面有墙和击声。沃利回忆录第34–35页核到往返耶路撒冷的赌约；击球是 Gordon 参读的传说，已查页未载。译用「耶乎」保地名偏音。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "gordon-iii2-469-ride",
+        "whaley-memoirs-wager-469"
       ],
       "certainty": "proposal"
     },
@@ -18237,6 +18241,280 @@
         "joyce-fp"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "iii2-469-ride-01",
+      "lemma": "whinn muinnuit",
+      "kind": "sound",
+      "text": "whinn 像 when 又可听马嘶，muinnuit 近法语 minuit；meán oíche 也供午夜义对读，不能据此指为同一词源。底本与初印栏写 muinnuit，2010 栏尾多一 t。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "teanglann-meanoiche-469"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-469-ride-02",
+      "lemma": "flittsbit twinn her ttittshe cries tallmidy!",
+      "kind": "sound",
+      "text": "保反复的齿舌音与短促掠过。twinn 可连 between 与 twin，ttittshe 又让乳头和 she 挤在一起。tallmidy 的呼喊不定所指，正文音译。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii2-469-ride-03",
+      "lemma": "Daughters of the heavens, be lucks in turnabouts",
+      "kind": "syntax",
+      "text": "表面呼天女轮换作福；turnabouts 兼回转，语序故意不稳。「轮番」保动作。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-469-ride-04",
+      "lemma": "the wandering sons of red loam!",
+      "kind": "wordplay",
+      "text": "red loam 是红壤，儿女称谓把人种在土上，又偏要出走。Gordon 猜爱尔兰流寓，正文只明说红壤游子。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "gordon-iii2-469-ride"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-469-ride-05",
+      "lemma": "The earth's atrot! The sun's a scream! The air's a jig. The water's great!",
+      "kind": "structure",
+      "text": "土、日、气、水对列，跑、喊、舞、入水的口吻各异。Gordon 对读伊卡洛斯起飞后近太阳而坠海的次序，可与后文翅膀和摔跤照看，不能据此断定已飞。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "gordon-iii2-469-ride",
+        "ovid-icarus-469"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-469-ride-06",
+      "lemma": "Seven oldy oldy hills and the one blue beamer.",
+      "kind": "allusion",
+      "text": "保两次 oldy 和七对一。Gordon 以罗马七丘和圣彼得穹顶解此句；正文留蓝光，不添晨光、不写定哪座建筑。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "gordon-iii2-469-ride"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii2-469-ride-07",
+      "lemma": "I'm going. I know I am. I could bet I am.",
+      "kind": "sound",
+      "text": "三次自许离开，从宣告到自知再到敢打赌。这个赌字可接后文沃利。正文保短句同奏。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "whaley-memoirs-wager-469"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-469-ride-08",
+      "lemma": "far away from Banbashore, wherever I am.",
+      "kind": "allusion",
+      "text": "Keating《爱尔兰史》记 Banbha 为岛名。小说把 Banba 与 shore 并成一词，2010 栏拆开；正文保班巴岸和说话人不知身在何方。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "celt-keating-banbha-469"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-469-ride-09",
+      "lemma": "No saddle, no staffet, but spur on the moment!",
+      "kind": "wordplay",
+      "text": "staffet 可听 staff，Gordon 另猜旅人杖与行囊合声。spur 与 on the moment 既是马刺又是临时兴起。底本及 2010 栏感叹，初印作句号。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "gordon-iii2-469-ride"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-469-ride-10",
+      "lemma": "I'll take freeboots' advise. Psk!",
+      "kind": "wordplay",
+      "text": "freeboots 近 freebooter，又可拆自由行靴，正文用「浪荡靴客」。保短促 Psk 以及 advise 的名词位置，2010 栏作 advice。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "gordon-iii2-469-ride"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-469-ride-11",
+      "lemma": "I'll borrow a path to lend me wings, quickquack",
+      "kind": "sound",
+      "text": "借路又让路借翅，borrow／lend 来回，脚路转飞路。quickquack 鸟声和快声并响，译「嘎嘎快」。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "gordon-iii2-469-ride"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-469-ride-12",
+      "lemma": "wall, clickclack, me courser's clear, to Cheerup street",
+      "kind": "sound",
+      "text": "clickclack 可听马步，也可听球碰墙。底本与初印把 me courser’s clear 放在街名前，2010 栏移到街名后。译保墙到街的次序及马蹄声，街名所指待考。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "gordon-iii2-469-ride"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-469-ride-13",
+      "lemma": "I'll travel the void world over.",
+      "kind": "wordplay",
+      "text": "惯语 wide world 换成 void，广袤世界忽成空界。沃利回忆录另写环游计划，可供对读。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "whaley-memoirs-wager-469"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-469-ride-14",
+      "lemma": "It's Winland for moyne, bickbuck!",
+      "kind": "allusion",
+      "text": "可听文兰与赢地，也近 wine 的音形。Sephton 英译核文兰语境，沃利回忆录核赌旅，二读并存。「赢兰」保赢音；bickbuck 可听绰号 Buck 或马匹跃声。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "sephton-eirik-vinland-469",
+        "whaley-memoirs-wager-469",
+        "gordon-iii2-469-ride"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-469-ride-15",
+      "lemma": "Jeejakers! I hurt meself nettly that time!",
+      "kind": "sound",
+      "text": "短呼号后明说弄疼自己；nettly 的音形可牵荨麻刺痛，也可听 net，仍没有交代伤法。底本及 2010 栏 Jeejakers，初印栏 Geejakers。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "gordon-iii2-469-ride"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-469-ride-16",
+      "lemma": "Come, my good frogmarchers! We felt the fall but we'll front the defile.",
+      "kind": "sound",
+      "text": "frogmarch 可听押走与蛙步，下一句 felt／fall／front 接连撞响。defile 可作峡口，随行话中又像队列。正文留跌倒和迎险，不先判怎么摔。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "gordon-iii2-469-ride"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-469-ride-17",
+      "lemma": "Sereth Maritza, a Runningwater?",
+      "kind": "wordplay",
+      "text": "水样母名和 Runningwater 相认。Gordon 另听 Santa Maria 船名；正文还保双名拼合，未定是哪段河道或哪艘船。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "gordon-iii2-469-ride"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii2-469-ride-18",
+      "lemma": "the bould one that quickened her the seaborne Fingale?",
+      "kind": "wordplay",
+      "text": "quickened 兼催动、赋活与怀胎，bould 写胆壮或土音。seaborne 只说海上来，名字照 Fingale 音写。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "gordon-iii2-469-ride"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-469-ride-19",
+      "lemma": "that hill of a whaler went yulding round Groenmund's Circus",
+      "kind": "wordplay",
+      "text": "whaler 可听捕鲸者与沃利姓，hill 写身形也可作地貌。Gordon 听 Greenland 候选。正文保大块头、环场和咿呀声；2010 栏作 yudling，调换 l 与 d 的次序。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "gordon-iii2-469-ride",
+        "whaley-memoirs-wager-469"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii2-469-ride-20",
+      "lemma": "his tree full of seaweeds and Dinky Doll asleep in her shell.",
+      "kind": "wordplay",
+      "text": "树、海藻、玩偶和壳仍按并列读。Gordon 由壳联想到 Barnacle 姓，待补证。译让树仍在，让玩偶仍睡。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "gordon-iii2-469-ride"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii2-469-ride-21",
+      "lemma": "Hazelridge has seen me.",
+      "kind": "syntax",
+      "text": "保山脊作看见的主语。未核为具体地名，暂用榛岭。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468"
+      ],
+      "certainty": "uncertain"
     }
   ]
 }
