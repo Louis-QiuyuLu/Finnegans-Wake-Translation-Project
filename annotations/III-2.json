@@ -19079,41 +19079,44 @@
       "id": "iii2-470-litany-02",
       "lemma": "dosiriously it psalmodied.",
       "kind": "wordplay",
-      "text": "词面可听肃声，也露出 Osiris，与下三次 Oisis 对唱。「俄肃肃」留肃诵并借音。底本和初印栏小写，2010 栏首字大写。",
+      "text": "词面可听肃声，也露出 Osiris，与下三次 Oisis 对唱。乔伊斯 1928 年致韦弗信写若昂如奥西里斯般离去。「俄肃肃」借音。底本和初印栏小写，2010 栏首字大写。",
       "source_ids": [
         "joyce-fp",
         "jjda-iii2c-l39qc-468",
         "jjda-iii2c-qc10-468",
-        "gordon-iii2-470-litany"
+        "gordon-iii2-470-litany",
+        "jjda-joyce-weaver-19280808"
       ],
-      "certainty": "proposal"
+      "certainty": "supported"
     },
     {
       "id": "iii2-470-litany-03",
       "lemma": "Guesturn's lothlied answring to-maronite's wail.",
       "kind": "sound",
-      "text": "lothlied 可兼愁歌及德语 Lied，Guesturn 与 to-maronite 可听昨天和明夜，后者另有 Maronite 宗派声。译守昨歌、明夜哭的应答，宗派所指未定。",
+      "text": "乔伊斯 1928 年致韦弗信明确联系德语 Gestern、明日与马龙派礼仪。lothlied 近愁歌与德语 Lied。译保昨歌应明夜哭，马龙派层留注。",
       "source_ids": [
         "joyce-fp",
         "jjda-iii2c-l39qc-468",
-        "jjda-iii2c-qc10-468"
+        "jjda-iii2c-qc10-468",
+        "jjda-joyce-weaver-19280808"
       ],
-      "certainty": "uncertain"
+      "certainty": "supported"
     },
     {
       "id": "iii2-470-litany-04",
       "lemma": "Oasis, cedarous esaltarshoming Leafboughnoon!",
       "kind": "allusion",
-      "text": "《德训篇》拉丁本24.17–19 连列六种植物，《画像》第三章同引。首句香柏、坛上高栖和午枝叠响，Leafboughnoon 又近 Libano／Lebanon。译「黎枝正午」留两层。",
+      "text": "《德训篇》拉丁本24.17–19 连列六株植物，《画像》第三章同引。乔伊斯 1928 年致韦弗信明确指向这一引文，并说明合唱分两组。首句 Leafboughnoon 又近 Libano／Lebanon，译「黎枝正午」。",
       "source_ids": [
         "joyce-fp",
         "jjda-iii2c-l39qc-468",
         "jjda-iii2c-qc10-468",
         "vulgate-sirach-plants-470",
         "joyce-portrait-ch3-cedrus-470",
-        "standrews-mcbride-litany-470"
+        "standrews-mcbride-litany-470",
+        "jjda-joyce-weaver-19280808"
       ],
-      "certainty": "proposal"
+      "certainty": "supported"
     },
     {
       "id": "iii2-470-litany-05",
@@ -19200,6 +19203,319 @@
         "browning-pippa-morning-470"
       ],
       "certainty": "uncertain"
+    },
+    {
+      "id": "iii2-471-peace-01",
+      "lemma": "Backscuttling for the hop off",
+      "kind": "wordplay",
+      "text": "倒挪是起跃前动作，hop off 接前页起飞口号。底本与初印分写，2010 栏并写并加逗号。中文保倒挪与起跳。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "gordon-iii2-470-yellow-label"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-471-peace-02",
+      "lemma": "with the odds altogether in favour of his tumbling into the river",
+      "kind": "syntax",
+      "text": "胜算押在摔进河里这件事上，译写看似必跌，未判已经跌。可回听前页赌词。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-471-peace-03",
+      "lemma": "from the gentlest weaner among the weiners",
+      "kind": "wordplay",
+      "text": "weaner 写断奶，weiners 变音，可能掺哭声或其他词义，未定年龄。译作断奶小温尼，保单个与群体。底本在 weiners 后留逗号。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "gordon-iii2-470-yellow-label"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-471-peace-04",
+      "lemma": "who by this were in half droopleaflong mourning",
+      "kind": "wordplay",
+      "text": "droopleaflong 把垂叶加进哀期，再接 last post。译半垂如叶，时间和姿态不能全叠。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "gordon-iii2-470-yellow-label"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-471-peace-05",
+      "lemma": "for the passing of the last post",
+      "kind": "allusion",
+      "text": "last post 可指末次邮递，也是一日收操和军葬号音。纪念馆说明只核号音；下文吹自己的号加强双读。正文合成「末邮号」，未定真有军葬。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "gordon-iii2-470-yellow-label",
+        "awm-last-post-470"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-471-peace-06",
+      "lemma": "the familiar yellow label",
+      "kind": "wordplay",
+      "text": "label 仍为黄签，后文写椭圆与有胶背。Gordon 提 Guinness 瓶标，厂方资料能核浅褐黄椭圆瓶标，小说物件兼可读邮签。正文未定牌子。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "gordon-iii2-470-yellow-label",
+        "guinness-buff-oval-label-470"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-471-peace-07",
+      "lemma": "into which he let fall a drop",
+      "kind": "syntax",
+      "text": "drop 无限定，into 指向签；可能是泪或雨，也可听酒滴。译留「一滴」，旧稿所定清泪不沿用。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "gordon-iii2-470-yellow-label"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii2-471-peace-08",
+      "lemma": "smothered a curse, choked a guffaw, spat expectoratiously",
+      "kind": "sound",
+      "text": "压咒、噎笑、啐痰三个动作并列；expectoratiously 把啐声拖长。正文保突促和口腔动作。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-471-peace-09",
+      "lemma": "blew his own trumpet.",
+      "kind": "wordplay",
+      "text": "字面吹自家的号，也是自夸惯语，回应 Jaun the Boast；还承 last post。正文保吹号，可听夸口。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "gordon-iii2-470-yellow-label",
+        "awm-last-post-470"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-471-peace-10",
+      "lemma": "gummalicked the stickyback side",
+      "kind": "wordplay",
+      "text": "舔胶与黏背并列，贴签动作自足。Gordon 另读邮票，也可顺着酒标。译保舔和黏，没有扩写为先另蘸清水。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "gordon-iii2-470-yellow-label"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-471-peace-11",
+      "lemma": "the oval badge of belief",
+      "kind": "wordplay",
+      "text": "badge 可作徽、标或信仰标志。后文 stamp 到额上。形状照原文，单独留徽印。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "gordon-iii2-470-yellow-label",
+        "guinness-buff-oval-label-470"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-471-peace-12",
+      "lemma": "to his agnelows brow",
+      "kind": "wordplay",
+      "text": "agnelows 近羊羔义，也能听 low brow。底本与初印此形，2010 栏 agnellous。译「羊羔低额」，没有添正中。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "gordon-iii2-470-yellow-label"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-471-peace-13",
+      "lemma": "with a genuine dash of irrepressible piety",
+      "kind": "syntax",
+      "text": "dash 写忽然喷涌，虔敬随盖印迸出。前有啐声，下有「圣滑头」反咬。译以涌出句保突发。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-471-peace-14",
+      "lemma": "his ladylike typmanzelles capsy curvy",
+      "kind": "sound",
+      "text": "typmanzelles 贴打字姑娘声，capsy curvy 绕向上下颠倒，又有帽与身曲。译保帽翻身倒。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "gordon-iii2-470-yellow-label"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-471-peace-15",
+      "lemma": "with half a glance of Irish frisky",
+      "kind": "wordplay",
+      "text": "Irish frisky 可听 Irish whiskey，半眼既是瞥又有轻佻。「威吱忌」留酒音与俏声，正文未添飞吻。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "gordon-iii2-470-yellow-label"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-471-peace-16",
+      "lemma": "a Juan Jaimesan hastaluego",
+      "kind": "wordplay",
+      "text": "Juan、Jaimesan 与酒名 Jameson 邻响，hastaluego 并写西语告别套语。译存两名和再会，不定唐璜身份。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "gordon-iii2-470-yellow-label"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-471-peace-17",
+      "lemma": "It was then he made as if be",
+      "kind": "syntax",
+      "text": "底本和初印保 as if be 的残接；2010 比较栏在 he 后现省点读法。译「作势要变成——」，下一句立即掉头挥别。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii2-471-peace-18",
+      "lemma": "a handacross the sea as notice to quit",
+      "kind": "wordplay",
+      "text": "动词 waved，handacross 连写。挥手既隔海也像送达告退通知。2010 栏分写 hand across。译保动作，不指定手帕或正式文件。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "gordon-iii2-470-yellow-label"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-471-peace-19",
+      "lemma": "the pacifettes made their armpacts widdershins",
+      "kind": "allusion",
+      "text": "pacifettes 近和平女郎，armpacts 把手臂盟约与 armistice 并听。widdershins 是逆日行。乔伊斯 1928 信转录说明这群人以挽臂礼彼此喊名。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "jjda-joyce-weaver-19280808"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-471-peace-20",
+      "lemma": "Frida! Freda!",
+      "kind": "structure",
+      "text": "原名单从这两声开头。1928 信转录说明二十九声围绕和平；逐声所从语言有多个版本。中文逐声音写，末声 Peace 译义。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "jjda-joyce-weaver-19280808",
+        "gordon-iii2-470-yellow-label"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-471-peace-21",
+      "lemma": "Irine! Areinette! Bridomay!",
+      "kind": "sound",
+      "text": "按章内见证保 Irine 与 Bridomay。2010 比较栏分别作 Irene 与 Birdomay。中文保存两个相邻女名和一个另声。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-471-peace-22",
+      "lemma": "Sososopky! Bebebekka! Bababadkessy! Ghugugoothoyou!",
+      "kind": "sound",
+      "text": "四声含重复音节与似问候尾声。底本保 Sososopky，2010 栏作 Sososokky。Ghugugoothoyou 保整声拟名，未换成一条常规祝福。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "jjda-joyce-weaver-19280808"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-471-peace-23",
+      "lemma": "Ho Mi Hoping! Ha Me Happinice!",
+      "kind": "sound",
+      "text": "每组含三个分词，仍各作一声呼喊。中文转音，保前后两组三拍，旁注可听 hoping 和 happiness。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "jjda-joyce-weaver-19280808"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-471-peace-24",
+      "lemma": "Solyma! Salemita! Sainta! Sianta! O Peace!",
+      "kind": "structure",
+      "text": "末五声四名一意，Peace 明说和平。按乔伊斯信转录可将整串听成各语言或变声的和平。中文只末声用义。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "jjda-joyce-weaver-19280808",
+        "gordon-iii2-470-yellow-label"
+      ],
+      "certainty": "proposal"
     }
   ]
 }
