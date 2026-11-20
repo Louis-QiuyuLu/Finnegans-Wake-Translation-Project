@@ -19061,6 +19061,145 @@
         "gordon-iii2-470-choir"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "iii2-470-litany-01",
+      "lemma": "Eh jourd'weh! Oh jourd'woe!",
+      "kind": "sound",
+      "text": "两个呼词导出法语 jour（日）及德语 Weh、英语 woe 的哀音。译以「日哀」「日祸」成对，保两声起调。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "gordon-iii2-470-litany"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-470-litany-02",
+      "lemma": "dosiriously it psalmodied.",
+      "kind": "wordplay",
+      "text": "词面可听肃声，也露出 Osiris，与下三次 Oisis 对唱。「俄肃肃」留肃诵并借音。底本和初印栏小写，2010 栏首字大写。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "gordon-iii2-470-litany"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-470-litany-03",
+      "lemma": "Guesturn's lothlied answring to-maronite's wail.",
+      "kind": "sound",
+      "text": "lothlied 可兼愁歌及德语 Lied，Guesturn 与 to-maronite 可听昨天和明夜，后者另有 Maronite 宗派声。译守昨歌、明夜哭的应答，宗派所指未定。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii2-470-litany-04",
+      "lemma": "Oasis, cedarous esaltarshoming Leafboughnoon!",
+      "kind": "allusion",
+      "text": "《德训篇》拉丁本24.17–19 连列六种植物，《画像》第三章同引。首句香柏、坛上高栖和午枝叠响，Leafboughnoon 又近 Libano／Lebanon。译「黎枝正午」留两层。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "vulgate-sirach-plants-470",
+        "joyce-portrait-ch3-cedrus-470",
+        "standrews-mcbride-litany-470"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-470-litany-05",
+      "lemma": "Oisis, coolpressus onmountof Sighing!",
+      "kind": "wordplay",
+      "text": "Oisis 与 Oasis 只换一元音，可呼 Isis；coolpressus 同拉丁 cypressus 并响，兼冷压。Sighing 可听叹息与 Sion。译保换呼与山上叹息，锡安层留注。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "vulgate-sirach-plants-470",
+        "joyce-portrait-ch3-cedrus-470",
+        "gordon-iii2-470-litany"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-470-litany-06",
+      "lemma": "Oasis, palmost esaltarshoming Gladdays!",
+      "kind": "allusion",
+      "text": "palmost 同 palm 相接。Gladdays 保欢日，又可近《画像》引文 Gades，拉丁底本所查版本作 Cades。第一句和此句都写 esaltarshoming，中文同用「高栖祭坛」。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "vulgate-sirach-plants-470",
+        "joyce-portrait-ch3-cedrus-470"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-470-litany-07",
+      "lemma": "Oisis, phantastichal roseway anjerichol!",
+      "kind": "allusion",
+      "text": "玫瑰与耶利哥并现，可贴拉丁本24.18；roseway 又有花径，phantastichal 引幻声。「幻奇花径」保从祷告走向道路。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "vulgate-sirach-plants-470",
+        "joyce-portrait-ch3-cedrus-470"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-470-litany-08",
+      "lemma": "Oasis, newleavos spaciosing encampness!",
+      "kind": "wordplay",
+      "text": "底本与初印均作 newleavos，2010 栏作 newleavous。新叶可连《德训篇》的橄榄，旷地可对 campis。中文取新叶、舒展和扎营，未指定树种。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "vulgate-sirach-plants-470",
+        "joyce-portrait-ch3-cedrus-470"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-470-litany-09",
+      "lemma": "Oisis, plantainous dewstuckacqmirage playtennis!",
+      "kind": "wordplay",
+      "text": "plantainous 让芭蕉和丰盈露头，playtennis 直读网球，也可听上一层 platanus（悬铃木）。原经文把该树放在水边；小说写凝露、幻水，正文保原来并列的球戏及植物。Gordon 另听 Platonist。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "vulgate-sirach-plants-470",
+        "joyce-portrait-ch3-cedrus-470",
+        "gordon-iii2-470-litany"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-470-litany-10",
+      "lemma": "Pipetto, Pipetta has misery unnoticed!",
+      "kind": "allusion",
+      "text": "呼皮佩托，而皮佩塔有苦，旁人没察觉。Gordon 提布朗宁《皮帕走过》；第一场见皮帕歌声路过，苦境另在一旁。两名与戏剧人物的关系仍存疑。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "gordon-iii2-470-litany",
+        "browning-pippa-morning-470"
+      ],
+      "certainty": "uncertain"
     }
   ]
 }
