@@ -19516,6 +19516,364 @@
         "gordon-iii2-470-yellow-label"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "iii2-471-departure-01",
+      "lemma": "in selfrighting the balance of his corporeity",
+      "kind": "wordplay",
+      "text": "身体自己回正，也可听 self-righteous 与船桶扶正。译保自己稳住肉身，具体器物留待上下文。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "gordon-iii2-471-departure"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-471-departure-02",
+      "lemma": "to reexchange widerembrace",
+      "kind": "sound",
+      "text": "reexchange 再换抱拥，widerembrace 又把张开之幅并入词。底本单数，2010 栏加 s。译保搂回去和抱宽些。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-471-departure-03",
+      "lemma": "the pillarbosom of the Dizzier he loved prettier",
+      "kind": "wordplay",
+      "text": "柱与胸同形，Dizzier 可听头晕或名字，prettier 把好看嫁接到爱。正文留晕名与「越爱越俏」，人物归属未定。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "gordon-iii2-471-departure"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii2-471-departure-04",
+      "lemma": "between estellos and venoussas",
+      "kind": "allusion",
+      "text": "estellos、venoussas 可共听星、维纳斯与 Stella、Vanessa。爱尔兰传记辞典核两名各指一位埃丝特；不据此给小说女人定指。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "gordon-iii2-471-departure",
+        "dib-van-homrigh-427"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-471-departure-05",
+      "lemma": "bad luck to the lie",
+      "kind": "syntax",
+      "text": "插语像顺手咒谎，也挨着 luck 以及后文朝外跌偏。译不写人物已经遭难。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-471-departure-06",
+      "lemma": "their star and gartergazer at the summit of his climax",
+      "kind": "wordplay",
+      "text": "star／garter 可听星位、袜带，也像勋衔。gazer 写看，不把俗眼神全换成看勋章。高潮与顶峰叠写，译保顶尖。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "gordon-iii2-471-departure"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-471-departure-07",
+      "lemma": "he toppled a lipple on to the off",
+      "kind": "sound",
+      "text": "toppled／lipple 摇晃押音，lipple 近 little 又有唇形。off 可是边外、运动一侧。译保丁点偏倒，未指定是哪项运动。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "gordon-iii2-471-departure"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-471-departure-08",
+      "lemma": "making a brandnew start for himself to run down his easting",
+      "kind": "wordplay",
+      "text": "start 是另起跑头，easting 带航行东向。保方向，未定海陆。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-471-departure-09",
+      "lemma": "blessing hes sthers with the sign of the southern cross",
+      "kind": "allusion",
+      "text": "hes sthers 近 his sisters，也可与两位 Esther 连听。southern cross 既可画十字，也可指星座；祝福由若昂施给姊妹。译未写他向星座祈求。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "gordon-iii2-471-departure",
+        "dib-van-homrigh-427"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-471-departure-10",
+      "lemma": "his bungaloid borsaline with the hedgygreen bound",
+      "kind": "wordplay",
+      "text": "bungaloid 让帽像小屋顶，borsaline 近 Borsalino。帽博物馆可核品牌毡帽背景；Gordon 还听桶塞。译保棚顶与篱绿帽边。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "gordon-iii2-471-departure",
+        "borsalino-museum-hats-471"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-471-departure-11",
+      "lemma": "blew off in a loveblast (award for trover!)",
+      "kind": "wordplay",
+      "text": "帽飞起，loveblast 同时具阵风与爆响。trover 像找回，括号写悬赏，未说已经捡回。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "gordon-iii2-471-departure"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-471-departure-12",
+      "lemma": "Jawjon Redhead, bucketing after, meccamaniac",
+      "kind": "sound",
+      "text": "Jawjon 续变若昂名；bucketing 带桶声也可写奔得猛，after 接飞帽。meccamaniac 字形叠上地名与狂热，具体指认待考。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "gordon-iii2-471-departure"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-471-departure-13",
+      "lemma": "(the headless shall have legs!)",
+      "kind": "structure",
+      "text": "把落帽后无头的笑话和得腿预告接在一起。正文保头腿两端。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-471-departure-14",
+      "lemma": "kingscouriered round with an easy rush and ready relays",
+      "kind": "sound",
+      "text": "kingscouriered 把王家驿使变成动作，rush／ready／relays 三声连缀。译保转绕与接力，未指定真换人。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "gordon-iii2-471-departure"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-471-departure-15",
+      "lemma": "by the bridge a stadion beyond Ladycastle",
+      "kind": "wordplay",
+      "text": "stadion 这里当距离也有赛场回声。Gordon 把 Ladycastle 读作赛马名，正文保淑女堡与古距离名，未定桥、马或地名。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "gordon-iii2-471-departure"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii2-471-departure-16",
+      "lemma": "he narrowly missed fouling her buttress for her but for he acqueducked",
+      "kind": "sound",
+      "text": "近撞与避开并说，buttress／but for 反复，acqueducked 把渡水桥与低头闪避黏住。正文留桥墩、俯身和鸭声，具体桥名待证。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "gordon-iii2-471-departure"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-471-departure-17",
+      "lemma": "cocking a snook at the stock of his sermons",
+      "kind": "wordplay",
+      "text": "cock a snook 是嘲弄手势；stock 写讲章存货，也可听两个词的尾声撞响。译让他朝自己的讲章做出嘲态。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-471-departure-18",
+      "lemma": "so mear and yet so fahr from that region's general",
+      "kind": "wordplay",
+      "text": "保似 near／far 的相反方向与 general 的官衔读法。Gordon 另听总邮局与大致区域，正文不定为某建筑。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "gordon-iii2-471-departure"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii2-471-departure-19",
+      "lemma": "away with him at the double, the hulk of a garron",
+      "kind": "wordplay",
+      "text": "at the double 加快步，garron 近盖尔语 gearran；壮架子与矮马叠写。译用加倍跑，保马形。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "faclair-gearran-471"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-471-departure-20",
+      "lemma": "pelting after the road, on Shanks's mare",
+      "kind": "wordplay",
+      "text": "Shanks’s mare 是两腿作脚力的惯用语。照前后马话译「骑着自家的腿马」，保腿与骑同在；不添真骑马。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "dsl-shanks-mare-471"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-471-departure-21",
+      "lemma": "let off like a wind hound loose",
+      "kind": "sound",
+      "text": "像一放就跑的风猎犬，wind hound 在底本分写，2010 栏并写。译留放脱与疾走。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-471-departure-22",
+      "lemma": "the bouchal! you'd think it was that moment they gave him the jambos!",
+      "kind": "wordplay",
+      "text": "bouchal 可接爱尔兰语 buachaill 的小子；jambos 让人想到腿，回应无头得腿。译写活像此刻才给他一双腿。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "teanglann-buachaill-471"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-471-departure-23",
+      "lemma": "a posse of tossing hankerwaves to his windward like seraph's summonses on the air",
+      "kind": "sound",
+      "text": "一伙人在上风挥帕，hankerwaves 让帕与浪叠音；炽天使召唤照原比喻下行。译保迎风、手帕与空中召唤。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-471-departure-24",
+      "lemma": "a tempest of good things in packetshape teeming from all accounts",
+      "kind": "wordplay",
+      "text": "good things 成邮包涌来，packet 又可有邮船义；accounts 可指各方消息或账目。译取四方涌至，邮船读法留注。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "gordon-iii2-471-departure"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-471-departure-25",
+      "lemma": "the funnel of his fanmail shrimpnet",
+      "kind": "wordplay",
+      "text": "funnel、fanmail、shrimpnet 是漏斗、仰慕信、虾网三叠，烟囱与收投皆可听。译保三物，不都合成信袋。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "gordon-iii2-471-departure"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-471-departure-26",
+      "lemma": "the highroad of the nation, Traitor's Track",
+      "kind": "sound",
+      "text": "底本和初印写 Traitor’s，2010 栏 Traitors’ 改作复数所有格。译保大道和叛徒径同指或并行；贸易航道属旁读。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "gordon-iii2-471-departure"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-471-departure-27",
+      "lemma": "following which fond floral fray he was quickly lost to sight through the statuemen",
+      "kind": "sound",
+      "text": "following 可是跟着花阵，也可写继此。fond floral fray 三声乱响，statuemen 拼石像与人。「花纷」「立像人」维持两义。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii2-471-departure-28",
+      "lemma": "he was all the more on that same head to memory dear",
+      "kind": "wordplay",
+      "text": "on that same head 可读「就同一件事」，又真有落帽后的头。译「同一头上」，让眼不见而记更亲。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468"
+      ],
+      "certainty": "proposal"
     }
   ]
 }
