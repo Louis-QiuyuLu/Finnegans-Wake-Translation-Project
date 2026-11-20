@@ -16133,6 +16133,330 @@
         "jjda-iii2b-qb10-462"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "iii2-465-wedding-01",
+      "lemma": "Come on, spinister, do your stuff!",
+      "kind": "wordplay",
+      "text": "spinister 近 spinster，也可听纺线与职称尾部。底本在衣物句后发命；2010 栏挪到孵育句后，后接句亦有取舍。正文译保纺女与未婚贬称。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-465-wedding-02",
+      "lemma": "Don't be shoy, husbandmanvir!",
+      "kind": "wordplay",
+      "text": "shoy 近 shy，亦像 show；husbandman 是农人，husband 和拉丁 vir 又叠丈夫、男人。2010 栏去 vir，底本全存。译保羞、耕作及丈夫汉。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-465-wedding-03",
+      "lemma": "Weih, what's on you, wip? Up the shamewaugh!",
+      "kind": "sound",
+      "text": "wip 与 2010 栏 wifewoman 异；Gordon 另听 Weib 与 Work in Progress 缩写。shamewaugh 暂留羞与上行，不补实有受刑台。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "gordon-iii2-465-wedding"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii2-465-wedding-04",
+      "lemma": "woom in the smallclothes for the bothsforus, nephews push!",
+      "kind": "allusion",
+      "text": "woom 借 room 和 womb，bothsforus 同 both of us 与 Bosporus。Gordon 连十四行诗135，两层宽敞和藏入可从 Folger 文本核读。译保衣内空间与双人数。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "gordon-iii2-465-wedding",
+        "folger-sonnet135-465"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-465-wedding-05",
+      "lemma": "Hatch yourself well! Enjombyourselves thurily!",
+      "kind": "wordplay",
+      "text": "hatch 孵化接上胎空。enjoy 和 enjambment 相叠，thurily 又有彻底与熏香。初版转录把后句放在 crucifix 后；底本置于此，同 2010 栏位置，随即接乳香声。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "gordon-iii2-465-wedding"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-465-wedding-06",
+      "lemma": "Would you wait biss she buds till you bite on her?",
+      "kind": "sound",
+      "text": "biss、buds、bite 把等待和下嘴接成三触。Gordon 又听到 to put the bite on 的索取义；译保含苞和咬，不指定真要等多久。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "gordon-iii2-465-wedding"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-465-wedding-07",
+      "lemma": "Embrace her bashfully by almeans at my frank incensive",
+      "kind": "wordplay",
+      "text": "bashfully 留羞与 bash 碰撞，frank incensive 近 frankincense 乳香，也可作坦率怂恿。上文已有熏香；正文用乳香撺掇。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "gordon-iii2-465-wedding"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-465-wedding-08",
+      "lemma": "in your semiological agglutinative yez, how Idos be asking after her",
+      "kind": "wordplay",
+      "text": "符号与黏合串在口音 yez 上。Idos 近婚礼誓词 I do，也可听反复询问。2010 栏把拜伦句移到 yez 后，底本留到合影句中。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "gordon-iii2-465-wedding"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-465-wedding-09",
+      "lemma": "Let us be holy and evil and let her be peace on the bough.",
+      "kind": "structure",
+      "text": "一圣一邪与枝上和平对置。Gordon 回读 157–158 的两兄弟和 Nuvoletta，也联下文槲寄生；译保枝头与相处，未先认定她是谁。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "gordon-iii2-465-wedding"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-465-wedding-10",
+      "lemma": "she fell in line with our tripertight photos as the lyonised mails",
+      "kind": "allusion",
+      "text": "tripertight 把三数、贴紧和照片队列挤在一起。lyonised mails 兼里昂邮差、受捧男性。1883 场刊记《里昂邮差》两人外貌相似而错认，可对读。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "gordon-iii2-465-wedding",
+        "essex-lyons-mail-465"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-465-wedding-11",
+      "lemma": "stablelads together like the corks again brothers, hungry and angry",
+      "kind": "allusion",
+      "text": "马房少年相聚，corks again 可听 Cork，又近 Corsican Brothers。大英图书馆有同名戏档案与双生主题。挨饿与发恼连续起声。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "gordon-iii2-465-wedding",
+        "bl-corsican-brothers-465"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-465-wedding-12",
+      "lemma": "cavileer grace by roundhered force",
+      "kind": "wordplay",
+      "text": "可读 Cavalier 与 Roundhead 的党派对举，又有 grace、force 的态度差。译留骑士风度与圆头劲，神学分歧未写入叙述。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "gordon-iii2-465-wedding"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-465-wedding-13",
+      "lemma": "or like boyrun to sibster",
+      "kind": "allusion",
+      "text": "boyrun 可作小子奔去，也近 Byron。sibster 保姐姐或妹妹及同胞关系，不指定排行。Gordon 联拜伦的同父异母姐姐；小说仍以名字近音为一读。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "gordon-iii2-465-wedding"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii2-465-wedding-14",
+      "lemma": "shinners true and pinchme, our tertius quiddus, that never talked or listened",
+      "kind": "wordplay",
+      "text": "shinners 可有发亮钱币的意味，Gordon 另听爱尔兰语自称。tertius 是第三，quiddus 保 quid 镑钱音。译存掐我、第三、未说也未听，三者身份待考。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "gordon-iii2-465-wedding"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii2-465-wedding-15",
+      "lemma": "Always raving how we had the wrinkles of a snailcharmer",
+      "kind": "syntax",
+      "text": "句首无主语。Gordon 主张是上文女子在说；也可贴前句反读。中文留「总在疯说」悬主语，并留蜗牛与施魅。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "gordon-iii2-465-wedding"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-465-wedding-16",
+      "lemma": "the slits and sniffers of a fellow that fell foul of the county de Loona",
+      "kind": "allusion",
+      "text": "slits 和 sniffers 并写眼鼻。county 可像 Count，Gordon 连威尔第《游吟诗人》的迪卢纳伯爵。原剧确有暗处把伯爵错认为情人的场面；正文保郡与伯叠称。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "gordon-iii2-465-wedding",
+        "met-trovatore-diluna-465"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-465-wedding-17",
+      "lemma": "the meattrap of the first vegetarian",
+      "kind": "wordplay",
+      "text": "肉陷阱与素食者自相矛盾，meattrap 也可指口。Gordon 提该隐这一读法；译保第一和肉夹，身份悬置。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "gordon-iii2-465-wedding"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii2-465-wedding-18",
+      "lemma": "To be had for the asking. Have a hug!",
+      "kind": "syntax",
+      "text": "先说只需开口即可有，受取者省去，随后命人拥抱。译保省略及紧邻短句，不指定先说谁。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-465-wedding-19",
+      "lemma": "Take her out of poor tuppeny luck before she goes off in pure treple licquidance.",
+      "kind": "wordplay",
+      "text": "二便士与三重接后句三先令。licquidance 可并液体、清算与舞，goes off 又能听成离去。译保穷运、液舞与退掉。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "gordon-iii2-465-wedding"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-465-wedding-20",
+      "lemma": "three shillings a pullet to the canon for the conjugation",
+      "kind": "wordplay",
+      "text": "每只小母鸡三先令，pullet 也可拿来称年轻女子；canon 是教士又像文法例规，conjugation 是结合及动词变位。译保钱、亲婚与语法。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "gordon-iii2-465-wedding"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-465-wedding-21",
+      "lemma": "kissing her from me leberally all over as if she was a crucifix.",
+      "kind": "wordplay",
+      "text": "from me 可读代我，leberally 近 liberally 并可听唇，后面正提 bilabials。2010 栏正规化为 liberally，底本保 leberally，正文用厚着唇亲遍。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-465-wedding-22",
+      "lemma": "It's good for her bilabials, you understand.",
+      "kind": "sound",
+      "text": "bilabials 是双唇发音，也点回物理两唇。译保「双唇音」及听者称呼。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-465-wedding-23",
+      "lemma": "the mistletouch for finding a queen's earring false.",
+      "kind": "wordplay",
+      "text": "mistletouch 叠槲寄生和轻触。Gordon 并提槲寄生下接吻、礼仪触书、法庭作证。句面验证对象是王后耳环，三说均属候选。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "gordon-iii2-465-wedding"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-465-wedding-24",
+      "lemma": "Chink chink. As the curly bard said after kitchin the womn in his hym to the hum of her garments.",
+      "kind": "sound",
+      "text": "币响先起，kitchin 近 catch，hym 和 hum 又与吟唱、衣声相撞，Gordon 另听亲衣摆。保币响、曲吟、衣摆嗡声。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "gordon-iii2-465-wedding"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-465-wedding-25",
+      "lemma": "a little tich to the tissle of his tail.",
+      "kind": "sound",
+      "text": "触一下的 tich 接 tissle，近 tassel／tinsel，连续 t 声都落在尾巴。译用闪流苏，并保 his 与先前她的错位。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "gordon-iii2-465-wedding"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iii2-469-01": [
