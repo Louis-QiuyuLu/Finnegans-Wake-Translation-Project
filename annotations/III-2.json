@@ -16010,9 +16010,12 @@
       "id": "fw-iii2-465-01-n03",
       "lemma": "dactylise",
       "kind": "wordplay",
-      "text": "命令对方以手指推进到 blankpoint，兼有语言和触觉语气。指语与诗律词源的具体叠合待核。",
+      "text": "dactylise 可听手指及诗律上的扬抑抑三音步。Gordon 另从手指听 tantalize 的逗引声。「用指头给他打拍子」兼顾前面读音练习与此处触觉。blankpoint 保空白点，也可回听近距离扳机。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "gordon-iii2-468-gesture"
       ],
       "certainty": "uncertain"
     },
@@ -17641,6 +17644,254 @@
         "jjda-iii2b-l39qb-461",
         "jjda-iii2b-qb10-462",
         "gordon-iii2-467-468-latin-road"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-468-gesture-01",
+      "lemma": "In the beginning was the gest",
+      "kind": "allusion",
+      "text": "句架呼应《约翰福音》1.1，却以 gest 取代 Word。译用「有手势」，让末句「无言之肉」再应 1.14。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "kjv-john1-word-flesh-468"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-468-gesture-02",
+      "lemma": "he jousstly says",
+      "kind": "wordplay",
+      "text": "听作 justly，叠看 Marcel Jousse 姓。若取此读，上一语的手势与前页 mimograph 可连读。若瑟著作目录确列手势及口语节奏；本处具体用典仍待手稿或引文佐证。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "gordon-iii2-468-gesture",
+        "jousse-style-oral-contents-468"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-468-gesture-03",
+      "lemma": "the end is with woman, flesh-without-word",
+      "kind": "allusion",
+      "text": "以女人与无言之肉反转起初之言及言成肉身。「无言」兼无词，后接假语法课。Gordon 另听祷辞尾声，译未添祷告语。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "gordon-iii2-468-gesture",
+        "kjv-john1-word-flesh-468"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-468-gesture-04",
+      "lemma": "the man to be is in a worse case after than before",
+      "kind": "wordplay",
+      "text": "the man to be 指尚待成形或将成其为男人的人。case 先是处境，后又是语法格，「落下格」让两义接续。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "gordon-iii2-468-gesture"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-468-gesture-05",
+      "lemma": "on the supine satisfies the verg to him!",
+      "kind": "wordplay",
+      "text": "supine 兼仰卧与语法术语。verg 牵向 verb，也可听 verge 或 urge。正文用「仰卧式」「动欲词」，借术语保床笫意味。版本比较页 2010 栏作 verb。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "gordon-iii2-468-gesture"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-468-gesture-06",
+      "lemma": "Toughtough, tootoological.",
+      "kind": "sound",
+      "text": "叠音让 tough 与 tautological 层并出，「难难，套套」复叠。可回听开篇 003.10 tauftauf thuartpeatrick，呼应仍属对读。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "gordon-iii2-468-gesture"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-468-gesture-07",
+      "lemma": "Thou the first person shingeller.",
+      "kind": "wordplay",
+      "text": "thou 实为第二人称单数，此处偏称第一人称。shingeller 拉歪 singular，近 single；「独身数」保留叫错人称与婚配话题。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "gordon-iii2-468-gesture"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-468-gesture-08",
+      "lemma": "Art, an imperfect subjunctive.",
+      "kind": "wordplay",
+      "text": "上接 thou art。此处把第二人称直陈说成未完成虚拟式，照译错讲。单独起首的 Art 还可读艺术，中文正文无同形。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "gordon-iii2-468-gesture"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-468-gesture-09",
+      "lemma": "Paltry, flappent, had serious.",
+      "kind": "sound",
+      "text": "照底本 had，保「曾」，2010 栏另读 haud。微弱与扑响可回接 P? F?；flappent 也可听轻浮。强弱层参 Gordon。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "gordon-iii2-468-gesture"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii2-468-gesture-10",
+      "lemma": "Miss Smith onamatterpoetic.",
+      "kind": "sound",
+      "text": "onamatterpoetic 近拟声术语，也有诗声。Gordon 将 Miss Smith 与书中 mishe-mishe 对读。正文保史密斯与拟声作诗。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "gordon-iii2-468-gesture"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-468-gesture-11",
+      "lemma": "Hammisandivis axes colles waxes warmas like sodullas.",
+      "kind": "sound",
+      "text": "先照音节读，保 axes／waxes 和 colles／sodullas 的回声。Gordon 读出 accents 与 cedillas，另拟诗行切分；底本无该切分，暂不把全句实译成斧头、山丘一类清单。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "gordon-iii2-468-gesture"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii2-468-gesture-12",
+      "lemma": "So pick your stops with fondnes snow.",
+      "kind": "wordplay",
+      "text": "stops 可是句读或乐器音栓；初印转录与底本写 fondnes snow，2010 栏作 fondness now。译同时让「这会儿」和「雪」露面。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "gordon-iii2-468-gesture"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-468-gesture-13",
+      "lemma": "twine the twos noods of your nicenames",
+      "kind": "sound",
+      "text": "twine／twos 发双股声，noods 可听音符与绳结。Gordon 另按双重音读 noods 与 nicenames。译用两结两音，兼顾缠结与口拍。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "gordon-iii2-468-gesture"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-468-gesture-14",
+      "lemma": "your furbelovs as farabove as you're farthingales.",
+      "kind": "sound",
+      "text": "furbelovs 近衣裳褶边，farthingales 指裙撑。farabove／farthingales 重 far，且 you’re 使物件似与穿衣者合身；译以高低重复补声。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-468-gesture-15",
+      "lemma": "how to click the trigger.",
+      "kind": "wordplay",
+      "text": "click 是扣响扳机，又跟着前句撩衣动作，可兼性暗示。正文保扣响这一声，未指定哪根手指。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "gordon-iii2-468-gesture"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-468-gesture-16",
+      "lemma": "Show you shall and won't he will!",
+      "kind": "syntax",
+      "text": "保 show 及 shall、won’t、will 撞在一处的语气，不把后两词捋成反问。底本带撇号，2010 栏作 wont。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "gordon-iii2-468-gesture"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-468-gesture-17",
+      "lemma": "His hearing is indoubting just as my seeing is onbelieving.",
+      "kind": "wordplay",
+      "text": "可听 undoubting／unbelieving 的对照，底本仍写 in-／on-。Gordon 读听无疑、看不信。译「疑信」让听的一侧仍可摇摆。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "gordon-iii2-468-gesture"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii2-468-gesture-18",
+      "lemma": "let him blink for himself where you speak the best ticklish.",
+      "kind": "wordplay",
+      "text": "blink 先是眨眼，Gordon 另听德语 Blick。where 可能兼身体部位，译把「说」与「痒」相接，保留触觉，未指定部位。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "gordon-iii2-468-gesture"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-468-gesture-19",
+      "lemma": "Fond namer, let me never see thee blame a kiss for shame a knee!",
+      "kind": "sound",
+      "text": "留爱取名、吻与膝；blame／shame 同韵，kiss／knee 用短音组。Gordon 以撩裙露膝释羞，仍可听两组动作对句。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "gordon-iii2-468-gesture"
       ],
       "certainty": "proposal"
     }
