@@ -18225,19 +18225,24 @@
       "id": "fw-iii2-469-01-n04",
       "lemma": "Bennu bird",
       "kind": "allusion",
-      "text": "前句写 phaynix rose a sun，故可见神鸟与太阳的连写。贝努的埃及神话谱系及复活教义待核，不只凭原著断定。",
+      "text": "馆方资料载贝努为埃及鸟神，中期以来多作鹭形，关联日出与再生；后世凤凰传说另有成分。正文保埃及专名。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "gem-benu-phoenix-473"
       ],
-      "certainty": "uncertain"
+      "certainty": "supported"
     },
     {
       "id": "fw-iii2-469-01-n05",
       "lemma": "sphoenix spark",
       "kind": "wordplay",
-      "text": "可听 sphinx、phoenix 与 spark 叠形；后文火焰向日升起。正文试留不死鸟火星，未把复活寓意写成事实。",
+      "text": "sphoenix 可听 sphinx、phoenix，spark 接喷火、尖塔。译「斯凤凰火星」，让异常声头显出来。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468"
       ],
       "certainty": "uncertain"
     },
@@ -18245,9 +18250,12 @@
       "id": "fw-iii2-469-01-n06",
       "lemma": "lightbreakfastbringer",
       "kind": "wordplay",
-      "text": "字面把 light、breakfast、bringer 连起。正文兼顾光与早餐送达者；路西法同一性尚属推测，未有外证。",
+      "text": "light、breakfast、bringer 合写，可兼送光、送早餐及清淡早餐。前文移用《约翰福音》语式；路西法同一性仍待核。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "kjv-john12-walk-473"
       ],
       "certainty": "proposal"
     },
@@ -20464,6 +20472,385 @@
         "joyce-fp",
         "jjda-iii2c-l39qc-468",
         "jjda-iii2c-qc10-468"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-473-close-01",
+      "lemma": "Numerous are those who, nay, there are a dozen",
+      "kind": "syntax",
+      "text": "开口说多，忽改十二。Gordon 区分数十二个盼望见到他的人，或夸张说全岛只余十二口。正文保自驳。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "gordon-iii2-473-close"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-473-close-02",
+      "lemma": "humble indivisibles in this grand continuum",
+      "kind": "wordplay",
+      "text": "不可分个体和大连续体并列。下有 Sylvester，Gordon 提同名数学家；此处未核到该词组见于其论文。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "gordon-iii2-473-close"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-473-close-03",
+      "lemma": "overlorded by fate and interlarded with accidence",
+      "kind": "wordplay",
+      "text": "命数压在上面，偶性却夹进来；accidence 也是语法屈折术语，译「偶变」。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-473-close-04",
+      "lemma": "never depart this earth of theirs till in his long run",
+      "kind": "syntax",
+      "text": "祷者求暂不离世，长跑属归来者。分清两方。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-473-close-05",
+      "lemma": "ere he retourneys postexilic",
+      "kind": "wordplay",
+      "text": "retourneys 兼返回与旅程，postexilic 指放逐后，也可听邮声。底本置于「白日起头处」之后；2010 栏调到祈祷之前。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-473-close-06",
+      "lemma": "the old old oldest, the young young youngest",
+      "kind": "sound",
+      "text": "两组各叠三声，译「老老最老、少少最少」。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-473-close-07",
+      "lemma": "after decades of longsuffering and decennia of brief glory",
+      "kind": "sound",
+      "text": "以两个同长的十年复数衡量长忍与短荣。472.36 的 of 跨页接苦熬。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-473-close-08",
+      "lemma": "to mind us of what was when and to matter us of the withering of our ways",
+      "kind": "wordplay",
+      "text": "mind 与 matter 并作动词；what、when 并排，withering 和 ways 押声。2010 栏作 whithering、whys。正文沿用章内见证。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "gordon-iii2-473-close"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-473-close-09",
+      "lemma": "their Janyouare Fibyouare wins true from Sylvester",
+      "kind": "wordplay",
+      "text": "月份揉入 you are 和 fib，紧接真话。Silvester 为德语岁末，另有数学家姓氏的读法。译保月份、谎话、人称与姓声。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "gordon-iii2-473-close",
+        "duden-silvester-473"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii2-473-close-10",
+      "lemma": "only Walker himself is like Waltzer, whimsicalissimo they go murmurand",
+      "kind": "sound",
+      "text": "Walker、Waltzer 保行走和旋舞。2010 栏两处均作 Waltzer。后面拖着怪想和喃喃声。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "gordon-iii2-473-close"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-473-close-11",
+      "lemma": "comes marching ahome on the summer crust of the flagway.",
+      "kind": "allusion",
+      "text": "踏步回家可对读 1863 年归家歌。夏季和路壳仍并置，未指定当场唱歌。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "gordon-iii2-473-close",
+        "loc-johnny-marching-473"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-473-close-12",
+      "lemma": "Life, it is true, will be a blank without you because avicuum's not there at all",
+      "kind": "wordplay",
+      "text": "空白接一个压根不在的虚空，保当中的自反。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "gordon-iii2-473-close"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-473-close-13",
+      "lemma": "to nomore cares from nomad knows",
+      "kind": "allusion",
+      "text": "nomad knows 可对读《马太福音》无人知那日那时。译保游人、谁知与无牵挂。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "gordon-iii2-473-close",
+        "kjv-matthew24-hour-473"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-473-close-14",
+      "lemma": "ere Molochy wars bring the devil era",
+      "kind": "wordplay",
+      "text": "Molochy 可听 Moloch，devil era 可听 de Valera。政治与宗教两层并存，正文不指定史事。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "gordon-iii2-473-close"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-473-close-15",
+      "lemma": "a slip of the time between a date and a ghostmark",
+      "kind": "wordplay",
+      "text": "日期与邮戳之间漏掉片时，ghostmark 又改出鬼影。译「幽邮戳」。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "gordon-iii2-473-close"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-473-close-16",
+      "lemma": "rived by darby's chilldays embers",
+      "kind": "wordplay",
+      "text": "rived 写劈，chilldays 和童年可并听。译保余炭、寒日与幼年月，达比所指未定。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii2-473-close-17",
+      "lemma": "spatched fun Juhn that dandyforth",
+      "kind": "sound",
+      "text": "可听 dispatched from，Juhn 似 John 又似 June，dandyforth 近俏派也可牵日期。译保寄发和变名。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "gordon-iii2-473-close"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii2-473-close-18",
+      "lemma": "from the night we are and feel and fade with to the yesterselves",
+      "kind": "structure",
+      "text": "夜与说话人同在、同感、同褪，跨向昨日自己。末有踩与回转。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-473-close-19",
+      "lemma": "you did your strong nine furlong mile in slick and slapstick record time",
+      "kind": "wordplay",
+      "text": "保九弗隆与一英里的冲突；九弗隆可当赛程读。slick 和 slapstick 连滑溜与滑稽。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "gordon-iii2-473-close"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-473-close-20",
+      "lemma": "a farfetched deed it was in troth, champion docile",
+      "kind": "sound",
+      "text": "farfetched 既远又离奇；champion 紧搭 docile。保跑远的怪功及驯服的冠军。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "gordon-iii2-473-close"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-473-close-21",
+      "lemma": "your feat of passage will be contested with you and through you",
+      "kind": "syntax",
+      "text": "可指争赛也可指争论，with、through 各保一层。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-473-close-22",
+      "lemma": "The phaynix rose a sun before Erebia sank his smother!",
+      "kind": "wordplay",
+      "text": "不死鸟升作太阳，Erebia 可牵厄瑞玻斯的幽暗声，smother 带闷灭和闷烟。译保存一升一沉。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "gordon-iii2-473-close"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii2-473-close-23",
+      "lemma": "Va faotre!",
+      "kind": "sound",
+      "text": "Va 像法语出发口令，faotre 也可能带骂声。正文拟音，语源待核。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii2-473-close-24",
+      "lemma": "spirt his spyre and sunward stride the rampante flambe.",
+      "kind": "sound",
+      "text": "spirt／spyre 同响出喷与尖，再朝太阳跨步。译保爆发、上升、跃焰。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-473-close-25",
+      "lemma": "the sombrer opacities of the gloom are sphanished!",
+      "kind": "sound",
+      "text": "暗色塞满前半，sphanished 以近 vanished 消退，又近 Spanish。译保阴翳和消遁，失去西语旁音。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-473-close-26",
+      "lemma": "Brave footsore Haun! Work your progress! Hold to! Now! Win out, ye divil ye!",
+      "kind": "sound",
+      "text": "独立短令从疼脚到进步、挺住、此刻与赢。保末尾重复呼骂。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-473-close-27",
+      "lemma": "The silent cock shall crow at last. The west shall shake the east awake.",
+      "kind": "structure",
+      "text": "哑鸡终将发声，西方摇醒东方。译守两个将来动作。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-473-close-28",
+      "lemma": "Walk while ye have the night for morn",
+      "kind": "allusion",
+      "text": "句架呼应《约翰福音》12.35。经句要趁有光行，小说把光换成当晨的夜。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "kjv-john12-walk-473"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-473-close-29",
+      "lemma": "morroweth whereon every past shall full fost sleep.",
+      "kind": "wordplay",
+      "text": "明朝似乎动起来，让一切过去在将来沉睡。full fost 的变声未定。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii2-473-close-30",
+      "lemma": "Amain.",
+      "kind": "wordplay",
+      "text": "词典载全力义，字形也近 Amen。译以「阿迈恩，奋进」合收声与趋进，单列章末。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "collins-amain-473"
       ],
       "certainty": "proposal"
     }
