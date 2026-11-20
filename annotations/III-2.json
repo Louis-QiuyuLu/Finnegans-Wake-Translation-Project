@@ -16457,6 +16457,323 @@
         "gordon-iii2-465-wedding"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "iii2-466-soil-pan-01",
+      "lemma": "The racist to the racy, rossy. The soil is for the self alone.",
+      "kind": "syntax",
+      "text": "racist 和 racy 音近，紧跟 soil，对读 racy of the soil 的本乡本色；词面亦真有种族立场。译保排他话锋和 rossy 呼语，不改成竞赛。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "gordon-iii2-465-466-soil-pan"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-466-soil-pan-02",
+      "lemma": "Be ownkind. Be kithkinish. Be bloodysibby.",
+      "kind": "sound",
+      "text": "Be 三次作命令，kind、kith、kin 和 sib 层层收窄到血亲。译逐条复沓，不将三句并成无区别亲近。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "gordon-iii2-465-466-soil-pan"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-466-soil-pan-03",
+      "lemma": "Be irish. Be inish. Be offalia.",
+      "kind": "wordplay",
+      "text": "irish 和 inish 只差一字母；爱尔兰语 inis 可指岛。offalia 可叠 Offaly 郡与 offal 杂碎。译保国、岛、郡三落点，岛名暂保半音。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "teanglann-inis-465",
+        "logainm-offaly-465"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-466-soil-pan-04",
+      "lemma": "Be hamlet. Be the property plot. Be Yorick and Lankystare.",
+      "kind": "allusion",
+      "text": "hamlet 可作小村，后接 Yorick 亦激活戏名。《哈姆雷特》五幕一场有约里克的骷髅；Lankystare 暂留瘦长注视，谁在瞪仍待考。plot 可指地块与谋划，两层都留在译文。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "folger-hamlet-yorick-465",
+        "gordon-iii2-465-466-soil-pan"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-466-soil-pan-05",
+      "lemma": "Be cool. Be mackinamucks of yourselves. Be finish.",
+      "kind": "sound",
+      "text": "命令仍一拍一拍，mackinamucks 近 muck-a-muck，指大人物。finish 在表层留下收束，也可听 Finnish 的地名转换；正文暂译「做完」。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-466-soil-pan-06",
+      "lemma": "No martyr where the preature is there's no plagues like rome.",
+      "kind": "wordplay",
+      "text": "No martyr、preature 可听 no matter、preacher／creature；plagues like rome 近 places like home。译保殉道、讲造及罗马瘟地，谚语层入注。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "gordon-iii2-465-466-soil-pan"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-466-soil-pan-07",
+      "lemma": "It gives up the gripes.",
+      "kind": "wordplay",
+      "text": "gripes 写肠绞也可作抱怨，且与 grapes 贴音。gives up 可解停止或吐出；先按吐出译，未补自成病因链。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "gordon-iii2-465-466-soil-pan"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-466-soil-pan-08",
+      "lemma": "Watch the swansway. Take your tiger over it.",
+      "kind": "wordplay",
+      "text": "swansway 连天鹅、摇摆与水路。tiger 词面是虎，Gordon 听出 Tiber，近前句 Rome，另可听 take your time 的句模。译保虎和越水，未补骑乘。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "gordon-iii2-465-466-soil-pan"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-466-soil-pan-09",
+      "lemma": "The leady on the lake and the convict of the forest.",
+      "kind": "wordplay",
+      "text": "leady 在 lady 里添 lead，译保铅与夫人。两人并列在湖、林，语气像戏名并列，译不认定同一传说的正式组合。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-466-soil-pan-10",
+      "lemma": "Why, they might be Babau and Momie!",
+      "kind": "wordplay",
+      "text": "Glasheen 将 Babau 连吓孩怪物，Gordon 听成喃喃咿呀。Momie 还可近法语木乃伊。正文保相称的两名，具体身份待考。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "glasheen-babau-466",
+        "gordon-iii2-465-466-soil-pan"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii2-466-soil-pan-11",
+      "lemma": "Yipyip! To pan! To pan! To tinpinnypan.",
+      "kind": "sound",
+      "text": "促声转往 pan，重复两次再添 tin、pin／penny。译保三拍和锡钱锅，后接给针与抛掷。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-466-soil-pan-12",
+      "lemma": "All folly me yap to Curlew!",
+      "kind": "wordplay",
+      "text": "folly 与 follow 近音，yap 又是急叫。Curlew 可是杓鹬鸟，也可作呼向地名。底本叹号，初版转录句号；译不指定群岛。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii2-466-soil-pan-13",
+      "lemma": "Give us a pin for her and we'll call it a tossup.",
+      "kind": "syntax",
+      "text": "针量轻微，Gordon 联 I don’t care a pin 与嫁资；tossup 也可作结果相持、掷物取决。译只保别针和抛掷，没说用硬币。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "gordon-iii2-465-466-soil-pan"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-466-soil-pan-14",
+      "lemma": "Can you reverse positions?",
+      "kind": "syntax",
+      "text": "问换位，近引见和婚闹指令。初版转录句号，底本问号，所换是站位、相处角色或身体位势仍悬。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-466-soil-pan-15",
+      "lemma": "Lets have a fuchu all round, courting cousins!",
+      "kind": "wordplay",
+      "text": "fuchu 可借 fichu 肩巾，也可听粗口。courting cousins 继续亲缘与求爱。译保肩巾、表亲与轮番口吻，底本 Lets 未添撇号。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-466-soil-pan-16",
+      "lemma": "Quuck, the duck of a woman for quack, the drake of a man",
+      "kind": "sound",
+      "text": "Quuck 与 quack 两声分开，先雌后雄，不将鸭声一律写嘎嘎。译留女与男的并唱。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-466-soil-pan-17",
+      "lemma": "her little live apples for Leas and love potients for Leos",
+      "kind": "wordplay",
+      "text": "live 与 love 轮换，Leas／Leos 并排叫名，后者又近狮。potients 牵药剂 potion，也可听患者 patient。译「药人」保二义，二名不径定某对人物。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "gordon-iii2-465-466-soil-pan"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii2-466-soil-pan-18",
+      "lemma": "Put me down for all ringside seats.",
+      "kind": "structure",
+      "text": "说话人要全套场边座位，ringside 可回照 465.04 打拳，也把婚礼推向观演。译保 all，未添最佳。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-466-soil-pan-19",
+      "lemma": "Recoil. I can see you sprouting scruples. Get back.",
+      "kind": "sound",
+      "text": "两次退却命令分开，scruples 像萌芽。译保「缩／冒／退」三动作，两处停顿照留。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-466-soil-pan-20",
+      "lemma": "as he's boiling with water I'll light your pyre",
+      "kind": "syntax",
+      "text": "his／your 切换有意，水沸与火堆同时。译将他与听话者分开，保水火对照。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-466-soil-pan-21",
+      "lemma": "Turn about, skeezy Sammy, out of metaphor, till we feel are you still tropeful of popetry.",
+      "kind": "wordplay",
+      "text": "turn 与 trope 呼应，popetry 将 poetry 磨到 pope 旁。Gordon 连希腊语 turn 并以 Sammy 联 Shem。译保转身、喻和教皇诗，暂用萨米原名。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "gordon-iii2-465-466-soil-pan"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-466-soil-pan-22",
+      "lemma": "darearing his feelings you'll very much hurt for mishmash mastufractured on europe",
+      "kind": "wordplay",
+      "text": "darearing 可拆 dare airing；mishmash 接成制造又碎裂的 mastufractured。2010 栏分写且改 Mischmasch，底本连写。译用大胆晾晒和乱掺乱造，标明可从尾巴读。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-466-soil-pan-23",
+      "lemma": "Rip ripper rippest and jac jac jac.",
+      "kind": "sound",
+      "text": "撕字按比较等级膨胀，jac 又连三拍。Gordon 读到 Jack the Ripper、R.I.P. 和 hic jacet。译保级差与杰声，几层联想入注。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "gordon-iii2-465-466-soil-pan"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-466-soil-pan-24",
+      "lemma": "Dwell on that, my hero and lander!",
+      "kind": "allusion",
+      "text": "可以听成英雄和登岸者，也可把两音并为赫罗、利安得。正文「赫罗与登岸郎」接 460.27–28 渡水，奥维德第18封为参照。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "ovid-heroides18-460",
+        "gordon-iii2-465-466-soil-pan"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-466-soil-pan-25",
+      "lemma": "the wring wrong way to wright woman.",
+      "kind": "wordplay",
+      "text": "wring、wrong、wright 三次换元音，分别可听扭、错、写造。译保两次拧扭与造，不代说话人补一条行为解释。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iii2-469-01": [
