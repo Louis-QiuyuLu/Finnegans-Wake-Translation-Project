@@ -18196,19 +18196,28 @@
       "id": "fw-iii2-469-01-n02",
       "lemma": "Lead on, Macadam",
       "kind": "allusion",
-      "text": "Macadam 紧随 Lead on，兼具人名与路面语感。旧注把《麦克白》句子引作 Lead on，尚未核剧本文字，撤回直接引语。",
+      "text": "Folger《麦克白》5.8 剧文用 Lay on, Macduff，小说改作 Lead on, Macadam。译「带路，麦卡丹」，保引路人名，路面与亚当声留注。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "folger-macbeth-lay-on-469",
+        "gordon-iii2-469-takeoff"
       ],
-      "certainty": "uncertain"
+      "certainty": "proposal"
     },
     {
       "id": "fw-iii2-469-01-n03",
       "lemma": "Halt Linduff",
       "kind": "wordplay",
-      "text": "原文把它放在先望见便受 danked 的誓语中。都柏林地名倒拼说未核，正文保留拟音与驻停声，不确称黑水潭。",
+      "text": "紧接《麦克白》挑战句结尾，可听 Hold! Enough! 的改声。Gordon 由 Halt／Hail 与后文 Solo 推想 Lindbergh。Smithsonian 档案只证其单飞史实，正文保拟音。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "folger-macbeth-lay-on-469",
+        "gordon-iii2-469-takeoff",
+        "si-lindbergh-solo-469"
       ],
       "certainty": "uncertain"
     },
@@ -18513,6 +18522,245 @@
         "joyce-fp",
         "jjda-iii2c-l39qc-468",
         "jjda-iii2c-qc10-468"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii2-469-takeoff-01",
+      "lemma": "Jerne valing is.",
+      "kind": "wordplay",
+      "text": "Jerne 可贴爱尔兰旧称；2010 栏作 Ierne。valing 此处可接辞别 vale，也可能牵哀哭，下文有 Farewell 及 wail。译「作别」，地名仍存音。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii2-469-takeoff-02",
+      "lemma": "Squall aboard for Kew, hop!",
+      "kind": "sound",
+      "text": "Gordon 听 All aboard，squall 又让喊与风同声。Kew 可作泰晤士河地名，也近 cue 和 you。译保上船、风与跳，不写号角或具体航程。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "gordon-iii2-469-takeoff",
+        "kew-thames-pier-469"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-469-takeoff-03",
+      "lemma": "Farewell awhile to her and thee!",
+      "kind": "syntax",
+      "text": "awhile 限定暂别，her 与 thee 分列，所指未明。译保两个受话方向。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-469-takeoff-04",
+      "lemma": "The brine's my bride to be.",
+      "kind": "sound",
+      "text": "brine／bride 一字之差，从咸海转新娘。保待娶语气和名词近排。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-469-takeoff-05",
+      "lemma": "and danked be he who first sights",
+      "kind": "wordplay",
+      "text": "《麦克白》原句诅咒先喊停者；小说改 damned 为 danked，cries 为 sights。可听谢意也可听诅咒。译留谢、咒与瞧见。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "folger-macbeth-lay-on-469"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-469-takeoff-06",
+      "lemma": "Solo, solone, solong!",
+      "kind": "sound",
+      "text": "独奏或独飞、独个儿、道别三叠。Gordon 将其连至林德伯格单飞；单飞档案只核历史事件。中文随 take off 采用独飞。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "gordon-iii2-469-takeoff",
+        "si-lindbergh-solo-469"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-469-takeoff-07",
+      "lemma": "Lood Erynnana, ware thee wail!",
+      "kind": "sound",
+      "text": "Erynnana 近 Erin 的叫法，Lood 与 wail 拖出喊声，ware 另有警告语气。译保爱琳娜、出声和莫哭的拉扯。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii2-469-takeoff-08",
+      "lemma": "With me singame soarem o'erem!",
+      "kind": "sound",
+      "text": "唱歌和游戏似在 singame 拼合，下半似 soar over them。保唱与飞，them 不定所指。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-469-takeoff-09",
+      "lemma": "Here's me take off.",
+      "kind": "wordplay",
+      "text": "take off 既是起飞或离场，也可读模仿。底本与初印分写，2010 栏并写。正文取起飞，承接独飞与后文烟声。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "gordon-iii2-469-takeoff"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-469-takeoff-10",
+      "lemma": "Now's nunc or nimmer, siskinder!",
+      "kind": "wordplay",
+      "text": "nunc 给 now 加拉丁声，nimmer 带德语永不，kinder 带孩子。译保此刻重复与亲属混称。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-469-takeoff-11",
+      "lemma": "Here goes the enemy!",
+      "kind": "syntax",
+      "text": "goes 可以是出动，也可说眼看走了。措辞像冲阵口令，未定实际敌手；正文兼容说话人自指。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii2-469-takeoff-12",
+      "lemma": "Bennydick hotfoots onimpudent stayers! Sorry!",
+      "kind": "wordplay",
+      "text": "Bennydick 带 Benedict 名音，连前后祝辞；hotfoots 可指急奔，Gordon 另提足下点火恶作剧。onimpudent 保叠紧的动作，stayers 是仍留者。初印栏在 stayers 后用句号。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "gordon-iii2-469-takeoff"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-469-takeoff-13",
+      "lemma": "I bless alls to the whished",
+      "kind": "sound",
+      "text": "whished 可听 wished，也近嘘声；Gordon 另听 west。正文先留祝愿，西方与轻哨放在旁注。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "gordon-iii2-469-takeoff"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii2-469-takeoff-14",
+      "lemma": "this panromain apological",
+      "kind": "wordplay",
+      "text": "panromain 底本写法，2010 栏作 panroman。泛罗马可应祝祷，apological 兼辩护、致歉。Gordon 另听 pantomime。译作「全罗马辩歉词」。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "gordon-iii2-469-takeoff"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-469-takeoff-15",
+      "lemma": "Watllwewhistlem sang to the kerrycoys.",
+      "kind": "sound",
+      "text": "长名内有 whistle。Gordon 听 Watt、火车汽笛及 Kerry cows；小说也可让 coys 听成 lads 或 shy 的孩子。2010 栏在 Wat 后加 h。译用哨声和凯里牛郎，瓦特、牛及男孩仍属流动的声形。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "gordon-iii2-469-takeoff"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii2-469-takeoff-16",
+      "lemma": "Break ranks!",
+      "kind": "structure",
+      "text": "队列口令和先前 frogmarchers 相接，随即说战斗。译「散队」，保突然改口。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-469-takeoff-17",
+      "lemma": "After wage-of-battle bother I am thinking most.",
+      "kind": "syntax",
+      "text": "wage 可牵战饷，也可回到开战、交战的动词。After 与 thinking 可分作事后所思或追念。译以交战后想战饷为试读。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii2-469-takeoff-18",
+      "lemma": "Fik yew! I'm through.",
+      "kind": "sound",
+      "text": "可听粗话，后句既可指说完也可指已过去。译保赶人声与自称离去。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-469-takeoff-19",
+      "lemma": "Won. Toe. Adry. You watch my smoke.",
+      "kind": "sound",
+      "text": "三声像起步数拍，Won／Toe 听一、二又是赢、趾，Adry 带干声。末句烟可连蒸汽、火与启程，未定交通工具。译用三个断拍，第三拍照音保「阿干」。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "gordon-iii2-469-takeoff"
       ],
       "certainty": "uncertain"
     }
