@@ -20211,6 +20211,261 @@
         "joyce-tower-feis-ceoil-472"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "iii2-472-light-01",
+      "lemma": "Gone is Haun! My grief, my ruin!",
+      "kind": "sound",
+      "text": "先报离去，再接两声自叹。译承上批 Haun 作豪恩，两个 my 都回说话人。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-472-light-02",
+      "lemma": "Our Joss-el-Jovan! Our Chris-na-Murty!",
+      "kind": "sound",
+      "text": "两声呼名各有短接缀，可听 Joss／Jovan 与 Chris／Krishnamurti 的近音。正文照变形拟音，未认定是约瑟或克里希那穆提本人。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii2-472-light-03",
+      "lemma": "you'll be looked after from last to first",
+      "kind": "allusion",
+      "text": "from last to first 把惯常先后倒转，可与《马太福音》20.16 对读。译「从末到头」，保全程照看及倒序。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "gordon-iii2-472-light",
+        "usccb-matthew20-last-first-472"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-472-light-04",
+      "lemma": "yon beam of light we follow receding",
+      "kind": "syntax",
+      "text": "眼追光束，receding 让那束远去；好像目光也在一路跟行。译保光束与注视，未另添清光。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-472-light-05",
+      "lemma": "your photophoric pilgrimage to your antipodes in the past",
+      "kind": "wordplay",
+      "text": "photophoric 写带光，antipodes 指地球相对处，又偏往过去。Gordon 提传声光电话，贝尔专利核有光声联用。正文取「负光」，仪器只留候选。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "gordon-iii2-472-light",
+        "bell-photophone-patent-472"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-472-light-06",
+      "lemma": "your distributory tidings of great joy",
+      "kind": "allusion",
+      "text": "tidings of great joy 与 KJV《路加福音》2.10 的报喜原词相合，distributory 偏强调分递。译作分递的大喜乐，让天使与邮差的动作相接。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "kjv-luke2-great-joy-472"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-472-light-07",
+      "lemma": "our nevertoolatetolove box",
+      "kind": "wordplay",
+      "text": "整句黏作邮筒修饰语，译用「爱永不算晚」。Gordon 另对读《尤利西斯》太迟邮筒一语，本批据其注，未直接引原著。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "gordon-iii2-472-light"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-472-light-08",
+      "lemma": "mansuetudinous manipulator",
+      "kind": "sound",
+      "text": "长词首音叠到 manipulator，温驯与摆弄双性相抵。译留温驯且会摆弄的呼声。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-472-light-09",
+      "lemma": "victimisedly victorihoarse",
+      "kind": "sound",
+      "text": "受屈却接 victory 和 hoarse，重声落在受难、赢、喊哑。译维持三层，不增加英雄称号。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-472-light-10",
+      "lemma": "dearest Haun of all, you of the boots",
+      "kind": "structure",
+      "text": "继续对同一受话者喊，靴子让邮差称名可见。底本 of all，JJDA 比较页标初印栏另有 them。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "gordon-iii2-472-light"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-472-light-11",
+      "lemma": "true as adie",
+      "kind": "wordplay",
+      "text": "a die 近骰子也近铸模，true 可写端正或忠实。底本 adie 黏写，2010 栏分开。译一颗骰子，别义留注。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-472-light-12",
+      "lemma": "stepwalker, pennyatimer",
+      "kind": "sound",
+      "text": "stepwalker 每步走，pennyatimer 近一次一便士。译重复「一步」「一便士」，写出脚步和钱步。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "gordon-iii2-472-light"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-472-light-13",
+      "lemma": "lampaddyfair",
+      "kind": "wordplay",
+      "text": "lamp 与 Paddy 相接，译「提灯帕迪」。Gordon 转述 McHugh 的持炬者读法，也联系早先替人照路的脚役；未定人物。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "gordon-iii2-472-light"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-472-light-14",
+      "lemma": "postanulengro, our rommanychiel!",
+      "kind": "sound",
+      "text": "post 起头有邮差声。末一名可听罗曼尼与小子；词形切分未定。正文留邮的声头、后半拟音和小子，删去无据的首领身份。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "gordon-iii2-472-light"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii2-472-light-15",
+      "lemma": "Thy now paling light lucerne we ne'er may see again.",
+      "kind": "wordplay",
+      "text": "名词 lucerne 可指苜蓿，词条追及拉丁油灯 lucerna，也另列瑞士地名。下文 cantons 许可地名旁读；译「卢塞恩灯」。底本 paling，2010 栏作 palewaning。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "mw-lucerne-472"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-472-light-16",
+      "lemma": "But could it speak how nicely would it splutter",
+      "kind": "sound",
+      "text": "it 承灯光，splutter 既像灯火噼啪也像急忙喷话。译使灯开口，回响前文负光传声。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "gordon-iii2-472-light",
+        "bell-photophone-patent-472"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-472-light-17",
+      "lemma": "to the four cantons praises be to thee, our pattern sent!",
+      "kind": "wordplay",
+      "text": "four cantons 让赞声传四方，也与 Lucerne 地名层对读。pattern sent 可以是遣来作榜样，译保遣字，未定谁派出。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "mw-lucerne-472"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-472-light-18",
+      "lemma": "may I, in our, your and their names, dare to say it?",
+      "kind": "structure",
+      "text": "一段赞辞忽被说者自问截断，保持三方代词。their 未落定，Gordon 候选为诸圣。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "gordon-iii2-472-light"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-472-light-19",
+      "lemma": "the nucleus of a glow of a zeal of soul of service",
+      "kind": "syntax",
+      "text": "五层接续，光核引向热忱，再到灵魂和服事。译把热度写成烧，保为他人效劳语气。底本留 a zeal，2010 栏去 a。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-472-light-20",
+      "lemma": "such as rarely, if ever, have I met with single men.",
+      "kind": "syntax",
+      "text": "rarely、if ever 层层收紧，可能极少，也可能从未。译保末尾犹疑；single men 先按独身男子读。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468"
+      ],
+      "certainty": "proposal"
     }
   ]
 }
