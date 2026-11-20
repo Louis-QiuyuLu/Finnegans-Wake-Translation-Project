@@ -17021,6 +17021,317 @@
         "jjda-iii2b-qb10-462"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "iii2-467-boots-latin-01",
+      "lemma": "Miserere mei in miseribilibus!",
+      "kind": "allusion",
+      "text": "Miserere mei 可与 penitential Psalm 51 的求怜起句相听；后接 miseribilibus 又沿同一音缀，译为「惨惨里」，把重复接到 misery。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "usccb-psalm51-466"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-467-boots-latin-02",
+      "lemma": "There's uval lavguage for you!",
+      "kind": "wordplay",
+      "text": "uval 可听葡萄的拉丁语 uva，也近 uvula 悬雍垂。lavguage 扭写 language；2010 栏 lunguage 另开肺音。译保葡萄与悬舌。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-467-boots-latin-03",
+      "lemma": "The tower is precluded, the mob's in her petticoats;",
+      "kind": "syntax",
+      "text": "塔前阻断，暴众与她的衬裙同句，分号仍保初印与底本分隔；2010 栏改逗号。译不添裙撑、深处或塔门真有锁。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-467-boots-latin-04",
+      "lemma": "Mr R. E. Meehan is in misery with his billyboots.",
+      "kind": "wordplay",
+      "text": "R. E. 全留。billyboots 仍是靴，无形制或耳件名。Gordon 把 misery 接开首求怜及跨页苦靴。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "gordon-iii2-466-467-boots"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-467-boots-latin-05",
+      "lemma": "there's not so much green in his Ireland's eye!",
+      "kind": "allusion",
+      "text": "眼里少绿也兼地名 Ireland’s Eye。地点资料列该岛在豪斯以北，正文保眼，不判定人在岛上。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "npws-irelands-eye-466"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-467-boots-latin-06",
+      "lemma": "Sweet fellow ovocal, he stones out of stune.",
+      "kind": "sound",
+      "text": "ovocal 扭带喉声，stones 可读石及音阶 stune，可听 out of tune。译保嗓、石、走调，不把石头敲出好乐。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-467-boots-latin-07",
+      "lemma": "he could be near a colonel with a voice like that.",
+      "kind": "wordplay",
+      "text": "near a colonel 的近轻落在声量与军阶之间。译保「快够一个上校」，不立志升官叙事。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "gordon-iii2-466-467-boots"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-467-boots-latin-08",
+      "lemma": "The bark is still there but the molars are gone.",
+      "kind": "wordplay",
+      "text": "bark 接上嗓音也可作树皮。磨齿失落照到 bark／bite 对语；句头 The 跨页才接 bark。译取吠声，同臼齿构成声音与咬合。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "gordon-iii2-466-467-boots"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-467-boots-latin-09",
+      "lemma": "The misery billyboots I used to lend him before we split",
+      "kind": "allusion",
+      "text": "Wells 的 This Misery of Boots 写鞋底破洞及湿冷。Gordon 以书题和漏湿并读；借靴与分手归原句原人称。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "wells-misery-boots-467",
+        "gordon-iii2-466-467-boots"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-467-boots-latin-10",
+      "lemma": "be the hole in the year, they were laking like heaven's reflexes.",
+      "kind": "wordplay",
+      "text": "hole 接年及漏洞，也可听 ear；laking 叠 leak／lake，reflexes 可读反照或回流。2010 栏分手后用叹号，初版转录与底本一气连到漏水。译「漏成了湖」并留水影。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-467-boots-latin-11",
+      "lemma": "make your will be done and go to a general",
+      "kind": "allusion",
+      "text": "your will be done 与主祷文相听，make your will 又像立遗嘱，general 可指将军或承下文 general confession。译留遗愿、旨意和军衔，忏悔另接。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "usccb-matthew6-will-467",
+        "gordon-iii2-466-467-boots"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-467-boots-latin-12",
+      "lemma": "Areesh! Areesh! And I'll be your intrepider. Ambras!",
+      "kind": "wordplay",
+      "text": "Areesh 可近 arise 或再来的号令；intrepider 牵无畏和译介，Ambras 近 embrace，也可听两人开展动作。译保复喊及传话。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "gordon-iii2-466-467-boots"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-467-boots-latin-13",
+      "lemma": "Ruffle her! Bussing was before the blood and bissing will behind the curtain.",
+      "kind": "sound",
+      "text": "ruffle 可搅乱身上衣褶或头发，原文只说她。buss 是亲，biss 改音又可带嘶、咬，will 后省略动作续词。译保血前幕后的时间对称。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "gordon-iii2-466-467-boots"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-467-boots-latin-14",
+      "lemma": "worrid expressionism on his megalogue",
+      "kind": "wordplay",
+      "text": "worrid 可并 world 与 worried，megalogue 把大或宏声挤进独白。译用「世忧」「大独话」，保表现主义词。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "gordon-iii2-466-467-boots"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-467-boots-latin-15",
+      "lemma": "A full octavium below me!",
+      "kind": "wordplay",
+      "text": "octavium 同 octave 八度声近，又让 Octavius 搭进下文罗马名字。译保一整个低八度及奥音。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "gordon-iii2-466-467-boots"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-467-boots-latin-16",
+      "lemma": "his browrings rattlemaking when he was preaching to himself?",
+      "kind": "sound",
+      "text": "browrings 兼眉纹与圈响，rattlemaking 发嘎嘎响。2010 栏添 three，底本无数。译不指定三枚首饰。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "gordon-iii2-466-467-boots"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-467-boots-latin-17",
+      "lemma": "twig the schamlooking leaf greeping ghastly down his blousyfrock",
+      "kind": "wordplay",
+      "text": "twig 可看出也可作枝，schamlooking 近 shamrock 并有假象，greeping 可叠 crawling 的邻音 creeping 和绿。译保枝、假叶与鬼绿色，不添一种已证政治寓意。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "gordon-iii2-466-467-boots"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-467-boots-latin-18",
+      "lemma": "Our national umbloom! Areesh! He won't. He's shoy.",
+      "kind": "sound",
+      "text": "umbloom 可像 emblem、bloom、unbloom；国徽与不开花同想。再来紧接拒绝，shoy 呼应 465.07，译仍用羞躲。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "gordon-iii2-466-467-boots"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-467-boots-latin-19",
+      "lemma": "my old faher's onkel that was garotted, Caius Cocoa Codinhand",
+      "kind": "allusion",
+      "text": "onkel 保叔辈音，不按人物考据定父系支属。Caius 可牵罗马名，Cocoa 与 Codinhand 还留食物及手势。Gordon 连两位恺撒，语境不足定是同一人。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "gordon-iii2-466-467-boots"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii2-467-boots-latin-20",
+      "lemma": "chop that tongue of his, japlatin, with my yuonkle's owlseller",
+      "kind": "wordplay",
+      "text": "chop Latin 可指说拉丁话，chop 也能切舌，再接吃食。japlatin 可听 yap 的呱声，Gordon 另列日语近音，译暂保呱拉丁。yuonkle 有 2010 栏 younkle 异文，owlseller 暂存卖鸮与老家伙两听。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "gordon-iii2-466-467-boots"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii2-467-boots-latin-21",
+      "lemma": "Woowoolfe Woodenbeard, that went stomebathred, in the Tower of Balbus",
+      "kind": "allusion",
+      "text": "呜声叠狼，木胡须保木料。 The Tower of Balbus 可与《青年艺术家的画像》Balbus 筑墙练句及通天巴别塔互读。Gordon 把 stomebathred 与噪声失聪联系，2010 栏另写 stonebathered；词义仍未定。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "joyce-portrait-balbus-467",
+        "gordon-iii2-466-467-boots"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-467-boots-latin-22",
+      "lemma": "as I'd scoff up muttan chepps and lobscouse.",
+      "kind": "wordplay",
+      "text": "scoff up 是狼吞，也近嘲笑；羊肉 chops／薯条 chips 挤进 chepps。lobscouse 是水手炖食，译保杂炖，不指定龙虾。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "cambridge-lobscouse-467",
+        "gordon-iii2-466-467-boots"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-467-boots-latin-23",
+      "lemma": "it's all deafman's duff to me, begob.",
+      "kind": "wordplay",
+      "text": "改 blind man’s buff 捉迷游戏为聋汉，声音成为障碍；duff 也可读食物名，连前面水手菜。译保摸声的悖谬。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "gordon-iii2-466-467-boots"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-467-boots-latin-24",
+      "lemma": "Sam knows miles bettern me how to work the miracle.",
+      "kind": "syntax",
+      "text": "Sam 比说话人懂怎样行奇事，miles 放大能力差；bettern 把 better than 并在一起。译保以里数口夸，不定当场是什么奇事。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iii2-469-01": [
