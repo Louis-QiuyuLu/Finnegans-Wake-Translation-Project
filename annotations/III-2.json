@@ -16774,6 +16774,253 @@
         "jjda-iii2b-qb10-462"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "iii2-466-encore-duel-01",
+      "lemma": "Shuck her! Let him! What he's good for. Shuck her more! Let him again! All she wants!",
+      "kind": "syntax",
+      "text": "shuck 可去壳或脱衣，反复命令切换她、他，夹着两次让他来。译「剥」留去壳及外衣，动作所指保隐。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-466-encore-duel-02",
+      "lemma": "wheedle a staveling encore",
+      "kind": "wordplay",
+      "text": "staveling 可作小段曲谱，也似 starveling，透出瘦弱。wheedle 带哄骗；译「返唱一小节瘦谱线」，保曲段、再来与音弱。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "gordon-iii2-466-encore-duel"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-466-encore-duel-03",
+      "lemma": "your imitationer's jubalharp, hey, Mr Jinglejoys?",
+      "kind": "allusion",
+      "text": "imitationer's 指仿作人，jubalharp 连尤巴。《创世记》4.21 把尤巴列作弹琴吹管者的祖先。Jinglejoys 把叮铃、喜乐与 Joyce 声牵在一起，译不添琴体尺寸。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "usccb-genesis4-jubal-466"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-466-encore-duel-04",
+      "lemma": "Congregational singing.",
+      "kind": "structure",
+      "text": "短句可像舞台标令，唱者是会众，随即进入混语韵段。译保独立停顿。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-466-encore-duel-05",
+      "lemma": "Rota rota ran the pagoda",
+      "kind": "allusion",
+      "text": "Rota rota 与开塔声连缀。Gordon 连《San Toy》的 Rhoda and Her Pagoda，1899 年谱著录可核曲名。正文留罗塔两声，歌目候选入注。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "gordon-iii2-466-encore-duel",
+        "jhu-rhoda-pagoda-466"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-466-encore-duel-06",
+      "lemma": "con dio in capo ed il diavolo in coda.",
+      "kind": "wordplay",
+      "text": "意大利语写神居头、魔鬼居尾。capo／coda 又能让乐段头尾入耳，中文用「在头／在尾」，不改成庙殿座次。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "gordon-iii2-466-encore-duel"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-466-encore-duel-07",
+      "lemma": "Many a diva devoucha saw her Dauber Dan at the priesty pagoda Rota ran.",
+      "kind": "wordplay",
+      "text": "diva、Dauber、Dan 连 D 声，devoucha 兼虔敬与异语女子音，priesty 写教士也近 pricey。Gordon 提 Dapper Dan 联想。译留女伶、涂抹丹及罗塔开塔，所指仍待考。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "gordon-iii2-466-encore-duel"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-466-encore-duel-08",
+      "lemma": "He's so sedulous to singe always if prumpted, the mirthprovoker!",
+      "kind": "wordplay",
+      "text": "singe 是焦灼，贴 sing；prumpted 又近 prompted。「唱焦」保两义，条件仍是有人提词；2010 栏在 devoucha 与尾叹有异文。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "gordon-iii2-466-encore-duel"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-466-encore-duel-09",
+      "lemma": "Grunt unto us, I pray, your foreboden article in our own deas dockandoilish",
+      "kind": "wordplay",
+      "text": "grunt 是低哼，foreboden 可近预兆与禁止。dockandoilish 兼码头、都柏林口音，也让道别那杯酒入耳，可对读 462.07。底本 deas，2010 栏 dear；译保自家亲腔。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "gordon-iii2-466-encore-duel",
+        "teanglann-deoch-dorais-462"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-466-encore-duel-10",
+      "lemma": "the death of Nelson with coloraturas!",
+      "kind": "allusion",
+      "text": "档案有 John Braham 同名曲，也记后人编曲。Gordon 连《尤利西斯》街唱，coloraturas 是花腔发声，正文无性别名词。译作花腔引曲。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "bl-braham-nelson-466",
+        "gordon-iii2-466-encore-duel"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-466-encore-duel-11",
+      "lemma": "Coraio, fra! And I'll string second to harmanize.",
+      "kind": "wordplay",
+      "text": "Coraio 可听意大利语鼓气，fra 似弟兄简称；string second 接弦和第二声部。harmanize 近 harmonize，也带 man／兄弟联想。2010 栏 seconds、hermanise 另列。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-466-encore-duel-12",
+      "lemma": "My loaf and pottage neaheaheahear Rochelle.",
+      "kind": "sound",
+      "text": "loaf、pottage 是面包与羹；near 反复延音，中间可听 hear。正文递进写挨近，Rochelle 暂保音，地点及称呼仍待考。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii2-466-encore-duel-13",
+      "lemma": "dumpsey diddely dumpsey die, fiddeley fa.",
+      "kind": "sound",
+      "text": "无实词衬腔保两次 dumpsey，末声让 fiddle 入耳。Gordon 对读前卷歌谣。译音不整合成旋律描述。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "gordon-iii2-466-encore-duel"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-466-encore-duel-14",
+      "lemma": "Diavoloh! Or come on, schoolcolours, and we'll scrap, rug and mat",
+      "kind": "wordplay",
+      "text": "Diavoloh 回接合唱的魔鬼；schoolcolours 似校色也挨 scholars。rug、mat 留两种垫物，scrap 保扭打；译不补固定校队条纹。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "gordon-iii2-466-encore-duel"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-466-encore-duel-15",
+      "lemma": "as chummy as two bashed spuds.",
+      "kind": "wordplay",
+      "text": "挨揍、捣土豆与亲近同在。chummy 让对抗骤转为结伴；译保两个与被打过的口感。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "gordon-iii2-466-encore-duel"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-466-encore-duel-16",
+      "lemma": "Bitrial bay holmgang or betrayal buy jury.",
+      "kind": "wordplay",
+      "text": "bay／buy 互映，Bitrial 和 betrayal 对读。hólmgang 是按规矩相斗的名词，可接小洲；buy jury 可读收买陪审。译保持两条有声的选择。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "cleasby-holmgang-466",
+        "gordon-iii2-466-encore-duel"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-466-encore-duel-17",
+      "lemma": "Attaboy! Fee gate has Heenan hoity, mind uncle Hare?",
+      "kind": "allusion",
+      "text": "Heenan 与 1860 年约翰·赫南拳赛姓名相合，藏画题明对手 Sayers。Gordon 由段内围场语言提出联想。Hare 保名，不硬指同一人，fee gate 仍是门口收钱。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "si-heenan-sayers-466",
+        "gordon-iii2-466-encore-duel"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-466-encore-duel-18",
+      "lemma": "What, sir? Poss, myster? Acheve! Thou, thou! What say ye?",
+      "kind": "sound",
+      "text": "问答突接，Gordon 听出过检或关口口令。Acheve 近成功；2010 栏作 Achieve，并改 Thou 重复的标点。译保两问、汝汝及向众人发问。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462",
+        "gordon-iii2-466-encore-duel"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-466-encore-duel-19",
+      "lemma": "Taurus periculosus, morbus pedeiculosus.",
+      "kind": "wordplay",
+      "text": "并列拟诊断语，前项是危险公牛，后项带虱病及脚形声。2010 栏作 pediculosus，底本留额外 e。译「脚虱病症」，下接拉丁祷词。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2b-l39qb-461",
+        "jjda-iii2b-qb10-462"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iii2-469-01": [
