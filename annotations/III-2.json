@@ -16023,9 +16023,12 @@
       "id": "fw-iii2-465-01-n04",
       "lemma": "Siparioramoci",
       "kind": "wordplay",
-      "text": "此呼喊在辞别前，字形可使人想到意大利语幕帘及分离。旧注所给完整译义待词典或研究证据，正文只作落幕试译。",
+      "text": "Treccani 载 sipario 可作舞台幕帘，也可单喊以催落幕。小说加长尾声，译「落幕喽」，未把尾声指定为完整意大利语句。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "treccani-sipario-468"
       ],
       "certainty": "uncertain"
     },
@@ -16033,9 +16036,13 @@
       "id": "fw-iii2-465-01-n05",
       "lemma": "nikrokosmikon",
       "kind": "wordplay",
-      "text": "可试听微型宇宙的变体，原句说它须 come to mike。黑人与镍币的旧注联系未证，撤回，不据此限定正文。",
+      "text": "nikrokosmikon 近小宇宙，come to mike 可让它走到话筒前。Gordon 另以《辛白林》悼歌反复的 must … come to dust 对读；麦克是否也作人名待考，译不添孕育情节。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "gordon-iii2-468-curtain",
+        "folger-cymbeline-dust-468"
       ],
       "certainty": "uncertain"
     },
@@ -16043,9 +16050,12 @@
       "id": "fw-iii2-465-01-n06",
       "lemma": "Tempos fidgets",
       "kind": "allusion",
-      "text": "可听 tempus fugit，又把末尾写成 fidgets。译文以时间躁动保留玩笑；拉丁格言见证尚未另查。",
+      "text": "维吉尔《农事诗》3.284 写时光飞逝。小说 Tempos 又可带速度节拍，fidgets 让时间坐立不安。译「时光飞蹿」，保飞逝与跳动。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "perseus-vergil-tempus-468"
       ],
       "certainty": "uncertain"
     },
@@ -17894,6 +17904,277 @@
         "gordon-iii2-468-gesture"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "iii2-468-curtain-01",
+      "lemma": "Echo, read ending!",
+      "kind": "structure",
+      "text": "读结尾的命令先落在回声身上，紧接幕帘口令。译保两声急令。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-468-curtain-02",
+      "lemma": "the stress of their sunder enlivening, ay clasp, deciduously",
+      "kind": "syntax",
+      "text": "分开与扣合挤在一句；stress 兼压力与重音，deciduously 可听落叶。底本 ay，2010 栏作 at。译从「分开」推出「扣」，保语气音，不添归根。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii2-468-curtain-03",
+      "lemma": "my positively last at any stage!",
+      "kind": "wordplay",
+      "text": "stage 既可说进程阶段，也承幕帘作舞台。positively 强调绝对最后，后文却马上继续一段，译保自称压轴的口气。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "gordon-iii2-468-curtain"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-468-curtain-04",
+      "lemma": "I hate to look at alarms",
+      "kind": "wordplay",
+      "text": "下句 watchcraft 带表，alarms 可读响闹的表，亦有惊惧。Gordon 另听法语 larmes 泪声。中文版取闹表，法语旁声留注。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "gordon-iii2-468-curtain"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-468-curtain-05",
+      "lemma": "however they put on my watchcraft",
+      "kind": "wordplay",
+      "text": "put on 可指戴表、拨表或施加，watchcraft 改 witchcraft。译留戴与钟表巫术，以便后文女巫回响。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "gordon-iii2-468-curtain"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-468-curtain-06",
+      "lemma": "I hereby hear by ear from by seeless socks",
+      "kind": "sound",
+      "text": "hereby／hear／by ear 叠响，袜子无眼却传信。底本重复 by，2010 栏后一个作 my。译保无眼与亲耳，仍有所失声。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-468-curtain-07",
+      "lemma": "'tis time to be up and ambling.",
+      "kind": "syntax",
+      "text": "up and ambling 指起身缓步，开头无主语的 must now close 仍由独白人承接。译用踱走，和下一句急溜相抵。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-468-curtain-08",
+      "lemma": "Mymiddle toe's mitching, so mizzle I must else 'twill sarve me out.",
+      "kind": "sound",
+      "text": "Mymiddle 连写，mitching 近 itching，Gordon 另听逃课；mizzle 给它接上溜走声。sarve me out 的后果未明，采用口语「收拾我」。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "gordon-iii2-468-curtain"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-468-curtain-09",
+      "lemma": "Gulp a bulper at parting and the moore the melodest!",
+      "kind": "sound",
+      "text": "gulp／bulper 带咕咚吞啜，也可听打嗝；moore 与 melodest 连多、调，保辞别饮声。饮料种类未写明。底本感叹号，初印转录作句号。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-468-curtain-10",
+      "lemma": "Farewell but whenever, as Tisdall told Toole.",
+      "kind": "syntax",
+      "text": "Farewell 后忽接 whenever，告别时间又松开。Tisdall／told／Toole 有齿音成串；保两个人名，具体身份待考。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii2-468-curtain-11",
+      "lemma": "Let flee me fiacckles",
+      "kind": "wordplay",
+      "text": "flee 让动作有飞走声。Gordon 对读爱尔兰语 fiacla（齿，fiacail 的复数），可接前文失落的臼齿。译作飞牙，未指定火炬。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "gordon-iii2-468-curtain",
+        "teanglann-fiacail-468"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-468-curtain-12",
+      "lemma": "the grand old manoark",
+      "kind": "wordplay",
+      "text": "manoark 可听人、方舟以及一位有威仪的老者。Gordon 提 Mark 候选，后有放飞声。译保人名似的声形与方舟，未写老船长定说。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "gordon-iii2-468-curtain"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii2-468-curtain-13",
+      "lemma": "stormcrested crowcock and undulant hair, hoodies tway!",
+      "kind": "sound",
+      "text": "crest 兼鸡冠、浪峰；crowcock 倒装鸡鸣，undulant 让发如波。tway 与两重相应，译保鸡冠、涌发与兜帽。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "gordon-iii2-468-curtain"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-468-curtain-14",
+      "lemma": "I am as mew let freer, beneath me corthage, bound.",
+      "kind": "wordplay",
+      "text": "mew 有禁闭、鸟笼层，corthage 可听 Carthage 与 corset。bound 同时能指束缚、趋赴。译并列束身与迦太基，末尾两动词互扯。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "gordon-iii2-468-curtain"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-468-curtain-15",
+      "lemma": "bawling beersgrace at sorepaws",
+      "kind": "wordplay",
+      "text": "Gordon 听 bawling／bowling、sorepaws／southpaws 与板球手 W. G. Grace。MCC 资料核人物；正文保吼声、啤酒、姓氏与痛爪，未添一场实有赛事。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "gordon-iii2-468-curtain",
+        "mcc-grace-lords-468"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-468-curtain-16",
+      "lemma": "Andrew Clays was sharing sawdust with Daniel's old collie.",
+      "kind": "allusion",
+      "text": "Andrew Clays 可听 Androcles。格利乌斯 5.14 写治狮爪和分食。锯末、丹尼尔与柯利犬须另辨，Gordon 另猜政治漫画，暂不写入正文。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "gordon-iii2-468-curtain",
+        "gellius-androclus-468"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-468-curtain-17",
+      "lemma": "This shack's not big enough for me now.",
+      "kind": "syntax",
+      "text": "只说棚屋如今容不下说话者。是否暗指酒桶，依周围酒声可猜，译留棚。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "gordon-iii2-468-curtain"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-468-curtain-18",
+      "lemma": "I'm dreaming of ye, azores.",
+      "kind": "wordplay",
+      "text": "azores 可指亚速尔群岛，也可听 azure 蔚蓝。正文「亚速蓝」兼保音与色，未添距离。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "gordon-iii2-468-curtain"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-468-curtain-19",
+      "lemma": "a chorines, there's the witch on the heath, sistra!",
+      "kind": "allusion",
+      "text": "chorines 呼舞台歌队，sistra 呼姊妹。荒原女巫可对读《麦克白》1.1 的相会地点。译保突然转向女巫的喊话。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "gordon-iii2-468-curtain",
+        "folger-macbeth-heath-468"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii2-468-curtain-20",
+      "lemma": "'Bansheeba peeling hourihaared",
+      "kind": "wordplay",
+      "text": "Gordon 分听 Banshee、Bathsheba 及 houri／hoary。译用班希芭与仙女白发，peeling 暂作褪衣，兼容哀声读法。底本句首有撇号，2010 栏删。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "gordon-iii2-468-curtain"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii2-468-curtain-21",
+      "lemma": "while her Orcotron is hoaring",
+      "kind": "sound",
+      "text": "Orcotron 的人物或怪声层未定，先保音译。hoaring 在页末，下一稿段 469.01 接 ho.。中文以破折号牵下段「嚯」，既存回声又不把它当招呼。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii2c-l39qc-468",
+        "jjda-iii2c-qc10-468",
+        "gordon-iii2-468-curtain"
+      ],
+      "certainty": "uncertain"
     }
   ],
   "fw-iii2-469-01": [
