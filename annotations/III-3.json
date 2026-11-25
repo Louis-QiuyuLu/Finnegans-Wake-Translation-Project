@@ -4236,6 +4236,308 @@
         "gordon-iii3-482-ear"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "iii3-483-counterpoint-01",
+      "lemma": "South I see.",
+      "kind": "structure",
+      "text": "接上一位所说正南。底本 South 后不断，语序把方位摆句首。译先念向南，再接看见。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-482-483"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-483-counterpoint-02",
+      "lemma": "You're up-in-Leal-Ulster and I'm-free-Down-in-Easia",
+      "kind": "wordplay",
+      "text": "up、Down 对摆，Ulster 为阿尔斯特，Down 亦可听郡名，Easia 有东方又邻 easy。译用上在、下在与自在鳞次并响。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-482-483"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-483-counterpoint-03",
+      "lemma": "He is cured by faith who is sick of fate.",
+      "kind": "sound",
+      "text": "信仰与命数、治愈与病相对。faith／fate 近声，译缩成「谁病在命，信便医谁」。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-482-483"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-483-counterpoint-04",
+      "lemma": "The prouts who will invent a writing there ultimately",
+      "kind": "wordplay",
+      "text": "prouts 拟词可听 proud、priest 或人名，未定所指。本句最终发明书写，下句回最初。中文先取学究声。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-482-483"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii3-483-counterpoint-05",
+      "lemma": "the poeta, still more learned, who discovered the raiding there originally",
+      "kind": "wordplay",
+      "text": "仍是那位诗人，先后分别发现劫掠与发明书写。raiding 邻 reading、writing，中文保发现及劫掠，近声留注。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-482-483"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-483-counterpoint-06",
+      "lemma": "the point of eschatology our book of kills reaches",
+      "kind": "allusion",
+      "text": "末世论要点又是对位所追逐的点。kills 与 Kells 音近，三一学院藏书可核《凯尔经》四福音书；正文保杀戮词面。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-482-483",
+        "tcd-book-kells-482"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-483-counterpoint-07",
+      "lemma": "in soandso many counterpoint words",
+      "kind": "structure",
+      "text": "soandso 暂作数目含混的「这许多」，point 又在 counterpoint 里响。译保要点和对位。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-482-483"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-483-counterpoint-08",
+      "lemma": "What can't be coded can be decorded",
+      "kind": "wordplay",
+      "text": "否定只在前项。decorded 邻 decoded、cord，译并解码与解绳。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-482-483"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-483-counterpoint-09",
+      "lemma": "if an ear aye sieze what no eye ere grieved for",
+      "kind": "sound",
+      "text": "耳、常、眼、曾互靠，sieze 为颠拼。意义先听久捉、眼未曾哀惜，保条件并保听看相对。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-482-483"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-483-counterpoint-10",
+      "lemma": "occasioning cause causing effects and affects occasionally recausing altereffects",
+      "kind": "structure",
+      "text": "反复 cause 和 occasion。效果、情感先并列，再催生别样效果。中文「效应／情应」「因出异效」落复声，跨页不断。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-482-483"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-483-counterpoint-11",
+      "lemma": "I will let me take it upon myself to suggest to twist the penman's tale posterwise",
+      "kind": "wordplay",
+      "text": "自荐语一截截重来。posterwise 可听向后，也接前面 Posthorn 的邮声，正文用后头倒拧。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-482-483"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-483-counterpoint-12",
+      "lemma": "The gist is the gist of Shaum but the hand is the hand of Sameas.",
+      "kind": "allusion",
+      "text": "大意和手笔各重复一次，Shaum 与 Sameas 保名形差异。可对读《创世记》27:22 所辨声音与手；此处改成文意和书写。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-482-483",
+        "usccb-genesis-hands-483"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-483-counterpoint-13",
+      "lemma": "Shan-Shim-Schung.",
+      "kind": "sound",
+      "text": "三声首尾相近，中文留山、希姆、雄三拍。版本转录连字符间距可异，采用底本三联。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-482-483"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-483-counterpoint-14",
+      "lemma": "There is a strong suspicion on counterfeit Kevin and we all remember ye in childhood's reverye",
+      "kind": "syntax",
+      "text": "嫌疑强而未判。假冒可关书写身份或凯文本人，童年遐梦仍是集体记忆的口气。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-482-483"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii3-483-counterpoint-15",
+      "lemma": "'Tis the bells of scandal that gave tune to grumble",
+      "kind": "sound",
+      "text": "丑闻像钟敲调，随后便有人跟着嘀咕。保钟声牵动人声。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-482-483"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-483-counterpoint-16",
+      "lemma": "preach to the two turkies and dipdip all the dindians",
+      "kind": "wordplay",
+      "text": "turkies 可听土耳其人与火鸡，dindians 贴印度人和法语 dindon「火鸡」。dipdip 保反复浸洗与洗礼。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-482-483"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-483-counterpoint-17",
+      "lemma": "this master the abbey",
+      "kind": "wordplay",
+      "text": "master 贴修院头人，语法有意挤压。译作修院老爷，不补历史身份。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-482-483"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-483-counterpoint-18",
+      "lemma": "give gold tidings to all that are in the bonze age",
+      "kind": "wordplay",
+      "text": "gold 像 good 的福音好讯，bonze age 邻 Bronze Age 兼东方僧。译以金讯、铜僧互响。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-482-483"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-483-counterpoint-19",
+      "lemma": "of anteproresurrectionism to entrust their easter neappearance",
+      "kind": "wordplay",
+      "text": "前缀挤着复活，后句 neappearance 可听新容及不露面。2010 栏换 uppearance，正文并写新、不露面，保怪意。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-482-483"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii3-483-counterpoint-20",
+      "lemma": "Borsaiolini's house of hatcraft",
+      "kind": "culture",
+      "text": "帽匠坊拟名邻 Borsalino；馆藏可核真实品牌。中文留多音节，不把店名擅校成品牌。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-482-483",
+        "borsalino-museum-hats-471"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-483-counterpoint-21",
+      "lemma": "He is our sent on the firm.",
+      "kind": "wordplay",
+      "text": "sent 兼被派者，近 saint，firm 是商行。正文保商行圣使。2010 栏把另一种写法移到较前位置。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-482-483"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-483-counterpoint-22",
+      "lemma": "after fourpriest redmass or are you in your post?",
+      "kind": "wordplay",
+      "text": "四位司祭与红弥撒接宗教场面，post 又可听岗和邮，译在岗位而保前文邮号回响。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-482-483"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-483-counterpoint-23",
+      "lemma": "Tell me andat sans dismay. Leap, pard!",
+      "kind": "sound",
+      "text": "andat 可听 and that，sans 插法语。Leap 与 pard 分喊仍近 leopard，下一句 Fierappel 可继续豹声。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-482-483"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iii3-484-01": [
