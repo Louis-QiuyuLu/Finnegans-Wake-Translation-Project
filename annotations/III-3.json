@@ -3880,6 +3880,362 @@
         "gordon-iii3-481-482"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "iii3-482-ear-01",
+      "lemma": "Breeze softly. Aures are aureas.",
+      "kind": "allusion",
+      "text": "breeze 似轻吹，拉丁语 aures 是耳，aureas 带金色。《变形记》第十一卷两段分叙点金与驴耳，后一段芦苇迎风泄密；Gordon 以三层合读。正文保风、耳与金。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-482-ear",
+        "ovid-midas-ears-482"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-482-ear-02",
+      "lemma": "Hau's his naun?",
+      "kind": "sound",
+      "text": "问名又歪拼，译短而口语，接下面四声珀斯。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-482-ear"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-482-ear-03",
+      "lemma": "Me das has or oreils.",
+      "kind": "wordplay",
+      "text": "Me das 接上文 my das，又可听 Midas；oreils 挨法语 oreilles「耳」和 O’Reilly 姓。译「奥赖耳」，把人名层拧进耳，不另添耳朵大小。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-482-ear",
+        "ovid-midas-ears-482"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-482-ear-04",
+      "lemma": "Piercey, piercey, piercey, piercey!",
+      "kind": "sound",
+      "text": "四次同音可听刺透，也像珀斯之名。后一喊 Pursyriley 显出歌谣旧名，正文保重复和人名回声。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-482-ear"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-482-ear-05",
+      "lemma": "White eyeluscious and muddyhorsebroth!",
+      "kind": "wordplay",
+      "text": "白眼、馋眼之声接泥马汤。爱欲或馋相留在 eyeluscious 形近层；逐字保底本 and，2010 栏插入 no hears 并另起泥马汤感叹。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-482-ear"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-482-ear-06",
+      "lemma": "Pig Pursyriley!",
+      "kind": "sound",
+      "text": "猪喝名又将 Persse O’Reilly 喊成 Pursyriley。译让珀西赖利接四声珀斯。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-482-ear"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-482-ear-07",
+      "lemma": "where do we get off, chiseller?",
+      "kind": "wordplay",
+      "text": "问在哪下车，接下一句停站拟词。chiseller 可听凿刻者、骗子，也可作都柏林称孩子的口语。译「小娃凿子」保两声。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-482-ear"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-482-ear-08",
+      "lemma": "Haltstille, Lucas and Dublinn!",
+      "kind": "wordplay",
+      "text": "可读站稳，也近德语 Haltestelle「车站」。Lucas 又牵 Luke／Lucan，Dublinn 留都柏林；Gordon 参蒸汽电车路线。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-482-ear"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-482-ear-09",
+      "lemma": "Vulva! Vulva! Vulva! Vulva!",
+      "kind": "sound",
+      "text": "四呼逐个保留。承上一句突停，接下一句认声。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-482-ear"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-482-ear-10",
+      "lemma": "Macdougal, Atlantic City, or his onagrass that is, chuam and coughan!",
+      "kind": "wordplay",
+      "text": "人名、城名与野驴挤在一起。onagrass 可拆野驴和草面，chuam／coughan 作嚼草与咳嗽，另可听爱尔兰地名；正文留动作。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-482-ear"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii3-482-ear-11",
+      "lemma": "from your stavrotides, Jong of Maho",
+      "kind": "wordplay",
+      "text": "stavrotides 可听十字纹石，Jong 可听 John 或约恩近声，Maho 参 Mayo。译「梅霍的约恩」，地名档案只证候选现实郡名。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-482-ear",
+        "logainm-mayo-482"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii3-482-ear-12",
+      "lemma": "the weslarias round your yokohahat",
+      "kind": "wordplay",
+      "text": "weslarias 近紫藤 wisteria，yokohahat 又叠 Yokohama 与 hat。译横滨帽与紫藤，帽材未定。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-482-ear"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-482-ear-13",
+      "lemma": "O'mulanchonry plucher",
+      "kind": "wordplay",
+      "text": "拟姓可听 melancholy 一类忧郁声；Gordon 转引 plucher 的喘咳读，邻句咳驴可相照。译未指护身符。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-482-ear"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii3-482-ear-14",
+      "lemma": "the worst curst of Ireland, Glwlwd of the Mghtwg Grwpp",
+      "kind": "sound",
+      "text": "worst、curst 近押。后一串拟威尔士形只作拟名处理，不凭书写指定人物或语言。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-482-ear"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii3-482-ear-15",
+      "lemma": "Johnny my donkeyschott",
+      "kind": "allusion",
+      "text": "驴贴 Don Quixote 之名，译「驴吉诃德」。塞万提斯处桑丘自比驴，供驴声背景；正文不替乔尼指定骑士身份。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-482-ear",
+        "cervantes-quijote-donkey-482"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-482-ear-16",
+      "lemma": "Number four, fix up your spreadeagle and pull your weight!",
+      "kind": "wordplay",
+      "text": "点四号，先摆展翅鹰姿，再叫他出本分力。pull 可听拉桨，回响后文 stroke oar。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-482-ear"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-482-ear-17",
+      "lemma": "Hooshin hom to our regional's hin and the gander of Hayden.",
+      "kind": "sound",
+      "text": "Hooshin 带驱赶和嘘声，hin 作母鸡，后并公鹅。regional’s 或牵地区电台的前文听音路。2010 栏此处改句号为逗号。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-482-ear"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-482-ear-18",
+      "lemma": "a young stepschuler of psychical chirography",
+      "kind": "wordplay",
+      "text": "小门生研究通灵笔迹，chirography 手写义显出手。step 又可能牵学习阶段或继属，未拘一种关系。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-482-ear"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-482-ear-19",
+      "lemma": "the name of Keven, or (let outers pray) Evan Vaughan",
+      "kind": "wordplay",
+      "text": "Keven 与 Evan 首尾呼应，夹面向外人的祈祷插语。2010 栏正作 Kevin；可参圣凯文而不坐实。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-482-ear",
+        "heritage-ireland-glendalough"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-482-ear-20",
+      "lemma": "of his Posthorn in the High Street",
+      "kind": "culture",
+      "text": "邮号兼邮政吹号与店号，保高街和他的店的所属。Gordon 联肖恩邮差与凯文分身。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-482-ear"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-482-ear-21",
+      "lemma": "shooing a Guiney gagag, Poulepinter",
+      "kind": "sound",
+      "text": "赶鸡动作与嘎嘎声保留。Poulepinter 可听 poule 及 pintade，取拟名并珍珠鸡意，接 110 页母鸡掘信。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-482-ear"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-482-ear-22",
+      "lemma": "that found the dogumen number one",
+      "kind": "syntax",
+      "text": "found 紧接禽鸟名，也可让人误接前面的男子。中文先随就近线保禽鸟翻出；dogumen 听 document 及 dog，加上编号。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-482-ear"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii3-482-ear-23",
+      "lemma": "an illegible downfumbed by an unelgible?",
+      "kind": "wordplay",
+      "text": "两端 illegible／unelgible 押，夹拇指与笨拙摸按。译成字与材的成对句，不把误读写成撕毁。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-482-ear"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-482-ear-24",
+      "lemma": "Sometimes he would keep silent for a few minutes as if in prayer",
+      "kind": "syntax",
+      "text": "时有静几分钟，好像祈祷，叙事保非定论口气。接下句抱额、想事，再转谁都不理。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-482-ear"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-482-ear-25",
+      "lemma": "or crying stinking fish",
+      "kind": "wordplay",
+      "text": "可听有人叫卖臭鱼，也可用 idiom 自贬货品或叫坏。正文随叫喊声落句，未另加卖鱼人。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-482-ear"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii3-482-ear-26",
+      "lemma": "stroke oar nor your quick handles",
+      "kind": "wordplay",
+      "text": "领桨者与快把手可属同一划船语场，handles 亦可听秉柄。保两项拒绝。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-482-ear"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-482-ear-27",
+      "lemma": "too farfar a cock of the north there, Matty Armagh, and your due south so.",
+      "kind": "structure",
+      "text": "北叠太远，末尾转正南；桨手方向和朝向可以相反，留下一句应声。底本 farfar，2010 栏 farfast。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-482-ear"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iii3-484-01": [
