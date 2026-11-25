@@ -5358,6 +5358,242 @@
         "walker-adagia-1672-484"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-crest-priest",
+      "lemma": "Sagart can self laud nilobstant",
+      "kind": "syntax",
+      "text": "爱尔兰语 sagart 即神父。nilobstant 带「无碍」语气，也近天主教审查用语 nihil obstat；2010 年本作 nilobstat。断句仍保留自颂与无碍两拍。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "teanglann-sagart-485"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-crest-coat",
+      "lemma": "Lowman Catlick's patrician morning coat of arms",
+      "kind": "wordplay",
+      "text": "morning coat 是晨礼服，coat of arms 是纹章，同一个 coat 担两义。「下民」与「贵族」同句相冲，Catlick 又摹 Catholic 的口音。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-485-opening"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-crest-crest",
+      "lemma": "High tripenniferry cresta and caudal mottams",
+      "kind": "allusion",
+      "text": "威尔士亲王徽章有三羽与冠，冠下缎带载铭。tripenniferry 又近每份三便士，小钱声冲淡王气。caudal 指尾部，译「尾铭」。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-485-opening",
+        "royal-feathers-485"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-crest-motto",
+      "lemma": "Itch dean",
+      "kind": "allusion",
+      "text": "英国王室所列三羽徽铭作 Ich Dien，意为「我侍奉」。Joyce 拆作 Itch dean，搀痒与教职声。译「痒铎」，借首字贯串下文反唇相讥。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-485-opening",
+        "royal-feathers-485"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-crest-render",
+      "lemma": "Gaspey, Otto and Sauer, he renders",
+      "kind": "syntax",
+      "text": "Gaspey 与后文 gaspy 呼应，Sauer 有德语「酸」义，也可同 Sawyer 联听。底本列三个名字后仍接单数 he，译文保三名和单数错接。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-485-opening"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-484-01-crest-echo",
+      "lemma": "echo stay so!",
+      "kind": "wordplay",
+      "text": "echo 贴着回声也近 ego；Gordon 读出「我这么说」的复声，后接 Egoname。2010 年本作 Eeho stay so。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-485-opening"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-crest-body",
+      "lemma": "Addressing eat or not eat body Yours am",
+      "kind": "syntax",
+      "text": "吃或不吃与 body 相连，也可牵动圣餐。末尾用信札 Yours 的口吻说归属，不能补成食与不食两物都属收信人。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-485-opening"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-crest-name",
+      "lemma": "first praisonal Egoname",
+      "kind": "wordplay",
+      "text": "praisonal 让 personal 沾上 praise，Egoname 与前句 echo 相接。「颂名」留赞颂声，并保自称。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-485-opening"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-crest-bog",
+      "lemma": "Yod heard boissboissy in Moy Bog's domesday",
+      "kind": "allusion",
+      "text": "domesday 可同时听作末日与英国《末日审判书》；英国国家档案馆记原册源于 1086 年调查。Moy Bog 与 boissboissy 各保拟地名及叠声，具体地方仍待核。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "tna-domesday-485"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-484-01-crest-farewell",
+      "lemma": "Hastan the vista! Or in alleman: Suck at!",
+      "kind": "sound",
+      "text": "首呼近西语告别 Hasta la vista，alleman 指向德语。Suck at 既像生硬外语翻法，又给下一声 Suck it 留口实。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-485-opening"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-crest-retort",
+      "lemma": "Suck it yourself, sugarstick",
+      "kind": "sound",
+      "text": "起句拿前声吸字倒戳回去。sugarstick 一面骂人，一面把吸吮落在糖棍上。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-485-opening"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-crest-toes",
+      "lemma": "Misha, Yid think whose was asking to luckat",
+      "kind": "wordplay",
+      "text": "Misha 保呼名。Yid think 可听作 you’d think，拼形 Yid 也有贬称史，正文只留套话声。luckat 近 look at，并接上页以来的错听；2010 年本拆作 luck at。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-crest-taste",
+      "lemma": "gaspy, hot and sour",
+      "kind": "wordplay",
+      "text": "gaspy 接前句 Gaspey，带喘气声。hot 与 sour 依次入译，sour 又扣 Sauer。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-485-opening"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-crest-fish",
+      "lemma": "Ichthyan!",
+      "kind": "allusion",
+      "text": "接 Itch dean 的起音，又可闻希腊语鱼词 ichthys 及基督鱼号。译「痒鱼徒」，保问答之间的回声。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-485-opening"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-crest-hurl",
+      "lemma": "Hegvat tosser",
+      "kind": "wordplay",
+      "text": "2010 年本作 Hegoat’s tosser。底本仅按 Hegvat 拟声；tosser 有投掷者义，语境也近骂语。没有大网。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-484-01-crest-plebs",
+      "lemma": "Gags be plebsed!",
+      "kind": "sound",
+      "text": "喊声拆歪 God be praised 或 God be blessed，搀 gag（堵嘴）与 plebs（平民）。也顶回前声 praisegad。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-485-opening"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-crest-letters",
+      "lemma": "his voyous and her consinnantes",
+      "kind": "wordplay",
+      "text": "voyou 是法语流氓，也近 voyelles（元音）；consinnantes 可听辅音，又带同意与罪声。2010 年本把前词改 voyeurs。中文留元辅相错与人物语气。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-485-opening"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-484-01-crest-roses",
+      "lemma": "Thugg, Dirke and Hacker with Rose Lankester and Blanche Yorke",
+      "kind": "allusion",
+      "text": "前三名兼听打手、短刃与劈砍；后两名带红白花色及兰开斯特、约克两家名。正文保人名排场，家世讽刺仍属解释。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-485-opening"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-crest-languages",
+      "lemma": "speachin d'anglas landadge or are you sprakin sea Djoytsch",
+      "kind": "sound",
+      "text": "前半把英语说得像异语，后半从 sprechen Sie Deutsch 一路歪读。译「施普拉肯德约奇」留讥仿声。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-485-opening"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-crest-remain",
+      "lemma": "where to go is knowing remain?",
+      "kind": "syntax",
+      "text": "方向疑问挨着留下，句法悬而未合；后面 Knowing remain? 短声又问，正文保持重复。",
+      "source_ids": [
+        "jjda-iii3a-1939-474"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-crest-come",
+      "lemma": "Come back, baddy wrily, to Bullydamestough! Cum him, buddy rowly, with me",
+      "kind": "sound",
+      "text": "baddy／buddy、wrily／rowly、Come／Cum 各转一声。Bullydamestough 保拟名；2010 年本作 rawly，译文沿底本留滚动声。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-485-opening"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iii3-489-01": [
