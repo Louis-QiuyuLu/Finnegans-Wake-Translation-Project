@@ -7318,9 +7318,11 @@
       "id": "fw-iii3-489-01-n03",
       "lemma": "Gates of Gold",
       "kind": "allusion",
-      "text": "本段同时写金门、Osirises、开口与Nu-Men，暂按冥界及重生语境读。是否对应《亡灵书》某处，须另查；不标已核篇章。",
+      "text": "Gordon 据 McHugh 对读摩尔歌首两行。摩尔写失信儿郎出卖爱尔兰，此处换成不褪色的太阳。berayed 可闻出卖与放光，译「照负」；Eivin 保拟名，Gates of Gold 保金门。",
       "source_ids": [
-        "joyce-fp"
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-493-close",
+        "moore-let-erin-393"
       ],
       "certainty": "proposal"
     },
@@ -7328,9 +7330,11 @@
       "id": "fw-iii3-489-01-n04",
       "lemma": "Irise, Osirises",
       "kind": "wordplay",
-      "text": "待核联想：复合埃及冥神奥西里斯（Osiris）、爱尔兰人（Irish）与升起复活（Arise），在降神招魂中召唤四散残躯重新崛起。本轮仅核见证本文字，外部史实、词源及确切所指尚未核证。",
+      "text": "Irise 近 arise 也近 Irish。底本连写 Osirises，2010 分作 O sirises。译留「升起」与「爱尔」声影。Navarrete Franco 将本句与下文开口同读。",
       "source_ids": [
-        "joyce-fp"
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "navarrete-franco-egypt-493"
       ],
       "certainty": "uncertain"
     },
@@ -7338,9 +7342,11 @@
       "id": "fw-iii3-489-01-n05",
       "lemma": "Nu-Men",
       "kind": "wordplay",
-      "text": "本项目听作new men、numen等声音联想，亦可能牵出水神名号。本轮只核见证本文字，不断言某神执掌往生航道。",
+      "text": "总管、总父、屋舍与海各留一层。Gordon 在 Nu-Men 兼听埃及努神与 Noman，回扣本页 Outis；中文留拟名，也可听 new men 或 numen，各层尚可并读。",
       "source_ids": [
-        "joyce-fp"
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-493-close",
+        "navarrete-franco-egypt-493"
       ],
       "certainty": "proposal"
     },
@@ -7348,9 +7354,11 @@
       "id": "fw-iii3-489-01-n06",
       "lemma": "Outis",
       "kind": "allusion",
-      "text": "待核联想：希腊语“无人”（Outis），荷马《奥德赛》中奥德修斯在独眼巨人洞窟中自称的化名，暗指乔伊斯笔下隐匿匿名的叙述者。本轮仅核见证本文字，外部史实、词源及确切所指尚未核证。",
+      "text": "《奥德赛》9.366 中奥德修斯自称 Outis，Murray 英译 Noman。Gordon 在 thruth 又听见 truth 与 cloth，兼联割喉。译「无人」裁「真衫」，接量尺和披衣；此处「无人」确指谁仍存疑。",
       "source_ids": [
-        "joyce-fp"
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-493-close",
+        "odyssey-9-murray-493"
       ],
       "certainty": "uncertain"
     },
@@ -9282,6 +9290,178 @@
       "lemma": "It wham. But whim I can't whumember.",
       "kind": "wordplay",
       "text": "wham 有砰声，又承 was，whim 近 whom，whumember 近 remember。答者失记的是人，不必落实为动手打人。",
+      "source_ids": [
+        "jjda-iii3a-1939-474"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-489-01-493-fantasy",
+      "lemma": "Fantasy! funtasy on fantasy, amnaes fintasies!",
+      "kind": "wordplay",
+      "text": "fantasy 多次变调，funtasy 又近 fun；amnaes 可闻失忆，也如 Gordon 所读近拉丁语 omnes（众、全）。四次复唱以「幻」贯串。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-493-close"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-489-01-493-moon",
+      "lemma": "nihil nuder under the clothing moon",
+      "kind": "wordplay",
+      "text": "可对读《传道书》1:9「日下无新事」句型。太阳换成披衣之月，新声转裸，接前段光身装束。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "usccb-ecclesiastes-1-449",
+        "gordon-iii3-493-close"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-489-01-493-ota",
+      "lemma": "Ota, weewahrwificle of Torquells",
+      "kind": "wordplay",
+      "text": "weewahrwificle 有 wee 与 wife 声影，合成小小妻。奥塔、托克尔斯保拟名。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-493-close"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-489-01-493-woolsark",
+      "lemma": "bumpsed her dumpsydiddle down in her woolsark",
+      "kind": "wordplay",
+      "text": "苏格兰语 sark 指贴身衫，男女均可穿；Gordon 联到彭斯 cutty sark。译「羊毛衫」，用「扑墩」传连读闷响。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-493-close",
+        "dsl-dost-sark-493"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-489-01-493-finery",
+      "lemma": "their bombossities of feudal fiertey, fanned, flounced and frangipanned",
+      "kind": "wordplay",
+      "text": "bombossities 近 bombast 与 pomposity。Gordon 以 finery 释 fiertey；三组 f 词跟扇、褶、香相连。fiertey 也可听法语骄傲。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-493-close"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-489-01-493-yardstick",
+      "lemma": "the massstab whereby Ephialtes has exceeded is the measure, simplex mendaciis",
+      "kind": "wordplay",
+      "text": "massstab 近德语 Maßstab，尺度。保厄菲阿尔忒斯越尺；simplex mendaciis 可闻单纯与谎言，兼带拉丁声调。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-493-close"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-489-01-493-ark",
+      "lemma": "Arkaway now!",
+      "kind": "wordplay",
+      "text": "ark 贴 away。译作催促离去，兼保方舟；船的实指未定。",
+      "source_ids": [
+        "jjda-iii3a-1939-474"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-489-01-493-ayes",
+      "lemma": "Yerds and nudes say ayes and noes! Vide! Vide!",
+      "kind": "wordplay",
+      "text": "保码数、裸身、肯否与两声催看。Gordon 另辨 nudes 回接 nuder，ayes／noes 近 eyes／nose。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-493-close"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-489-01-493-mouth",
+      "lemma": "Be thy mouth given unto thee!",
+      "kind": "wordplay",
+      "text": "Budge 英译《阿尼纸草书》第21章求获嘴以便说话，第23章写开口。Navarrete Franco 以开口仪式解释此句；本句改作第二人称。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "budge-ani-mouth-heart-493",
+        "navarrete-franco-egypt-493"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-489-01-493-pont",
+      "lemma": "lack a link of luck to poise a pont of perfect, peace",
+      "kind": "wordplay",
+      "text": "一环好运之后，四词叠 p 音。pont 为桥；Navarrete Franco 对读 385.04–05。译存缺环与架桥。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "navarrete-franco-egypt-493"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-489-01-493-vignette",
+      "lemma": "On the vignetto is a ragingoos",
+      "kind": "wordplay",
+      "text": "vignetto 指小插图。ragingoos 可听 raging、goose；Gordon 谈下一页天空时又听见虹。中文叠三层，仍属拟读。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-493-close"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-489-01-493-postern",
+      "lemma": "Fly as the hawk, cry as the corncrake, Ani Latch of the postern is thy name; shout!",
+      "kind": "wordplay",
+      "text": "Gordon 将鹰联到荷鲁斯。Budge 第77章可对读变鹰飞翔，阿尼之名另见称心段。整句与后门闩尚未查到逐字葬文。Navarrete Franco 转录作 worncrake，底本保 corncrake。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-493-close",
+        "budge-ani-mouth-heart-493",
+        "navarrete-franco-egypt-493"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-489-01-493-heart",
+      "lemma": "My heart, my mother! My heart, my coming forth of darkness!",
+      "kind": "wordplay",
+      "text": "Budge 第30B章称心辞把心、母与生成并列。乔伊斯写从黑暗出来，承上文「喊」。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-493-close",
+        "budge-ani-mouth-heart-493",
+        "navarrete-franco-egypt-493"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-489-01-493-coolun",
+      "lemma": "They know not my heart, O coolun dearast!",
+      "kind": "wordplay",
+      "text": "Gordon 听作哭灵声，并对读《尤利西斯》〈喀耳刻〉呼号。译「哭伦」留音与哭声，未落实为某位情人。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-493-close"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-489-01-493-surpraise",
+      "lemma": "Mon gloomerie! Mon glamourie! What a surpraise, dear Mr Preacher,",
+      "kind": "wordplay",
+      "text": "法语口吻夹 gloomy 与 glamour，surpraise 又牵 surprise 与 praise。逗号跨页。",
       "source_ids": [
         "jjda-iii3a-1939-474"
       ],
