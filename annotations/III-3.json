@@ -4889,9 +4889,11 @@
       "id": "fw-iii3-484-01-n03",
       "lemma": "Negoist Cabler",
       "kind": "wordplay",
-      "text": "待核联想：融汇利己主义者（egoist）、否定者（negoist）与跨海海底电报发报员（cabler），指代远方流亡的谢姆。本轮仅核见证本文字，外部史实、词源及确切所指尚未核证。",
+      "text": "Negoist 可听否词与 egoist，Cabler 接缆、电讯发报。译「否我缆手」。后句自称兄弟，又说最好不提名；未据拟名定作谢姆。",
       "source_ids": [
-        "joyce-fp"
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-488-closing",
+        "columbia-ulysses-proteus-488"
       ],
       "certainty": "uncertain"
     },
@@ -4899,31 +4901,37 @@
       "id": "fw-iii3-484-01-n04",
       "lemma": "Hullo Eve Cenograph",
       "kind": "wordplay",
-      "text": "待核联想：复合万圣节前夕（All Hallows' Eve）、你好夏娃（Hullo Eve）与衣冠冢/空碑文（cenotaph/cenograph），暗扣招魂电讯。本轮仅核见证本文字，外部史实、词源及确切所指尚未核证。",
+      "text": "Hullo、Eve 可合听为招呼夏娃。Cenograph 近 cenotaph（空冢纪念碑）和传写，译「空碑报」。Gordon 联读《尤利西斯·普罗透斯》中斯蒂芬把脐带想成缆线、要求接通伊甸村。后句 Allso’s 另近万灵节。",
       "source_ids": [
-        "joyce-fp"
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-488-closing",
+        "columbia-ulysses-proteus-488",
+        "usccb-all-souls-488"
       ],
-      "certainty": "uncertain"
+      "certainty": "proposal"
     },
     {
       "id": "fw-iii3-484-01-n05",
       "lemma": "swiltersland",
       "kind": "wordplay",
-      "text": "待核联想：复合瑞士（Switzerland）与大汗淋漓（swelter），指涉十九与二十世纪欧洲肺结核病患前往阿尔卑斯山疗养院之宿命。本轮仅核见证本文字，外部史实、词源及确切所指尚未核证。",
+      "text": "拟名可并闻 Switzerland 与 swelter（闷热、汗出）。下文只说为了肺而去。译「汗瑞士地」，不预写病名或捏定疗养所。",
       "source_ids": [
-        "joyce-fp"
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-488-closing"
       ],
-      "certainty": "uncertain"
+      "certainty": "proposal"
     },
     {
       "id": "fw-iii3-484-01-n06",
       "lemma": "Graw McGree",
       "kind": "allusion",
-      "text": "待核联想：爱尔兰盖尔语短语Grá mo chroí（我心中的至爱），此处用作痛惜爱国志士与流亡手足的热忱呼唤。本轮仅核见证本文字，外部史实、词源及确切所指尚未核证。",
+      "text": "Ó Dónaill 词典在 grá 下实载 grá mo chroí，意为心头挚爱。拟词似以麦姓声收尾，接 The heart 与 our；正文译「咱心头爱」。",
       "source_ids": [
-        "joyce-fp"
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-488-closing",
+        "teanglann-gra-488"
       ],
-      "certainty": "uncertain"
+      "certainty": "proposal"
     },
     {
       "id": "fw-iii3-484-01-defence-01",
@@ -7050,6 +7058,234 @@
       "source_ids": [
         "jjda-iii3a-1939-474",
         "gordon-iii3-488-opening"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-wire-oyez",
+      "lemma": "Oyessoyess!",
+      "kind": "sound",
+      "text": "可读两个 yes，也近庭上司仪叠喊 Oyez。Faded Page 作 Oyessoyess，JJDA 初印转录作 Oessoyess，2010 年版与底本同拼。拉开两个应答与请听之声。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-488-closing"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-wire-dream",
+      "lemma": "never dramped of prebeing a postman",
+      "kind": "wordplay",
+      "text": "dramped 近 dreamed，又可听行脚声。prebeing 指先前曾是或前生，中文保先后，不把这句改成预测未来职业。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-488-closing"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-wire-ost",
+      "lemma": "in ostralian someplace, mults deeply belubdead",
+      "kind": "wordplay",
+      "text": "ostralian 可闻 Australia、Austria 及德语东向 ost。belubdead 把 beloved 和 dead 连起来，译「深爱死了」。2010 年本移拟词到逐出教堂句后，底本按原序。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-488-closing"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-484-01-wire-boy",
+      "lemma": "my allaboy brother",
+      "kind": "sound",
+      "text": "allaboy 近称赞口令 attaboy，连着 brother。译「好儿郎兄弟」，未写同父母。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-488-closing"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-wire-skipgod",
+      "lemma": "whom 'tis better ne'er to name, my said brother, the skipgod",
+      "kind": "wordplay",
+      "text": "名字已提却说最好不提。skipgod 可听逃跳或 scapegoat（替罪羊），译「跳神羊」。said 后有 sad late 起声。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-488-closing"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-484-01-wire-behind",
+      "lemma": "expulled for looking at churches from behind",
+      "kind": "syntax",
+      "text": "只说从背后看教堂便遭逐。Gordon 想到后殿，正文保方位，不添偷窥、驱逐出境或处罚细节。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-488-closing"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-wire-souls",
+      "lemma": "in prose and worse every Allso's night",
+      "kind": "allusion",
+      "text": "worse 可近 verse，中文留散文和更差的文。Allso’s 近 All Souls；教历将诸圣节列于十一月一日、追思亡者列于二日。此处取「万灵夜」，保夜间追思的节期声。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-488-closing",
+        "usccb-all-souls-488"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-wire-brazil",
+      "lemma": "High Brazil Brandan's Deferred",
+      "kind": "allusion",
+      "text": "High Brazil 可听爱尔兰西方的传说岛 Hy-Brasil，Brandan 接布伦丹航海。Deferred 保缓发件语气；旧地图和航海传说只供对读。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "loc-hy-brasil-442",
+        "dcc-navigatio-442"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-wire-erse",
+      "lemma": "midden Erse clare language",
+      "kind": "wordplay",
+      "text": "Erse 是旧称，兼可带粗声；midden 有堆之义，clare 可听 Clare 或 clear。译文保堆、克莱尔与清音，未定成标准方言。",
+      "source_ids": [
+        "jjda-iii3a-1939-474"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-484-01-wire-digits",
+      "lemma": "Noughtnoughtnought nein. Assass",
+      "kind": "sound",
+      "text": "三个零连说，nein 在德语为否，也贴 nine 的声音。译「奈因」，让否声与数声并存。Assass 可拆两个 ass，也有刺客词首声，正文保叠驴。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-488-closing"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-484-01-wire-paths",
+      "lemma": "Dublire, per Neuropaths",
+      "kind": "wordplay",
+      "text": "Dublire 近 Dublin 又带 ire；2010 年本改 Dubbire。Neuropaths 可同时听神经病者和神经路径，per 保经由。译文取传讯路径。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-488-closing"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-wire-punk",
+      "lemma": "Starving today plays punk opening tomorrow two plays punk wire splosh how two plays punk Cabler",
+      "kind": "sound",
+      "text": "同句三次 punk，连前句共四声，Gordon 读作电报句隔，亦听投币。opening 与 plays 共带开演义，wire splosh 又转线报水声。译文保原有次序和串压。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-488-closing"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-wire-alby",
+      "lemma": "poor Alby Sobrinos, Geoff, you blighter",
+      "kind": "wordplay",
+      "text": "Alby 回响 488.16 的 alibi。Geoff 紧接斥呼，正文保名串与呼语可拆的句势，不据此判定听者。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-488-closing"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-484-01-wire-patch",
+      "lemma": "the necessary white patch on his rear",
+      "kind": "syntax",
+      "text": "按后部白斑辨认。Gordon 联想到示怯的白羽；正文留白斑，亦不把它移到衣襟。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-488-closing"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-484-01-wire-late",
+      "lemma": "after his lungs, my sad late brother",
+      "kind": "sound",
+      "text": "after his lungs 留求肺一层。sad late 与前文 my said brother 相响，late 也存亡人及离场之意；下一段仍有生死未定的声音。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-488-closing"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-484-01-wire-colonial",
+      "lemma": "coglionial expancian",
+      "kind": "wordplay",
+      "text": "可闻 colonial expansion，又可听意大利语的性器官俗语。译「殖裔扩张」，保殖拓与繁殖；不另补一段生育史。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-488-closing"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-wire-toast",
+      "lemma": "small halemerry, a bottle of the best",
+      "kind": "wordplay",
+      "text": "halemerry 近 Hail Mary，又有 ale、merry 酒兴。最好一瓶照译，未定具体酒种。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-488-closing"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-wire-capeler",
+      "lemma": "wellmet Capeler, united Irishmen, what though preferring the stranger",
+      "kind": "allusion",
+      "text": "wellmet 欢迎相逢，Capeler 留拟名。united Irishmen 可谓爱尔兰人团结，也让人想及联合爱尔兰人协会。爱尔兰国家档案馆记其 1791 年成立。后接偏爱异乡人，保语气反转。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-488-closing",
+        "nai-united-irishmen-488"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-wire-list",
+      "lemma": "the coughs and the itches and the minnies and the ratties the opulose and bilgenses",
+      "kind": "sound",
+      "text": "咳与痒后接拟名复数，opulose 近富足，bilgenses 可听舱底水及人群称呼，未定同一门类。译文保各词顺序，无须将全串并成骂语。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-484-01-wire-patriot",
+      "lemma": "for of his was the patriots mistaken",
+      "kind": "syntax",
+      "text": "句法拗折，his 的所指仍开放。译为爱国人对他看错；与下一页有人断定死讯、有人还等相接。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-488-closing"
       ],
       "certainty": "proposal"
     }
