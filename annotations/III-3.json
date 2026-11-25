@@ -2519,7 +2519,7 @@
       "id": "iii3-479-hunt-20",
       "lemma": "you invocate austers for the trailing of vixens",
       "kind": "wordplay",
-      "text": "austers 可牵南风 Auster，vixens 表母狐。译保召风追猎，接下句遣鸟绕泻湖。",
+      "text": "austers 可牵南风 Auster。Gordon 又听作牡蛎 oysters，回接 479.06。正文叠留「南风牡蛎」，保召唤后追猎母狐，接下句遣鸟绕泻湖。",
       "source_ids": [
         "joyce-fp",
         "jjda-iii3a-1939-474",
@@ -2538,6 +2538,323 @@
         "jjda-iii3a-1939-474",
         "jjda-iii3a-compare-474",
         "gordon-iii3-479-hunt"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-480-ship-01",
+      "lemma": "my larned friend rather previously, a moment since",
+      "kind": "sound",
+      "text": "larned 曲写 learned；反复说先前、方才，模拟审席追问的拖腔，保两个时间短语。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-479-480"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-480-ship-02",
+      "lemma": "about this mound or barrow",
+      "kind": "structure",
+      "text": "丘与冢并列，回接477.36回答的史前土丘。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-479-480"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-480-ship-03",
+      "lemma": "ere there was this plagueburrow",
+      "kind": "wordplay",
+      "text": "plagueburrow 贴瘟疫与土穴，和 barrow 邻形，先保「瘟疫冢」。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-479-480"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-480-ship-04",
+      "lemma": "a burialbattell, the boat of millions of years",
+      "kind": "allusion",
+      "text": "葬与战叠到舟上。奥塞贝格确有墓冢船葬，供北欧联想。millions 也回应478.05。正文作数百万年的舟，不给停泊或考古年代。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-479-480",
+        "uio-oseberg-479"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-480-ship-05",
+      "lemma": "her jackstaff jerking at her pennyladders",
+      "kind": "wordplay",
+      "text": "jackstaff 是艏旗杆，jerking 写抽扯。pennyladders 扭写梯名，2010 栏 jennyladders。译保便士及梯，不指定实际装置。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-479-480"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii3-480-ship-06",
+      "lemma": "sizing a fair sail, knowest thout the kind?",
+      "kind": "sound",
+      "text": "张帆随即问船型，knowest 与 thout 带仿古、错拼口音。韦伯斯特随后像接进词典课。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-479-480"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii3-480-ship-07",
+      "lemma": "The Pourquoi Pas, bound for Weissduwasland",
+      "kind": "allusion",
+      "text": "船名法语「为何不可」。博物馆史料核夏尔科同名船海难。Weissduwasland 可听德语 Weißt du was 加 land，译拟邦名，别处实航跟拟地分开。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-479-480",
+        "charcot-museum-pourquoi-479"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-480-ship-08",
+      "lemma": "that fourmaster barquentine, Webster says",
+      "kind": "translation",
+      "text": "四桅数目依底本。barquentine 后置韦伯斯特，呈词典口吻。中文用横纵帆船，专名不当作已查证的海难见证者。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-479-480"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-480-ship-09",
+      "lemma": "our ship that ne're returned",
+      "kind": "allusion",
+      "text": "乐谱目录记 Henry C. Work 的同名曲。可听歌题，也承同名探险船终航。原文 ne’re，2010 栏 ne’er。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-479-480",
+        "levy-work-never-returned-479",
+        "charcot-museum-pourquoi-479"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-480-ship-10",
+      "lemma": "The Frenchman, I say, was an orangeboat. He is a boat.",
+      "kind": "wordplay",
+      "text": "法国人与船相叠，橘子船接橘园。was 与 is 连置，船未写满载甜橙。夏尔科早期 Le Français 可另参，正文留法国佬。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-479-480"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-480-ship-11",
+      "lemma": "You see him. The both how you see is they!",
+      "kind": "syntax",
+      "text": "单数他转复数他们，both 又把两者挤在一起。译留突兀的「俩」，不替原文补全所指。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-479-480"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-480-ship-12",
+      "lemma": "Draken af Danemork!",
+      "kind": "wordplay",
+      "text": "拟斯堪的纳维亚语形带丹麦名和龙声。Gordon 另听 Drake 姓，中文让德拉肯和龙挨在一处。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-479-480"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-480-ship-13",
+      "lemma": "Sacked it or ate it? What!",
+      "kind": "sound",
+      "text": "动词分作洗劫和吃，What 在底本带叹号，2010 栏问号。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-479-480"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-480-ship-14",
+      "lemma": "Hennu! Spake ab laut!",
+      "kind": "wordplay",
+      "text": "前声似呼鸡，后句给大声说话的命令，也可听德语 Ablaut 元音交替。译把元音声放进喝令。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-479-480"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-480-ship-15",
+      "lemma": "Couch, cortege, ringbarrow, dungcairn.",
+      "kind": "structure",
+      "text": "卧榻、送葬队、环冢、粪堆由生及葬排成四拍。cairn 层宜保石堆。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-479-480"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-480-ship-16",
+      "lemma": "Beseek the runes and see the longurn!",
+      "kind": "wordplay",
+      "text": "找符文，见长瓮。runes 邻 ruins，longurn 又缩长与瓮，落在墓室语境。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-479-480"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-480-ship-17",
+      "lemma": "Allmaun away when you hear the ganghorn.",
+      "kind": "sound",
+      "text": "一声号招开行。Allmaun 近 all men，也可听法语 allemand，中文保集体催促。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-479-480"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii3-480-ship-18",
+      "lemma": "Nautsen. Ess Ess. O ess. Warum night!",
+      "kind": "wordplay",
+      "text": "Nautsen 可听航海与南森。字母按底本 S、S、O、S 发音，既像呼救又错位。Warum night 可听德语 Warum nicht「为什么不」及英文夜，回响前面船名。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-479-480"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-480-ship-19",
+      "lemma": "Conning two lay payees. Norsker.",
+      "kind": "wordplay",
+      "text": "conning 可作操船或熟知；two lay payees 音近法语 tous les pays，译兼认诸国。Norsker 暂音译，保挪威近声。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-479-480"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii3-480-ship-20",
+      "lemma": "Her raven flag was out, the slaver.",
+      "kind": "allusion",
+      "text": "船既挂鸦旗也是贩奴船。Gordon 参黑帆与特里斯坦故事，正文保鸦旗，旗帜渊源仍开着。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-479-480"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-480-ship-21",
+      "lemma": "I trow pon good, jordan's scaper, good's barnet and trustyman.",
+      "kind": "allusion",
+      "text": "古体相信句与造物主、子、可信者的排比，Gordon 参《使徒信经》。正文保善／神并声及约旦，不直接替换成规范经文。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-479-480"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-480-ship-22",
+      "lemma": "Crouch low, you pigeons three!",
+      "kind": "sound",
+      "text": "三鸽低蹲，数字明列。下一句另招姑娘和狼犬。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-479-480"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-480-ship-23",
+      "lemma": "call that girl with the tan tress awn!",
+      "kind": "wordplay",
+      "text": "tan、tress 写栗色发绺。其音也可能接人物名，底本保怪尾 awn，正文先保栗辫叫召。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-479-480"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii3-480-ship-24",
+      "lemma": "Call Wolfhound! Wolf of the sea. Folchu! Folchu!",
+      "kind": "sound",
+      "text": "先唤猎狼犬、海狼，再两声 Folchu。爱尔兰语 faolchú 可指野犬或狼，声又回接弗卢特；下一句 folklore 才承这声。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-479-480",
+        "teanglann-faolchu-480"
       ],
       "certainty": "proposal"
     }
