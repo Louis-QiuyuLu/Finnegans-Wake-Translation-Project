@@ -2198,19 +2198,27 @@
       "id": "fw-iii3-479-01-n01",
       "lemma": "Tear-nan-Ogre",
       "kind": "allusion",
-      "text": "待核联想：爱尔兰凯尔特神话中的青春之乡（Tír na nÓg），双关眼泪（tear）与食人魔（ogre），代指梅奥郡荒凉乡野。本轮仅核见证本文字，外部史实、词源及确切所指尚未核证。",
+      "text": "Tear-nan-Ogre 近 Tír na nÓg「青春乡」。Dúchas 有奥辛身在青春乡而念归的地方传本。字面又可听 tear 的泪与 ogre 的怪物，译「泪魔青春乡」，不据此锁定梅奥某处。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-479-hunt",
+        "duchas-oisin-youth-479"
       ],
-      "certainty": "uncertain"
+      "certainty": "proposal"
     },
     {
       "id": "fw-iii3-479-01-n02",
       "lemma": "Polldoody",
       "kind": "culture",
-      "text": "原文把claire oysters、Polldoody与County Conway连写。正文依此保留生蚝、地名与县名；不借此证明现实行政归属或生蚝品质。",
+      "text": "克莱尔地方馆的旧地志记 Pouldoody 以牡蛎闻名。正文留 Polldoody 与拟郡名 County Conway，地方记录只证候选地名和物产。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-479-hunt",
+        "clare-pouldoody-479"
       ],
       "certainty": "proposal"
     },
@@ -2218,11 +2226,15 @@
       "id": "fw-iii3-479-01-n03",
       "lemma": "wolves of Fochlut",
       "kind": "allusion",
-      "text": "待核联想：圣帕特里克《忏悔录》记载其在异象中听闻爱尔兰西方福克鲁特森林（Wood of Fochlut）呼唤其还乡传教，谐音恶狼群落。本轮仅核见证本文字，外部史实、词源及确切所指尚未核证。",
+      "text": "接 478.34 拟写的弗卢特林，此番 Fochlut 前把 woods 换成 wolves。《自白》第23节记梦闻 Voclut 林旁呼声，编者未定地点。译保狼与拟地名的更换。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-479-hunt",
+        "ria-confessio-baptism-388"
       ],
-      "certainty": "uncertain"
+      "certainty": "proposal"
     },
     {
       "id": "fw-iii3-479-01-n04",
@@ -2253,6 +2265,281 @@
         "joyce-fp"
       ],
       "certainty": "uncertain"
+    },
+    {
+      "id": "iii3-479-hunt-01",
+      "lemma": "overthere on the fourth day at my grandmother's place",
+      "kind": "syntax",
+      "text": "地点承上页呼应，第四天仍用数目。Gordon 提不同起算日，正文不定星期。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-479-hunt"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-479-hunt-02",
+      "lemma": "my little grey home in the west",
+      "kind": "allusion",
+      "text": "表层是西边小灰家；可参歌名 My Little Grey Home in the West。暂保直译，未核本句所借歌谱。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-479-hunt"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii3-479-hunt-03",
+      "lemma": "the long dog gave tongue",
+      "kind": "wordplay",
+      "text": "give tongue 写猎犬开声，tongue 也接旁人的多舌。long dog 暂保长身，不指定犬种。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-479-hunt"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-479-hunt-04",
+      "lemma": "coursing the marches and they straining at the leash",
+      "kind": "syntax",
+      "text": "coursing 牵猎犬追奔，marches 可指边界地。译界地与牵绳，旧译湿地和缰绳改掉。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-479-hunt"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-479-hunt-05",
+      "lemma": "Tortoiseshell for a guineagould!",
+      "kind": "wordplay",
+      "text": "玳瑁壳与畿尼金并列成叫价或赌语。Gordon 提另一处赔率句和 Guinea Gold 品牌候选，正文不把它指定成买狗。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-479-hunt"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii3-479-hunt-06",
+      "lemma": "Burb! Burb! Burb! Follow me up Tucurlugh!",
+      "kind": "sound",
+      "text": "三声照数保留，以「卜噜」兼犬吠和喉音。Tucurlugh 音译，和下一答 Turcafiera 对照。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-479-hunt"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-479-hunt-07",
+      "lemma": "the claire oysters",
+      "kind": "wordplay",
+      "text": "claire 与 Clare 音形相邻。克莱尔旧地志可核邻近 Pouldoody 的牡蛎，具体产地或法语义层仍作候选。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-479-hunt",
+        "clare-pouldoody-479"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-479-hunt-08",
+      "lemma": "the zoedone of the zephyros",
+      "kind": "wordplay",
+      "text": "1881 年广告可见 Zoedone 饮料名，zephyros 又唤西风。另有 ozone 近形读，译将品牌气泡放进西风。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-479-hunt",
+        "paperspast-zoedone-479"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-479-hunt-09",
+      "lemma": "strolling and strolling",
+      "kind": "sound",
+      "text": "重复保步子，译「走啊走」。2010 栏在后一动作前添 and。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-479-hunt"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-479-hunt-10",
+      "lemma": "dragoman, Meads Marvel, thass withumpronouceable tail",
+      "kind": "wordplay",
+      "text": "dragoman 作通事，thass 可挤出 the ass；名 Meads Marvel 近地名 Meath。2010 栏改作 Meath’s marvel 且另修不可发音一词。中文留通事、驴、尾巴。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-479-hunt"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-479-hunt-11",
+      "lemma": "keeps the Anchor on the Mountain",
+      "kind": "culture",
+      "text": "keeps 与定冠词称名同现，先读开店和店号。Gordon 参照锚形店名，未指认实际店址。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-479-hunt"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-479-hunt-12",
+      "lemma": "Jasper of the Tuns, Pat Whateveryournameis?",
+      "kind": "wordplay",
+      "text": "tun 明有大酒桶义，也延续酒馆声。Pat 紧接称名混乱，译保改口，不另指定人物。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-479-hunt"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-479-hunt-13",
+      "lemma": "Dood and I dood.",
+      "kind": "sound",
+      "text": "回应认不认得，dood 重复先译确认。d 音的停顿还留在底本。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-479-hunt"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-479-hunt-14",
+      "lemma": "By Whydoyoucallme? Do not flingamejig to the twolves!",
+      "kind": "wordplay",
+      "text": "起誓介词接一整个追问名字。flingamejig 兼甩掷和轻跳，twolves 内见 two／wolves，2010 栏只作 wolves。译留双狼。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-479-hunt"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-479-hunt-15",
+      "lemma": "Turcafiera amd that's a good wan right enough! Wooluvs no less!",
+      "kind": "sound",
+      "text": "Turcafiera 或错接 Tucurlugh，Wooluvs 拖狼声，wan 改 one 音。原句不写其怒，正文保怪地名与狼呜。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-479-hunt"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii3-479-hunt-16",
+      "lemma": "foreshorten the bloss on your bleather",
+      "kind": "wordplay",
+      "text": "foreshorten 可缩短或透视缩形，邻海岸话题也可听 foreshore。bloss、bleather 间有浮花与絮话声，译保收短和岸边线索。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-479-hunt"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii3-479-hunt-17",
+      "lemma": "Encroachement spells erosion.",
+      "kind": "syntax",
+      "text": "侵占引出侵蚀，短断言把话从追猎转到岸地。异拼 Encroachement 留原文。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-479-hunt"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-479-hunt-18",
+      "lemma": "Dunlin and turnstone augur us where, how and when",
+      "kind": "wordplay",
+      "text": "保黑腹滨鹬和翻石鹬，再依原次序问哪儿、怎么、何时。鸟占承近处群鸟和下句鸬鹚。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-479-hunt"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-479-hunt-19",
+      "lemma": "burial of carcass, fuselage of dump and committal of noisance",
+      "kind": "wordplay",
+      "text": "三个处置名目拧出尸骸、废堆、秽害。fuselage 还含机身，noisance 将噪声揉进 nuisance，译层取处置，声音留注。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-479-hunt"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii3-479-hunt-20",
+      "lemma": "you invocate austers for the trailing of vixens",
+      "kind": "wordplay",
+      "text": "austers 可牵南风 Auster，vixens 表母狐。译保召风追猎，接下句遣鸟绕泻湖。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-479-hunt"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-479-hunt-21",
+      "lemma": "send a cormorant around this blue lagoon. Tell me now this.",
+      "kind": "structure",
+      "text": "先派鸬鹚绕蓝泻湖，再用一句转回追问。后一问从 You told my 起续核。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-479-hunt"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iii3-484-01": [
