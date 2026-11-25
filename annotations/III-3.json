@@ -6565,6 +6565,216 @@
         "gordon-iii3-487-question"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-return-craythur",
+      "lemma": "is that the way with you, you craythur",
+      "kind": "sound",
+      "text": "craythur 拗写 creature，既呼对方又把这人拉回受造者语境。中文不添「可怜虫」的贬义定论。",
+      "source_ids": [
+        "jjda-iii3a-1939-474"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-return-wear",
+      "lemma": "In the becoming was the weared, wontnat",
+      "kind": "allusion",
+      "text": "becoming 续答辞末句，又可指衣服得体。Gordon 把句型与《约翰福音》1.1 对听；weared 换入衣着声，wontnat 又近 want not。2010 年本改拼、换标点。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-487-return",
+        "usccb-john-1-word-487"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-484-01-return-hood",
+      "lemma": "Hood maketh not frere",
+      "kind": "allusion",
+      "text": "frere 近 friar，句式是兜帽不足以使人成为修士的谚语腔。衔接试衣及下一答开口所称 monk。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-487-return"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-return-voice",
+      "lemma": "The voice is the voice of jokeup",
+      "kind": "allusion",
+      "text": "《创世记》27:22 以撒认出雅各声音，手却像以扫。jokeup 把 Jacob 和笑谑声粘在一起，译「戏雅各」，与前面的试衣、名分呼应。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-487-return",
+        "usccb-genesis-27-342"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-return-roma",
+      "lemma": "imitation Roma now or Amor now",
+      "kind": "wordplay",
+      "text": "Roma 与 Amor 的字母反向排列。一个可指罗马，另一个可指爱及拟神名。涉罗姆人称谓亦有读法；这里先保倒读，不判身份。底本此句收句号。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-487-return"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-484-01-return-empathy",
+      "lemma": "You have all our empathies",
+      "kind": "syntax",
+      "text": "共情句在底本接罗马／爱，2010 年本移到 becoming 句前。正文留底本位置和复数感，不把盘问当作真安慰。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-return-trick",
+      "lemma": "Mr Trickpat",
+      "kind": "wordplay",
+      "text": "Trickpat 明有 trick；Gordon 又联想骗父的雅各与 pater。正文用「诡」保双关，其人所指未定。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-487-return",
+        "usccb-genesis-27-342"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-484-01-return-mush",
+      "lemma": "aside from sings and mush, answering to my straight question",
+      "kind": "syntax",
+      "text": "先要求撇开歌唱和糊软话，再答直问。2010 年本作 pings，当前底本唱声照留。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-487-return"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-return-monk",
+      "lemma": "God save the monk",
+      "kind": "sound",
+      "text": "求神护佑修士，接上句 frere。句式另有 God save the King 一类祷祝节奏，正文不把修士换成君王。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-487-return"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-return-cross",
+      "lemma": "I won't mind this is, answering to your strict crossqueets",
+      "kind": "syntax",
+      "text": "this is 突然插进答辞，crossqueets 把交叉盘问说歪，反扣 straight。2010 年本在 mind 后加逗号，并改 crossquests。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-487-return"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-return-symmetry",
+      "lemma": "unethical for me now to answer as it would have been nonsensical for you then not to have asked",
+      "kind": "syntax",
+      "text": "两组条件逐项反转：我现在答／你先前不问，不合规矩／说不通。保第二项否定，勿误成两项都拒答。",
+      "source_ids": [
+        "jjda-iii3a-1939-474"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-return-going",
+      "lemma": "Same no can, home no will, gangin I am. Gangang is Mine and I will return",
+      "kind": "wordplay",
+      "text": "苏格兰语 gang 有走义，首句三拍保倒装，下一句叠走并说会回来。JJDA 比较页显示 2010 年本将两句移到马句后，并改 Gengang、mine；底本沿原位。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-487-return",
+        "dsl-gang-487"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-return-name",
+      "lemma": "Out of my name you call me, Leelander",
+      "kind": "syntax",
+      "text": "out of my name 可听叫偏了名号，也可照字说在名外。Leelander 暂保拟名，不用确定人名替换。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-487-return"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-484-01-return-shelter",
+      "lemma": "in my shelter you'll miss me",
+      "kind": "wordplay",
+      "text": "miss 可指找不着、错过，也能说想念；眼下谈掩蔽，正文先取找不着。2010 年本改 sheltar，Gordon 并闻 Shelta 语名。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-487-return"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-484-01-return-horse",
+      "lemma": "When Lapac walks backwords he's darkest horse in Capalisoot",
+      "kind": "wordplay",
+      "text": "Lapac 倒排作 capaL，靠近 Capalisoot 前段和爱尔兰语 capall（马）。backwords 融向后走与倒字，soot 又给马匹加烟炱色。2010 年本加 the。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-487-return",
+        "teanglann-capall-446"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-return-once",
+      "lemma": "You knew me once but you won't know me twice",
+      "kind": "structure",
+      "text": "once／twice 递进，时态由旧识转今后的认不出。「认出一回／认不出第二回」保复拍。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-487-return"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-return-latin",
+      "lemma": "simpliciter arduus, ars of the schoo",
+      "kind": "wordplay",
+      "text": "simpliciter 是单纯地、径直说，arduus 指难；ars 又近技艺或学术，schoo 保未收足的 school 音。下一问用 simplicissime 回击。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-487-return"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-return-free",
+      "lemma": "Freeday's child in loving and thieving",
+      "kind": "allusion",
+      "text": "Halliwell 所录童谣将爱与给予归星期五出生的孩子。此处 giving 改作 thieving，Freeday 又有休假声。译文保爱和偷，接下一声「我的孩子」。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-487-return",
+        "halliwell-friday-child-487"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iii3-489-01": [
