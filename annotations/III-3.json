@@ -5850,6 +5850,237 @@
         "dib-patrick-486"
       ],
       "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-484-01-jade-yoke",
+      "lemma": "Quadrigue my yoke",
+      "kind": "wordplay",
+      "text": "Quadrigue 可听四马并驾的 quadriga，随后 my yoke 把马具拉进答辞。英文印成独行，译文单列。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "getty-quadriga-486"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-jade-tryst",
+      "lemma": "Triple my tryst",
+      "kind": "sound",
+      "text": "以 triple 接四之后的三。tryst 通常指约会、幽会；下一句问话又拾起这个词。译「三叠」，让数目像动词一样推句。",
+      "source_ids": [
+        "jjda-iii3a-1939-474"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-jade-tandem",
+      "lemma": "Tandem my sire",
+      "kind": "wordplay",
+      "text": "tandem 的马车用法指一前一后套马；sire 可指父，也可指种马。和前两行同读，四、三、二倒数呼应前问 432。",
+      "source_ids": [
+        "jjda-iii3a-1939-474"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-jade-harp",
+      "lemma": "History as her is harped",
+      "kind": "sound",
+      "text": "History、her、harped 排开近声。harped 既可弹唱，也带反复说的口吻。用「她拨弦」保人称错位。",
+      "source_ids": [
+        "jjda-iii3a-1939-474"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-jade-toone",
+      "lemma": "Too the toone your owldfrow lied of",
+      "kind": "sound",
+      "text": "套 to the tune，toone 也可让人听成 two 与 one，接下一句滑元音。owldfrow 留老妇人口气，lied 同时可与德语 Lied（歌）联听。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-486-first"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-jade-tantris",
+      "lemma": "Tantris, hattrick, tryst and parting, by vowelglide",
+      "kind": "wordplay",
+      "text": "Tantris 可视作 Tristan 的换位拟名，约会和离别沿传奇声部回响。hattrick 接上一问 cawthrick，并带三击声；整句自点元音滑动。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-486-first"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-484-01-jade-dragoman",
+      "lemma": "thrilljoy mouths overtspeaking, O dragoman, hands understudium",
+      "kind": "wordplay",
+      "text": "mouths 对 hands，overtspeaking 对 understudium；显声与手底动作并行。dragoman 是通译，后词又近替补演员 understudy。2010 年本调整拟词、断句和撇号。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-486-first"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-jade-paddle",
+      "lemma": "Plunger words what paddle verbed",
+      "kind": "syntax",
+      "text": "plunger 与 paddle 可同听下水、划桨，verbed 把动词本身变成动词。中文保错接，避免改成判断句。",
+      "source_ids": [
+        "jjda-iii3a-1939-474"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-jade-jest",
+      "lemma": "Mere man's mime: God has jest",
+      "kind": "wordplay",
+      "text": "Faded Page 与 JJDA 初印转录同作 has，2010 年本改 is，前半也改句法。Gordon 联想到蒲柏《人论》第二书信第18行称人为世间的笑话兼谜；只作互文候选。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-486-first",
+        "pope-jest-486"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-484-01-jade-order",
+      "lemma": "The old order changeth and lasts like the first",
+      "kind": "allusion",
+      "text": "丁尼生《亚瑟王之逝》写旧秩序为新秩序让位，Joyce 留前半，后半转成延续如初，译文保变与延续同在。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "tennyson-order-486"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-jade-crack",
+      "lemma": "a chink in his conscience",
+      "kind": "wordplay",
+      "text": "良心的缝沿 chink 本义。上一页已有借此词骂人的声形；这里也能听见指华人的蔑称，正文只写裂缝。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-486-first"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-jade-jape",
+      "lemma": "every other woman has a jape in her mind",
+      "kind": "wordplay",
+      "text": "every other 指隔一个，和上句每第三个男人相对。jape 是戏弄，又有指日本人的蔑称近音，与 chink 并列。译文保戏语，两层混声入注。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-486-first"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-jade-pupil",
+      "lemma": "the little fellow in my eye",
+      "kind": "allusion",
+      "text": "瞳孔也映出小人形。邓恩《早安》写两人眼中互见对方，Gordon 用以旁证此处凝视的倒影；非直接引语。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-486-first",
+        "donne-good-morrow-486"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-484-01-jade-mandrake",
+      "lemma": "Minucius Mandrake",
+      "kind": "wordplay",
+      "text": "保留 Minucius 拟人名，Mandrake 落曼德拉草，根形与小人可以相照。英文无子嗣字样。",
+      "source_ids": [
+        "jjda-iii3a-1939-474"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-jade-sinology",
+      "lemma": "psychosinology, poor armer in slingslang",
+      "kind": "wordplay",
+      "text": "psycho 与 sinology 可并闻心术与汉学；armer 与 slingslang 又把手臂、吊带、俚语缠在一起。Gordon 提到旅顺旧称 Port Arthur 的听法，正文不定地名。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-486-first"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-484-01-jade-tuttu",
+      "lemma": "the lord of Tuttu",
+      "kind": "wordplay",
+      "text": "lord of 保称号。Gordon 听 Tuttu 近意大利语 tutti（一切／众人），本句无城字，正文保拟名。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-486-first"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-484-01-jade-square",
+      "lemma": "inital T square of burial jade",
+      "kind": "wordplay",
+      "text": "inital 可能是 initial 的拗写，2010 年本作 initial。T square 是丁字尺，burial jade 指葬用玉，在当前句中不指定矿物为翡翠。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-486-first"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-jade-temple",
+      "lemma": "upright to your temple a moment. Do you see anything, templar",
+      "kind": "sound",
+      "text": "尺竖贴太阳穴，temple 又可指庙宇，紧接 templar 与下一句大教堂。是否影射共济会仪式见 Gordon，正文未定。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-486-first"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-jade-cook",
+      "lemma": "blackfrinch pliestrycook",
+      "kind": "wordplay",
+      "text": "保含黑色与拟法语的词形，未说衣色。pliestrycook 可听 pastrycook 搀 plié，译出糕点与叠皮声，不把它当已知点心名称。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-486-first"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-484-01-jade-jelly",
+      "lemma": "a cathedral of lovejelly for his",
+      "kind": "syntax",
+      "text": "脑盘上托情冻教堂，for his 后原有点列，所给对象未说完。译文保「给他那……」，撤补写的爱侣。",
+      "source_ids": [
+        "jjda-iii3a-1939-474"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-jade-tiens",
+      "lemma": "Tiens, how he is like somebodies",
+      "kind": "wordplay",
+      "text": "Tiens 近法语「瞧」。somebodies 用复数，仍不指熟人，译「像好几个人」。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-486-first"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iii3-489-01": [
