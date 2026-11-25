@@ -13901,19 +13901,19 @@
   },
   {
     "id": "jjda-iii3a-1939-474",
-    "title": "James Joyce Digital Archive，III.3A 1939 年初印转录，474.01–475.23",
+    "title": "James Joyce Digital Archive，III.3A 1939 年初印转录，474.01–476.36",
     "url": "https://jjda.ie/f/flex/ra/l39ra.htm",
     "type": "primary",
     "accessed": "2026-11-20",
-    "use": "核开篇动作、拼写及三王到达。 续核登丘、七呼声、星体与教区。"
+    "use": "核开篇动作、拼写及三王到达。 续核登丘、七呼声、星体与教区。 续核人名、牵驴、巡庭与入睡。"
   },
   {
     "id": "jjda-iii3a-compare-474",
-    "title": "James Joyce Digital Archive，III.3A 1939／2010 比较，474.01–475.23",
+    "title": "James Joyce Digital Archive，III.3A 1939／2010 比较，474.01–476.36",
     "url": "https://jjda.ie/f/flex/ra/ra10.htm",
     "type": "primary",
     "accessed": "2026-11-20",
-    "use": "核 he、and／an、upinto 与括号呼声的版次差异。 续核登丘、七呼声、星体与教区。"
+    "use": "核 he、and／an、upinto 与括号呼声的版次差异。 续核登丘、七呼声、星体与教区。 续核人名、牵驴、巡庭与入睡。"
   },
   {
     "id": "gordon-iii3-474-opening",
@@ -13986,5 +13986,69 @@
     "type": "archive",
     "accessed": "2026-11-25",
     "use": "核星室法庭这一历史机构及议会对其管辖权的讨论。"
+  },
+  {
+    "id": "gordon-iii3-475-476",
+    "title": "John Gordon，III.3a 随文注，475.24–476.36",
+    "url": "https://johngordonfinnegan.weebly.com/book-iii/chapter-3-section-3",
+    "type": "commentary",
+    "accessed": "2026-11-25",
+    "use": "核追踪、驴、手势、巡庭、睡语及四人围床。"
+  },
+  {
+    "id": "teanglann-seanadoir-475",
+    "title": "Ó Dónaill 爱尔兰语词典，senator 反查",
+    "url": "https://www.teanglann.ie/en/fgb/senator",
+    "type": "primary",
+    "accessed": "2026-11-25",
+    "use": "核 seanadóir 为参议员。"
+  },
+  {
+    "id": "teanglann-seanoir-475",
+    "title": "Ó Dónaill 爱尔兰语词典，seanóir",
+    "url": "https://www.teanglann.ie/ga/fgb/sean%C3%B3ir",
+    "type": "primary",
+    "accessed": "2026-11-25",
+    "use": "核老人、长者及议员相关语义。"
+  },
+  {
+    "id": "cambridge-aniseed-475",
+    "title": "Cambridge Dictionary，aniseed",
+    "url": "https://dictionary.cambridge.org/us/dictionary/english/aniseed",
+    "type": "primary",
+    "accessed": "2026-11-25",
+    "use": "核为茴芹籽。"
+  },
+  {
+    "id": "iranica-bolbol-476",
+    "title": "Houshang Alam，Encyclopaedia Iranica，Bolbol i. The Bird",
+    "url": "https://www.iranicaonline.org/articles/bolbol-nightingale/i-the-bird/",
+    "type": "commentary",
+    "accessed": "2026-11-25",
+    "use": "核波斯文学夜莺义及名称所涉不止一种鸟。"
+  },
+  {
+    "id": "logainm-uisneach-476",
+    "title": "Logainm，Cónra／Conry 地名档案",
+    "url": "https://www.logainm.ie/ga/2456/sub/CN",
+    "type": "archive",
+    "accessed": "2026-11-25",
+    "use": "核西米斯郡 Cnoc Uisnigh／Ushnagh Hill。"
+  },
+  {
+    "id": "cambridge-perch-476",
+    "title": "Cambridge Dictionary，perch",
+    "url": "https://dictionary.cambridge.org/dictionary/english/perch",
+    "type": "primary",
+    "accessed": "2026-11-25",
+    "use": "核 16.5 英尺长度义，另有鱼、栖杆等同形义。"
+  },
+  {
+    "id": "loc-washington-mesmer-476",
+    "title": "George Washington 致 Mesmer，1784 年 11 月 25 日，LOC 信札册",
+    "url": "https://www.loc.gov/resource/mgw2.011/",
+    "type": "archive",
+    "accessed": "2026-11-25",
+    "use": "核两人关于磁术的通信；此件不证明作品所写手势。"
   }
 ]
