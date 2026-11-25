@@ -5594,6 +5594,262 @@
         "gordon-iii3-485-opening"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-dialect-threepence",
+      "lemma": "thruppenny croucher of an old fellow",
+      "kind": "wordplay",
+      "text": "三便士接 485.02 的三羽拟词，把门第夸话拗回寒酸。croucher 指屈身者，未说驼背。old fellow 在这句可称父亲。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-485-closing"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-dialect-ages",
+      "lemma": "through the ages, tell us, eh",
+      "kind": "syntax",
+      "text": "历代与盘问并存。在两次 What about 之间留这声催问。",
+      "source_ids": [
+        "jjda-iii3a-1939-474"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-dialect-vaunt",
+      "lemma": "Brian's the Vauntandonlieme, Master Monk",
+      "kind": "wordplay",
+      "text": "拟名中可听 vaunt（夸口）和 only me（只我）。1939 转录有行末连字符，2010 年本写 Vaunt-and-Onlieme；底本连写。Gordon 据 JJDA 提供一则同称 Master Monk 的修士轶事，尚不足指认布赖恩。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-485-closing"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-484-01-dialect-spear",
+      "lemma": "Spira in Me Domino, spear me Doyne",
+      "kind": "sound",
+      "text": "Spira 与 spear 近音。先留拟祷词的吹息，随后转矛刺；Doyne 可联听 Boyne 或 doin’，音义仍未定，不写矛插入某条河。",
+      "source_ids": [
+        "jjda-iii3a-1939-474"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-484-01-dialect-peachum",
+      "lemma": "Fat prize the bonafide peachumpidgeonlover",
+      "kind": "allusion",
+      "text": "Fat prize 近 What price 式诘问。Gordon 从 Peachum 联想到《乞丐歌剧》与《三分钱歌剧》的波莉·皮彻姆；pidgeon 仍留鸽声，不能把整词拆作爱吃桃与乳鸽。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-485-closing"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-dialect-wugs",
+      "lemma": "esquire earwugs, escusado, of Jenkins' Area",
+      "kind": "wordplay",
+      "text": "earwugs 可听 earwigs（蠼螋），也扣耳。escusado 近恕罪、请原谅一类插话。Area 可让人想到地下层窗井，Jenkins 所指未定。",
+      "source_ids": [
+        "jjda-iii3a-1939-474"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-484-01-dialect-ivy",
+      "lemma": "I've Ivy under his tangue",
+      "kind": "sound",
+      "text": "I’ve 与 Ivy 起音相叠，tangue 又拗写 tongue。舌底话与上文三个 eh 一起保留。2010 年本改小写 ivy，并作 tangua。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-485-closing"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-dialect-telephone",
+      "lemma": "hohallo to his dullaphone",
+      "kind": "wordplay",
+      "text": "hallo 是招呼声，dullaphone 可听 telephone 变哑。问句以世上未有声响来反衬，不能删掉时序矛盾。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-485-closing"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-dialect-boost",
+      "lemma": "boost friend and be shanghaied to him",
+      "kind": "wordplay",
+      "text": "boost 带捧场义，shanghai 作动词有强拉人上船服役义。Gordon 又闻类似「去他的」的撇斥口吻，仍与下句擦甲板相接。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-485-closing"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-dialect-stable",
+      "lemma": "The swaaber! The twicer, trifoaled in Wanstable",
+      "kind": "wordplay",
+      "text": "swaaber 扣 swabber，擦甲板者。twicer 可作骂骗徒，后面 foaled 指马驹出生，Wan 又近 one，保二、三、一及马厩。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-485-closing"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-dialect-lord",
+      "lemma": "Loud's curse to him",
+      "kind": "sound",
+      "text": "Loud 近 Lord，把主的咒骂拗成响声，下文转耳与嗡鸣。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-485-closing"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-dialect-labyrinth",
+      "lemma": "hored him outerly as we harum lubberintly",
+      "kind": "wordplay",
+      "text": "hored／harum 近听音短语，outerly 对着随后 innereer’d。lubberintly 可兼笨拙与迷宫两义，译「耳迷宫里乱听」。2010 年本作 harem。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-485-closing"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-dialect-mail",
+      "lemma": "from morning rice till nightmale",
+      "kind": "wordplay",
+      "text": "底本 morning 与 JJDA 初印转录 norning 有别。rice 读米又听起床的 rise；nightmale 可闻夜邮、夜魇与夜间男子。中文取米与邮魇。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-485-closing"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-dialect-ear",
+      "lemma": "drums and bones and hums in drones your innereer'd heerdly heer he",
+      "kind": "sound",
+      "text": "鼓与骨兼可唤出耳鼓、听骨，哼、嗡作重音回环。内耳难辨的结尾继续摹听觉错拍。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-485-closing"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-dialect-hung",
+      "lemma": "Ho ha hi he hung! Tsing tsing!",
+      "kind": "sound",
+      "text": "五拍拖向 hung，随后两声 Tsing。Gordon 还听出纽约 Sing Sing 狱名，本文未指明地点，中文保拟声。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-485-closing"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-484-01-dialect-yellman",
+      "lemma": "Me no angly mo, me speakee Yellman's lingas",
+      "kind": "wordplay",
+      "text": "angly 同时贴英语和怒声，Yellman 可听 yelling man，也含肤色成见。原文刻意摹舞台腔。译文取「英语／嚷人话」，不把这腔当真实汉语。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-485-closing"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-dialect-pidgin",
+      "lemma": "Me no pigey ludiments all same numpa one Topside Tellmastoly fella",
+      "kind": "wordplay",
+      "text": "pigey 可听 pidgin，ludiments 可听 rudiments；后面 numpa one、Topside 仍用戏拟语法。下一句回说会唱，保前后摇摆。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-485-closing"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-dialect-walk",
+      "lemma": "Pleasie, Mista Lukie Walkie",
+      "kind": "sound",
+      "text": "与前面的 Mistel Lu 呼应，Walkie 又带走路声，译「鲁基走基」，不增医生姓氏。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-485-closing"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-dialect-belong",
+      "lemma": "cowbelly maam belongame shepullamealahmalong",
+      "kind": "syntax",
+      "text": "belongame 与稍后 belongashe 互照，分别取归我、归她。cowbelly、连缀拖行声和哭声逐项保，2010 年版并写 cowbellymaam 并另拼拖行词。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-485-closing"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-dialect-confucium",
+      "lemma": "Hell's Confucium and the Elements! Tootoo moohootch!",
+      "kind": "sound",
+      "text": "前三个重拍也能听成 H.C.E.，Confucium 保孔夫子拟名。第二声近 too much，中间 moo 扣前句牛声。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-485-closing"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-dialect-children",
+      "lemma": "chinchin chat with nipponnippers",
+      "kind": "sound",
+      "text": "前串摹英语中 chin-chin 式招呼，Nippon 连 nippers（小孩）又含蔑称色彩。底本词在 485.36／486.01 分行，此处合读。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-485-closing"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-dialect-lambdad",
+      "lemma": "sob story to your lambdad's tale",
+      "kind": "wordplay",
+      "text": "哭诉对上前句 boohoomeo。lambdad 可拆羔羊与爹，亦近字母 lambda。2010 年本作 lambdach’s。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-dialect-patrick",
+      "lemma": "roman cawthrick 432",
+      "kind": "allusion",
+      "text": "罗马天主教称谓歪读，尾音接随后数句的 trick。四三二也可能借传统年表所记帕特里克抵爱尔兰之年。传记说明年份来自后定记载，正文只读数字。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-485-closing",
+        "dib-patrick-486"
+      ],
+      "certainty": "uncertain"
     }
   ],
   "fw-iii3-489-01": [
