@@ -8448,6 +8448,244 @@
         "dib-van-homrigh-427"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-489-01-chant-marak",
+      "lemma": "Marak! Marak! Marak!",
+      "kind": "sound",
+      "text": "三呼独列，尾声 -ak 与下文 parak、Yarak 押近韵。Gordon 联想到此前的鸟鸣，名字所指未定。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-491-close"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-489-01-chant-drawers",
+      "lemma": "He drapped has draraks an Mansianhase parak",
+      "kind": "sound",
+      "text": "drapped、draraks 像 dropped、drawers，尾部拗写 park。Mansianhase 近都柏林市长官邸 Mansion House；档案只证官邸名。译落裤衩，未定具体公园。2010 年版作 Ha、drappad。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-491-close",
+        "dcc-mansion-491"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-489-01-chant-borrow",
+      "lemma": "he had ta barraw tha watarcrass shartclaths aff tha arkbashap af Yarak",
+      "kind": "sound",
+      "text": "barraw、watarcrass、arkbashap 连用拗元音，Yarak 可听 York。short-clothes 等音牵衣物，译「水芥短裳衩」，保借衣动作。底本末尾断行仍属一拍。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-491-close"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-489-01-chant-giants",
+      "lemma": "Braudribnob's on the bummel",
+      "kind": "allusion",
+      "text": "拟名近《格列佛游记》巨人国 Brobdingnag。bummel 近德语溜达声，2010 年版改拼 Broadribnob。译文仍保拟名。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-491-close",
+        "swift-gulliver-first-second-491"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-489-01-chant-little",
+      "lemma": "lillypets on the lea",
+      "kind": "allusion",
+      "text": "lillypets 并听 lily、pet 或 Lilliput（小人国）；lea 是草地。与上一问的巨人拟名成对。译「小人百合」，保草地。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-491-close",
+        "swift-gulliver-first-second-491"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-489-01-chant-being",
+      "lemma": "A being again in becomings again",
+      "kind": "structure",
+      "text": "being 与 becomings 指在和成为，两次 again 照留。接此前变身、替身话头。",
+      "source_ids": [
+        "jjda-iii3a-1939-474"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-489-01-chant-powers",
+      "lemma": "From the sallies to the allies through their central power",
+      "kind": "wordplay",
+      "text": "sallies 可听突击，allies 为同盟，central power 又唤醒大战中央同盟国称谓。译保音义过渡，不为人名分派阵营。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-491-close"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-489-01-chant-quick",
+      "lemma": "Pirce! Perce! Quick! Queck!",
+      "kind": "sound",
+      "text": "四声成两对，先拟名，后催快。保不同元音与四处叹号。Queck 的特定拟音未定。",
+      "source_ids": [
+        "jjda-iii3a-1939-474"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-489-01-chant-thrush",
+      "lemma": "Tara's thrush, the sharepusher",
+      "kind": "sound",
+      "text": "塔拉与鸫鸟并呼，thrush、sharepusher 声尾应答。sharepusher 近兜售股票者，译「兜股票的」，鸟种暂不细定。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-491-close"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-489-01-chant-grass",
+      "lemma": "taking the average grass temperature for green Thurdsday",
+      "kind": "wordplay",
+      "text": "保草温的平均值。Thurdsday 近 Thursday 并入 third 一类齿音；译「绿星祀四」，保绿色、数声与星期四的拗音。2010 年版大写 Green。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-491-close"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-489-01-chant-scale",
+      "lemma": "the blutchy scaliger",
+      "kind": "wordplay",
+      "text": "blutchy 近 blotchy、bloody；scaliger 可闻刻度，也像姓作 Scaliger。译「血斑斯卡利格」，未指具体学者或攀梯人。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-491-close"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-489-01-chant-mums",
+      "lemma": "musselman, his musclemum and mistlemam",
+      "kind": "sound",
+      "text": "musselman 是旧式穆斯林称呼。musclemum、mistlemam 起音相近，肌肉、槲寄生与妈声相撞。译逐项响出。",
+      "source_ids": [
+        "jjda-iii3a-1939-474"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-489-01-chant-mao",
+      "lemma": "Maomi, Mamie, My Mo Mum",
+      "kind": "sound",
+      "text": "母亲呼语三叠，开合元音换位，译保三声和末拍「我的」。不据此指三个不同人物。",
+      "source_ids": [
+        "jjda-iii3a-1939-474"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-489-01-chant-lane",
+      "lemma": "He loves a drary lane",
+      "kind": "wordplay",
+      "text": "drary 近 dreary，也近剧院地名 Drury Lane。正文用「德拉里巷」，凄清感记注，地名仍存疑。",
+      "source_ids": [
+        "jjda-iii3a-1939-474"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-489-01-chant-wigger",
+      "lemma": "Phylliscitations to daff Mr Hairwigger who has just hadded twinned little curls",
+      "kind": "wordplay",
+      "text": "Phylliscitations 混 Phyllis 和 felicitations，Hairwigger 翻出戴假发。has／hadded 错接，twinned 与 little curls 保孪生声。2010 年版调整 daff 及 has just hadded。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-491-close"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-489-01-chant-sheet",
+      "lemma": "resting between horrockses' sheets",
+      "kind": "allusion",
+      "text": "between 保两层之间。Horrockses 可联想同名棉纺商，馆藏档案能核其棉纺背景；不定本文床单为某件产品。2010 年版首字大写。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "archiveshub-horrockses-491"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-489-01-chant-boer",
+      "lemma": "wailing for white warfare, prooboor welshtbreton",
+      "kind": "wordplay",
+      "text": "保哭嚎、白战事及 w 近响。prooboor 涉 poor 与 pro-Boer 声，welshtbreton 可闻 Welsh、Breton、West Briton。Gordon 指出支持布尔人与亲英称谓冲撞，正文保混声。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-491-close"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-489-01-chant-disposal",
+      "lemma": "unbiassed by the embarrassment of disposal",
+      "kind": "syntax",
+      "text": "unbiassed 说未偏向，disposal 可听部署、处置等，embarrassment 仍带难堪。与随后的 but 错接，未定关联。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-489-01-chant-breach",
+      "lemma": "the first woking day, by Thunder, he stepped into the breach",
+      "kind": "allusion",
+      "text": "woking 可闻 working 和 waking，Thunder 对前面绿星期四。breach 近《亨利五世》三幕一场鼓励冲缺口的呼声，也与后面的裤及前面掉裤衩相响。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-491-close",
+        "folger-henryv-breach-491"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-489-01-chant-recruit",
+      "lemma": "recriution trousers and riding apron in Baltic Bygrad",
+      "kind": "wordplay",
+      "text": "recriution 近 recruit，故用「征募裤」。裤、骑围裙与 Bygrad 俱留。Gordon 联读 Belgrade 与 Baltic Brigade；2010 年版把这处地名前移，正文沿 Faded Page。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-491-close"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-489-01-chant-iran",
+      "lemma": "the old soggy, was when the bold bhuoys of Iran wouldn't join up",
+      "kind": "wordplay",
+      "text": "soggy 可闻湿软也近 soldier。bhuoys 像 boys 又像 buoys，Iran 又可听 Erin。保不肯入伍，未判故事所写为哪国哪次战争。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-491-close"
+      ],
+      "certainty": "uncertain"
     }
   ],
   "fw-iii3-494-01": [
