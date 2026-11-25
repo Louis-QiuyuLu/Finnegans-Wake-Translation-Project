@@ -441,6 +441,7 @@
 - 2026-11-25 修订 III.3 493.01–17，核报刊、卧椅独白与变音问答，补15注。续核 493.18 —Fantasy! funtasy on fantasy，见 reports/reviews/2026-11-25-iii3-493-01-17.r0.md。
 - 2026-11-25 修订 III.3 493.18–36，核幻梦、衣饰、无人、摩尔歌与阿尼葬辞，增15注、修4注。续核 494.01 I to hear from your strawnummical modesty!，见 reports/reviews/2026-11-25-iii3-493-18-36.r0.md。
 - 2026-11-25 修订 III.3 494.01–26，核彩虹、星象、蛇与市训，增19注、修6注。续核 494.27 —The giant sun is in his emanence，见 reports/reviews/2026-11-25-iii3-494-01-26.r0.md。
+- 2026-11-25 修订 III.3 494.27–495.36，核白矮星、跨页请答、妻子署名及接话，补27注。续核 496.01 —Alas for livings’ pledjures!，见 reports/reviews/2026-11-25-iii3-494-27-495-36.r0.md。
 
 ## 下次如何继续
 
