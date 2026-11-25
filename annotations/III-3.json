@@ -3577,6 +3577,309 @@
         "gordon-iii3-481-opening"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "iii3-482-father-01",
+      "lemma": "Ouer Tad, Hellig Babbau",
+      "kind": "wordplay",
+      "text": "接远父和叭声，拟祷称「咱的爹」。Tad 对照威尔士语主祷文 Ein Tad，Hellig／Babbau 听圣与父声；中文保圣巴巴。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-481-482",
+        "welsh-matthew-tad-481"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-482-father-02",
+      "lemma": "whom certayn orbits assertant re humeplace",
+      "kind": "wordplay",
+      "text": "orbits 可作绕行轨道，又挨 obits「讣告」；humeplace 叠 home 与 inhume 的葬声。译「轨道讣告」「归葬老家」，地点还是传言列举。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-481-482"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-482-father-03",
+      "lemma": "Chivitats Ei, Smithwick, Rhonnda, Kaledon, Salem (Mass), Childers, Argos and Duthless",
+      "kind": "structure",
+      "text": "逐个保拼形与塞勒姆的州括注。Chivitats Ei 可听 Civitas Dei；前置上帝之城是否另统地点留疑。其余地名从拟音入译，不拿行政区反校正文。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-481-482"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii3-482-father-04",
+      "lemma": "he might in a sense be both nevertheless",
+      "kind": "syntax",
+      "text": "有可能两种都是，且限于某一种意义。答句保犹豫，不定是哪两种身份。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-481-482"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-482-father-05",
+      "lemma": "every at man like myself, suffix it to say",
+      "kind": "wordplay",
+      "text": "at man 可分写人，也可听 atman「自我」。suffix 像后缀课插到口语，译「自我人」「添个尾」。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-481-482"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-482-father-06",
+      "lemma": "Abrahamsk and Brookbear!",
+      "kind": "sound",
+      "text": "两拟名回应上文学术拟语，前名带亚伯拉罕，后名合溪与熊。用带尾音的亚伯拉罕斯克，保溪熊。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-481-482"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii3-482-father-07",
+      "lemma": "By him it was done bapka, by me it was gone into",
+      "kind": "syntax",
+      "text": "他做与我探平行，未点明做了什么。bapka 回响前一答 Bap，译另保其声。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-481-482"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-482-father-08",
+      "lemma": "to whom it will beblive, Mushame, Mushame!",
+      "kind": "wordplay",
+      "text": "beblive 可听 believe；Mushame 既近 shame，也可听 Shem，连呼两次。中文用「羞我谢姆」叠两声。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-481-482"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-482-father-09",
+      "lemma": "heave ahore one of your own old stepstones, barnabarnabarn",
+      "kind": "sound",
+      "text": "扔的是自家一块踏石，barnabarnabarn 三重声插在动作链。ahore 可近 ashore，兼扔向岸，正文取抡掷。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-481-482"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii3-482-father-10",
+      "lemma": "over a stumbledown wall here in Huddlestown",
+      "kind": "wordplay",
+      "text": "stumbledown 夹 stumble 与 tumbledown，译「跌塌墙」。哈德尔斯敦保拟地名，本轮未锁实际街区。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-481-482"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii3-482-father-11",
+      "lemma": "to this classic Noctuber night",
+      "kind": "wordplay",
+      "text": "Noctuber 摇到 nocturnal／October 两侧，让十月和夜叠合。「夜十月」仍接遣词夸张的「经典」。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-481-482"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-482-father-12",
+      "lemma": "but itandthey woule binge, much as vecious",
+      "kind": "syntax",
+      "text": "长句里石与一伙合成 itandthey，随后弹回；would 歪写成 woule。vecious 可听 vicious 等候选，译先留狠猛。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-481-482"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii3-482-father-13",
+      "lemma": "off the dosshouse back of a racerider in his truetoflesh colours",
+      "kind": "wordplay",
+      "text": "dosshouse 牵廉价宿处，racerider 是骑马人，truetoflesh colours 把肉色与赛衣颜色相撞。译「窝棚脊背」「真肉本色」。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-481-482"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-482-father-14",
+      "lemma": "either handicapped on her flat or barely repeating himself",
+      "kind": "wordplay",
+      "text": "竞赛术语牵让磅和平跑场，her 与 barely 又可引身体读法。Gordon 参性动作，正文留她、平场、光身及反复。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-481-482"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-482-father-15",
+      "lemma": "a tiptip tim oldy faher",
+      "kind": "sound",
+      "text": "tiptip 与 tim 同起，旧父亲吞子音。译「哆哆蒂姆老爸爸」，保对蒂姆歌的可能回声。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-481-482"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-482-father-16",
+      "lemma": "the man I go in fear of, Tommy Terracotta",
+      "kind": "wordplay",
+      "text": "明说畏惧，Terracotta 牵陶土材质，Tommy 留小名。译作「陶土汤米」。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-481-482"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-482-father-17",
+      "lemma": "he could be all your and my das",
+      "kind": "syntax",
+      "text": "could 仍是猜测。all your and my 牵共同父亲，译「说不定就是你我的爹」。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-481-482"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-482-father-18",
+      "lemma": "the brodar of the founder of the father of the finder of the pfander of the pfunder of the furst man in Ranelagh",
+      "kind": "structure",
+      "text": "兄弟、开创者、父亲、发现者、典押者、奠基者、头一人逐层嵌套。两个 p- 形容纳押与奠基的近声，均为译法候选。Logainm 核都柏林 Ranelagh。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-481-482",
+        "logainm-ranelagh-481"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-482-father-19",
+      "lemma": "fué! fué!",
+      "kind": "sound",
+      "text": "两声延续本页 Fia／fui。2010 比较栏大小写另记，正文按两声保音，不定说者在驱赶谁。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-481-482"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-482-father-20",
+      "lemma": "Petries and violet ice",
+      "kind": "wordplay",
+      "text": "Petries 可听石和糕点，Gordon 在饮食层读点心；violet ice 暂留紫罗兰冰。不会意成确定的花岗岩品种。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-481-482"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii3-482-father-21",
+      "lemma": "I am yam, as Me and Tam Tower used to jagger pemmer it",
+      "kind": "wordplay",
+      "text": "I am 同 yam 同响，Gordon 参卜派自称和神名句。Tam Tower 又近基督堂 Tom Tower；中文用「芋我」「塔姆塔」，保反复发声。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-481-482",
+        "chch-tom-tower-482"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-482-father-22",
+      "lemma": "the house of Eddy's Christy, meaning Dodgfather, Dodgson and Coo",
+      "kind": "allusion",
+      "text": "基督堂馆藏资料可核道奇森即卡罗尔。father、son、coo 又组成父与子及鸽声，也像公司尾称。正文保父名、儿名与咕声。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-481-482",
+        "chch-dodgson-482"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-482-father-23",
+      "lemma": "spiriduous sanction!",
+      "kind": "wordplay",
+      "text": "spiriduous 可听精神、圣灵和烈酒，sanction 有准许、认可等义。译「灵酒钦准」，声连下一句 Breeze。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-481-482"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iii3-484-01": [
