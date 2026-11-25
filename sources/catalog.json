@@ -8393,7 +8393,7 @@
     "url": "https://www.confessio.ie/etexts/confessio_english",
     "type": "primary",
     "accessed": "2026-11-19",
-    "use": "核第50节自述为成千上万人施洗。"
+    "use": "核第50节自述为成千上万人施洗。 续核第23节 Voclut 林与地名编者注。"
   },
   {
     "id": "mcusa-anabaptism-1525-388",
@@ -13901,19 +13901,19 @@
   },
   {
     "id": "jjda-iii3a-1939-474",
-    "title": "James Joyce Digital Archive，III.3A 1939 年初印转录，474.01–478.18",
+    "title": "James Joyce Digital Archive，III.3A 1939 年初印转录，474.01–478.36",
     "url": "https://jjda.ie/f/flex/ra/l39ra.htm",
     "type": "primary",
     "accessed": "2026-11-20",
-    "use": "核开篇动作、拼写及三王到达。 续核登丘、七呼声、星体与教区。 续核人名、牵驴、巡庭与入睡。 续核初问、撒网与开口。 续核回声、信件、王威缺词及道路排句。"
+    "use": "核开篇动作、拼写及三王到达。 续核登丘、七呼声、星体与教区。 续核人名、牵驴、巡庭与入睡。 续核初问、撒网与开口。 续核回声、信件、王威缺词及道路排句。 续核拟法语、三合名与鸟声。"
   },
   {
     "id": "jjda-iii3a-compare-474",
-    "title": "James Joyce Digital Archive，III.3A 1939／2010 比较，474.01–478.18",
+    "title": "James Joyce Digital Archive，III.3A 1939／2010 比较，474.01–478.36",
     "url": "https://jjda.ie/f/flex/ra/ra10.htm",
     "type": "primary",
     "accessed": "2026-11-20",
-    "use": "核 he、and／an、upinto 与括号呼声的版次差异。 续核登丘、七呼声、星体与教区。 续核人名、牵驴、巡庭与入睡。 续核初问、撒网与开口。 续核回声、信件、王威缺词及道路排句。"
+    "use": "核 he、and／an、upinto 与括号呼声的版次差异。 续核登丘、七呼声、星体与教区。 续核人名、牵驴、巡庭与入睡。 续核初问、撒网与开口。 续核回声、信件、王威缺词及道路排句。 续核拟法语、三合名与鸟声。"
   },
   {
     "id": "gordon-iii3-474-opening",
@@ -14122,5 +14122,45 @@
     "type": "archive",
     "accessed": "2026-11-25",
     "use": "核都柏林地名及英、爱尔兰语拼形。"
+  },
+  {
+    "id": "gordon-iii3-478-19",
+    "title": "John Gordon，III.3a 随文注，478.19–36",
+    "url": "https://johngordonfinnegan.weebly.com/book-iii/chapter-3-section-3",
+    "type": "commentary",
+    "accessed": "2026-11-25",
+    "use": "核拟法语、错听、帕特里克与鸟声。"
+  },
+  {
+    "id": "treccani-tartagliare-478",
+    "title": "Treccani，tartagliare 条",
+    "url": "https://www.treccani.it/vocabolario/tartagliare/",
+    "type": "primary",
+    "accessed": "2026-11-25",
+    "use": "核意大利语口吃、结巴义。"
+  },
+  {
+    "id": "larousse-dactylo-478",
+    "title": "Larousse，dactylo 条",
+    "url": "https://www.larousse.fr/dictionnaires/francais/dactylo/21484",
+    "type": "primary",
+    "accessed": "2026-11-25",
+    "use": "核打字员。"
+  },
+  {
+    "id": "moss-patrick-shamrock-478",
+    "title": "Rachel Moss，The Staff, the Snake and the Shamrock: St Patrick in Art",
+    "url": "https://www.confessio.ie/more/article_moss",
+    "type": "commentary",
+    "accessed": "2026-11-25",
+    "use": "核三叶草与帕特里克较晚图像传统。"
+  },
+  {
+    "id": "birdwatch-greylag-478",
+    "title": "BirdWatch Ireland，Greylag Goose 条",
+    "url": "https://birdwatchireland.ie/birds/greylag-goose/",
+    "type": "commentary",
+    "accessed": "2026-11-25",
+    "use": "核 greylag 鸟名，供底本 greyleg 近声参照。"
   }
 ]

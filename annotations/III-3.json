@@ -64,11 +64,15 @@
       "id": "fw-iii3-474-01-n06",
       "lemma": "Trinathan partnick dieudonnay",
       "kind": "wordplay",
-      "text": "待核联想：复合三位一体（Trinity）、爱尔兰主保圣徒帕特里克（Patrick）与天主赐予者（Dieudonné），戏拟多重宗教人格。本轮仅核见证本文字，外部史实、词源及确切所指尚未核证。",
+      "text": "Trinathan 可听 tri-，partnick 近 Patrick，dieudonnay 贴法语 Dieudonné「上帝所赐」。三合名接苜巧、三叶把戏和后答三个位格。Gordon 又转述斯威夫特、帕特里克与特里斯坦合名读法，正文以拟名保存。三叶草属于后起圣徒传统。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-478-19",
+        "moss-patrick-shamrock-478"
       ],
-      "certainty": "uncertain"
+      "certainty": "proposal"
     },
     {
       "id": "iii3-474-opening-01",
@@ -1918,6 +1922,273 @@
         "jjda-iii3a-1939-474",
         "jjda-iii3a-compare-474",
         "gordon-iii3-477-478"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-478-fogloot-01",
+      "lemma": "C'est mal prononsable, tartagliano, perfrances.",
+      "kind": "wordplay",
+      "text": "拟法语说难念，偏歪拼 prononçable，又夹意大利语 tartagliare 的结巴声。tartagliano 回响前段 tartallaght。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-478-19",
+        "treccani-tartagliare-478"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-478-fogloot-02",
+      "lemma": "n'avez pas d'o dans votre boche provenciale, mousoo.",
+      "kind": "wordplay",
+      "text": "明指字母或元音 O。boche 歪了 bouche「嘴」，mousoo 像 monsieur，接上文 messio 声。译保 O 与「木休先生」。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-478-19"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-478-fogloot-03",
+      "lemma": "Je m'incline mais Moy jay trouvay la clee dang les champs.",
+      "kind": "wordplay",
+      "text": "欠身致意，再说田里找到钥匙。底本 champs，2010 栏 chants，后者牵歌唱及调号。中文从底本译田里。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-478-19"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-478-fogloot-04",
+      "lemma": "Hay sham nap poddy velour, come on!",
+      "kind": "sound",
+      "text": "nap 可牵小盹和布绒，velour 再接绒面；sham 连后文三叶草声，poddy 也可听 Paddy。译以「沙姆小盹，帕迪绒」留声，整句所指未定。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-478-19"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii3-478-fogloot-05",
+      "lemma": "Hep there! Commong, sa na pa de valure?",
+      "kind": "sound",
+      "text": "先招呼那边，再用打颤的拟法语质问有无价值。「怎么昂」补 Commong 的异音。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-478-19"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-478-fogloot-06",
+      "lemma": "Whu's teit dans yur jambs?",
+      "kind": "wordplay",
+      "text": "dans 插在英文问句里。jambs 既可写门框侧柱，也像法语 jambes「腿」，并回响前一句 champs。中文暂按腿译。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-478-19"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-478-fogloot-07",
+      "lemma": "inclining and talkin about the messiah so cloover?",
+      "kind": "wordplay",
+      "text": "inclining 接上文欠身。mousoo 转出 messiah，cloover 同时蹭 clever 和 clover，译「苜巧」保草与机巧。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-478-19",
+        "moss-patrick-shamrock-478"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-478-fogloot-08",
+      "lemma": "A true's to your trefling! Whure yu!",
+      "kind": "wordplay",
+      "text": "A true’s to 可听 a truce to「到此为止」。trefling 绕 trifling「儿戏」及 trèfle「三叶草」，以「三叶把戏」接上句。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-478-19",
+        "moss-patrick-shamrock-478"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-478-fogloot-09",
+      "lemma": "Have you seen her? Typette, my tactile O!",
+      "kind": "wordplay",
+      "text": "Typette 先作小打字员。tactile O 并置触觉与字母 O，又近法语 dactylo「打字员」；手指、打字与长短短音步可并读。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-478-19",
+        "larousse-dactylo-478"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-478-fogloot-10",
+      "lemma": "Are you in your fatherick, lonely one?",
+      "kind": "wordplay",
+      "text": "fatherick 合父亲与 Patrick 近声，in 写身处其内。译「父帕特里克里」保重叠，语境可听天父或教父。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-478-19"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-478-fogloot-11",
+      "lemma": "The same. Three persons.",
+      "kind": "structure",
+      "text": "先答同一个，再说三个位格。「孤零零这位」与后问「独一个心上人」夹住三，把一与三分开落声。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-478-19",
+        "moss-patrick-shamrock-478"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-478-fogloot-12",
+      "lemma": "I am sohohold!",
+      "kind": "sound",
+      "text": "Gordon 听 so old 的结巴，下一位问冷，听觉仍可滑向 cold。底本 sohohold，2010 栏多一 ho。译保老字重叠。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-478-19"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-478-fogloot-13",
+      "lemma": "shevering about, ultramontane, like a houn?",
+      "kind": "wordplay",
+      "text": "shevering 变拼 shivering，ultramontane 写山外、亦可指拥护教廷者。houn 近猎犬和德语 Huhn「鸡」。2010 栏另添 in hell，正文取犬读。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-478-19"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-478-fogloot-14",
+      "lemma": "Is there cold on ye, doraphobian?",
+      "kind": "wordplay",
+      "text": "问身上冷不冷。Gordon 记录惧触与惧礼两说，译暂并留「怕礼怕触」。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-478-19"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii3-478-fogloot-15",
+      "lemma": "yur primafairy schoolmam?",
+      "kind": "wordplay",
+      "text": "schoolmam 像女教师，也带妈声。primafairy 可听启蒙、仙女或 pinafore「围裙」，译用启蒙与围裙。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-478-19"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-478-fogloot-16",
+      "lemma": "The woods of fogloot!",
+      "kind": "allusion",
+      "text": "《自白》第23节叙梦中听见西海旁 Voclut 林边来声。英文版注列 Foclut 异拼，地点未明。正文用「雾弗卢特」保雾声及旧名。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-478-19",
+        "ria-confessio-baptism-388"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-478-fogloot-17",
+      "lemma": "O mis padredges!",
+      "kind": "sound",
+      "text": "padredges 贴 partridges「鹧鸪」，也带 padre／Patrick 一类父亲或人名音。后句接猎鸟，正文以拟名并鸟名迎接错听。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-478-19"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii3-478-fogloot-18",
+      "lemma": "Whisht awhile, greyleg!",
+      "kind": "wordplay",
+      "text": "静声喝令，底本写灰腿，2010 栏 greylag 对应灰雁。译保称呼「灰腿」，留其是否指人的余地。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-478-19",
+        "birdwatch-greylag-478"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-478-fogloot-19",
+      "lemma": "The duck is rising and you'll wake that stand of plover.",
+      "kind": "syntax",
+      "text": "鸭飞起，声响还会惊起一群鸻。plover 指鸻类，原句未给数目。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-478-19"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-478-fogloot-20",
+      "lemma": "I know that place better than anyone. Sure,",
+      "kind": "structure",
+      "text": "夸口熟悉彼地，Sure 跨页引出祖母故居回忆。「是啊，」放回同一分段末，下一段从旧事本身起头。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-478-19"
       ],
       "certainty": "proposal"
     }
