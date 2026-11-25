@@ -9473,9 +9473,10 @@
       "id": "fw-iii3-494-01-n01",
       "lemma": "chrome sweet home",
       "kind": "wordplay",
-      "text": "融汇甜蜜家园（home sweet home）与铬黄彩虹（chrome），讽喻天际彩虹构筑的虚幻居所。",
+      "text": "home sweet home 夹进 chrome，可听铬与彩色。Gordon 将 floodlit 兼读洪水后之光，接上页的桥；铬色不专指铬黄。",
       "source_ids": [
-        "joyce-fp"
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-494-first"
       ],
       "certainty": "proposal"
     },
@@ -9483,9 +9484,9 @@
       "id": "fw-iii3-494-01-n02",
       "lemma": "farmament",
       "kind": "wordplay",
-      "text": "苍穹（firmament）与农庄（farm）之交织，将宏阔宇宙天宇降格为都柏林乡野农庄之田园背景。",
+      "text": "farm 夹进 firmament，农庄入苍穹，译「农穹」。flabberghosted 又像惊呆与鬼影，中文取前一层。原句未定位都柏林某处。",
       "source_ids": [
-        "joyce-fp"
+        "jjda-iii3a-1939-474"
       ],
       "certainty": "proposal"
     },
@@ -9493,9 +9494,11 @@
       "id": "fw-iii3-494-01-n03",
       "lemma": "iridecencies",
       "kind": "wordplay",
-      "text": "复合虹彩辉光（iridescence）与不雅猥亵（indecency），讽喻天际光芒中暗含的丑闻放荡。",
+      "text": "虹彩 iridescence 夹不端 indecency。1939 作 iridecencies，2010 作 iridescendies；底本保前者，译「虹彩不端」。",
       "source_ids": [
-        "joyce-fp"
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-494-first"
       ],
       "certainty": "proposal"
     },
@@ -9503,9 +9506,11 @@
       "id": "fw-iii3-494-01-n04",
       "lemma": "Ophiuchus",
       "kind": "allusion",
-      "text": "原文把Ophiuchus放在地平线上方，并接写妇人、蛇环与星体。译作蛇夫座；其余星名如何套入人物关系，尚待核。",
+      "text": "国际天文学联合会名表列 Ophiuchus 为 Serpent Bearer，译蛇夫座。Gordon 转述 Joyce 草记所记低空可见，又把整段读作公园旧事变奏。拟星象不据此落实成具日星图。",
       "source_ids": [
-        "joyce-fp"
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-494-first",
+        "iau-ophiuchus-494"
       ],
       "certainty": "proposal"
     },
@@ -9513,9 +9518,10 @@
       "id": "fw-iii3-494-01-n05",
       "lemma": "Parthenopea",
       "kind": "allusion",
-      "text": "待核联想：古希腊海妖塞壬帕耳忒诺佩（Parthenope）与那不勒斯古名之交融，在此与小女星象遥相辉映。本轮仅核见证本文字，外部史实、词源及确切所指尚未核证。",
+      "text": "Gordon 读为塞壬 Parthenope，联系维苏威火山传说。Prisca 有古旧义，与 Nova 对举。译存拟星名，不合并为那不勒斯或某一实星。",
       "source_ids": [
-        "joyce-fp"
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-494-first"
       ],
       "certainty": "uncertain"
     },
@@ -9523,11 +9529,229 @@
       "id": "fw-iii3-494-01-n06",
       "lemma": "Apep",
       "kind": "allusion",
-      "text": "待核联想：古埃及神话中象征黑暗与混沌的原初巨蟒阿佩普（Apophis/Apep），在太阳神夜行冥界时企图吞噬神舟。本轮仅核见证本文字，外部史实、词源及确切所指尚未核证。",
+      "text": "阿佩普又称阿波菲斯。大都会博物馆期刊图4说明赛特战胜阿波菲斯蛇；Gordon 将此处两蛇回接蛇环与蛇夫。正文只唤蛇名。",
       "source_ids": [
-        "joyce-fp"
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-494-first",
+        "met-apophis-494"
       ],
       "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-494-01-494-modesty",
+      "lemma": "your strawnummical modesty",
+      "kind": "wordplay",
+      "text": "天文 astronomical 与尊号反转，谦卑语气仍在。译用「星草尊谦」留 straw 与星空；此句上接布道先生。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-494-first"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-494-01-494-camel",
+      "lemma": "bump where the camel got the needle",
+      "kind": "wordplay",
+      "text": "《马太福音》19:24 有骆驼过针眼；此处写撞包、骆驼和针，未明说穿过。the needle 也可闻恼意，译不补过针动作。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-494-first",
+        "usccb-matthew19-494"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-494-01-494-gems",
+      "lemma": "Ruby and beryl and chrysolite, jade, sapphire, jasper and lazul",
+      "kind": "wordplay",
+      "text": "七石按底本顺序各列。chrysolite 写贵橄榄石，jade 取通称玉；lazul 保青金声影。Gordon 将七石读作虹色，色与石无需逐一配定。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-494-first"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-494-01-494-orca",
+      "lemma": "Orca Bellona! Heavencry at earthcall, etnat athos?",
+      "kind": "wordplay",
+      "text": "Orca 可听虎鲸，Bellona 近罗马战神名；埃特纳与阿索斯留两地名声。原句把天哭接地唤，未把阿索斯定作火山。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-494-first"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-494-01-494-extinct",
+      "lemma": "Extinct your vulcanology for the lava of Moltens!",
+      "kind": "wordplay",
+      "text": "灭熄用于火山也用于打断侃谈。lava 与 Moltens 同带熔岩声；译将「熔爷在上」读作呼告。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-494-first"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-494-01-494-hecklar",
+      "lemma": "It's you not me's in erupting, hecklar!",
+      "kind": "wordplay",
+      "text": "Gordon 在 in erupting 听出 interrupting；hecklar 像 heckler，也可听赫克拉火山。译让喷发与打岔同响。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-494-first"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-494-01-494-ring",
+      "lemma": "muliercula occluded by Satarn's serpent ring system",
+      "kind": "wordplay",
+      "text": "muliercula 指小妇人。Satarn 近 Saturn 也可听 Satan，蛇环如行星环也如蛇形饰环；遮蔽关系保原次序。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-494-first"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-494-01-494-pisciolinnies",
+      "lemma": "the pisciolinnies Nova Ardonis and Prisca Parthenopea",
+      "kind": "wordplay",
+      "text": "Gordon 在 pisciolinnies 听见 Pisces，在 Nova Ardonis 听见新阿多尼斯、回对 Nu-Men。2010 Ardonis 改 Ardoris，底本留 n。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-494-first"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-494-01-494-surgents",
+      "lemma": "Ers, Mores and Merkery are surgents below the rim of the Zenith Part",
+      "kind": "wordplay",
+      "text": "名字可听地球、火星、水星；surgents 兼上升与 sergeants。Zenith Part 有天顶与公园声，两层并存。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-494-first"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-494-01-494-four",
+      "lemma": "Arctura, Anatolia, Hesper and Mesembria weep in their mansions over Noth, Haste, Soot and Waste",
+      "kind": "wordplay",
+      "text": "Gordon 引四方及 haste makes waste 的读法。中文保四个拟名与四个泣因；Noth 可听空无或德语困厄。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-494-first"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-494-01-494-uachet",
+      "lemma": "Apep and Uachet!",
+      "kind": "wordplay",
+      "text": "Uachet 可与蛇形女神 Wadjet 对读。大英博物馆核王冠上保护性眼镜蛇的指涉；具体古名拼法保 Uachet 音。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-494-first",
+        "bm-wadjet-494"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-494-01-494-charley",
+      "lemma": "chase me charley, Eva's got barley under her fluencies!",
+      "kind": "wordplay",
+      "text": "chase me 是向查理发令。Gordon 对读〈喀耳刻〉，又把 barley 与英语口音、fluencies 与裙褶同读；正文保大麦与裙褶。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-494-first"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-494-01-494-mount",
+      "lemma": "The Ural Mount he's on the move and he'll quivvy her with his strombolo!",
+      "kind": "wordplay",
+      "text": "乌拉尔山像人般起动。quivvy 可兼听追与颤；strombolo 近斯特龙博利，回接火山口角，也带情色影子。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-494-first"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-494-01-494-tow",
+      "lemma": "Waddlewurst, the bag of tow, as broad above as he is below!",
+      "kind": "wordplay",
+      "text": "waddle 是摇摆行走，Wurst 是肠，tow 此处可指粗麻纤维。保上下同宽。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-494-first"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-494-01-494-school",
+      "lemma": "the obesendean, before the Emfang de Maurya's class, in Bill Shasser's Shotshrift writing academy",
+      "kind": "wordplay",
+      "text": "Gordon 引草记 obese Indian，故译胖印人；也可听 dean。Shotshrift 可闻 short shrift 与短衫，译留短衣与书写。Emfang 保 1939 拟名，2010 作 Omfang。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-494-first"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-494-01-494-motto",
+      "lemma": "Obeisance so their sitinins is the follicity of this Orp!",
+      "kind": "wordplay",
+      "text": "Gordon 对读都柏林城训。市议会所刊拉丁文 Obedientia Civium Urbis Felicitas 讲公民服从与城市安乐；这里改成行礼、座上人与变形城称，folie 的荒诞声亦可闻。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-494-first",
+        "dublin-motto-494"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-494-01-494-allocations",
+      "lemma": "Her sheik to Slave, his dick to Dave and the fat of the land to Guygas",
+      "kind": "wordplay",
+      "text": "三份分派保同构。sheik、dick 与大写称呼之间带身份及情色歧义；译用人名音保 Slave／Dave，对词义另留本注。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-494-first"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-494-01-494-pebbles",
+      "lemma": "The treadmill pebbledropper haha halfahead overground",
+      "kind": "wordplay",
+      "text": "Gordon 借草记对读德摩斯梯尼。普鲁塔克《德摩斯梯尼传》写剃去半头、在地下练声、含石子发音。此句反见出地面，半头与半步可并听。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-494-first",
+        "plutarch-demosthenes-494"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-494-01-494-cheer",
+      "lemma": "Up the slanger! Three cheers and a heva heva for the name Dan Magraw!",
+      "kind": "wordplay",
+      "text": "slanger 可听蛇、情色与 slander。heva 重叠如喝彩，又可听夏娃，回扣 Eva。保三声数目与拟名；2010 增一 heva，底本保两声。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-494-first"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iii3-499-01": [
