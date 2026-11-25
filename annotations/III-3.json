@@ -7632,6 +7632,205 @@
         "gordon-iii3-489-letter"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-489-01-wireless-scholar",
+      "lemma": "I am no scholar but I loved that man who has",
+      "kind": "structure",
+      "text": "书信落款后紧接自谦，loved 用过去式，who has 转当下形貌。保时态差，不据此断定此人去世。",
+      "source_ids": [
+        "jjda-iii3a-1939-474"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-489-01-wireless-lips",
+      "lemma": "africot lupps with the moonshane in his profile",
+      "kind": "wordplay",
+      "text": "africot 可并闻 Africa 与 apricot，lupps 近 lips。moonshane 保月光与人名音，也有种族贬称的近声读法。译「阿非杏唇」保第一组混声，侧影仍留月色。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-489-490"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-489-01-wireless-shem",
+      "lemma": "my shemblable! My freer",
+      "kind": "allusion",
+      "text": "波德莱尔《致读者》结尾并呼 mon semblable、mon frère。Joyce 在 semblable 里写入 Shem 的字面，freer 又近 frère；后词也可听自由。2010 年本先断句，再把 shemblable 改 semblabble。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-489-490",
+        "baudelaire-au-lecteur-489"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-489-01-wireless-half",
+      "lemma": "I call you my halfbrother",
+      "kind": "structure",
+      "text": "直接呼你为半兄弟，上文反复试探相似与亲属关系。Gordon 又同前文同龄与蛋读作双生互文，正文不判父母或族谱。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-489-490",
+        "perseus-castor-pollux-418"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-489-01-wireless-leisure",
+      "lemma": "in your soberer otiumic moments",
+      "kind": "wordplay",
+      "text": "soberer 是较清醒。otiumic 可听拉丁语 otium（闲暇），保清醒与闲时，不添闭门幽居。",
+      "source_ids": [
+        "jjda-iii3a-1939-474"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-489-01-wireless-brothel",
+      "lemma": "my natural saywhen brothel in feed, hop and jollity",
+      "kind": "wordplay",
+      "text": "natural 暗示亲生；brothel 和 brother 近声，又引风月场。say when 可作倒酒时让人喊够，hop 兼有跳步与啤酒花。译「窑弟兄」并写吃喝蹦跳。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-489-490"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-489-01-wireless-devitt",
+      "lemma": "S. H. Devitt, that benighted irismaimed",
+      "kind": "allusion",
+      "text": "保首字母与 Devitt 拟名。Gordon 联读爱尔兰土地运动人物 Michael Davitt 与 Shem，传记仅旁证 Davitt 本人。irismaimed 可闻 Irish、虹膜 iris 与残损，译保眼与身份混声。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-489-490",
+        "dib-davitt-489"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-489-01-wireless-tears",
+      "lemma": "tearly belaboured by Sydney and Alibany",
+      "kind": "sound",
+      "text": "tearly 混 tear 与 dearly，belaboured 可是反复打击、折腾。Alibany 保插音，也有 alibi 的回声候选；不把两处地名硬指为施害者。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-489-490"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-489-01-wireless-study",
+      "lemma": "As you sing it it's a study",
+      "kind": "wordplay",
+      "text": "sing 是唱，study 可指习作或可供琢磨。短评不添深奥，保其口头回话。",
+      "source_ids": [
+        "jjda-iii3a-1939-474"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-489-01-wireless-letter",
+      "lemma": "letter selfpenned to one's other, that neverperfect everplanned",
+      "kind": "syntax",
+      "text": "selfpenned 对 one’s other，把自己同另一自身分开。never 与 ever 正好反响，保长久筹划和从未完篇。2010 年版此处用叹号。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-489-01-wireless-nonday",
+      "lemma": "nonday diary, this allnights newseryreel",
+      "kind": "wordplay",
+      "text": "diary 带逐日，却先说无日；随后通宵，与日相对。newseryreel 可闻 newsreel 与 nursery，译「新闻摇篮片」，让幼儿房声掺进新闻片。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-489-490"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-489-01-wireless-wireless",
+      "lemma": "In this wireless age any owl rooster can peck up bostoons",
+      "kind": "wordplay",
+      "text": "猫头鹰与公鸡把夜、晨合为一鸟。peck up 兼啄起和接收之声，bostoons 可听波士顿与笨蛋、曲调。Gordon 又联系啄出波士顿来信的母鸡；译文留啄、地名与广播声。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-489-490"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-489-01-wireless-wax",
+      "lemma": "whoewaxed he so anquished",
+      "kind": "wordplay",
+      "text": "whoewaxed 可听问谁、使何以变成，也近 shoe wax，接上页磨鞋。anquished 近 anguished（2010 年版改作该拼法），却和后句 victored 音义相撞。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-489-490"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-489-01-wireless-victor",
+      "lemma": "vector victored of victim vexed",
+      "kind": "sound",
+      "text": "传载、胜、受害、困扰都以 v 起拍。Faded Page 与 JJDA 初印转录作 of，2010 年版作 or，后者让两组词成选择问。中文保 of 牵连，不把二组直接改成二选一。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-489-01-wireless-way",
+      "lemma": "Way way for his wehicul",
+      "kind": "sound",
+      "text": "Way 重两声，可是让道喊语。wehicul 近 vehicle，2010 年版作 wehicale。译文保两声催促，未指华贵车辆。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-489-490"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-489-01-wireless-pram",
+      "lemma": "A parambolator ram into his bagsmall",
+      "kind": "wordplay",
+      "text": "parambolator 近婴儿推车 perambulator，又可闻抛物线；ram 已带撞击。bagsmall 夹袋与小处，具体撞到行李还是身体部位未定。",
+      "source_ids": [
+        "jjda-iii3a-1939-474"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-489-01-wireless-alawd",
+      "lemma": "reading alawd, with two ecolites",
+      "kind": "sound",
+      "text": "alawd 近 aloud，也可听 Laud；ecolites 近 acolytes（礼仪辅祭者）。Gordon 提到劳德大主教，正文留高声与拟名余音，不判两人身份。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-489-490"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-489-01-wireless-kink",
+      "lemma": "he's been failing of that kink in his arts over sense",
+      "kind": "wordplay",
+      "text": "kink 有拧结、怪癖等义。arts over sense 可听技艺压过理智，failing 不必一路恶化。译保这处语病与长期发作语气。",
+      "source_ids": [
+        "jjda-iii3a-1939-474"
+      ],
+      "certainty": "uncertain"
     }
   ],
   "fw-iii3-494-01": [
