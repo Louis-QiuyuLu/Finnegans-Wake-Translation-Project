@@ -1115,12 +1115,13 @@
       "id": "iii3-476-inquest-33",
       "lemma": "the starmenagerie",
       "kind": "wordplay",
-      "text": "星宿和兽园叠合。Gordon 另转述乔伊斯书信所指旧歌，本轮未据书信原页定名。",
+      "text": "星宿和兽园叠合。MacArthur 与 Braslasu 第24项转录乔伊斯1905年4月4日致斯坦尼斯劳斯信，提诺拉哼唱老汤姆·格雷戈里兽园句，并列1924年稿层对应。尚未核信件原件，曲调仍未找到。",
       "source_ids": [
         "joyce-fp",
         "jjda-iii3a-1939-474",
         "jjda-iii3a-compare-474",
-        "gordon-iii3-475-476"
+        "gordon-iii3-475-476",
+        "gjs-macarthur-braslasu-477"
       ],
       "certainty": "proposal"
     },
@@ -1543,12 +1544,13 @@
       "id": "iii3-477-net-27",
       "lemma": "myrrh of the moor and molten moonmist",
       "kind": "sound",
-      "text": "没药、荒沼、熔月雾串连 m 声。moor 也近下句歌曲作者 Moore 的姓；正文先保景物，作者与歌句留待后段互证。",
+      "text": "没药、荒沼、熔月雾串连 m 声。moor 与摩尔姓 Moore 同音。下文 477.33 改写摩尔《回声》起句，景物读和歌名线索可并存。",
       "source_ids": [
         "joyce-fp",
         "jjda-iii3a-1939-474",
         "jjda-iii3a-compare-474",
-        "gordon-iii3-477"
+        "gordon-iii3-477",
+        "moore-echo-kalliope-477"
       ],
       "certainty": "proposal"
     },
@@ -1562,6 +1564,360 @@
         "jjda-iii3a-1939-474",
         "jjda-iii3a-compare-474",
         "gordon-iii3-477"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-478-echo-01",
+      "lemma": "—Y?",
+      "kind": "sound",
+      "text": "Y 听作 why，也能接名 Yawn；另可听伊瑟尔特一类名字的起声。中文添「为啥」补谐音，保字母给下句。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-477-478"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-478-echo-02",
+      "lemma": "—Before You!",
+      "kind": "wordplay",
+      "text": "you 内部 Y 排在 U 前，before 还可指在面前或先行。中文并写位置与字母补偿。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-477-478"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-478-echo-03",
+      "lemma": "Ecko!",
+      "kind": "allusion",
+      "text": "既响 echo，也可听收音机商标 Ekco。MacArthur 与 Braslasu 引笔记 VI.B.42.020(f) 及清样增文；博物馆实物可证其时代产品。正文音译，机型与声音来源留开放。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gjs-macarthur-braslasu-477",
+        "smg-ekco-ad36-477"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-478-echo-04",
+      "lemma": "How sweet thee answer makes!",
+      "kind": "allusion",
+      "text": "摩尔《回声》首句由 Echo 回应夜曲；此处句首挂 Ecko，又写 thee，回声像成了答话者。译保回声与甜，失去冠词变为人称的音差。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "moore-echo-kalliope-477",
+        "gordon-iii3-477-478"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-478-echo-05",
+      "lemma": "Afterwheres? In the land of lions' odor?",
+      "kind": "wordplay",
+      "text": "Afterwheres 撞上 afterwards，把何处塞进何后。狮气照字译，Gordon 又听 law and order 近声，未定优先。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-477-478"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-478-echo-06",
+      "lemma": "First if yu don't mind. Name yur historical grouns.",
+      "kind": "syntax",
+      "text": "先插一句客气话，再要人报历史地界。grouns 留地面与来由两路。yu 与 yur 作为说话腔调记录。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-477-478"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-478-echo-07",
+      "lemma": "This same prehistoric barrow",
+      "kind": "wordplay",
+      "text": "barrow 在这里先作坟丘，也可唤手推车形义。same 指当下同一处，勿补另一座遗址。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-477-478"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-478-echo-08",
+      "lemma": "'tis, the orangery",
+      "kind": "wordplay",
+      "text": "orangery 是橘园或橘树暖房；前有历史来处，Gordon 又听 origin。译「橘园」，让草丘与果园挨上。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-477-478"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-478-echo-09",
+      "lemma": "you have your letters. Can you hear here me",
+      "kind": "wordplay",
+      "text": "letters 可作信件也可作字母，上接 Y 与 U。hear／here 两声几同，译「这里听得见我吗」兼保处所与收声。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-477-478"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-478-echo-10",
+      "lemma": "Throsends. For my darling. Typette!",
+      "kind": "wordplay",
+      "text": "Throsends 有 thousands 与 sends，后面抬成 Millions。2010 栏作 Thorsends，更显 Thor 拼形；正文依底本。Typette 听小打字员与打字动作。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-477-478"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-478-echo-11",
+      "lemma": "So long aforetime? Can you hear better?",
+      "kind": "syntax",
+      "text": "一问隔了多长时间，再问听音是否更清楚。译用两短句保像转动调谐旋钮的问话节拍。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-477-478"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-478-echo-12",
+      "lemma": "For godsends. For my darling dearling one.",
+      "kind": "wordplay",
+      "text": "godsends 可作天赐之物，也牵谁寄礼的句法。darling／dearling 复叠，译「亲呀亲」。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-477-478"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-478-echo-13",
+      "lemma": "to come nearer zone",
+      "kind": "wordplay",
+      "text": "zone 写地带，也可能指广播所覆区域。后句 audibly 再落在听声。此处先译靠近一区。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-477-478"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-478-echo-14",
+      "lemma": "my deuterous point audibly touching this",
+      "kind": "wordplay",
+      "text": "deuterous 含「第二」一层，audibly 要听得到，touching 又是话题及触感的枢纽。译句用「说响些」保留听声。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-477-478"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-478-echo-15",
+      "lemma": "There is this maggers.",
+      "kind": "wordplay",
+      "text": "maggers可指眼前怪题，也能接下面 Magis 及 majestate 一串近声。Gordon 举书信称谓为候选。正文暂保玛格斯原音。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-477-478"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii3-478-echo-16",
+      "lemma": "our interpreter, Hanner Esellus",
+      "kind": "translation",
+      "text": "译员音译名与职衔分清。2010 栏作 Esellius，底本 Esellus。esellus 可牵小驴一义，尚无证据定为前段那头驴。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-477-478"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii3-478-echo-17",
+      "lemma": "six hundred and six ragwords in your malherbal Magis landeguage",
+      "kind": "wordplay",
+      "text": "六百零六清楚在字面。ragwords 可听碎布词与杂草 ragwort。malherbal 的邪草和 Magis 的术士声同留。landeguage 兼土地、语话。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-477-478"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-478-echo-18",
+      "lemma": "wald wand rimes alpman",
+      "kind": "sound",
+      "text": "林杖与山汉成对，rimes 明说押韵。中文以杖、汉尾韵补声音；不把 wald wand 改作野人。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-477-478"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-478-echo-19",
+      "lemma": "there is resin in all roots for monarch",
+      "kind": "wordplay",
+      "text": "树根藏树脂，resin 又近 reason，承 rimes 的押韵兼听「有韵有理」。中文守树脂形，理由声留注。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-477-478"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-478-echo-20",
+      "lemma": "not one pronouncable teerm",
+      "kind": "wordplay",
+      "text": "说没有一个词能念出口，偏又歪拼 pronounceable 和 term。2010 栏补 pronounceable 的 e，teerm 留怪声。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-477-478"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-478-echo-21",
+      "lemma": "all the vallums of tartallaght",
+      "kind": "allusion",
+      "text": "vallum 可听壁垒；Gordon 还听 volumes 和风翻书页。tartallaght 近都柏林 Tallaght，后文 tartagliano 又与之回声，译保多一拍的塔尔塔拉特。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-477-478",
+        "logainm-tallaght-478"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-478-echo-22",
+      "lemma": "to signify majestate, even provisionally",
+      "kind": "syntax",
+      "text": "一个可称王威的词也没有，连权宜称呼都没有。前面的 monarch 能说，majestate 缺名，论辩靠这道落差。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-477-478"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-478-echo-23",
+      "lemma": "rheda rhoda or torpentine path or hallucinian via nor aurellian gape",
+      "kind": "wordplay",
+      "text": "车路、松脂径、幻道与豁口逐一排开。via 是拉丁语道路，aurellian 或可牵罗马道名，torpentine 近松节油亦可听扭转。兼见后文郁积的否定。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-477-478"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-478-echo-24",
+      "lemma": "sunkin rut nor grossgrown trek nor crimeslaved cruxway and no moorhens cry or mooner's plankgang",
+      "kind": "sound",
+      "text": "车辙、草径、十字道、水鸡声、木板栈逐项保留；末端从路形切到听声，moon 与 moor 也互绕。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-477-478"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-478-echo-25",
+      "lemma": "to lead us to hopenhaven",
+      "kind": "wordplay",
+      "text": "字面写盼望与港口的合声。Gordon 另联系 Copenhagen 与希望上天两层。正文先保希望港。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-477-478"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-478-echo-26",
+      "lemma": "Is such the unde derivatur casematter messio!",
+      "kind": "syntax",
+      "text": "拉丁语 unde derivatur 问「从何派生」，交叠案题与字源。messio 的称呼声可接下句所误听的 monsieur。底本感叹号保存。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-477-478"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-478-echo-27",
+      "lemma": "Magis megis enerretur mynus hoc intelligow.",
+      "kind": "wordplay",
+      "text": "仿拉丁语反复「越多」与「越少」。enerretur 擦过叙说与出错，intelligow 以怪尾音收口，译出「越说越错」。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-477-478"
       ],
       "certainty": "proposal"
     }
