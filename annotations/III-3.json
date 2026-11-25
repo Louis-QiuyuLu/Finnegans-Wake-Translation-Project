@@ -4,29 +4,37 @@
       "id": "fw-iii3-474-01-n01",
       "lemma": "Pure Yawn",
       "kind": "wordplay",
-      "text": "待核联想：肖恩在第三卷第三章化身为横卧山丘的庞大身躯“纯洁的约恩”（Yawn），融合哈欠、沉睡与巨石土冢意象。本轮仅核见证本文字，外部史实、词源及确切所指尚未核证。",
+      "text": "Pure 可解纯或十足。Yawn 兼变名与哈欠，lay low 回落首句低声，也接心魂沉睡。译保「纯纯」「约恩」，哈欠层留注。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474"
       ],
-      "certainty": "uncertain"
+      "certainty": "proposal"
     },
     {
       "id": "fw-iii3-474-01-n02",
       "lemma": "staff of citron briar",
       "kind": "allusion",
-      "text": "待核联想：香橼木石楠手杖，借用圣经中亚伦的发芽手杖与族长传承权杖，象征代代相传的父权法统。本轮仅核见证本文字，外部史实、词源及确切所指尚未核证。",
+      "text": "citron 为香橼，briar 为带刺灌木一类的泛称，合写成杖。Gordon 以旅人手杖和接力棒参读。未得证据指为亚伦杖。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-474-opening"
       ],
-      "certainty": "uncertain"
+      "certainty": "proposal"
     },
     {
       "id": "fw-iii3-474-01-n03",
       "lemma": "three kings of three suits and a crowner",
       "kind": "allusion",
-      "text": "待核联想：扑克牌三种花色的三张K加上加冕者，指代四位古老福音书作者与审判长者（马修、马克、卢克与约翰尼）。本轮仅核见证本文字，外部史实、词源及确切所指尚未核证。",
+      "text": "三王配三花色，crowner 可听加冕者和冠属来者。句后才明数参议员四位。Gordon 提第四位与王冠的政治联想，具体福音作者对应待核。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-474-opening"
       ],
       "certainty": "uncertain"
     },
@@ -34,9 +42,11 @@
       "id": "fw-iii3-474-01-n04",
       "lemma": "Brosna's furzy",
       "kind": "culture",
-      "text": "原文直接把Brosna与furzy连写，正文保留布罗斯纳与金雀花。不据此描摹现实全河岸植被或确定沿途郡界。",
+      "text": "Brosna 与 furzy 连写。译「布罗斯纳那里金雀花丛生」，保指地点，不确定哪段水路。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474"
       ],
       "certainty": "proposal"
     },
@@ -59,6 +69,628 @@
         "joyce-fp"
       ],
       "certainty": "uncertain"
+    },
+    {
+      "id": "iii3-474-opening-01",
+      "lemma": "Lowly, longly, a wail went forth.",
+      "kind": "sound",
+      "text": "lowly、longly 同起，续有 lay low。译用低低、绵绵及下一句复声，前章命令声至此落低。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-474-opening-02",
+      "lemma": "On the mead of the hillock lay, heartsoul dormant mid shadowed landshape",
+      "kind": "syntax",
+      "text": "第二个 lay 暂留缺主语的承句，身体接地形，心魂随暗影沉睡。底本与初印无 he，2010 栏补。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-474-opening-03",
+      "lemma": "brief wallet to his side, and arm loose",
+      "kind": "wordplay",
+      "text": "brief 能听短小，也可听札件；wallet 为囊。底本 and，2010 栏 an。Gordon 将囊与手杖看作旅人用具。译保臂松垂与囊在侧。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-474-opening"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-474-opening-04",
+      "lemma": "tradition stick-pass-on",
+      "kind": "wordplay",
+      "text": "tradition 紧接一串递杖声。Gordon 提接力；正文留传承动作，不指定家族或典礼。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-474-opening"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-474-opening-05",
+      "lemma": "His dream monologue was over, of cause",
+      "kind": "wordplay",
+      "text": "of cause 扭写 of course，把当然夹进因由。译「自然有因」，保独白暂止。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-474-opening"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-474-opening-06",
+      "lemma": "his drama parapolylogic had yet to be, affact.",
+      "kind": "wordplay",
+      "text": "para／poly／logic 把旁、多和说理搭起；affact 可听 fact、affect。《守灵夜》继而转多声。译以多声旁话和实情、情实补交错。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-474-opening"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-474-opening-07",
+      "lemma": "Most distressfully (but, my dear, how successfully!) to wail he did",
+      "kind": "syntax",
+      "text": "苦声和成功相抵，括号直呼听者。译保插话与动词倒腾的滑稽。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-474-opening"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-474-opening-08",
+      "lemma": "a lucan tinge, quickrich, ripely rippling, unfilleted",
+      "kind": "wordplay",
+      "text": "lucan 可听 Lucan 地名。地名库只证都柏林地名，Gordon 另听浅发及波动；quickrich、ripely rippling 写丰润波状，unfilleted 可解发带未系。译不添当地特有发色。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-474-opening",
+        "logainm-lucan-295"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-474-opening-09",
+      "lemma": "those lashbetasselled lids on the verge of closing time",
+      "kind": "wordplay",
+      "text": "lash 与流苏叠成睫饰，closing time 兼打烊与阖眼，译「眼皮就要打烊」。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-474-opening"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-474-opening-10",
+      "lemma": "whiles ouze of his sidewiseopen mouth the breath of him",
+      "kind": "sound",
+      "text": "ouze 似 ooze，呼吸变作往外淌的东西。Gordon 另辨河名 Ouse 及饮品旁声，译留侧张、淌气，未定所指。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-474-opening"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-474-opening-11",
+      "lemma": "the princeliest treble treacle or lichee chewchow purse could buy.",
+      "kind": "wordplay",
+      "text": "糖浆、荔枝与嚼声相连，purse 是买得起这些物件的钱袋。chow-chow 词典载果物蜜饯，chewchow 另嵌 chew，具体做法或地域未定。「荔枝嚼嚼蜜饯」留食物与动作。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "oxford-treacle-474",
+        "ahd-chowchow-474",
+        "gordon-iii3-474-opening"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-474-opening-12",
+      "lemma": "Yawn in a semiswoon lay awailing",
+      "kind": "sound",
+      "text": "半昏和哀声并存，swoon 与 awailing 重复卧态。译「半昏半醒」留临界，并未判定病况。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-474-opening"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-474-opening-13",
+      "lemma": "what helpings of honeyful swoothead (phew!), which earpiercing dulcitude!",
+      "kind": "sound",
+      "text": "helpings 是一份份，honeyful、swoothead 近甜心、蜜声与汗声，反落刺耳。底本没有置于 phew 之前的额外 and。译保呼气括号及甜里刺耳。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-474-opening"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-474-opening-14",
+      "lemma": "your bluntblank pin in hand upinto his fleshasplush cushionettes",
+      "kind": "wordplay",
+      "text": "钝、白和针写成硬短声，软垫与绒肉抵住。Gordon 仅以 Mont Blanc pen 作旁读；底本 upinto his，2010 栏连写。译留触感，未定实际发生。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-474-opening"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-474-opening-15",
+      "lemma": "of some chubby boybold love of an angel. Hwoah!",
+      "kind": "sound",
+      "text": "chubby、boybold 在胖与孩子般大胆间转，love 像亲昵称。译保可爱和末尾突呼。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-474-opening"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-474-opening-16",
+      "lemma": "the buzzer brings the light brigade, keeping the home fires burning",
+      "kind": "allusion",
+      "text": "嗡声把丁尼生轻骑队和 1915 年谱本所见炉火歌曲并接。译让轻骑队来、炉火仍烧，战事年代留在注中。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-474-opening",
+        "loc-home-fires-474",
+        "tennyson-light-brigade-292"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-474-opening-17",
+      "lemma": "so on the churring call themselves came at him",
+      "kind": "sound",
+      "text": "churring 是上一声嗡的回响，也带鸣叫。came at 写迎向或冲向，后列来者。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-474-opening-18",
+      "lemma": "from the westborders of the eastmidlands",
+      "kind": "sound",
+      "text": "东部中境又分西缘。中文保两层方位，不指定实际郡线。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-474-opening-19",
+      "lemma": "from all their cardinal parts, along the amber way",
+      "kind": "wordplay",
+      "text": "cardinal 既是四方，也可有枢要或宗教职衔声；接牌面和三王。amber 先译琥珀，地理或信号色待核。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-474-opening"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-475-ascent-01",
+      "lemma": "To lift them they did, senators four",
+      "kind": "syntax",
+      "text": "底本 lift，JJDA 初印栏 lif，2010 栏作 lift。them 可承自身，动作接下句登丘，译作抬起身来。四人承上三王与冠人。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-475-ascent-02",
+      "lemma": "the first quaint skreek of the gloaming",
+      "kind": "sound",
+      "text": "skreek 为尖啼拟声。gloaming 通常指暮色，Gordon 结合前章暗色散去，提出初晓读法。译留昏晓交界。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-474-475"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-475-ascent-03",
+      "lemma": "hopped it up the mountainy molehill",
+      "kind": "wordplay",
+      "text": "鼹鼠土堆偏要写成山，接四人蹦登。也可听出把一丘夸作大山的习语。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-475-ascent-04",
+      "lemma": "traversing climes of old times gone by",
+      "kind": "wordplay",
+      "text": "climes 与 times 押韵，横穿气候带与走过旧年叠在一起。Gordon 另读成逐层跨过地质或草皮旧层。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-474-475"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-475-ascent-05",
+      "lemma": "inventing some excusethems, any sort",
+      "kind": "wordplay",
+      "text": "拟词缀上 thems，像替自己找借口，也延续他们起身、他们来临的代词复声。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-475-ascent-06",
+      "lemma": "a sevenply sweat of night blues",
+      "kind": "wordplay",
+      "text": "sevenply 写七重，紧接七声。night blues 可指夜里的忧愁，也染上夜蓝。初印与底本分写，2010 栏连作 nightblues。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-474-475"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-475-ascent-07",
+      "lemma": "Feefee! phopho!! foorchtha!!! aggala!!!! jeeshee!!!!! paloola!!!!!! ooridiminy!!!!!!!",
+      "kind": "sound",
+      "text": "七声逐次添一枚叹号，后文只抽第二、四、六、七声，数目原样回响。Gordon 另引档案线索讲七种夜惧，今译按拟声处理，各词原形未逐一证实。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-474-475"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-475-ascent-08",
+      "lemma": "Afeared themselves were to wonder",
+      "kind": "syntax",
+      "text": "恐惧牵住 wonder，译「连想也不敢想」。初印与底本 Afeared，2010 栏 Afeard。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-475-ascent-09",
+      "lemma": "a crossroads puzzler",
+      "kind": "wordplay",
+      "text": "十字路口与纵横字谜 crossword puzzle 声形相近，接下一句长乘宽。译保十字路口，把谜面同地面并置。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-474-475"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-475-ascent-10",
+      "lemma": "length by breadth nonplussing his thickness",
+      "kind": "wordplay",
+      "text": "表层是长乘宽算面积，暂且不加厚度。nonplus 又有使人不知所措之义，plus 字形呼应前文十字。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-474-475"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-475-ascent-11",
+      "lemma": "ells upon ells of him",
+      "kind": "translation",
+      "text": "ell 为旧长度单位，多用于量布。译作「厄尔」，保留它与下句平方码的单位差别。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-475-ascent-12",
+      "lemma": "one half of him in Conn's half but the whole of him nevertheless in Owenmore's five quarters",
+      "kind": "allusion",
+      "text": "基廷记康恩与莫格·努阿达南北分爱尔兰。Ó Hehir 将 Owenmore 连向奥恩·莫尔，并把五份读作芒斯特的分地。正文保一半、全身与四分成五的矛盾。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "celt-keating-conn-esker-475",
+        "ohehir-owenmore-475"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-475-ascent-13",
+      "lemma": "spancelled down upon a blossomy bed",
+      "kind": "wordplay",
+      "text": "spancel 牵牲畜绊索义。译用「绊」，把牲畜绊足声带进花床。Gordon 转述吉本互文线索，本轮未核到所引原页。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-474-475"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-475-ascent-14",
+      "lemma": "at one foule stretch",
+      "kind": "wordplay",
+      "text": "一伸到底。foule 可近 foul，亦与法语 foule「人群」同形。2010 栏作 foul；旧拼的群体读法留注。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-474-475"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-475-ascent-15",
+      "lemma": "the flowers of narcosis fourfettering his footlights",
+      "kind": "wordplay",
+      "text": "迷花四重锁缚；footlights 是舞台脚灯，又牵脚与足。Gordon 另读作罂粟使脚麻痹，联系 476 页。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-474-475"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-475-ascent-16",
+      "lemma": "a halohedge of wild spuds",
+      "kind": "wordplay",
+      "text": "光晕与树篱压成一圈，野土豆浮在上方。下一句华尔兹令庭园继续动起来。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-474-475"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-475-ascent-17",
+      "lemma": "puritan shoots advancing to Aran chiefs",
+      "kind": "wordplay",
+      "text": "shoots 在园圃中是嫩芽，又可听枪声。沿植物线译嫩芽，保留朝阿兰酋长进发的队列语气。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-474-475"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-475-ascent-18",
+      "lemma": "The meteor pulp of him, the seamless rainbowpeel",
+      "kind": "wordplay",
+      "text": "pulp 与 peel 使流星和彩虹如一枚可剥的果实。无缝衣候选见 Gordon 所引笔记与解释，正文保果肉果皮的近接。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-474-475"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-475-ascent-19",
+      "lemma": "His bellyvoid of nebulose with his neverstop navel",
+      "kind": "wordplay",
+      "text": "肚腹为虚空，里面却有星云；navel 与 neverstop 连缀为不停的肚脐。Gordon 另提与爱尔兰中心石的联系。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-474-475"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-475-ascent-20",
+      "lemma": "melanite phosphor",
+      "kind": "wordplay",
+      "text": "melanite 是黑色钙铁榴石变种，phosphor 牵磷光或发光物。译保黑色矿物与发光相撞。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "mindat-melanite-475"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-475-ascent-21",
+      "lemma": "his creamtocustard cometshair and his asteroid knuckles, ribs and members",
+      "kind": "wordplay",
+      "text": "从奶油到蛋奶羹，色泽叠上彗发。小行星一词同时罩住指节、肋骨和肢体。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-474-475"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-475-ascent-22",
+      "lemma": "His electrolatiginous twisted entrails belt",
+      "kind": "wordplay",
+      "text": "electro- 打头，latiginous 可牵乳光，肠绕成带。Gordon 转述银河读法；正文以电光、乳光和盘肠对应，保留人体与天象两层。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-474-475"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-475-ascent-23",
+      "lemma": "Those four claymen clomb together",
+      "kind": "sound",
+      "text": "四个泥人爬到一处。claymen 与 clomb 同起 cl-，泥与攀爬又牵地貌。clay 近法语 clé 的候选见 Gordon。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-474-475"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-475-ascent-24",
+      "lemma": "their sworn starchamber quiry",
+      "kind": "allusion",
+      "text": "星室法庭曾行司法权，原句同时承接星体与盘诘。quiry 夹 query／inquiry 声，Gordon 又读为纸帖 quire。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-474-475",
+        "hansard-star-chamber-475"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-475-ascent-25",
+      "lemma": "the way they would see themselves",
+      "kind": "syntax",
+      "text": "底本与初印只一次 themselves，2010 栏增写一层自照。Gordon 提水中所见可叠四人倒影，译保自照，水面留作候选。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-474-475"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-475-ascent-26",
+      "lemma": "everybug his bodiment atop of annywom her notion",
+      "kind": "syntax",
+      "text": "everybug 与 annywom 保虫、人两组不规则拟词。第一截接 his bodiment，第二截以 her notion 拉出另一所有关系；中文先留压叠，梦与性暗示可另考。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-474-475"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "iii3-475-ascent-27",
+      "lemma": "the meet of their noght was worth two of his morning",
+      "kind": "wordplay",
+      "text": "他们夜里一会抵他两个早晨。noght 可牵 night 和 nought，2010 栏作 night。中文保一抵二，空无声留注。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-475-ascent-28",
+      "lemma": "the esker ridge it was, Mallinger parish",
+      "kind": "culture",
+      "text": "esker 是冰水沉积形成的蛇丘长脊。基廷说 Eisgir riadha 是康恩分地界线，Gordon 将山脊与附近乌斯纳赫并读。底本 Mallinger，2010 栏 Mullingar。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "celt-keating-conn-esker-475",
+        "gordon-iii3-474-475"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "iii3-475-ascent-29",
+      "lemma": "the son's rest",
+      "kind": "wordplay",
+      "text": "儿子歇息处。Gordon 并听 sun，联系穆林加方向与日落。正文保儿子，日落声留注；未指为神学头衔。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-474-475"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iii3-479-01": [
