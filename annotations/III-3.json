@@ -6294,6 +6294,277 @@
         "gordon-iii3-486-close"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-double-oneir",
+      "lemma": "the oneir urge iterimpellant",
+      "kind": "wordplay",
+      "text": "oneir 近梦词词根；iterimpellant 并闻重复、路程与推力。译「梦欲催我再上路」，续接上一句从一面山坡进入另一面。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-487-question"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-double-qua",
+      "lemma": "did it ever occur to you, qua you, prior to this",
+      "kind": "syntax",
+      "text": "qua you 反复钉住本人，prior to this 限定先前。中文把问话主干提到前面，保插入的自指。",
+      "source_ids": [
+        "jjda-iii3a-1939-474"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-double-stretch",
+      "lemma": "by a stretch of your iberborealic imagination",
+      "kind": "wordplay",
+      "text": "stretch 兼拉伸与想象勉强一推。Gordon 从 iberborealic 听见 hyperbolic、Hibernia 与北方声，译「爱北极夸想」暂保三层。后文 stretching 回扣拉伸。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-487-question"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-484-01-double-quack",
+      "lemma": "when it's quicker than this quacking",
+      "kind": "sound",
+      "text": "quicker／quacking 近声，后字同时可指鸭鸣或聒噪。译作「快过……呱呱声」，不补谁在叫。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-double-accidens",
+      "lemma": "bar accidens",
+      "kind": "syntax",
+      "text": "bar 在此取撇开、除外，accidens 近偶发情形。条件插在 might 与替代之间，译「若无意外」。",
+      "source_ids": [
+        "jjda-iii3a-1939-474"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-double-secede",
+      "lemma": "very largely substituted in potential secession from your next life",
+      "kind": "syntax",
+      "text": "very largely 指大半。secession 带脱离、另出一路之意，发问仍只论可能。译文保来世分出与替代，未把它实定为潜意识或完全取代。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-487-question"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-double-voice",
+      "lemma": "a complementary character, voices apart",
+      "kind": "structure",
+      "text": "complementary 指互补，voices apart 则把声口暂撇一旁，又可能指不同的声部。下文 boy’s apert 近音接回；Faded Page 用问号，JJDA 1939 转录作句号，2010 年本作问号。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-487-question"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-double-upjack",
+      "lemma": "Upjack! I shudder for your thought! Think!",
+      "kind": "sound",
+      "text": "Upjack 含起身的催促与 Jack 呼名声，随后答话出现 Jake Jones。译文保呼名、战栗与短促命令。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-487-question"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-double-trust",
+      "lemma": "Put from your mind that and take on trust this",
+      "kind": "syntax",
+      "text": "that／this 远近相对，未明说所指。译「撇开那个，先信这个」，保试探语气。",
+      "source_ids": [
+        "jjda-iii3a-1939-474"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-double-next",
+      "lemma": "The next word depends on your answer",
+      "kind": "structure",
+      "text": "next word 后来凝成 nexword，贴住邻人拟词；两处分别译「下一个字」「下一字的隔邻」。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-487-question"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-double-think",
+      "lemma": "I'm thinking to, thogged be thenked",
+      "kind": "sound",
+      "text": "think、thought、thank 在拗拼中轮换，句式仿赞谢。译「思哉谢哉」，下句再用数次想字重复。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-487-question"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-double-flea",
+      "lemma": "I thought I felt a flea. I might have",
+      "kind": "syntax",
+      "text": "felt 只说感觉到，非看清。I might have 承上，仍只是或然。简短答句打断长问的自我替代推论。",
+      "source_ids": [
+        "jjda-iii3a-1939-474"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-double-odin",
+      "lemma": "in odinburgh with my addlefoes",
+      "kind": "wordplay",
+      "text": "odin 与 Edinburgh 可一并听见，拟地名译奥丁堡。addlefoes 又带糊涂与对头义；Gordon 的俄狄浦斯联想留作候选。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-487-question"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-484-01-double-scab",
+      "lemma": "Jake Jones, the handscabby",
+      "kind": "wordplay",
+      "text": "人名保留，handscabby 能见手痂。Jake 回响前句 Upjack，人物对应未定。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-487-question"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-484-01-double-suit",
+      "lemma": "thinkled I wore trying on my garden substisuit, boy's apert",
+      "kind": "wordplay",
+      "text": "thinkled 近 think 又可响一闪；wore/trying on 将穿与试穿相叠。substisuit 并有替身和套装。apert 可听开口，回应 voices apart；2010 年本作 boys’s。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-487-question"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-double-neighbor",
+      "lemma": "at my nexword nighboor's",
+      "kind": "wordplay",
+      "text": "next word 与 next-door neighbor 在拟词里相扣，nigh 又是近。boor 带粗鄙乡佬声，所到之家是谁暂不指认。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-487-question"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-double-mess",
+      "lemma": "quosh yet you, messmate, realise",
+      "kind": "wordplay",
+      "text": "quosh 近压、止一类声音，2010 版将 yet 挪到 realise 前。messmate 指同桌吃饭或同伙，仍扣稍后粥与那份名分。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-487-question",
+        "usccb-genesis-25-jacob-414"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-484-01-double-life",
+      "lemma": "stretching, in the shadow as I thought, the liferight out of myself",
+      "kind": "wordplay",
+      "text": "拉伸回扣问话的 stretch。liferight 同时近生命给扯出来与权分丧失。Gordon 连读 pottage，认为可参看以扫拿长子名分换食一事；译「命分」。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-487-question",
+        "usccb-genesis-25-jacob-414"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-double-ericulous",
+      "lemma": "ericulous imaginating",
+      "kind": "sound",
+      "text": "拗拼并闻 ridiculous、miraculous 与 imagination。本轮译「荒奇乱想」，让回答照见长问中的夸想；2010版将后词改 imagination，并改标点。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-487-question"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-double-pottage",
+      "lemma": "a half Scotch and pottage like roung my middle ageing",
+      "kind": "wordplay",
+      "text": "Scotch 可以听出苏格兰或苏格兰酒，pottage 是浓粥或浓羹。middle ageing 又近中年发福，roung 近 around，2010 年本改 round。译文不补具体肉料。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-487-question",
+        "usccb-genesis-25-jacob-414"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-double-bewley",
+      "lemma": "Bewley in the baste",
+      "kind": "wordplay",
+      "text": "Bewley 暂按人名拟音，Gordon 提及 baste 的缝纫文脉；前面套装、后面粥食也可牵出粗缝或浇汁等不同声音。译文取浇汁，Bewley 确指待定。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-487-question"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-484-01-double-gots",
+      "lemma": "I swear my gots",
+      "kind": "sound",
+      "text": "gots 近 God 又贴 guts；Gordon 还听出德语 Mein Gott。译「神胆赌咒」，保不稳的誓口。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-487-question"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-484-01-double-selves",
+      "lemma": "I'm not meself at all, no jolly fear, when I realise bimiselves",
+      "kind": "wordplay",
+      "text": "meself 是口语自称，bimiselves 带双数和自己，译「我双个自己」。保否认与无惧。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-487-question"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-double-become",
+      "lemma": "how becomingly I to be going to become",
+      "kind": "structure",
+      "text": "becomingly 与 become 同声，又有得体、合身义；套装意穿到结尾。下一问以 becoming 起头。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-487-question"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iii3-489-01": [
