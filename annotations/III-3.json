@@ -4877,9 +4877,11 @@
       "id": "fw-iii3-484-01-n02",
       "lemma": "Saint Momuluius",
       "kind": "wordplay",
-      "text": "待核联想：复合四福音作者兼审判长者马修、马克、卢克与约翰尼（Mamalujo）的戏谑圣徒化尊号。本轮仅核见证本文字，外部史实、词源及确切所指尚未核证。",
+      "text": "1939 年本作 Momuluius，2010 年本作 Momoluius。Gordon 提及附近札记里的 Momolin 与 Begga，可供听辨圣名，尚不足指认这位拟圣徒。",
       "source_ids": [
-        "joyce-fp"
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-484-annexing"
       ],
       "certainty": "uncertain"
     },
@@ -5038,6 +5040,322 @@
         "jjda-iii3a-1939-474",
         "jjda-iii3a-compare-474",
         "gordon-iii3-483-484"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-annex-annex",
+      "lemma": "Annexing then",
+      "kind": "wordplay",
+      "text": "常指兼并，此处又接动议与签名，似送交议案时再附材料。译「加附件」，兼并声见注。",
+      "source_ids": [
+        "jjda-iii3a-1939-474"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-annex-motion",
+      "lemma": "moving motion touching the other catachumens",
+      "kind": "wordplay",
+      "text": "moving 与 motion 同根回响，touching 在议案中即「关乎」。慕道者仍在受洗前；2010 年本改拼 catechumens。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-annex-signature",
+      "lemma": "providing append of signature",
+      "kind": "wordplay",
+      "text": "append 有附加义，signature 是签名。原句套公文话却不成整句，译作「备好附签」。",
+      "source_ids": [
+        "jjda-iii3a-1939-474"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-annex-birthday",
+      "lemma": "quoniam you will celebrand my dirthdags quoniam",
+      "kind": "wordplay",
+      "text": "拉丁语 quoniam 意为「因为」，首尾重说。dirthdags 近生日而搀死亡、尘土等声，译「诞忌日」，不定实际庆典。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-484-annexing"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-annex-conceal",
+      "lemma": "concealed a concealer",
+      "kind": "wordplay",
+      "text": "动词与施事名词重叠。短语主语未明，译文也不指派施事者。",
+      "source_ids": [
+        "jjda-iii3a-1939-474"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-annex-island",
+      "lemma": "twosides uppish, a mockbelief insulant",
+      "kind": "wordplay",
+      "text": "uppish 带傲气，insulant 近岛民又可能掺无礼声。译文留两头翘与假信岛民。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-484-annexing"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-annex-ireland",
+      "lemma": "none meer hyber irish",
+      "kind": "wordplay",
+      "text": "meer 近 mere，hyber 可听出 Hibernia 的开头，紧接 irish；字面没有血统辱称。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-484-annexing"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-annex-chink",
+      "lemma": "chunk your dimned chink, before avtokinatown",
+      "kind": "wordplay",
+      "text": "Gordon 听出 damn(ed) cheek 式责骂。临近 Chinatown，chink 又带针对华人之蔑称；译文以「嘴脸」留骂声，族裔辱称只在此说明。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-484-annexing"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-annex-undertake",
+      "lemma": "forasmuch as many have tooken in hand to",
+      "kind": "wordplay",
+      "text": "仿正式序言语气，to 之后悬置宾语。译文用「着手要做」保留悬而不言。",
+      "source_ids": [
+        "jjda-iii3a-1939-474"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-annex-vespian",
+      "lemma": "vespian now in case of temporalities",
+      "kind": "wordplay",
+      "text": "Gordon 并列 thespian 与 Vespasian 两种听法；temporalities 可指教会世俗收入或财产。译文保戏伶声和俗产。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-484-annexing"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-484-01-annex-cardinals",
+      "lemma": "laycreated cardonals",
+      "kind": "wordplay",
+      "text": "并闻俗人敕封枢机、基数及序数。「枢机数」保教职与数目双声，后接四叠 ap。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-484-annexing"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-annex-ap",
+      "lemma": "ap rince, ap rowler, ap rancer, ap rowdey",
+      "kind": "wordplay",
+      "text": "每项以 ap 起拍，后段分别可近 prince、ruler、racer 或 rowdy。听感有重叠，未据此指定四位史人。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-484-annexing"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-annex-improperia",
+      "lemma": "Improperial!",
+      "kind": "wordplay",
+      "text": "Gordon 转述 McHugh 的 Improperia（受难日责诉）线索；另可听 improper、imperial。译文留「非礼御制」，下句即转责人负恩。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-484-annexing"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-annex-hekkites",
+      "lemma": "Hekkites",
+      "kind": "wordplay",
+      "text": "Gordon 并列 HCE 和 Hittites 作候选；正文只按拟族名落字。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-484-annexing"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-484-01-annex-assembly",
+      "lemma": "burghmote of Aud Dub",
+      "kind": "wordplay",
+      "text": "burghmote 指城镇议会。Aud Dub 可与旧都柏林联听，译文保声音；前文 loosed 指放手交出，无买卖语义。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-annex-alphabets",
+      "lemma": "W.X.Y.Z. and P.Q.R.S.",
+      "kind": "wordplay",
+      "text": "两列各四字母。Gordon 听出第二列倒移罗马缩写 S.P.Q.R. 的回声；照底本原序。legatine powers 指使节权柄。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-484-annexing"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-annex-saints",
+      "lemma": "Ailbey and Ciardeclan",
+      "kind": "wordplay",
+      "text": "两个拟名可听出 Ailbe、Ciarán 与 Declan。Breen 举三者同列于先于帕特里克的圣徒传说；此处只取人名回声。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "dib-declan-484"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-484-01-annex-bishops",
+      "lemma": "episcoping me altogether, circumdeditioned me",
+      "kind": "wordplay",
+      "text": "episcoping 将主教词干当动词，可兼听 cope 法衣；后词并闻围困与降服。译作摆架子、围降两拍。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-484-annexing"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-annex-lazarus",
+      "lemma": "loups of Lazary",
+      "kind": "wordplay",
+      "text": "loups 是法语狼，Lazary 带拉撒路声；《约翰福音》11.43–44 写出墓，此处狼群仍照译。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "kjv-john-lazarus-398"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-annex-slip",
+      "lemma": "lapsus langways",
+      "kind": "wordplay",
+      "text": "lapsus 可指失足，也见于 lapsus linguae（失言）；langways 添言语和路途声。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-484-annexing"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-annex-japanese",
+      "lemma": "Washywatchywataywatashy! Oirasesheorebukujibun! Watacooshy lot!",
+      "kind": "wordplay",
+      "text": "保留三串拟日语声和之后的拗口译腔。Gordon 读作逐字照译的戏拟；正文不为每个音节指定日文。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-484-annexing"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-484-01-annex-dean",
+      "lemma": "ruridecanal caste",
+      "kind": "wordplay",
+      "text": "ruridecanal 指乡区总铎一类职衔，caste 又说阶序；下文 peregrines 带行旅、异乡声。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-484-annexing"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-annex-vouch",
+      "lemma": "Aye vouchu to rumanescu",
+      "kind": "wordplay",
+      "text": "Gordon 听作勉言提醒。词尾外语声颇浓，译文拟音，未定为罗马公教誓词。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-484-annexing"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-484-01-annex-book",
+      "lemma": "leabhour",
+      "kind": "wordplay",
+      "text": "可并闻劳作与爱尔兰语书本词 leabhar，译「劳书」，不添大全卷帙。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "teanglann-leabhar-484"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-annex-sphere",
+      "lemma": "Theophrastius Spheropneumaticus",
+      "kind": "wordplay",
+      "text": "前名近泰奥弗拉斯托斯，后名带球体与气息或灵声。upper circle 兼有天界圈层与剧场座席，译「上圈」。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-484-annexing"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-annex-birds",
+      "lemma": "ochlocracy with Prestopher Palumbus and Porvus Parrio",
+      "kind": "wordplay",
+      "text": "ochlocracy 意为群氓统治。Gordon 从两拟名听出鸽、鸦和哥伦布；译文留全名，鸟意入注。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-484-annexing"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-484-01-annex-sound",
+      "lemma": "Soa koa Kelly Terry per Chelly Derry lepossette",
+      "kind": "wordplay",
+      "text": "原句名字与尾音成串。保音序和两组相近音，不补明义。",
+      "source_ids": [
+        "jjda-iii3a-1939-474"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-484-01-annex-brand",
+      "lemma": "jailbrand Exquovis",
+      "kind": "wordplay",
+      "text": "囚印文字像谚语开头。假摹与外文贯穿后半句，下一页开头 又夸说纹章，此处暂保烙印读法。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-484-annexing"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-annex-proverb",
+      "lemma": "Eggs squawfish lean yoe nun feed marecurious",
+      "kind": "wordplay",
+      "text": "一串拟英语与拉丁谚句 Ex quovis ligno non fit Mercurius 声音相应。Walker 第44页第99条可见完整谚句，大意是并非任何木料都能雕成墨丘利。译文保蛋、鱼、修女与母马等听声，不拼成奇迹故事。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-484-annexing",
+        "walker-adagia-1672-484"
       ],
       "certainty": "proposal"
     }
