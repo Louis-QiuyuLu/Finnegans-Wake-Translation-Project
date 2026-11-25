@@ -8686,6 +8686,237 @@
         "gordon-iii3-491-close"
       ],
       "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-489-01-492-sandy",
+      "lemma": "nice Sandy man",
+      "kind": "wordplay",
+      "text": "人名 Sandy 夹在两次 nice 之间，既唤对方，又把评语掉转。2010 年版将第二次 Sandy nice 后的句点改成问号。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-489-01-492-large-goodman",
+      "lemma": "Not large goodman is he, Sandy nice",
+      "kind": "wordplay",
+      "text": "原句先抛评语，再补主语。large 与 goodman 紧贴，译用「大好人」，留「大」可指身量的余地。",
+      "source_ids": [
+        "jjda-iii3a-1939-474"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-489-01-492-lotus",
+      "lemma": "upthrow inner lotus of his burly ear",
+      "kind": "wordplay",
+      "text": "抛掷与耳内莲花同在。译让耳朵接话，保留莲花，不另安一个凑耳的动作。",
+      "source_ids": [
+        "jjda-iii3a-1939-474"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-489-01-492-womit",
+      "lemma": "womit",
+      "kind": "wordplay",
+      "text": "形近德语 womit（用什么）与英语 vomit（呕吐），译取「怎呕么」，保问声和呕声。",
+      "source_ids": [
+        "jjda-iii3a-1939-474"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-489-01-492-bass-p",
+      "lemma": "dropped his Bass's to P flat",
+      "kind": "wordplay",
+      "text": "Bass 可听低音，降 P 越出常用音名。Gordon 引 McHugh 对读 491.18 掉裤唱句，另提出 P 与 pee 近音。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-492-opening"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-489-01-492-alpha-beta-gamma",
+      "lemma": "And for that he was allaughed? And then baited? The whole gammat?",
+      "kind": "wordplay",
+      "text": "Gordon 引 McHugh 听出 alpha、beta、gamma，末词还近 gamut，指整套音域。此处底本续前一问，2010 年版另起一轮问话。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-492-opening"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-489-01-492-moon-monday",
+      "lemma": "Loonacied!",
+      "kind": "wordplay",
+      "text": "近 lunacy，可听月与癫。Gordon 引 McHugh 将七呼依次配星期；此为星期一，也可听首音。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-492-opening"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-489-01-492-martyr-tuesday",
+      "lemma": "Marterdyed!!",
+      "kind": "wordplay",
+      "text": "近法语 mardi，也有 martyr 与 dyed／died 的声影；中文取殉身与染色。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-492-opening"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-489-01-492-hercules-wednesday",
+      "lemma": "Madwakemiherculossed!!!",
+      "kind": "wordplay",
+      "text": "第三呼夹疯、醒和赫丘罗斯音。Gordon 提到赫拉克勒斯发狂。星期三随七声序列读，具体分词仍存疑。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-492-opening"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-489-01-492-judas-thursday",
+      "lemma": "Judascessed!!!!",
+      "kind": "wordplay",
+      "text": "底本行尾拆作 Ju- 和 dascessed。Gordon 将 Judas 联到星期四 jeudi，读作受难日前一日的出卖。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-492-opening"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-489-01-492-friday",
+      "lemma": "Pairaskivvymenassed!!!!!",
+      "kind": "wordplay",
+      "text": "居第五声，可听现代希腊语星期五 paraskeví 及 menace 的威吓音。译存前半拟音，后半带「祸」。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-492-opening"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-489-01-492-saturday",
+      "lemma": "Luredogged!!!!!!",
+      "kind": "wordplay",
+      "text": "近瑞典语 lördag（星期六），dogged 亦可听纠缠与狗声。译取两层声影。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-492-opening",
+        "so-lordag"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-489-01-492-seventh",
+      "lemma": "And, needatellye, faulscrescendied!!!!!!!",
+      "kind": "wordplay",
+      "text": "末呼叠七个叹号。Gordon 兼读 full crescendo 与 false crescendo；译存假声渐强及 died 的收死，满声交给标点。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-492-opening"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-489-01-492-sunday-reply",
+      "lemma": "Dias domnas!",
+      "kind": "wordplay",
+      "text": "Gordon 读作对末呼的星期日回应，可参拉丁语 dies dominica。2010 年版将 domnas 首字母大写。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-492-opening"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-489-01-492-doll-dolt",
+      "lemma": "Dolled to dolthood?",
+      "kind": "wordplay",
+      "text": "doll 是娃娃，也可指装扮；dolthood 近 adulthood 又嵌 dolt。译让扮娃娃、长大与发呆相碰。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-492-opening"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-489-01-492-annie",
+      "lemma": "Annie Delittle",
+      "kind": "wordplay",
+      "text": "保姓音，little 缩小亲昵意味留在注中。",
+      "source_ids": [
+        "jjda-iii3a-1939-474"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-489-01-492-deltic",
+      "lemma": "his daintree diva, in deltic dwilights",
+      "kind": "wordplay",
+      "text": "daintree 揉娇美与树形，deltic 近 delta，dwilights 让 twilight 带双重声影，未坐实地名。",
+      "source_ids": [
+        "jjda-iii3a-1939-474"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-489-01-492-bars",
+      "lemma": "henpecked rusish through the bars",
+      "kind": "wordplay",
+      "text": "henpecked 本指受妻子辖制，字面有母鸡啄咬。Gordon 又听见 hand-picked，在 bars 兼读监栏与音乐小节。rusish 可闻俄语或俄式声影，曲种存疑。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-492-opening"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-489-01-492-wolossay",
+      "lemma": "My Wolossay's wild as the Crasnian Sea!",
+      "kind": "wordplay",
+      "text": "Gordon 猜 Wolossay 指 Wellesley，又在 Crasnian 听见 Caspian。两个拟名留音，歌中人和海域仍可另解。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-492-opening"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-489-01-492-grabashag",
+      "lemma": "Grabashag, groogy, scoop and I'll cure ye!",
+      "kind": "wordplay",
+      "text": "Gordon 听出替大卫暖身的亚比煞。原句另有抓、困倦和舀取的声影，承接下文药剂辩词。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-492-opening",
+        "bible-1kings-1-usccb"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-489-01-492-poog",
+      "lemma": "Mother of emeralds, ara poog neighbours!",
+      "kind": "wordplay",
+      "text": "poog 与爱尔兰语 póg（吻）近音。保绿宝石与邻人之吻；下段 Rubrilla 转红，可听两色相衬。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-492-opening",
+        "teanglann-pog-492"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iii3-494-01": [

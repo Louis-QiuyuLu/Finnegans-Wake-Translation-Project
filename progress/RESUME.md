@@ -436,6 +436,7 @@
 - 2026-11-25 修订 III.3 490.20–36，核圣诞钱额、倒名告别、雨兆与牛尾哨，补18注。续核 491.01 —Were you with Sindy and Sandy，见 reports/reviews/2026-11-25-iii3-490-20-36.r0.md。
 - 2026-11-25 修订 III.3 491.01–16，核葬礼短答、肥瘦童谣、弯街与两端歌辞，补19注。续核 491.17 —Marak! Marak! Marak!，见 reports/reviews/2026-11-25-iii3-491-01-16.r0.md。
 - 2026-11-25 修订 III.3 491.17–36，核三呼、唱行、巨人与小人拟名及征募接缝，补21注。续核 492.01 —How voice you that，见 reports/reviews/2026-11-25-iii3-491-17-36.r0.md。
+- 2026-11-25 修订 III.3 492.01–12，核降 P、七呼与隔栏歌，补21注。续核 492.13 —Capilla, Rubrilla and Melcamomilla!，见 reports/reviews/2026-11-25-iii3-492-01-12.r0.md。
 
 ## 下次如何继续
 
