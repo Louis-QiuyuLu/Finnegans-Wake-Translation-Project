@@ -8240,6 +8240,214 @@
         "jjda-iii3a-1939-474"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-489-01-boulevard-bull",
+      "lemma": "Sindy and Sandy attending Goliath, a bull",
+      "kind": "syntax",
+      "text": "两名近声，Goliath 后置同位语 a bull。只问是否同两人照料这头牛，未判体型或品种。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-491-opening"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-489-01-boulevard-sag",
+      "lemma": "You'd make me sag what you like to",
+      "kind": "wordplay",
+      "text": "sag 近 say，又有塌垂、屈服义。译「说塌嘴」，留盘问想让答者照话说的意味。",
+      "source_ids": [
+        "jjda-iii3a-1939-474"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-489-01-boulevard-funeral",
+      "lemma": "I was intending a funeral. Simply and samply",
+      "kind": "sound",
+      "text": "葬礼仍在意欲之中。Simply／samply 换元音回应 Sindy／Sandy；译「简简当当」保短答的复拍。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-491-opening"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-489-01-boulevard-siblings",
+      "lemma": "too wise of solbing their silbings",
+      "kind": "wordplay",
+      "text": "solbing 近 resolving 或 solving，silbings 把 siblings 拗写。译「修解手足事」，留疑问与近声，不预写双方冲突结果。",
+      "source_ids": [
+        "jjda-iii3a-1939-474"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-489-01-boulevard-croon",
+      "lemma": "both croon to the same theme",
+      "kind": "syntax",
+      "text": "both 和 same 把两人并到同一调里，croon 是低声哼唱。话头从兄弟数转曲声。",
+      "source_ids": [
+        "jjda-iii3a-1939-474"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-489-01-boulevard-bag",
+      "lemma": "Tugbag is Baggut's",
+      "kind": "wordplay",
+      "text": "Tugbag 与 Baggut 前后挪换 bag。Baggut 又近上一页 Baggot。中文保名、袋与归属，没有把整句改成沉重包袱。",
+      "source_ids": [
+        "jjda-iii3a-1939-474"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-489-01-boulevard-gym",
+      "lemma": "a crispin sokolist",
+      "kind": "allusion",
+      "text": "crispin 可指鞋匠传统或圣克里斯平日；《亨利五世》四幕三场有克里斯平日战前演说。捷克国家博物馆资料载布拉格 Sokol 起于体操团体；两层只供拟词对读。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-491-opening",
+        "folger-henryv-crispin-491",
+        "nm-prague-sokol-491"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-489-01-boulevard-camps",
+      "lemma": "besoops juts kamps or clapperclaws an irvingite offthedocks",
+      "kind": "wordplay",
+      "text": "前半可听泡浸、营地与 just wars，后半有抓挠咒骂义。offthedocks 可听离码头，也近 on the dot 的准点声；暂保前读，不添两派互殴。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-491-opening"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-489-01-boulevard-luck",
+      "lemma": "A luckchange, I see",
+      "kind": "sound",
+      "text": "luck 与 change 直连，译「运头换了」。I see 单接短句，仍让下一句另起。",
+      "source_ids": [
+        "jjda-iii3a-1939-474"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-489-01-boulevard-fat",
+      "lemma": "Thinking young through the muddleage spread, the moral fat his mental leans on",
+      "kind": "allusion",
+      "text": "muddleage 近 middle age 又有糊涂声。fat／lean 分见道德肥膘与心智倚靠，能对读《杰克·斯普拉特》肥瘦两句。保互靠，不把少年想写成装嫩。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-491-opening",
+        "halliwell-jack-sprat-491"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-489-01-boulevard-street",
+      "lemma": "cop that with our straat that is called corkscrewed",
+      "kind": "wordplay",
+      "text": "cop 可听拿住、赶上。straat 为街的荷兰语词形，corkscrewed 是拧卷如拔塞钻；也可听 Cork 地名。正文留弯街，并未定同一实街。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-491-opening"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-489-01-boulevard-mile",
+      "lemma": "the finest boulevard billy for a mile in every direction, from Lismore to Cape Brendan, Patrick's",
+      "kind": "syntax",
+      "text": "四面各一英里与两个地名尺度并置，billy 留拟称。Patrick’s 悬在岬名后，未说明所有关系，中文留悬语。",
+      "source_ids": [
+        "jjda-iii3a-1939-474"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-489-01-boulevard-bend",
+      "lemma": "if they took the bint out of the mittle of it",
+      "kind": "wordplay",
+      "text": "bint 近 bend，mittle 近 middle，也像德语 Mittel。清掉弯曲才成直的大道，这个条件留在原句末。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-491-opening"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-489-01-boulevard-tutu",
+      "lemma": "a tryst too, two a tutu",
+      "kind": "sound",
+      "text": "too 到 two 再到 tutu，重复接前页一声嘟、两声嘟。中文「也，两两呀图图裙」保部分拍点；未写定两人同穿。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-491-opening"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-489-01-boulevard-alcove",
+      "lemma": "without releasing seeklets of the alcove",
+      "kind": "wordplay",
+      "text": "seeklets 可闻 secrets 与 seek；alcove 是内龛、床龛。译「密觅事」，留不公开和寻问同在。",
+      "source_ids": [
+        "jjda-iii3a-1939-474"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-489-01-boulevard-birds",
+      "lemma": "turturs or raabraabs",
+      "kind": "sound",
+      "text": "turturs 可听斑鸠词 turtur，raabraabs 可联听德语 Rabe（鸦）而有叠音。正文保两串拟声，所指待核。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "sandulescu-german-491"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-489-01-boulevard-name",
+      "lemma": "have I heard mention of whose name anywhere",
+      "kind": "syntax",
+      "text": "问句先问是否听过，又让 whose 嵌在已听想象中。中文保听见 谁 提起某个名字的迂回。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-489-01-boulevard-damascus",
+      "lemma": "Mallowlane or Demaasch",
+      "kind": "allusion",
+      "text": "Demaasch 可闻大马士革；《使徒行传》9:11 有该城名为直街的地方，与上句弯街可并读。Mallowlane 保拟名。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-491-opening",
+        "usccb-acts-straight-491"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-489-01-boulevard-song",
+      "lemma": "Strike us up either end Have You Erred off Van Homper or Ebell Teresa Kane",
+      "kind": "allusion",
+      "text": "Faded Page 将两串拟名分列斜体。前串响 I.2 第45页歌首 Have you heard，后串响第47页末 able to raise a Cain，正接 either end。Van Homper 又近斯威夫特交游者 Van Homrigh 姓氏，不能据此指定作曲者。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-491-opening",
+        "joyce-fp",
+        "dib-van-homrigh-427"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iii3-494-01": [
