@@ -7831,6 +7831,210 @@
         "jjda-iii3a-1939-474"
       ],
       "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-489-01-naming-madonna",
+      "lemma": "Madonagh and Chiel, idealist leading a double life",
+      "kind": "wordplay",
+      "text": "两拟名可联听 Madonna and Child；同时像两个姓氏或呼名。idealist 单数，后面 double life 才明说双重，文中无隐秘字样。2010 年版把 Chiel 改小写。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-490-nolan"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-489-01-naming-brilliance",
+      "lemma": "for the brilliance of brothers",
+      "kind": "sound",
+      "text": "头音连缀，brilliance 可听兄弟聪明，也可作给兄弟照个亮。译「照亮诸位兄弟」，留解释请求和戏腔。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-490-nolan"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-489-01-naming-nolan",
+      "lemma": "the Nolan as appearant nominally",
+      "kind": "allusion",
+      "text": "乔伊斯 1901 年《群氓之日》开头称 the Nolan，亦可接前页布鲁诺与诺拉。appearant nominally 合显相与名面。正文保盘问，不据关键词指认同一人。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-490-nolan",
+        "joyce-rabblement-490"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-489-01-naming-pronuminally",
+      "lemma": "Mr Nolan is pronuminally Mr Gottgab",
+      "kind": "wordplay",
+      "text": "pronuminally 可闻 pronoun 和 noumenally。康德原文区分 Phaenomena 与 Noumena，供与上一句显相并读；改成「按代名本相」保两条线。2010 年版加 and rereally a。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-490-nolan",
+        "kant-phaenomena-noumena-490"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-489-01-naming-gott",
+      "lemma": "Mr Gottgab",
+      "kind": "wordplay",
+      "text": "Gott 近德语上帝，gab 是多话，Gordon 另听 gift of gab（能说）。译「戈特嘴」，接后文话肚。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-490-nolan"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-489-01-naming-hearing",
+      "lemma": "By hearing his thing about a person one begins to place him for a certain in true",
+      "kind": "syntax",
+      "text": "由听到一件事慢慢认人。his 与 him 的关系未明，将 for a certain 与 in true 留作认准、认真两重语气。",
+      "source_ids": [
+        "jjda-iii3a-1939-474"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-489-01-naming-reeker",
+      "lemma": "I get it. By hearing",
+      "kind": "structure",
+      "text": "底本把 You reeker 留在听述和 stands pat 之间。2010 年版移到 I get it 后并加一句 An untaken mispatriate，底本并无该处插句。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-489-01-naming-eureka",
+      "lemma": "You reeker, he stands pat for you",
+      "kind": "wordplay",
+      "text": "You reeker 近 Eureka，也含冒气、气味。stands pat 是不挪、不改，pat 又可能带名字声。译文保「有啦」与冒气，随后让他替你站定。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-490-nolan"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-489-01-naming-feminine",
+      "lemma": "before a direct object in the feminine",
+      "kind": "syntax",
+      "text": "feminine 首先是阴性语法标记，direct object 是直接宾语。人身与语法交错，译文不预定现实人物。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-490-nolan"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-489-01-naming-maiden",
+      "lemma": "I see. By maiden sname",
+      "kind": "wordplay",
+      "text": "I see 还近 Issy，sname 在 name 前添 s，也近 surname。译「嘶姓」保加音，娘家姓呼应阴性与开场拟母子名。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-490-nolan"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-489-01-naming-pronouns",
+      "lemma": "between this yohou and that houmonymh",
+      "kind": "wordplay",
+      "text": "this／that 对举。yohou 近 you 声，houmonymh 可闻同音词或近人称发音。译文保「这位你哟／那位他同音」，不补姓名。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-490-nolan"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-489-01-naming-gut",
+      "lemma": "your gabgut memoirs for all of two minutes",
+      "kind": "wordplay",
+      "text": "gab 接 Gottgab，gut 带肚腹，两分钟是整段限时。memoirs 仍是回忆录，也可听向记忆里搜索。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-490-nolan"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-489-01-naming-fair",
+      "lemma": "this impersonating pronolan, fairhead on foulshoulders",
+      "kind": "wordplay",
+      "text": "pro- 添入诺兰，像代表或代称；fair／foul 对着头与肩。fair 可佳美或浅色，foul 也近 full；译「俊头／臭肩」，不落实金发。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-490-nolan"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-489-01-naming-mispatriate",
+      "lemma": "in twofold truth an untaken mispatriate",
+      "kind": "wordplay",
+      "text": "twofold 不是修饰地名；untaken 可谓未拿住，也可能说不买账。mispatriate 缀误、邦国和 expatriate 声，译「错邦客」。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-489-01-naming-double",
+      "lemma": "too fullfully true and rereally a doblinganger",
+      "kind": "sound",
+      "text": "fullfully、rereally 层层重复。doblinganger 近 Doppelgänger（替身、分身），2010 年本首字大写。本处先保双影，未定超自然鬼影。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-490-nolan"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-489-01-naming-whiskers",
+      "lemma": "much about your own medium with a sandy whiskers",
+      "kind": "syntax",
+      "text": "medium 在此先取近于你的中等身量，sandy 留沙色。照底本保一嘴须的拗接，不写成两人面貌全同。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-490-nolan"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-489-01-naming-nabs",
+      "lemma": "Poke me nabs in the ribs",
+      "kind": "allusion",
+      "text": "me 可听作 my。乔伊斯〈对照〉中希金斯摹学法林顿时也说 my nabs。这里只作俚称互文，不把纳布爷认作法林顿。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-490-nolan",
+        "joyce-counterparts-nabs-490"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-489-01-naming-erst",
+      "lemma": "pick the erstwort out of his mouth",
+      "kind": "wordplay",
+      "text": "尾句从嘴里拣词，先听德语 erst 和 Wort（首、词），也能接早先 Erse 声与挖话的动作。中文取「首词」。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-490-nolan"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iii3-494-01": [
