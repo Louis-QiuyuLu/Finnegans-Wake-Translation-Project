@@ -7295,9 +7295,11 @@
       "id": "fw-iii3-489-01-n01",
       "lemma": "V.V.C.",
       "kind": "wordplay",
-      "text": "待核联想：维多利亚十字勋章（Victoria Cross）与极度卑劣罪愆（Very Vile Crime）的戏谑复合，暗扣军功与丑闻。本轮仅核见证本文字，外部史实、词源及确切所指尚未核证。",
+      "text": "Faded Page 保三字母，斜排。Gordon 听出 V.C.（维多利亚十字勋章）声，又联想到双说 V 的厕所称呼。正文留缩写，不编逐字展开。",
       "source_ids": [
-        "joyce-fp"
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-489-letter"
       ],
       "certainty": "uncertain"
     },
@@ -7305,9 +7307,10 @@
       "id": "fw-iii3-489-01-n02",
       "lemma": "E. Obiit Nolan",
       "kind": "wordplay",
-      "text": "待核联想：拉丁语obiit（已逝/辞世）与布鲁诺（Giordano Bruno of Nola）及爱尔兰常见姓氏诺兰（Nolan）融合，隐指故去哲学家的化身。本轮仅核见证本文字，外部史实、词源及确切所指尚未核证。",
+      "text": "obiit 是拉丁讣辞，可指辞世。E. 带句点，紧贴下一串讣辞、地址和近况；下文仍问是否活着，不能以讣辞坐实生死，也不据 Nolan 指认布鲁诺。",
       "source_ids": [
-        "joyce-fp"
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-489-letter"
       ],
       "certainty": "uncertain"
     },
@@ -7350,6 +7353,285 @@
         "joyce-fp"
       ],
       "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-489-01-letter-waiting",
+      "lemma": "some who mourn him, concluding him dead, and more there be that wait astand",
+      "kind": "syntax",
+      "text": "只有一部分人据己判断悼亡，更多人仍站等。两边态度并列，续上一页晚亡与离场双声。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-489-letter"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-489-01-letter-stairs",
+      "lemma": "fuchs up the staires and the ladgers in his haires",
+      "kind": "sound",
+      "text": "staires 与 haires 近韵。fuchs 可闻德语狐；ladgers 又近 ladder 或 lodger，2010 年版作 lodgers。Gordon 另以 first／latter 对听；不编红狐与木梯的实景。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-489-letter"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-489-01-letter-grace",
+      "lemma": "Fullgrapce for an endupper, half muxy on his whole",
+      "kind": "wordplay",
+      "text": "grace 与 grapes 共声，endupper 含 end 和 supper，以下半量怜悯反扣全身、全魂。Gordon 比 I.6 的狐与葡萄寓言，两处同声未必同一场景。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-489-letter",
+        "loc-aesop-fox-and-grapes"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-489-01-letter-lost",
+      "lemma": "Would he were even among the lost",
+      "kind": "syntax",
+      "text": "Would 表愿望。lost 可指失踪、失落或沉沦；下句祈愿还能逃脱，正文先取下落不明。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-489-letter"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-489-01-letter-beyond",
+      "lemma": "From ours bereft beyond belongs",
+      "kind": "syntax",
+      "text": "短句断续，from 与 beyond 牵两个归属方向。译保从此处失落、归那边，未具体写冥界。",
+      "source_ids": [
+        "jjda-iii3a-1939-474"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-489-01-letter-pray",
+      "lemma": "Oremus poor fraternibus",
+      "kind": "wordplay",
+      "text": "Oremus 是拉丁祷辞「我们祈祷」，fraternibus 摹拉丁兄弟称名。poor 插俗语，祷语未全拉丁化。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-489-letter"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-489-01-letter-gallows",
+      "lemma": "escape the gallews and still remain ours faithfully departed",
+      "kind": "wordplay",
+      "text": "gallews 可并闻绞架和桨帆船，译「绞桨架」。faithfully departed 一头是追思忠信亡者，另一头近书信 yours faithfully。2010 年本作 gallows、deported，底本保双声。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-489-letter",
+        "usccb-all-souls-488"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-489-01-letter-wrong",
+      "lemma": "I wronged you",
+      "kind": "structure",
+      "text": "独立短句由他骤转你，先直认错。译文不添往昔细节。",
+      "source_ids": [
+        "jjda-iii3a-1939-474"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-489-01-letter-air",
+      "lemma": "learn from any on the airse, like Tass with much thanks, here's ditto",
+      "kind": "wordplay",
+      "text": "airse 可听无线广播 on the air、旧称 Erse，也混进 arse。Tass 仍按拟名；译「此处同上」留信札与通讯语气。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-489-letter"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-489-01-letter-antipathy",
+      "lemma": "in the antipathies of austrasia",
+      "kind": "wordplay",
+      "text": "antipathies 可闻敌意与对跖地 antipodes；austrasia 暂按拟地名，兼有澳、奥等声音。2010 年版大写。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-489-letter"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-489-01-letter-hush",
+      "lemma": "with my fawngest on his hooshmoney, safe and damned",
+      "kind": "wordplay",
+      "text": "fawngest 可闻 fondest 与 fawn（谄媚），hooshmoney 近 hush money，不能指定谁付给谁。safe 与 damned 同时落字，留祝诅并声。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-489-letter"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-489-01-letter-lime",
+      "lemma": "who can throw any lime on the sopjack",
+      "kind": "wordplay",
+      "text": "lime 先取石灰，Gordon 并闻 limelight。sopjack 留拟名，勿据 sop 补一盘残羹。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-489-letter"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-489-01-letter-foster",
+      "lemma": "my fond fosther",
+      "kind": "wordplay",
+      "text": "fosther 可闻寄养及父、兄等亲称。此处用「寄养亲」，不认定具体家系。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-489-letter"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-489-01-letter-workings",
+      "lemma": "The Workings, N.S.W.",
+      "kind": "culture",
+      "text": "N.S.W. 近新南威尔士缩写。The Workings 可是矿场或作业处，地址写法似电文；译「工地」，没有业主身份。",
+      "source_ids": [
+        "jjda-iii3a-1939-474"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-489-01-letter-ship",
+      "lemma": "his condition off the Venerable Jerrybuilt",
+      "kind": "wordplay",
+      "text": "condition 只说近况或状况。Venerable 像称号，jerry-built 又有粗制滥造义；可闻船名语气，中文保拼搭号，暂不落实历史舰。",
+      "source_ids": [
+        "jjda-iii3a-1939-474"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-489-01-letter-ham",
+      "lemma": "I remember ham to me",
+      "kind": "sound",
+      "text": "ham 近 him，亦能想起《创世记》诺亚之子 Ham。中文留拟音，与随后患名、语言错拼一并读。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-489-letter"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-489-01-letter-castor",
+      "lemma": "like bro and sis over our castor and porridge",
+      "kind": "wordplay",
+      "text": "兄妹对称，castor 可指蓖麻油，又带卡斯托尔人名。后句谈同龄和蛋，Gordon 于是联读卡斯托尔与波吕克斯。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-489-letter",
+        "perseus-castor-pollux-418"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-489-01-letter-negus",
+      "lemma": "expecting for his clarenx negus, a teetotum abstainer",
+      "kind": "wordplay",
+      "text": "clarenx 近 claret；Beeton 所录 negus 为加糖、柠檬等调热的酒饮，本句无完整配方。expecting 也可听 excepting；teetotum 是陀螺赌具，音近全戒酒。2010 年本作 obstainer。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-489-letter",
+        "beeton-negus-489",
+        "collins-teetotum-489"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-489-01-letter-shame",
+      "lemma": "as asamed of me as me to be ashunned of him",
+      "kind": "syntax",
+      "text": "前项他以我为羞，后项我招他躲开。asamed／ashunned 错音回扣 488.02 问句的羞与合。译文保指向，不能倒成我躲他。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-489-letter"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-489-01-letter-egg",
+      "lemma": "one class of age like to two clots of egg",
+      "kind": "wordplay",
+      "text": "同龄与 age／egg 押近音，蛋凝成两团。Gordon 听见双生者，正文不分造两枚蛋或断定孵化说。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-489-letter"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-489-01-letter-names",
+      "lemma": "my namesick, as we sayed it in our Amharican",
+      "kind": "wordplay",
+      "text": "namesick 近 namesake 又带病；Amharican 可同时闻 Amharic 与 American。译「同名病」「阿姆哈里坎」，不收成单一语种。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-489-letter"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-489-01-letter-remote",
+      "lemma": "Doubly Telewisher",
+      "kind": "wordplay",
+      "text": "tele- 带远讯，wisher 保祝愿，又似电视机词形；这里不当实物镜或电视史证据。译「双倍遥祝机」。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-489-letter"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-489-01-letter-beat",
+      "lemma": "Outpassed hearts wag short pertimes",
+      "kind": "sound",
+      "text": "逝去、心摇和短时绞在一处；wag 有摇、摆，pertimes 仿时断时续。译文短句留心跳断声。",
+      "source_ids": [
+        "jjda-iii3a-1939-474"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-489-01-letter-boots",
+      "lemma": "Worndown shoes upon his feet, to whose redress no tongue can tell! In his hands a boot",
+      "kind": "wordplay",
+      "text": "磨鞋、补救与鞋舌可共听。手里一靴，也可听 boot 的好处、补贴声，随即求铜币。两件物象仍照底本。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-489-letter"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-489-01-letter-signature",
+      "lemma": "with thanks from before and love to self and all I remain here your truly friend",
+      "kind": "structure",
+      "text": "事前致谢与事后欢喜互为先后，自顾也兼顾众人，最后落款不完整如套语。随后 I am no scholar 重新开口。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-489-letter"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iii3-494-01": [
