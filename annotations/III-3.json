@@ -6775,6 +6775,283 @@
         "halliwell-friday-child-487"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-nola-child",
+      "lemma": "My child, know this",
+      "kind": "structure",
+      "text": "孩子呼语回接 487.34 的 Freeday’s child，也带神父训诫声；正文不判年纪。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-488-opening"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-nola-token",
+      "lemma": "appears to have been token by you",
+      "kind": "wordplay",
+      "text": "token 在句中顶替 taken，兼带符记声，指责对方从别处取来答话。2010 年本作 taken。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-nola-synod",
+      "lemma": "Saint Synodius, that first liar",
+      "kind": "wordplay",
+      "text": "拟圣名可听 synod（教会会议）。同位语越页指他为头一个说谎者，无足据的圣徒身份不定。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-488-opening"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-484-01-nola-queen",
+      "lemma": "as you honour and obey the queen",
+      "kind": "syntax",
+      "text": "honour 与 obey 并列，带誓命语气。女王仍照原称，未限定具体君主。",
+      "source_ids": [
+        "jjda-iii3a-1939-474"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-nola-indwell",
+      "lemma": "whither the indwellingness of that which shamefieth",
+      "kind": "wordplay",
+      "text": "indwellingness 强名词化，shamefieth 配 -eth 拟古；Gordon 另闻 came forth。底本 whither 有朝向声，2010 年本收成 whether。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-488-opening"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-484-01-nola-atoned",
+      "lemma": "entwined of one or atoned of two",
+      "kind": "wordplay",
+      "text": "一／二分别配缠结与 atoned。后词既常指赎，也能拆听 at one（合一）；译「赎合」，不坐实教义。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-488-opening"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-nola-simple",
+      "lemma": "Art simplicissime",
+      "kind": "wordplay",
+      "text": "simplicissime 呼应 487.33 的 simpliciter。Art 可并闻技艺、名字与旧式动词；译成呼语「至简其术」，暂不指认特定艺匠。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-488-opening"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-484-01-nola-brethren",
+      "lemma": "Dearly beloved brethren",
+      "kind": "allusion",
+      "text": "开声套礼仪致辞，转出一对终身伴侣。Gordon 听见婚礼开场声。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-488-opening"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-nola-bruno",
+      "lemma": "Bruno and Nola",
+      "kind": "allusion",
+      "text": "布鲁诺出生于诺拉。另可与 Nassau Street 的 Browne & Nolan 印刷文具商联听，威克洛档案账簿标签兼见商号、地址；正文保二人名。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-488-opening",
+        "sep-bruno-nola-418",
+        "wicklow-browne-nolan-488"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-nola-stationary",
+      "lemma": "leymon bogholders and stationary lifepartners",
+      "kind": "wordplay",
+      "text": "leymon 可闻 layman，bogholders 是沼地持有人。stationary 带定住不动义，又同 stationery（文具）谐音，下文街名呼应。lifepartners 照留「长伴」。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-488-opening",
+        "wicklow-browne-nolan-488"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-nola-street",
+      "lemma": "off orangey Saint Nessau Street",
+      "kind": "culture",
+      "text": "Nessau 可听拿骚街，orangey 带色泽或奥兰治声。原文用 off（离街不远），保拟地址，不把圣字当真实路名。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-488-opening",
+        "wicklow-browne-nolan-488"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-484-01-nola-avicenda",
+      "lemma": "avicendas all round each other ere yesterweek",
+      "kind": "wordplay",
+      "text": "意大利语 a vicenda 意为彼此、轮番。后面 all round each other 再绕一次，译保两层。ere yesterweek 只说上星期之前，无须写定恰好上上星期。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "treccani-vicenda-488"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-nola-ibn",
+      "lemma": "Ibn Sen and Ipanzussch",
+      "kind": "allusion",
+      "text": "Gordon 分别联读 Ibn Sīnā（阿维森纳）与 Ibn Rushd（阿威罗伊）。此为拟名候选，下一句的 aver 又接阿威罗伊的欧洲名开头。2010 年本改 Ipanrussch。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-488-opening",
+        "sep-ibn-rushd-names-488"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-484-01-nola-ego",
+      "lemma": "himupon Nola Bruno monopolises his egobruno",
+      "kind": "wordplay",
+      "text": "himupon 近 hereupon，混入 him；人名在句中翻作 Nola Bruno，再叠成自我布鲁诺。用间隔点显示 ego 与名的拼合。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-488-opening"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-nola-mortal",
+      "lemma": "most unwillingly seses by the mortal powers",
+      "kind": "syntax",
+      "text": "seses 近 sees，2010 年本作 senses。by the mortal powers 可作插话或力量来路；底本未另立施事主语，中文保插声。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-484-01-nola-opposites",
+      "lemma": "alionola equal and opposite brunoipso",
+      "kind": "wordplay",
+      "text": "alionola 可拆他者与诺拉，brunoipso 是布鲁诺本身一类拟拉丁拼合。布鲁诺《论原因、本原与太一》第五对话谈对立双方可归于同一主体；供对读，非本句引文。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-488-opening",
+        "bruno-causa-dialogue5-488"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-nola-provoked",
+      "lemma": "eternally provoking alio opposite equally as provoked as Bruno at being eternally opposed by Nola",
+      "kind": "syntax",
+      "text": "反复用永远、挑动和相抗，句法把两端缠起来。alio 又是他方，译文保另一对头，不为每个代称指定实体。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "bruno-causa-dialogue5-488"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-nola-drunk",
+      "lemma": "Poor omniboose, singalow singelearum",
+      "kind": "wordplay",
+      "text": "omni 与 boose 同闻全与酒醉，singalow、singelearum 又拖出单个、低声或低位。群与单相撞；2010 年本后词作 singlearum。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-nola-zoo",
+      "lemma": "lionroar in the air again, the zoohoohoom of Felin make Call",
+      "kind": "sound",
+      "text": "狮吼挨着 zoo、吼声与家窝。Gordon 从 Felin make Call 听出猫科以及 Finn MacCool；都柏林动物园确在凤凰公园，本文未明写场地。2010 年版移此声至后面的 Ib is itsen 后。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-488-opening",
+        "dublin-zoo-phoenix-488"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-484-01-nola-aver",
+      "lemma": "Bruin goes to Noble, aver who is? If is itsen",
+      "kind": "wordplay",
+      "text": "Bruin 可闻熊名，Noble 又接 Nola 的音。aver 兼有声称义和 Averroes 起音；2010 版 If 改 Ib，近 Ibn。正文沿底本问自同。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-488-opening",
+        "sep-ibn-rushd-names-488"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-484-01-nola-alibi",
+      "lemma": "Nolans but Volans, an alibi",
+      "kind": "wordplay",
+      "text": "Nolans 和 Volans 只换首字母，承接前段翻名。alibi 可指别处或不在场说法，不替拟名定族谱。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-488-opening"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-nola-plural",
+      "lemma": "Mutemalice, suffering unegoistically from the singular but positively enjoying on the plural",
+      "kind": "wordplay",
+      "text": "Mutemalice 可闻默与恶，unegoistically 回扣 egobruno。「无我／实在」「单数／复数」保秩序，不指定苦者与享者是两人。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-488-opening"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-nola-dust",
+      "lemma": "Dustify of that sole, you breather",
+      "kind": "wordplay",
+      "text": "Dustify 带归尘和近 justify 的句势。sole 可听独一及 soul（魂），与仍在喘息的称呼并列。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-488-opening"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-nola-lie",
+      "lemma": "Ruemember, blither, thou must lie",
+      "kind": "wordplay",
+      "text": "remember 掺悔恨，blither 并闻欢快与胡扯。lie 可躺，也可说谎，同段开头 liar 收成回声。译保两义。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-488-opening"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iii3-489-01": [
