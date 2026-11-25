@@ -6081,6 +6081,219 @@
         "gordon-iii3-486-first"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-vision-pious",
+      "lemma": "Pious, a pious person",
+      "kind": "sound",
+      "text": "这句回评上一重幻象。双说 pious；随后 Purely、Bellax 也各重复，三评彼此相应。",
+      "source_ids": [
+        "jjda-iii3a-1939-474"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-vision-ear",
+      "lemma": "What sound of tistress isoles my ear",
+      "kind": "wordplay",
+      "text": "tistress 近 distress，也可能接前面 Tiens 的法语声；isoles 近法语 isoler（使隔绝）。译文仍让苦声作用于耳。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-486-close"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-484-01-vision-horizont",
+      "lemma": "I horizont the same, this serpe with ramshead",
+      "kind": "wordplay",
+      "text": "the same 回指方才竖着的器物，horizont 使它横转。serpe 可兼听弯刀与蛇，羊首紧跟。JJDA 版次比较在 same 后列 2010 年版专用字形，网页底层以 wake 字体的 J 表示。Faded Page 此处只见文字。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-486-close"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-vision-lip",
+      "lemma": "lay it lightly to your lip a little. What do you feel, liplove",
+      "kind": "sound",
+      "text": "lay、lightly、lip、little、liplove 密集叠 l 音，下句从视转触。译文以「轻轻」「唇一贴」「唇恋人」补两拍，保重复及动作。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-486-close"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-vision-still",
+      "lemma": "stillstream of isisglass",
+      "kind": "wordplay",
+      "text": "still 与 stream 把静和流并在一起。isisglass 近 isinglass，字典列鱼鳔胶与透明云母片两义；也可听 Isis。译「伊西斯鱼胶璃」，保材料混声，具体人名联想仍存疑。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-486-close",
+        "ahd-isinglass-486"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-vision-hair",
+      "lemma": "gold hair to the bed",
+      "kind": "syntax",
+      "text": "金发指向床，白臂指向闪闪之物。两次 to 的方向保留，床边、星斗或天花板的说法均属补读。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-486-close"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-vision-twinkle",
+      "lemma": "white arms to the twinklers",
+      "kind": "wordplay",
+      "text": "twinklers 指闪闪之物。Gordon 列星与室内星饰等可能；正文不指定所在。此景四处点列，译文逐一保留。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-486-close"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-vision-essay",
+      "lemma": "sey but swift and still a vain essaying",
+      "kind": "sound",
+      "text": "sey 可听 say，也可与接下来的 essaying 相应；2010 年本改拼 seay。译「说试」「白试」，保快与徒劳同时在。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-vision-troth",
+      "lemma": "Trothed today, trenned tomorrow",
+      "kind": "wordplay",
+      "text": "troth 有誓约义；trenned 可联听德语 trennen（分开）。2010 年本从此处移去整句，在对应旧页码 526 的位置收入。Faded Page 保留本句，译作「今日订誓，明日拆散」。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "duden-trennen-486"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-vision-initial",
+      "lemma": "I invert the initial of your tripartite",
+      "kind": "allusion",
+      "text": "倒转首字，接上文丁字尺。Gordon 提出《帕特里克三部传》为候选，1887 年 Stokes 编本题名可核；正文未明指它，也未明指教义。JJDA 比较在 initial 后列 2010 年版专用字形，底层以 wake 字体 I 表示，Faded Page 此处无字图。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-486-close",
+        "stokes-tripartite-486"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-484-01-vision-adze",
+      "lemma": "sign it sternly, and adze to girdle, on your breast",
+      "kind": "wordplay",
+      "text": "sign、sternly、breast 把印记落到胸前。Faded Page 作 and，2010 年本作 an；adze 是锛，girdle 是束带。中文保「锛抵束带」这道短插语。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-486-close"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-vision-breast",
+      "lemma": "What do you hear, breastplate",
+      "kind": "sound",
+      "text": "breast 紧接 breastplate。此问从摸转听，胸甲同作呼语，勿补第二件兵器或盾。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-486-close"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-vision-hopper",
+      "lemma": "I ahear of a hopper behidin the door slappin his feet",
+      "kind": "sound",
+      "text": "ahear、behidin、slappin 拗写出声。hopper 保跳者名义，Gordon 提出兔形只作候选；脚的拍声逐一下译。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-486-close"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-vision-bran",
+      "lemma": "pool of bran",
+      "kind": "wordplay",
+      "text": "bran 为麸糠，也与第一景 brainpan 联听。pool 保一汪之形，不在材料里另添清水。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-486-close"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-vision-bellax",
+      "lemma": "Bellax, acting like a bellax",
+      "kind": "wordplay",
+      "text": "两次 bellax 均保，带拉丁语好战的 bellax 声。用「兵武」接胸甲与第三景，保刻意重复。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "lewis-short-bellax-486"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-vision-triptych",
+      "lemma": "triptych vision passes",
+      "kind": "allusion",
+      "text": "triptych 是三联画，常见三个连板。三次发问与三次回评至此收束，译「三联幻象」。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "getty-triptych-486"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-vision-hill",
+      "lemma": "Out of a hillside into a hillside",
+      "kind": "structure",
+      "text": "出与入夹同一 hillside，译文不补方向或遁走者，也不指定是同一座山。",
+      "source_ids": [
+        "jjda-iii3a-1939-474"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-484-01-vision-fairshee",
+      "lemma": "Fairshee fading",
+      "kind": "sound",
+      "text": "Fairshee 可听 fairy 与女妖词 banshee 的尾声，随后 fading 又复起 f 音。2010 年本改拼 Fanshee；译文保拟名与渐淡。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-484-01-vision-images",
+      "lemma": "deliciated by the picaresqueness of your irmages",
+      "kind": "wordplay",
+      "text": "deliciated 近 delighted，picaresqueness 可听流浪汉传奇的气味，也近 picturesque。irmages 可让 image 拗成不规则的影像，译「歪影」。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-486-close"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iii3-489-01": [
