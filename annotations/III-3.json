@@ -10851,9 +10851,10 @@
       "id": "fw-iii3-499-01-n02",
       "lemma": "Bappy-go-gully",
       "kind": "wordplay",
-      "text": "乐天知命（happy-go-lucky）的谐音错置，融入深沟（gully）与愚弄，化作众人狂欢的荒诞呼号。",
+      "text": "改奏 happy-go-lucky，gully 带沟，gaff 又可闻喧戏和老家伙 gaffer。欢乐紧贴死者操练。",
       "source_ids": [
-        "joyce-fp"
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-499-lament"
       ],
       "certainty": "proposal"
     },
@@ -10891,11 +10892,190 @@
       "id": "fw-iii3-499-01-n06",
       "lemma": "Muerther",
       "kind": "wordplay",
-      "text": "待核联想：德语Mörder（凶手）与英语murder（谋杀）交融，在招魂仪式的哀号中控诉原始罪案。本轮仅核见证本文字，外部史实、词源及确切所指尚未核证。",
+      "text": "Gordon 听出 murder 与 mother。译合「谋杀娘」，紧邻下一声 Mord；不坐实为一宗叙事案件。",
       "source_ids": [
-        "joyce-fp"
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-499-lament"
       ],
       "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-499-01-499-dance",
+      "lemma": "all his morties calisenic, tripping a trepas, neniatwantyng",
+      "kind": "wordplay",
+      "text": "morties 有死者声，calisenic 近健身操。trepas 可听法语死亡与三步舞。Gordon 转引 McHugh 读 neniatwantyng 为二十九，从 Mulo Mulelo 数到 Mamor 正有二十九声。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-499-lament"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-499-01-499-mulo",
+      "lemma": "Mulo Mulelo! Homo Humilo!",
+      "kind": "wordplay",
+      "text": "骡与卑人借 o 韵对唱，Humilo 留贴地、卑微义。译保两声。",
+      "source_ids": [
+        "jjda-iii3a-1939-474"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-499-01-499-deady",
+      "lemma": "Dauncy a deady O! Dood dood dood!",
+      "kind": "wordplay",
+      "text": "Dauncy 近舞，deady 兼死与爹。Gordon 联系 Daddy-O。Dood 三叠照留，仍算一声。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-499-lament"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-499-01-499-mord",
+      "lemma": "O Mord! Mahmato! Moutmaro!",
+      "kind": "wordplay",
+      "text": "Mord 近德语谋杀，又接前词。两串 m 音各占一声，所指未定，暂留音。",
+      "source_ids": [
+        "jjda-iii3a-1939-474"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-499-01-499-pain",
+      "lemma": "O Smirtsch! O Smertz! Woh Hillill! Woe Hallall!",
+      "kind": "wordplay",
+      "text": "前两声可听污、痛，后两声以呜／祸接哀号。底本 Woh、Woe，2010 为 Wo、Wa。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-499-01-499-thuoni",
+      "lemma": "Thou Thuoni! Thou Thaunaton!",
+      "kind": "wordplay",
+      "text": "原句两度 Thou 分呼。Gordon 在后声听见希腊语 Thanatos 与约拿单；《撒母耳记下》第1章载大卫哀约拿单，无法据此坐实拟名。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-499-lament",
+        "usccb-2samuel1-499"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-499-01-499-middle",
+      "lemma": "Umartir! Udamnor! Tschitt! Mergue! Eulumu!",
+      "kind": "wordplay",
+      "text": "前两声可听殉道、咒诅，再转排泄拟声。词形不能都释定，末声暂存音。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-499-lament"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-499-01-499-paired",
+      "lemma": "Huam Khuam! Malawinga! Malawunga! Ser Oh Ser! See ah See!",
+      "kind": "wordplay",
+      "text": "五声逐条计入。两次马拉温变头韵尾韵；Ser 和 See 分开，后者可听看、字母 C 和排泄谐音。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-499-lament"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-499-01-499-motion",
+      "lemma": "Hamovs! Hemoves! Mamor!",
+      "kind": "wordplay",
+      "text": "Gordon 将第一声读作死亡，第二声读「他动了」，两声相顶。末尾 Mamor 单列，未算入随后的安魂诗。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-499-lament"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-499-01-499-requiem",
+      "lemma": "Rockquiem eternuel give donal aye in dolmeny!",
+      "kind": "wordplay",
+      "text": "Rockquiem 叠 rock 与 requiem，dolmeny 叠支石墓。Gordon 转引 Glasheen 提到丹·唐纳利，正文保 donal 拟名。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-499-lament"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-499-01-499-pepper",
+      "lemma": "Bad luck's perpepperpot loosen his eyis! (Psich!).",
+      "kind": "wordplay",
+      "text": "胡椒罐叠音，eyis 留睁眼召唤。底本括号中叹声后另有句点，2010 删句点。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-499-01-499-wick",
+      "lemma": "leps of flam in Funnycoon's Wick",
+      "kind": "wordplay",
+      "text": "保火苗跳动及 wick。名形可听 Finnegan’s Wake 的变奏；Gordon 也提示 blackface 演艺用语，译用「老黑」保刺耳称呼，不当浣熊。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-499-lament"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-499-01-499-key",
+      "lemma": "The keyn has passed. Lung lift the keying!",
+      "kind": "wordplay",
+      "text": "keyn／keying 可听钥匙、君王与 keening 哭灵。Gordon 对读乔伊斯笔下递钥，又联系布西科；剧中吻传逃狱纸条，据 EFACIS 论文所述。两事分列。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-499-lament",
+        "efacis-arrah-kiss-499"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-499-01-499-muster",
+      "lemma": "God save you king! Muster of the Hidden Life!",
+      "kind": "wordplay",
+      "text": "起句似英王颂；底本 Muster，2010 Master。译让点阅与主宰同时可闻，保底本怪称。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-499-lament"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-499-01-499-drink",
+      "lemma": "God serf yous kingly, adipose rex! I had four in the morning and a couple of the lunch and three later on",
+      "kind": "wordplay",
+      "text": "serf 反拨 save，adipose 与拉丁语 rex 叠胖王。按 Gordon 喝酒读法，保早四、午二、后又三；英文省去杯类单位。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-499-lament"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-499-01-499-fudd",
+      "lemma": "but your saouls to the dhaoul, do ye. Finnk. Fime. Fudd?",
+      "kind": "wordplay",
+      "text": "saouls／dhaoul 夹魂与魔鬼的变音。Gordon 听 do ye think I’m fuddled。底本折成短节，译保停顿、芬与酒糊涂。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-499-lament"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iii3-504-01": [
