@@ -10862,9 +10862,10 @@
       "id": "fw-iii3-499-01-n03",
       "lemma": "Thesaurus Plantarum",
       "kind": "culture",
-      "text": "待核联想：拉丁语“植物宝库”，借指布朗与诺兰出版社印行的植物图鉴体系，暗扣都柏林与宇宙生命之树。本轮仅核见证本文字，外部史实、词源及确切所指尚未核证。",
+      "text": "拉丁题名可直读《植物宝库》。1881年《Nature》同期书评题录载 W. J. Browne 的学校植物学，出版署名为 Sullivan Brothers；可比人名与题材，不能据此视小说题名为实有书。",
       "source_ids": [
-        "joyce-fp"
+        "jjda-iii3a-1939-474",
+        "nature-browne-botany-503"
       ],
       "certainty": "uncertain"
     },
@@ -10872,9 +10873,11 @@
       "id": "fw-iii3-499-01-n04",
       "lemma": "The Prittlewell Press",
       "kind": "allusion",
-      "text": "此词在Thesaurus Plantarum与Browne、Nolan之后出现，拟作出版署名。未核现实出版物，也未证实它与布鲁诺著作出版史有关。",
+      "text": "小说将 Nolan’s 与印社名并列。1881年同期书评另载布朗那部植物教材的真实出版者，此处拟署未证为该版。",
       "source_ids": [
-        "joyce-fp"
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "nature-browne-botany-503"
       ],
       "certainty": "proposal"
     },
@@ -10882,9 +10885,10 @@
       "id": "fw-iii3-499-01-n05",
       "lemma": "reignladen",
       "kind": "wordplay",
-      "text": "兼融阴雨连绵（rain-laden）与统治重负（reign-laden），双关爱尔兰多雨气候与沉重政治压迫。",
+      "text": "reign 夹统治，rain 夹雨；并接荒野、冠冕与桦枝雪兜。留下气象与王朝两层。",
       "source_ids": [
-        "joyce-fp"
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-503-tree"
       ],
       "certainty": "proposal"
     },
@@ -11876,6 +11880,168 @@
         "rose-stage-effects-503"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-499-01-503-blankets",
+      "lemma": "No here. Under the blunkets.",
+      "kind": "wordplay",
+      "text": "No here 保省略，blunkets 近 blankets，亦可闻闭眼眨眼。答的是跨页雷板，保在毯下。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-499-01-503-garden",
+      "lemma": "This common or garden is now in stilller realithy the starey sphere of an oleotorium",
+      "kind": "wordplay",
+      "text": "common or garden 是寻常，也拆公地、园圃。starey 兼 starry、stare；oleo 带油，尾部又有房馆、骨殖场所的形。译油坟馆为暂读。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-499-01-503-ashtray",
+      "lemma": "An evernasty ashtray.",
+      "kind": "wordplay",
+      "text": "evernasty 把永与脏连起，ashtray 的 ash 接下文岑树。Brick 将两形对读北欧世界树。译刻意留岑与灰。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gjs-brick-503"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-499-01-503-midden",
+      "lemma": "the wellknown kikkinmidden where the illassorted first couple first met with each other?",
+      "kind": "wordplay",
+      "text": "kikkinmidden 近厨房废堆，未限定都是壳。Brick 对读创世园圃、第一对伴侣；译保两个 first 与不相配。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-503-tree",
+        "gjs-brick-503"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-499-01-503-fen",
+      "lemma": "The place where Ealdermann Fanagan? The time when Junkermenn Funagin?",
+      "kind": "wordplay",
+      "text": "一问处、一问时，两个问句均断在变形姓名。Gordon 在 Junkermenn 还听拾破烂人。正文不替两问补跌倒或狂欢。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-503-tree"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-499-01-503-wk",
+      "lemma": "Deed then I do, W.K.",
+      "kind": "wordplay",
+      "text": "Gordon 转引 McHugh，将 W.K. 回接 wellknown。本文号码式称呼照留。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-503-tree"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-499-01-503-places",
+      "lemma": "Littlepeace aneath the bidetree, Yellowhouse of Snugsborough, Westreeve-Astagob and Slutsend with Stockins of Winning's Folly Merryfalls",
+      "kind": "wordplay",
+      "text": "拟地名逐个留声，bidetree 兼坐浴器与菩提树。Gordon 转述 Mink 等人的芬戈尔地名读法，未逐一核坐标；2010 有 Stockens。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-503-tree"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-499-01-503-pair",
+      "lemma": "all of a two, skidoo and skephumble?",
+      "kind": "wordplay",
+      "text": "一双回指本段第一对；skidoo 可作溜走，skephumble 可听绊跌。问号保叙事未决。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-503-tree"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-499-01-503-winds",
+      "lemma": "fairly exspoused to the four last winds?",
+      "kind": "wordplay",
+      "text": "exspoused 混 exposed 与 spouse，承配对。Gordon 把四风接爱尔兰草记，也听临终末语。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-503-tree"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-499-01-503-sun",
+      "lemma": "the grianblachk sun of gan greyne Eireann",
+      "kind": "wordplay",
+      "text": "grian／gréine 为太阳及属格形，gan 可表无。黑日与无日照并举，gan greyne 仍可能夹 gangrene。译保矛盾。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-503-tree",
+        "teanglann-grian-503",
+        "teanglann-gan-503"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-499-01-503-flag",
+      "lemma": "The old flag, the cold flag. —The flagstone. By tombs, deep and heavy. To the unaveiling memory of. Peacer the grave.",
+      "kind": "wordplay",
+      "text": "flag 先成旗，后落成石。unaveiling 可听徒劳与揭帷，of 后有句点而没题名。保墓铭空处。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-503-tree"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-499-01-503-warning",
+      "lemma": "And what sigeth Woodin Warneung thereof? —Trickspissers vill be pairsecluded.",
+      "kind": "wordplay",
+      "text": "木警和拟告示相答。Trickspissers 可闻 trespassers 与便溺，pairsecluded 可闻成双隔绝、prosecuted 与 persecuted。留公示变音。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-503-tree"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-499-01-503-ash",
+      "lemma": "There used to be a tree stuck up? An overlisting eshtree?",
+      "kind": "wordplay",
+      "text": "过往曾有，与 overlisting 近 everlasting 相顶。《女先知的预言》第19节写伊格德拉西尔为岑树。Brick 指 ashtray／eshtree 呼应；本文树种仍跨岑、榆、桦。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-503-tree",
+        "gjs-brick-503",
+        "bellows-voluspa19-503"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-499-01-503-ford",
+      "lemma": "Beside the Annar. At the ford of Slivenamond. Oakley Ashe's elm. With a snoodrift from one beerchen bough.",
+      "kind": "wordplay",
+      "text": "依次河、渡、榆、桦。Ash 与 elm 并列，snoodrift 夹头兜与积雪；地名、人名不坐实。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-503-tree"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iii3-504-01": [
@@ -11883,9 +12049,11 @@
       "id": "fw-iii3-504-01-n01",
       "lemma": "king of all crans",
       "kind": "wordplay",
-      "text": "待核联想：爱尔兰盖尔语crann（树木）与英语crane（鹤）双关，象征贯通天地之生命巨树与禽鸟王者。本轮仅核见证本文字，外部史实、词源及确切所指尚未核证。",
+      "text": "Ó Dónaill 词典核 crann 有树、桅、杆义，正接五月柱。Faded Page 作 cran／crans，JJDA 比较页所录1939作 cram／crams、2010作 crann／cranns。中文保三次克兰声，不落实为鹤群。",
       "source_ids": [
-        "joyce-fp"
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "teanglann-crann-504"
       ],
       "certainty": "uncertain"
     },
@@ -11936,6 +12104,17 @@
       "text": "本项目暂听作girls与Bach相碰，保留少女与音乐两层。未核词源，不把Gels标作德语“少女”。",
       "source_ids": [
         "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-504-01-504-leave",
+      "lemma": "bark and our lecture is its leave",
+      "kind": "wordplay",
+      "text": "上页 burqued 接 bark，兼响包覆；2010 作 barqued。leave 近 leaf、书页或许可，lecture 留阅读。树皮、树叶续在同段。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474"
       ],
       "certainty": "proposal"
     }
