@@ -11225,6 +11225,217 @@
         "gordon-iii3-499-close"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-499-01-500-snare",
+      "lemma": "The snare drum! Lay yer lug till the groun. The dead giant manalive!",
+      "kind": "wordplay",
+      "text": "lug 指耳。manalive 可读活人感叹，Gordon 又听 monolith，接死巨人的石身。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-500-switches"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-499-01-500-bodkins",
+      "lemma": "They're playing thimbles and bodkins. Clan of the Gael! Hop! Whu's within?",
+      "kind": "wordplay",
+      "text": "bodkin 可指锥子、穿带针。Gordon 对读英国内战的顶针与锥子军称，跟下文克伦威尔相照；又以 Whu 呼应上页问接线人。2010 Hop 作 Hep。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-500-switches"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-499-01-500-rescue",
+      "lemma": "Dovegall and finshark, they are ring to the rescune!",
+      "kind": "wordplay",
+      "text": "Dovegall 近 Donegal 又夹 dove，finshark 合鳍与鲨。救援句带 ring，译存铃响。底本 rescune，2010 作 rescue。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-499-01-500-static",
+      "lemma": "Zinzin. Zinzin.",
+      "kind": "wordplay",
+      "text": "500 页底本七次独立插声，双长、单长、单长、单长、单短、单短、双长。Gordon 指 2010 并入若干相邻段。本译保原断行，借滋字传杂讯。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-500-switches"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-499-01-500-crum",
+      "lemma": "Crum abu! Cromwell to victory!",
+      "kind": "wordplay",
+      "text": "Ó Dónaill 词典释 abú 为长存呼号，译「万岁」。Crum 既接 Cromwell，也可据 Gordon 转述听到爱尔兰偶像 Krum。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-500-switches",
+        "teanglann-abu-500"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-499-01-500-gore",
+      "lemma": "We'll gore them and gash them and gun them and gloat on them.",
+      "kind": "wordplay",
+      "text": "四动词同起 g 音，分别指刺、划、枪击与幸灾。保四步排句，区分末项神情。",
+      "source_ids": [
+        "jjda-iii3a-1939-474"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-499-01-500-yeomen",
+      "lemma": "O, widows and orphans, it's the yeomen! Redshanks for ever! Up Lancs!",
+      "kind": "wordplay",
+      "text": "yeomen 可指乡勇。Gordon 联系 1798 年起义时乡勇，又让红腿、兰开夏照后句红白读法；此处不坐实为同一次历史事件。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-500-switches"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-499-01-500-hunt",
+      "lemma": "The white hind. Their slots, linklink, the hound hunthorning! Send us and peace! Title! Title!",
+      "kind": "wordplay",
+      "text": "slots 可指鹿迹，linklink 把脚印串成接线声。hunthorning 混猎犬与号声，末尾两问名号。保连词 and 的突兀。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-500-switches"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-499-01-500-newspapers",
+      "lemma": "Christ in our irish times! Christ on the airs independence! Christ hold the freedman's chareman! Christ light the dully expressed!",
+      "kind": "wordplay",
+      "text": "Gordon 转引 McHugh，将四句分别读出 Irish Times、Irish Independent、Freeman’s Journal、Daily Express。正文仍保四次基督，airs 同时可指电波。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-500-switches"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-499-01-500-sluaghter",
+      "lemma": "Slog slagt and sluaghter!",
+      "kind": "wordplay",
+      "text": "三音并击，末词近 slaughter，又可据 Gordon 听爱尔兰语 sluagh。保下一句突转两项暴令，读作不同声部交错。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-500-switches"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-499-01-500-aure",
+      "lemma": "Aure! Cloudy father! Unsure! Nongood!",
+      "kind": "wordplay",
+      "text": "底本 Aure，2010 Awe；译首声暂保音，后三声保云父、无把握与不善，勿一律抹成祷文。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-500-switches"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-499-01-500-sold",
+      "lemma": "Sold! I am sold! Brinabride! My ersther! My sidster! Brinabride, goodbye! Brinabride! I sold!",
+      "kind": "wordplay",
+      "text": "sold 兼卖与出卖，也可接 Ysold、Iseult。ersther 和 sidster 各留一声；最后 I sold 少 am，译成「我卖了」保主被易位。2010 另移 Us! Us! 至此。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-500-switches",
+        "loc-tristan-libretto-500"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-499-01-500-pipette",
+      "lemma": "Pipette dear! Us! Us! Me! Me!",
+      "kind": "wordplay",
+      "text": "底本先两次咱俩，再两次我。Pipette 在此作称呼，保音；器物义可听滴管或小管。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-500-switches"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-499-01-500-bayroyt",
+      "lemma": "Fort! Fort! Bayroyt! March!",
+      "kind": "wordplay",
+      "text": "Fort 可听堡垒或德语离去、前行。Bayroyt 近 Bayreuth，承同页 Isolde 的歌剧声影；原有两声 Fort。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-500-switches",
+        "loc-tristan-libretto-500"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-499-01-500-true",
+      "lemma": "Me! I'm true. True! Isolde. Pipette. My precious!",
+      "kind": "wordplay",
+      "text": "「我」单呼，true 一陈一呼。Isolde 与 Pipette 各自断句。国会图书馆目录核瓦格纳剧本角色名，不能据此替页面各声配人。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-500-switches",
+        "loc-tristan-libretto-500"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-499-01-500-price",
+      "lemma": "Brinabride, bet my price! Brinabride!",
+      "kind": "wordplay",
+      "text": "Gordon 将布里娜新娘连 brine 的咸水，又在反复 price 中听 bride price。赌押、售价、宝贝与无价彼此变声。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-500-switches"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-499-01-500-mother",
+      "lemma": "Mother of my tears! Believe for me! Fold thy son!",
+      "kind": "wordplay",
+      "text": "Gordon 对读悲苦圣母及十架下母子。《约翰福音》19:26–27是看、认母子；本文改成相信与抱拢。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-500-switches",
+        "usccb-john19-500"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-499-01-500-tune",
+      "lemma": "Now we're gettin it. Tune in and pick up the forain counties! Hello!",
+      "kind": "wordplay",
+      "text": "tune in 由陆续杂讯转调进、接收。forain、counties 让异乡和郡县并存，未定广播站名。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-500-switches"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iii3-504-01": [

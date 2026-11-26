@@ -447,6 +447,7 @@
 - 2026-11-26 修订 III.3 498.01–499.03，核骡骑、宾客头衔、圆桌与防腐接缝，增21注、修1注。续核 499.04 —Bappy-go-gully and gaff for us all!，见 reports/reviews/2026-11-26-iii3-498-01-499-03.r0.md。
 - 2026-11-26 修订 III.3 499.04–18，核二十九声哀唱、递钥与饮酒数，增16注、修2注。续核 499.19 —Impassable tissue of improbable liyers!，见 reports/reviews/2026-11-26-iii3-499-04-18.r0.md。
 - 2026-11-26 修订 III.3 499.19–36，核土丘、风笛、三声水与接线，增13注。续核 500.01 —The snare drum!，见 reports/reviews/2026-11-26-iii3-499-19-36.r0.md。
+- 2026-11-26 修订 III.3 500.01–36，核鼓声、七处杂讯、报题与布里娜呼名，增18注。续核 501.01 —Zinzin.，见 reports/reviews/2026-11-26-iii3-500-01-36.r0.md。
 
 ## 下次如何继续
 
