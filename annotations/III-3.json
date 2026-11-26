@@ -11664,6 +11664,218 @@
         "gordon-iii3-501-switchboard"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-499-01-502-farranoch",
+      "lemma": "Plenty. If you wend farranoch.",
+      "kind": "wordplay",
+      "text": "两短句以雨量接上页问题；farranoch 可闻 far enough，也留地点声，译暂存拟音。",
+      "source_ids": [
+        "jjda-iii3a-1939-474"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-499-01-502-jesse",
+      "lemma": "littlewinter snow, holy-as-ivory, I gather, jesse?",
+      "kind": "wordplay",
+      "text": "jesse 既可听 yes，也应下段 sprungen。德语圣歌首节从嫩根、耶西写到寒冬。译保疑问、象牙白与耶西名音。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-502-weather",
+        "imslp-ros-502"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-499-01-502-clock",
+      "lemma": "By snaachtha clocka. The nicest at all. In hilly-and-even zimalayars.",
+      "kind": "wordplay",
+      "text": "snaachtha 近爱尔兰语 sneachta（雪）。Gordon 在 nicest 听 ice。zimalayars 保喜马拉雅的变音，hilly／even 并列高低与平。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-502-weather",
+        "teanglann-sneachta-502"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-499-01-502-gales",
+      "lemma": "westnass or ostscent, rather strongly to less, allin humours out of turn, jusse as they rose and sprungen?",
+      "kind": "wordplay",
+      "text": "保东西、强弱、脾气失节。rose and sprungen 可听德语玫瑰萌发歌。2010 移句，正文随 Faded Page 保在风问。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-502-weather",
+        "imslp-ros-502"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-499-01-502-pipep",
+      "lemma": "Out of all jokes it did. Pipep! Icecold. Brr na brr, ny prr! Lieto galumphantes!",
+      "kind": "wordplay",
+      "text": "一串喷管、冷颤及蹦跳音。lieto 可听意大利语欢快，galumph 又带笨步。中文逐声保顿。",
+      "source_ids": [
+        "jjda-iii3a-1939-474"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-499-01-502-nackt",
+      "lemma": "Stll cling! Nmr! Peace, Pacific! Do you happen to recollect whether Muna, that highlucky nackt, was shining at all?",
+      "kind": "wordplay",
+      "text": "Gordon 听高福夜近《平安夜》德语首句 Stille Nacht, heilige Nacht。Stll、Nmr 与 Peace 三令保短顿。Pacific 回接上页 specific；nackt 又可听裸体。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-502-weather",
+        "salzburg-stille-nacht-502"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-499-01-502-moons",
+      "lemma": "my midday darling! And not one but a pair of pritty geallachers.",
+      "kind": "wordplay",
+      "text": "正午亲昵称呼放在月夜。geallachers 近爱尔兰语 gealach（明月、月光）；保两个，原句未写两轮皆满。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-502-weather",
+        "teanglann-gealach-502"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-499-01-502-quando",
+      "lemma": "Quando? Quonda? Go datey!",
+      "kind": "wordplay",
+      "text": "前两问只移元音，末句催报日期。正文保三拍。",
+      "source_ids": [
+        "jjda-iii3a-1939-474"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-499-01-502-latearly",
+      "lemma": "Latearly! Latearly! Latearly! Latearly! —That was latterlig certainly.",
+      "kind": "wordplay",
+      "text": "四次完全同词，合 late／early，译四声「晚早」。Gordon 将 latterlig 连丹麦语可笑义，故下句从时间跳到口气。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-502-weather"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-499-01-502-ice",
+      "lemma": "thick weather and hice, soon calid, soon frozen, cold on warm but moistly dry",
+      "kind": "wordplay",
+      "text": "保先热后冻、冷叠暖和湿干同时。2010 改 hice 位置并把冷热对句移后；不据新版挪走底本这处。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-502-weather"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-499-01-502-weather",
+      "lemma": "boatshaped blanket of bruma airsighs and hellstohns and flammballs and vodashouts",
+      "kind": "wordplay",
+      "text": "船形毯并接雾、风叹、雹、火、水。hellstohns 混 hailstones 与 hell，voda 带斯拉夫语水声。保堆叠，未落实为某次天气实录。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-502-weather"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-499-01-502-boiled",
+      "lemma": "Absolutely boiled. Obsoletely cowled. Julie and Lulie at their parkiest.",
+      "kind": "wordplay",
+      "text": "boiled／cowled 并列煮沸、兜帽，后声又近 cold。Gordon 读醉意与冷热相反；正文保人名及僻冷。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-502-weather"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-499-01-502-fog",
+      "lemma": "The amenities, the amenities of the amenities with all their amenities. And the firmness of the formous of the famous of the fumous of the first fog in Maidanvale?",
+      "kind": "wordplay",
+      "text": "四次 amenities，接 firmness、formous、famous、fumous 与 first fog 的 f 音。译保重复与形、名、烟雾递转；谷名暂留音。",
+      "source_ids": [
+        "jjda-iii3a-1939-474"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-499-01-502-catch",
+      "lemma": "Catchecatche and couchamed!",
+      "kind": "wordplay",
+      "text": "前半抓捕声连叠，后半可听卧榻，正文照两组动作。",
+      "source_ids": [
+        "jjda-iii3a-1939-474"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-499-01-502-seasons",
+      "lemma": "Miss Somer's nice dream back to Mad Winthrop's delugium stramens",
+      "kind": "wordplay",
+      "text": "Somer／Winthrop 可听夏冬。delugium stramens 近谵妄病名 delirium tremens，又有洪水和干草声。译保洪、妄、草堆。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-502-weather"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-499-01-502-wire",
+      "lemma": "Desire, for hire, would tire a shire, phone, phunkel, or wire. And mares.",
+      "kind": "wordplay",
+      "text": "原句反复押 -ire，通话、慌话、电线串音。mares 可指母马，另有噩梦声，接前句梦。",
+      "source_ids": [
+        "jjda-iii3a-1939-474"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-499-01-502-whitecaps",
+      "lemma": "Of whitecaps any? —Foamflakes flockfuyant from Foxrock to Finglas.",
+      "kind": "wordplay",
+      "text": "白浪帽与碎沫回应。flockfuyant 带群行及逃奔，四连 f 接福克斯罗克到芬格拉斯。",
+      "source_ids": [
+        "jjda-iii3a-1939-474"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-499-01-502-backdrop",
+      "lemma": "A lambskip for the marines! Paronama! The entire horizon cloth!",
+      "kind": "wordplay",
+      "text": "小羊跳给水兵看，后接全景与幕布，lambskip 也近 landscape。horizon cloth 跨页合读。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-499-01-502-effects",
+      "lemma": "All effects in their joints caused ways. Raindrum, windmachine, snowbox. But thundersheet?",
+      "kind": "wordplay",
+      "text": "保雨鼓、风机、雪箱、雷板顺序。A. Rose 的舞台手册以薄铁板拟雷，可核雷板用途。末问引下一句毯下答声。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "rose-stage-effects-503"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iii3-504-01": [
