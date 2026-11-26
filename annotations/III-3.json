@@ -11436,6 +11436,234 @@
         "gordon-iii3-500-switches"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-499-01-501-last-ring",
+      "lemma": "— Zinzin. — Hello! Tittit! Tell your title?",
+      "kind": "wordplay",
+      "text": "近前页末铃声；Gordon 读接线员问身份，又听到问书名。底本 Zinzin 自成一行，2010 并到邻段。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-501-switchboard"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-499-01-501-abride",
+      "lemma": "Abride!",
+      "kind": "wordplay",
+      "text": "A 与 bride 黏合，承前页布里娜，也像接线时答出的名号。中文留「啊」和新娘。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-501-switchboard"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-499-01-501-bally",
+      "lemma": "Ballymacarett! Am I thru' Iss? Miss? True?",
+      "kind": "wordplay",
+      "text": "贝尔法斯特市议会资料用 Ballymacarrett 双 r；小说保单 r 拟形。thru’ Iss 可听接通伊丝，也可如 Gordon 听 Tristan。本底本 True? 留在同一段；2010 调整断段和词形。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-501-switchboard",
+        "belfast-ballymacarrett-501"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-499-01-501-silence",
+      "lemma": "Tit! What is the ti . . ? SILENCE.",
+      "kind": "wordplay",
+      "text": "ti 截断题名问句，保省略中问号。底本 SILENCE 居中独立，紧接幕令；2010 改幕后几令的位置。译文分别成段。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-501-switchboard"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-499-01-501-stage",
+      "lemma": "Act drop. Stand by! Blinders! Curtain up. Juice, please! Foots!",
+      "kind": "wordplay",
+      "text": "六令照原次序。Gordon 读作换景间隙。Juice 兼供电俗语，foots 暂听脚灯；Blinders 仍可兼遮光及刺眼灯。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-501-switchboard"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-499-01-501-cigar",
+      "lemma": "Cigar shank and Wheat?",
+      "kind": "wordplay",
+      "text": "Gordon 听巴黎电话区名及号码 Ségur cinquante-huit。英文字面也可听雪茄柄与麦；正文留物象。未认定号码归属。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-501-switchboard"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-499-01-501-carrot",
+      "lemma": "Gobble Ann's Carrot Cans.",
+      "kind": "wordplay",
+      "text": "Gordon 与上一句并读，听 Gobelins quarante-quinze 一类电话号。字面另有吞咽、安、胡萝卜和罐，照留，未指认用户。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-501-switchboard"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-499-01-501-nap",
+      "lemma": "that justajiff siesta",
+      "kind": "wordplay",
+      "text": "jiff 近 jiffy，眨眼小盹。Gordon 转引草记并将它回连 499.25 睡转陀螺。篇内时长无法算实。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-501-switchboard"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-499-01-501-deep",
+      "lemma": "Challenger's Deep is childsplay to this but, by our soundings in the swish channels, land is due.",
+      "kind": "wordplay",
+      "text": "NOAA 核 Challenger Deep 与测深命名。soundings 兼测深、试声；swish 近水响，也可近 switch、Swiss。保航道与调频同在，陆地只说该到了。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-501-switchboard",
+        "noaa-challenger-deep-501"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-499-01-501-line",
+      "lemma": "A truce to demobbed swarwords. Clear the line, priority call!",
+      "kind": "wordplay",
+      "text": "swarwords 混誓骂和战声；demobbed 指退伍。清线与优先通话顺承，未写实际通信规程。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-501-switchboard"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-499-01-501-sybil",
+      "lemma": "Sybil! Better that or this? Sybil Head this end! Better that way? Follow the baby spot.",
+      "kind": "wordplay",
+      "text": "爱尔兰地名库核凯里郡岬角 Ceann Sibéal／Sybil Head。Gordon 又读人名、航海应答和小聚光灯；此处不能据小说断言岬角设有器材。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-501-switchboard",
+        "logainm-sybil-head-501"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-499-01-501-field",
+      "lemma": "We are again in the magnetic field.",
+      "kind": "wordplay",
+      "text": "磁场可同时带罗盘、无线电和催眠。Gordon 分列这些联系，译只保回到磁场。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-501-switchboard"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-499-01-501-fair",
+      "lemma": "a particular lukesummer night, following a crying fair day",
+      "kind": "wordplay",
+      "text": "luke 夹微温与姓名音，fair 兼晴和集市，crying 兼叫卖、哭。译保夏夜前的晴日与市声。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-501-switchboard"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-499-01-501-flicker",
+      "lemma": "Moisten your lips for a lightning strike and begin again. Mind the flickers and dimmers! Better?",
+      "kind": "wordplay",
+      "text": "保润唇、闪电、重说以及闪灯暗灯。目光与天气同进，也可听信号好转。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-501-switchboard"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-499-01-501-thymes",
+      "lemma": "The isles is Thymes. The ales is Penzance. Vehement Genral. Delhi expulsed.",
+      "kind": "wordplay",
+      "text": "四短句保近声错位，Thymes 可听百里香、Thames；Delhi 近 Derry，且可听 Delhi 的地名。正文留德里，另保 expulsed 的驱离义。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-499-01-501-somewhave",
+      "lemma": "Still calling of somewhave from its specific? Not more? Lesscontinuous.",
+      "kind": "wordplay",
+      "text": "somewhave 夹 somewhere、wave。Gordon 将 specific 同 502.10 Pacific 对读。译存某浪、专频及断续，不补发信者。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-501-switchboard"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-499-01-501-fires",
+      "lemma": "No other name would at all befit them unless that. Bonafieries! With their blue beards streaming to the heavens.",
+      "kind": "wordplay",
+      "text": "Bonafieries 兼 bona fide 与 bonfires；译「真篝伙」。蓝胡须留原形，向天飘。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-501-switchboard"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-499-01-501-white",
+      "lemma": "Was it a high white night now? —Whitest night mortal ever saw.",
+      "kind": "wordplay",
+      "text": "问答一用 white，一用 whitest，不把 high 自动落实为时长。Gordon 以夏日白夜接下一页冬雪。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-501-switchboard"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-499-01-501-hills",
+      "lemma": "He was hosting himself up and flosting himself around and ghosting himself to merry her murmur like an andeanupper balkan.",
+      "kind": "wordplay",
+      "text": "三个 -osting 层层变声，保上升、绕行与幽影。安第斯和巴尔干并置，未以国界坐实。merry her murmur 兼取悦与低语。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-501-switchboard"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-499-01-501-rain",
+      "lemma": "Lewd's carol! Was there rain by any chance, mistandew?",
+      "kind": "wordplay",
+      "text": "Lewd 近 Lord 声，又带淫邪；mistandew 夹雾露，也可听问候名字。承高地和谷地，下页答 Plenty。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-501-switchboard"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iii3-504-01": [
