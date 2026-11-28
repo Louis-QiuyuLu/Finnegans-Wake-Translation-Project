@@ -480,6 +480,7 @@
 - 2026-11-28 修订 III.3 529.31 行中–530.22，核马戏团、调卷撤销令、圣厕堂及接线急召，补22注。续核 530.23 —Day shirker four vanfloats，见 reports/reviews/2026-11-28-iii3-529-31-530-22.r0.md。
 - 2026-11-28 修订 III.3 530.23–35，核两行接线答词、兰花复唱、裙褶、拟夜名与夏甲，补15注。续核 530.36 —A farternoiser for his tuckish armenities. Ouhr Former，见 reports/reviews/2026-11-28-iii3-530-23-35.r0.md。
 - 2026-11-28 修订 III.3 530.36–531.26，核跨页祷词、特伦托大赦、厨房叠义、行装与踢步，补23注。续核 531.27 —All halt! Sponsor programme and close down.，见 reports/reviews/2026-11-28-iii3-530-36-531-26.r0.md。
+- 2026-11-28 修订 III.3 531.27–532.18 行中，核收台、拟告解、搜信、召魂、王名与球门，补23注。续核 532.18 行中 On my verawife I never was nor can afford，见 reports/reviews/2026-11-28-iii3-531-27-532-18.r0.md。
 
 ## 下次如何继续
 
