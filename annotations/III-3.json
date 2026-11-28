@@ -17994,6 +17994,235 @@
         "usccb-daniel-time-526"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-524-01-526-sedges",
+      "lemma": "Among the shivering sedges so? Weedy waving.",
+      "kind": "sound",
+      "text": "草颤问句之后有两拍摆荡语。2010 合 Weedywaving，底本仍分写。译文保问与荡声两拍。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-524-01-526-rush",
+      "lemma": "Or tulipbeds of Rush below.",
+      "kind": "wordplay",
+      "text": "Rush 是芬戈尔海滨镇，郡议会记当地园艺史。紧承莎草和水草，也可多听一层灯芯草。译文留地名；未从园艺史推定确有此花畦。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "fingal-rush-526"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-524-01-526-mugs",
+      "lemma": "Where you take your mugs to wash after dark?",
+      "kind": "wordplay",
+      "text": "mugs 可指杯，也可俚指脸，Gordon 提醒后一义。中文合成「脸杯」，保天黑后洗涤。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3b-526-mirror"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-524-01-526-tommy",
+      "lemma": "To my lead, Toomey lout, Tommy lad.",
+      "kind": "sound",
+      "text": "To my／Toomey／Tommy 连响，lead 有跟随领引之意。Tommy 亦可唤士兵，与下文掷弹兵相接。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3b-526-mirror"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-524-01-526-water",
+      "lemma": "Besides the bubblye waters of, babblyebubblye waters of?",
+      "kind": "sound",
+      "text": "bubblye 抽换元音而复叠，两个 of 都悬空。2010 作 Beside。中文留冒泡、流水声和未说出的水名。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-524-01-526-third",
+      "lemma": "these anglers or angelers coexistent and compresent with or without their tertium quid?",
+      "kind": "wordplay",
+      "text": "anglers 与 angelers 近声；coexistent 与 compresent 分存与在。拉丁 tertium quid 直指第三样东西，下一轮用三与一试答。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3b-526-mirror"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-524-01-526-shame",
+      "lemma": "Three in one, one and three. Shem and Shaun and the shame that sunders em. Wisdom's son, folly's brother.",
+      "kind": "sound",
+      "text": "一与三掉换，三个 sh 声叠出人名及羞耻。末句以智慧之子对愚妄之兄。底本为一个话轮的三行，译文保三拍。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-524-01-526-slots",
+      "lemma": "God bless your ginger, wigglewaggle! That's three slots and no burners.",
+      "kind": "wordplay",
+      "text": "ginger 兼姜辣和劲头。三槽无炉眼把三一答语落到器物上，也可存别读。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3b-526-mirror"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-524-01-526-fairies",
+      "lemma": "You're forgetting the jinnyjos for the fayboys.",
+      "kind": "wordplay",
+      "text": "两组拟名对举。Gordon 听 jinnyjos 为女称，也联想到 Jimmy Joyce；fay 可作仙灵。中文保仙姑和仙郎。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3b-526-mirror"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-524-01-526-patmos",
+      "lemma": "What, Walker John Referent? Play us your patmost! And unpackyoulloups!",
+      "kind": "allusion",
+      "text": "patmost 可听 Patmos 与最高、最尽的口气。《启示录》1:9–11 明载约翰在拔摩岛闻声；Gordon 连康诺特约翰读。unpackyoulloups 让拆包、your 和法语 loups 同响。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3b-526-mirror",
+        "usccb-revelation-patmos-526"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-524-01-526-cruachan",
+      "lemma": "Naif Cruachan! Woe on woe, says Wardeb Daly.",
+      "kind": "allusion",
+      "text": "郡议会资料列 Crúachain 为康诺特传统王座。Naif 拟称照音，Wardeb 2010 作 Warden。祸声连起下一句 Woman 的头音。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3b-526-mirror",
+        "royal-sites-cruachain-526"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-524-01-526-folley",
+      "lemma": "Woman will water the wild world over. And the maid of the folley will go where glory.",
+      "kind": "sound",
+      "text": "五个 W 音卷过浇水，folley 兼愚行和亭台，接上句 folly。2010 另分话轮并添短句；底本仍连说。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3b-526-mirror"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-524-01-526-baremaids",
+      "lemma": "the trefoll of the furry glans with two stripping baremaids, Stilla Underwood and Moth MacGarry",
+      "kind": "wordplay",
+      "text": "trefoll 有三叶草之形，也牵 folly。glans 保身体义，baremaids 叠 barmaids 与裸露。两位名照原形，Moth 可兼蛾与女子称呼。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3b-526-mirror"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-524-01-526-heirs",
+      "lemma": "a rawkneepudsfrowse, I was given to understand, with superflowvius heirs, begum.",
+      "kind": "wordplay",
+      "text": "前一词几团粗膝、布丁、邋遢声，后词带过多及洪流形，heirs 近 hairs。begum 可作印度夫人尊称，也像 by gum。正文保子嗣和漫溢。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3b-526-mirror"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-524-01-526-cloves",
+      "lemma": "her first king of cloves and the most broadcussed man in Corrack-on-Sharon, County Rosecarmon.",
+      "kind": "wordplay",
+      "text": "cloves 牵香料和梅花 K，亦可近 loves。broadcussed 混 broadcast 与 cuss。Mink 认出香农河畔卡里克、沙龙与罗斯康芒，正文保地名拼缀带来的玫瑰卡门声。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "mink-sandulescu-526-places",
+        "gordon-iii3b-526-mirror"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-524-01-526-mirror",
+      "lemma": "pondest coldstreams of admiration forherself, as bad as my Tarpeyan cousin, Vesta Tully, making faces at her bachspilled likeness in the brook after",
+      "kind": "wordplay",
+      "text": "pond 和 cold stream 两种水体互缀，pondest 也像 fondest。bachspilled 可听 backwards spelled。Gordon 比水中倒影神话，Mink 提 Tarpeian Rock。正文保倒写溪影。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3b-526-mirror",
+        "mink-sandulescu-526-places"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-524-01-526-willows",
+      "lemma": "with salices and weidowwehls, all tossed, as she was, the playactrix, Lough Shieling's love!",
+      "kind": "wordplay",
+      "text": "salices 可读柳树复数，又露 Alice；weidowwehls 叠寡妇及哀号，Mink 将湖名比 Lough Sheelin。2010 改哭柳拼法，正文保爱丽丝与柳。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3b-526-mirror",
+        "mink-sandulescu-526-places",
+        "carroll-through-looking-glass"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-524-01-526-pool",
+      "lemma": "Nircississies are as the doaters of inversion. Secilas through their laughing classes becoming poolermates in laker life.",
+      "kind": "wordplay",
+      "text": "Nircississies 混纳西索斯与重复的 Issy；doaters 可听沉迷者和女儿。laughing classes 扭 looking glasses，poolermates 可近 polar mates。2010 的 becombing 另带梳扮，底本仍 becoming。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3b-526-mirror",
+        "carroll-through-looking-glass"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-524-01-526-iscap",
+      "lemma": "It seems to same with Iscappellas? Ys? Gotellus! A tickey for tie taughts!",
+      "kind": "sound",
+      "text": "Mink 以 Chapelizod 比拟地名；Ys 可听 yes，Gordon 又想到沉城传说。Gotellus 保催讲，末句近 penny for your thoughts，tickey 的币值随地域不同，正文只说小钱。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3b-526-mirror",
+        "mink-sandulescu-526-places"
+      ],
+      "certainty": "uncertain"
     }
   ],
   "fw-iii3-529-01": [
