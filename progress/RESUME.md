@@ -474,6 +474,7 @@
 - 2026-11-28 修订 III.3 524.08 行中–525.05，核证词转述、十二英里、双尾动作、三次口气和冷水热荐，补20注。续核 525.06 —Tallhell and Barbados wi ye and your Errian coprulation!，见 reports/reviews/2026-11-28-iii3-524-08-525-05.r0.md。
 - 2026-11-28 修订 III.3 525.06–526.04，核神学骂阵、鱼名、大鲤与渡口、四行唱词及登岸答语，补18注。续核 526.05 —Among the shivering sedges so?，见 reports/reviews/2026-11-28-iii3-525-06-526-04.r0.md。
 - 2026-11-28 修订 III.3 526.05–527.02，核三一答唱、拔摩、溪影与镜语，补19注。续核 527.03 —Listenest, meme mearest!，见 reports/reviews/2026-11-28-iii3-526-05-527-02.r0.md。
+- 2026-11-28 修订 III.3 527.03–528.13，核镜中重声、药铺、连祷、止语与托尔卡，补24注。续核 528.14 —Eusapia! Fais-le, tout-tait!，见 reports/reviews/2026-11-28-iii3-527-03-528-13.r0.md。
 
 ## 下次如何继续
 

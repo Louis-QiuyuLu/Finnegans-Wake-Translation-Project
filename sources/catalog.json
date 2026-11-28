@@ -3233,7 +3233,7 @@
     "url": "https://www.vatican.va/special/rosary/documents/litanie-lauretane_en.html",
     "type": "primary",
     "accessed": "2026-11-16",
-    "use": "核开头两呼 Christ 及第二呼 graciously。"
+    "use": "核开头两呼 Christ 及第二呼 graciously。 另核 527.22 镜与象牙称号及 528.09 祈祷回声。"
   },
   {
     "id": "usccb-john-20-didymus",
@@ -13901,7 +13901,7 @@
   },
   {
     "id": "jjda-iii3a-1939-474",
-    "title": "James Joyce Digital Archive，III.3A 1939 年初印转录，474.01–527.02",
+    "title": "James Joyce Digital Archive，III.3A 1939 年初印转录，474.01–528.13",
     "url": "https://jjda.ie/f/flex/ra/l39ra.htm",
     "type": "primary",
     "accessed": "2026-11-20",
@@ -13909,7 +13909,7 @@
   },
   {
     "id": "jjda-iii3a-compare-474",
-    "title": "James Joyce Digital Archive，III.3A 1939／2010 比较，474.01–527.02",
+    "title": "James Joyce Digital Archive，III.3A 1939／2010 比较，474.01–528.13",
     "url": "https://jjda.ie/f/flex/ra/ra10.htm",
     "type": "primary",
     "accessed": "2026-11-20",
@@ -16346,5 +16346,37 @@
     "type": "commentary",
     "accessed": "2026-11-28",
     "use": "核 Corrack-on-Sharon、Tarpeyan、Lough Shieling 与 Iscappellas 对照条目。"
+  },
+  {
+    "id": "gordon-iii3b-527-mirror-monologue",
+    "title": "John Gordon，III.3b 随文注，527.03–528.13",
+    "url": "https://johngordonfinnegan.weebly.com/book-iii/iii3b",
+    "type": "commentary",
+    "accessed": "2026-11-28",
+    "use": "核镜语、冷霜、礼仪称号、换指、跨页断句及淡出。"
+  },
+  {
+    "id": "thom-1904-boileau-527",
+    "title": "Thom’s Dublin Directory，1904 年街道册，New Street 条",
+    "url": "https://conor-mccabe.com/wp-content/uploads/2023/01/thoms-1904-street-directory.pdf",
+    "type": "archive",
+    "accessed": "2026-11-28",
+    "use": "核新街条 Boileau and Boyd 及 chemists and druggists，未见配方或产品。"
+  },
+  {
+    "id": "met-bartolo-527",
+    "title": "大都会歌剧院，《塞维利亚的理发师》人物及剧情",
+    "url": "https://www.metopera.org/learn/education/barbieres-plot--creation/",
+    "type": "primary",
+    "accessed": "2026-11-28",
+    "use": "核该院演出剧情中的巴尔托洛、罗西娜及伯爵易装。"
+  },
+  {
+    "id": "dcc-tolka-528",
+    "title": "都柏林市议会，Tolka Valley Park",
+    "url": "https://www.dublincity.ie/parks-and-nature/dublin-city-parks/visit-park/tolka-valley-park",
+    "type": "primary",
+    "accessed": "2026-11-28",
+    "use": "核托尔卡河与都柏林地理。"
   }
 ]
