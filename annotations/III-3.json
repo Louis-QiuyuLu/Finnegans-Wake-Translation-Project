@@ -16292,9 +16292,10 @@
       "id": "fw-iii3-519-01-n03",
       "lemma": "epscene licence",
       "kind": "wordplay",
-      "text": "复合淫秽（obscene）、史诗（epic）与舞台演出执照（stage/scene licence），讽指公共场合的不端举止。",
+      "text": "epscene 兼 obscene 与 epicene，scene 又露台面，licence 才像正式执照。后面男女称谓与词性归类使 epicene 尤其贴切。正文取「淫中性戏执照」。",
       "source_ids": [
-        "joyce-fp"
+        "jjda-iii3a-1939-474",
+        "gordon-iii3b-523-grammar"
       ],
       "certainty": "proposal"
     },
@@ -16324,9 +16325,10 @@
       "id": "fw-iii3-519-01-n06",
       "lemma": "norsect",
       "kind": "wordplay",
-      "text": "待核联想：北方教派（northern sect）与害虫（insect）融合，在此指代阿尔斯特北方清教徒派系法庭。本轮仅核见证本文字，外部史实、词源及确切所指尚未核证。",
+      "text": "norsect 可听北派教门，也可受分庭和北方盘问语势牵引。底本未写确切教派，正文只取北派。",
       "source_ids": [
-        "joyce-fp"
+        "jjda-iii3a-1939-474",
+        "gordon-iii3b-523-grammar"
       ],
       "certainty": "uncertain"
     },
@@ -17247,6 +17249,210 @@
         "gordon-iii3b-522-hear"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-519-01-523-pwopwo",
+      "lemma": "A pwopwo of haster meets waster and talking of plebiscites by a show of hands, whether declaratory or effective",
+      "kind": "sound",
+      "text": "pwopwo 扭法语 à propos，接上一问的换音；haster／waster 可听急与费，近 haste makes waste。公投以举手表决，仍分表态与生效。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3b-523-grammar"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-519-01-523-yves",
+      "lemma": "the deponent, the man from Saint Yves",
+      "kind": "allusion",
+      "text": "deponent 可指作证者，在语法里也是一类形式像被动而表主动的动词，紧接 passive。Gordon 比圣艾夫斯遇七妻歌谣，正文留 Saint Yves 拟名。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3b-523-grammar"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-519-01-523-sinning",
+      "lemma": "may have been (one is reluctant to use the passive voiced) may be been as much sinned against as sinning",
+      "kind": "allusion",
+      "text": "《李尔王》三幕二场，Folger 连续行号 1837–38，李尔以受罪多于作恶自辩。此处用 as much…as 拉成等量，停在被动语态，再结巴重来。译句保受词关系与前后等量。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "folger-lear-sinning-523"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-519-01-523-noun",
+      "lemma": "if we look at it verbally perhaps there is no true noun in active nature",
+      "kind": "allusion",
+      "text": "费诺罗萨《汉字作为诗歌媒介》校订本第 46 页将孤立物与「真名词」并说，转向行动的会合。山田久美子在论文第 107 页将该句与 523.05–13 并读。正文保「或许」和「动个不停」，同时用动词提示 verbally 的词类层。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "fenollosa-true-noun-523",
+        "yamada-fenollosa-523"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-519-01-523-being",
+      "lemma": "every bally being—please read this mufto —is becoming in its owntown eyeballs.",
+      "kind": "wordplay",
+      "text": "being 靠近 becoming，存在本身也在变。mufto 牵 motto 与 mufti 的帽形声；owntown 留 own 与 town，眼珠落回自身。2010 将插语改为圆括号。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3b-523-grammar"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-519-01-523-form",
+      "lemma": "the long form and the strong form and reform altogether!",
+      "kind": "sound",
+      "text": "三声 form 与改式连说，后一轮忽然换成种马广告。1939 转录及比较本见 alltogether，底本作 altogether。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3b-523-grammar"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-519-01-523-horse",
+      "lemma": "Hotchkiss Culthur's Everready, one brother to neverreached, well over countless hands",
+      "kind": "wordplay",
+      "text": "三个拟名首字出 HCE。neverreached 是「没赶上」，底本小写，2010 大写。英国赛马博物馆以 hand 量肩隆高，每掌四英寸；原文反夸数不清，正文仍按掌。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3b-523-grammar",
+        "nhrm-horse-hand-523"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-519-01-523-sire",
+      "lemma": "sieur of many winners and losers, groomed by S. Samson and son, bred by dilalahs",
+      "kind": "allusion",
+      "text": "sieur 像 sire（种父）或法语尊称；Gordon 又听 sœur。参孙和大利拉同见《士师记》16:4–21。梳刷、父子和复数母名照录，未把圣经关系搬成马谱。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3b-523-grammar",
+        "usccb-judges16-samson-523"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-519-01-523-stud",
+      "lemma": "will stand at Bay (Dublin) from nun till dan and vites inversion and at Miss or Mrs's MacMannigan's Yard.",
+      "kind": "wordplay",
+      "text": "stand 可读驻场配种；at bay 又可指困住。湾与两处驻地仍在。nun／dan 像报时，也像称名；2010 作 nún、dán。vites inversion 回 522 的倒转，释为招呼仍存疑。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3b-523-grammar"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-519-01-523-rebus",
+      "lemma": "Perhaps you can explain, sagobean? The Mod needs a rebus.",
+      "kind": "wordplay",
+      "text": "sagobean 兼 sage、sago、bean，译作「西米贤豆」。rebus 指用图形或字作谜。Mod 未定所指，保拟名。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-519-01-523-asseveralation",
+      "lemma": "Pro general continuation and in particular explication to your singular interrogation our asseveralation. Ladiegent",
+      "kind": "wordplay",
+      "text": "general／particular 逐层收窄，singular 对 asseveralation 中的 several。Ladiegent 合女士和绅士，后接几人作证。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3b-523-grammar"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-519-01-523-shorty",
+      "lemma": "me and Frisky Shorty, my inmate friend, as is uncommon struck on poplar poetry",
+      "kind": "structure",
+      "text": "I.2 039 页先见 Frisky Shorty 与 Treacle Tom，当时接跑马消息，Gordon 据此推此处同住友的身份。poplar 夹白杨与 popular；保其树影和大众诗。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "joyce-fp",
+        "gordon-iii3b-523-grammar"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-519-01-523-houses",
+      "lemma": "a few fleabesides round at West Pauper Bosquet, was glad to be back again with the chaps and just arguing friendlylike at the Doddercan Easehouse having a wee chatty with our hosty in his comfy estably",
+      "kind": "wordplay",
+      "text": "fleabesides 牵跳蚤也近上文 plebiscites。西边穷汉树丛对 Easehouse，后者可作便所或歇息处；hosty 有店主兼霍斯蒂。2010 将聊天小句提前，正文照底本顺序。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3b-523-grammar"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-519-01-523-diseases",
+      "lemma": "flu, pock, pox and mizzles, grip, gripe, gleet and sprue, caries, rabies, numps and dumps.",
+      "kind": "wordplay",
+      "text": "十二项分三组。保 pock／pox、grip／gripe 的错开。Collins 释 gleet 为病理性排液或慢性淋病，sprue 为吸收障碍性腹泻，旧称也可见口炎症状。底本 numps 接 dumps，2010 改 mumps。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3b-523-grammar",
+        "collins-gleet-523",
+        "collins-sprue-523"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-519-01-523-gig",
+      "lemma": "in our concensus and the whole double gigscrew of suscribers, notto say the burman, having successfully concluded our tour of bibel",
+      "kind": "wordplay",
+      "text": "concensus 近 consensus 与 census。gigscrew 牵小马车和班底，burman 兼缅甸人和酒保。Gordon 听 bibel 拼近 Bible、bibulous、libel，译作「酒经诽经」。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3b-523-grammar"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-519-01-523-fict",
+      "lemma": "Supposing, for an ethical fict, him, which the findings showed",
+      "kind": "syntax",
+      "text": "假定在先，裁断做插话。ethical fict 在事实与虚构之间摆，未把条件改成已获准之事实。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3b-523-grammar"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-519-01-523-neuter",
+      "lemma": "respectively as regards them male privates and or concomitantly with all common or neuter respects to them",
+      "kind": "syntax",
+      "text": "male privates 可听男列兵和男性私处，respectively、and or、concomitantly 叠足伪公文。common／neuter 回前面的语法话头，原句末代词接 524.01 的女性。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3b-523-grammar"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iii3-524-01": [
@@ -17254,19 +17460,21 @@
       "id": "fw-iii3-524-01-n01",
       "lemma": "sweet fillies",
       "kind": "wordplay",
-      "text": "待核联想：甜美小母马（sweet fillies），借赛马行话双关凤凰公园里嬉戏游荡的年轻女子。本轮仅核见证本文字，外部史实、词源及确切所指尚未核证。",
+      "text": "fillies 是小母马，也可俏称年轻女子，承上页配种广告。albeit 的让步仍在。",
       "source_ids": [
-        "joyce-fp"
+        "jjda-iii3a-1939-474",
+        "gordon-iii3b-523-grammar"
       ],
-      "certainty": "uncertain"
+      "certainty": "proposal"
     },
     {
       "id": "fw-iii3-524-01-n02",
       "lemma": "regrettable nuisance",
-      "kind": "culture",
-      "text": "本段故作公文口吻，说此事令人遗憾且滋扰公众。原文不能独自证明现实法定罪名或已成判例。",
+      "kind": "syntax",
+      "text": "叙话把公园骚扰说成可叹妨扰，metropolitan 可以指大主教。上页假定句拖来此处，正文保礼制套话。",
       "source_ids": [
-        "joyce-fp"
+        "jjda-iii3a-1939-474",
+        "gordon-iii3b-523-grammar"
       ],
       "certainty": "proposal"
     },
@@ -17309,6 +17517,28 @@
         "joyce-fp"
       ],
       "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-524-01-524-park",
+      "lemma": "board of forests and works bylaws regulationing sparkers' and succers' amusements",
+      "kind": "wordplay",
+      "text": "regulationing 把规程名词再动词化。sparkers 可指求爱调情者，succers 保吸吮声，Gordon 也听 suckers。原句仿规章，未判定真有这条附表。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3b-523-grammar"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-524-01-524-fire",
+      "lemma": "a piece of fire fittings",
+      "kind": "wordplay",
+      "text": "炉火配件接回 518、522 的炉栏。Gordon 另听 forfeiting，恰接仿法庭口吻。正文用炉火配件，未写作消防器材。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3b-523-grammar"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iii3-529-01": [
