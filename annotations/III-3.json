@@ -13475,31 +13475,34 @@
       "id": "fw-iii3-509-01-n01",
       "lemma": "Vechers all",
       "kind": "wordplay",
-      "text": "待核联想：俄语veche（人民大会）、德语Wächter（看守）与英语watchers交织，指全体监视审讯的四老审判团。本轮仅核见证本文字，外部史实、词源及确切所指尚未核证。",
+      "text": "Gordon 听作 lechers「好色之徒」，Vechers 又接全页看守声。译作「色看客」，保说话人点斥旁观者。",
       "source_ids": [
-        "joyce-fp"
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-509-watching"
       ],
-      "certainty": "uncertain"
+      "certainty": "proposal"
     },
     {
       "id": "fw-iii3-509-01-n02",
       "lemma": "watching brief",
       "kind": "culture",
-      "text": "watching与brief在本段连续出现，连着监看及盘问。正文暂译“监看委托”，不把brief当成已经提交的辩护状；精确诉讼制度另候法源。",
+      "text": "brief 可指委托或简短。整句让人继续看守，又同下句 witching longuer 形成短／长对照。译作「短差」；具体法律程序待核。",
       "source_ids": [
-        "joyce-fp"
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-509-watching"
       ],
       "certainty": "proposal"
     },
     {
       "id": "fw-iii3-509-01-n03",
-      "lemma": "witching longue",
+      "lemma": "witching longuer",
       "kind": "wordplay",
-      "text": "待核联想：巫魅时刻（witching hour）、冗长沉闷（longueur）与舌头言辞（tongue）的复合，形容法庭漫长窒息的盘诘气氛。本轮仅核见证本文字，外部史实、词源及确切所指尚未核证。",
+      "text": "原词带 r，旧注词目截短。witching／watching 只换一音，longuer 近 longueur，也可听 long，与 brief 对句。Gordon 又比上页 languised。",
       "source_ids": [
-        "joyce-fp"
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-509-watching"
       ],
-      "certainty": "uncertain"
+      "certainty": "proposal"
     },
     {
       "id": "fw-iii3-509-01-n04",
@@ -13530,6 +13533,250 @@
         "joyce-fp"
       ],
       "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-509-01-509-wash",
+      "lemma": "Where do you get that wash?",
+      "kind": "wordplay",
+      "text": "wash 是拒斥对方说辞，也接上一页 watching、watcher 的声影和 507.30 洗刷记忆。正文拟「洗话」。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-509-watching"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-509-01-509-watched",
+      "lemma": "They were watching the watched watching.",
+      "kind": "wordplay",
+      "text": "外层是她俩注视，内层是给人看着的那位也在看。三处保看，受看者是谁仍由语境决定。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-509-watching"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-509-01-509-retouch",
+      "lemma": "retouching friend Tomsky, the enemy",
+      "kind": "wordplay",
+      "text": "retouching 回接 506.28 Toucher，既重谈，又重碰。Tomsky 扭汤姆作拟俄名，老友紧贴敌手。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-509-watching"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-509-01-509-drop",
+      "lemma": "did you gather much from what he let drop?",
+      "kind": "wordplay",
+      "text": "let drop 指漏一句，也指任物掉下，接前页衣物落地。译用掉话、捡话，给两层共用一套动作。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-509-watching"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-509-01-509-rooshian",
+      "lemma": "I was rooshian mad, no lie. About his shapeless hat.",
+      "kind": "wordplay",
+      "text": "rooshian 带 Russian 声，又紧随拟俄姓 Tomsky。mad 有怒与疯两端；帽子只有无定形，软硬和是否就是牛光帽均待核。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-509-watching"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-509-01-509-dung",
+      "lemma": "your thunderous mistake. But I was dung sorry for him too.",
+      "kind": "wordplay",
+      "text": "雷响误会接 dung／damn 声。Gordon 比作 II.3 俄国将军在雷雨中的便事。译用「难过得要拉」，把粗鄙痕迹留在情态里。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-509-watching"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-509-01-509-schaum",
+      "lemma": "O Schaum! Not really?",
+      "kind": "wordplay",
+      "text": "德语 Schaum 有泡沫义，亦擦过 shame／sham 的斥声。下句接着追问，译作「泡呸」。",
+      "source_ids": [
+        "jjda-iii3a-1939-474"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-509-01-509-sorry",
+      "lemma": "I was rooshiamarodnimad with myself altogether, so I was, for being sorry for him.",
+      "kind": "wordplay",
+      "text": "长拟词续 rooshian mad，仍有俄声；中段拆法待核。怒向自己，缘由是同情对方。保 so I was 的一声承认。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-509-watching"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-509-01-509-stage",
+      "lemma": "Would you blame him at all stages? —I believe in many an old stager.",
+      "kind": "wordplay",
+      "text": "stages 可指各阶段，也接老戏骨。2010 在 him 后添 any，底本保本句问法。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-509-01-509-greek",
+      "lemma": "what seemed sooth to a Greek summed nooth to a giantle",
+      "kind": "wordplay",
+      "text": "seemed／summed、sooth／nooth 互扭，一边听来是真，一边算作无。giantle 带 giant，也像 gentile。译用「异邦巨人」暂合两端。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-509-watching"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-509-01-509-cairo",
+      "lemma": "Who kills the cat in Cairo coaxes cocks in Gaul.",
+      "kind": "wordplay",
+      "text": "连串重起 k 音，动词从杀转哄。保开罗、高卢与猫、雄鸡对列，因果留在格言式句面。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-509-watching"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-509-01-509-sun",
+      "lemma": "solely in his sunflower state",
+      "kind": "wordplay",
+      "text": "solely 有独限语义，同时露出 sol「太阳」。堪萨斯州资料确载 Sunflower State 别名，地名紧接下轮，原句仍可读作向日状态。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-509-watching",
+        "kansas-state-symbols-sunflower-509"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-509-01-509-hat",
+      "lemma": "his haliodraping het was why maids all sighed for him, ventured and vied for him",
+      "kind": "wordplay",
+      "text": "Gordon 读 halo 与日光，并比 II.1 的太阳帽。底本 het 保热声，2010 换 hat；保叹、冒险、争三动词。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-509-watching"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-509-01-509-places",
+      "lemma": "After Putawayo, Kansas, Liburnum and New Aimstirdames",
+      "kind": "wordplay",
+      "text": "四名并排，Kansas 可确读，余者随底本近音。Liburnum 可听 laburnum「金链花」，末名近新阿姆斯特丹而带 dames；不补庄园或指定对应城市。",
+      "source_ids": [
+        "jjda-iii3a-1939-474"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-509-01-509-tare",
+      "lemma": "That tare and this mole, your tear and our smile.",
+      "kind": "wordplay",
+      "text": "tare／tear 连声，mole 可指痣，也可指鼹鼠或土墩。保那／这、你／咱对照。",
+      "source_ids": [
+        "jjda-iii3a-1939-474"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-509-01-509-lids",
+      "lemma": "Lid efter lid. Reform in mine size his deformation.",
+      "kind": "wordplay",
+      "text": "眼皮叠复，尺寸 mine size 可听 mine eyes。reform／deformation 同含 form。正文用眼中尺寸承两向。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-509-watching"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-509-01-509-puff",
+      "lemma": "Tiffpuff up my nostril, would you puff the earthworm outer my ear.",
+      "kind": "wordplay",
+      "text": "Tiffpuff 与 puff 再响，outer 同时带 out of 及外耳声。Gordon 转述耳虫类比，正文依 earthworm。2010 换 Piffpuff 并改后半连接与句末问号；译随底本句号。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-509-watching"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-509-01-509-half",
+      "lemma": "he could lump all his lot through the half of her play, but he jest couldn't laugh through the whole of her farce becorpse he warn't billed that way.",
+      "kind": "wordplay",
+      "text": "半折与整出相抗，jest、farce、billed 保谐戏语，becorpse 又把 corpse 塞进 because。Gordon 另听 whole of her farce 像 hole in her face。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-509-watching"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-509-01-509-cloud",
+      "lemma": "claud boose his eyes to the birth of his garce",
+      "kind": "wordplay",
+      "text": "claud 近 cloud 与关眼音，boose 词义待核。garce 可借法语对女子的称呼，又像 grace。2010 写 clouds，译暂保云与女子生育意象，不落实亲属身份。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-509-01-509-touch",
+      "lemma": "outandouts his volimetangere",
+      "kind": "wordplay",
+      "text": "《约翰福音》20:17 可比 noli me tangere。Gordon 将开头改字听作愿对方来触，并比莫莉求触。译作「来碰我」，反扣 507.13–14 的碰触禁令。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-509-watching",
+        "usccb-john-20-didymus",
+        "ulysses-hades-touch-398"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-509-01-509-pants",
+      "lemma": "he downadowns his pantoloogions",
+      "kind": "wordplay",
+      "text": "down 两叠，pants 与 pantaloons 声在长拟词中。正文保裤子、下落和重声，特指人物或典故待核。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-509-watching"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-509-01-509-puetry",
+      "lemma": "a piece of first perpersonal puetry that staystale remains to be. Cleaned.",
+      "kind": "wordplay",
+      "text": "perpersonal 拆响 first-person；Gordon 并听 puer 与 putrid。staystale 既一直留着，又留到馊。原句在 be 后断一次，另剩 Cleaned 一词；中文保「还有待。洗。」",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-509-watching"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iii3-514-01": [
