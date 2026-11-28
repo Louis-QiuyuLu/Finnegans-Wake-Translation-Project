@@ -16637,19 +16637,19 @@
   },
   {
     "id": "jjda-iii3b-1939-532",
-    "title": "James Joyce Digital Archive，III.3B 1939 转录，532.06–533.07",
+    "title": "James Joyce Digital Archive，III.3B 1939 转录，532.06–534.02",
     "url": "https://jjda.ie/f/flex/rb/l39rb.htm",
     "type": "primary",
     "accessed": "2026-11-28",
-    "use": "核 B 部首段拟地名、法令与三柱门。 续核否认句、拟讼词、服饰、版次断句与妻子肖像。"
+    "use": "核 B 部首段拟地名、法令与三柱门。 续核否认句、拟讼词、服饰、版次断句与妻子肖像。 续核司铎、谱号、唱词移位、播读及跨稿段收声。"
   },
   {
     "id": "jjda-iii3b-compare-532",
-    "title": "James Joyce Digital Archive，III.3B 1939／2010 对照，532.06–533.07",
+    "title": "James Joyce Digital Archive，III.3B 1939／2010 对照，532.06–534.02",
     "url": "https://jjda.ie/f/flex/rb/rb10.htm",
     "type": "primary",
     "accessed": "2026-11-28",
-    "use": "核招呼标点、绝版句多 since 等版次差异。 续核否认句、拟讼词、服饰、版次断句与妻子肖像。"
+    "use": "核招呼标点、绝版句多 since 等版次差异。 续核否认句、拟讼词、服饰、版次断句与妻子肖像。 续核司铎、谱号、唱词移位、播读及跨稿段收声。"
   },
   {
     "id": "gordon-iii3b-531-532-summons",
@@ -16746,5 +16746,77 @@
     "type": "primary",
     "accessed": "2026-11-28",
     "use": "核常栽香水草的芳香、紫花，未指定小说中品种。"
+  },
+  {
+    "id": "gordon-iii3b-533-relay",
+    "title": "John Gordon，III.3b 随文注，533.08–534.02",
+    "url": "https://johngordonfinnegan.weebly.com/book-iii/iii3b",
+    "type": "commentary",
+    "accessed": "2026-11-28",
+    "use": "读司铎、合奏、家居、问经和接线报价；节目信号归属仅作候选。"
+  },
+  {
+    "id": "dsl-lutestring-533",
+    "title": "Dictionaries of the Scots Language，Lutstring n.2",
+    "url": "https://dsl.ac.uk/entry/dost00073629",
+    "type": "lexicon",
+    "accessed": "2026-11-28",
+    "use": "核有光泽的丝料及旧拼形。"
+  },
+  {
+    "id": "wehd-tabinet-533",
+    "title": "Murray’s New English Dictionary，Tabinet",
+    "url": "https://wehd.com/93/Tabinet.html",
+    "type": "lexicon",
+    "accessed": "2026-11-28",
+    "use": "核带水纹的丝毛混织料义。"
+  },
+  {
+    "id": "kjv-hearts-reins-533",
+    "title": "《诗篇》7:9 与《启示录》2:23，KJV",
+    "url": "https://www.biblegateway.com/passage/?search=Psalm+7%3A9%3BRevelation+2%3A23&version=KJV",
+    "type": "primary",
+    "accessed": "2026-11-28",
+    "use": "核经文 hearts 与 reins 并举。"
+  },
+  {
+    "id": "bible-upper-room-533",
+    "title": "《马可福音》14:15、《路加福音》22:12 与《使徒行传》1:13",
+    "url": "https://www.biblegateway.com/passage/?search=Mark+14%3A15%2C+Luke+22%3A12%2C+Acts+1%3A13&version=NIV%3BNKJV",
+    "type": "primary",
+    "accessed": "2026-11-28",
+    "use": "核 upper room 在经文的楼上房间用法。"
+  },
+  {
+    "id": "castrucci-boughton-533",
+    "title": "Boughton House，Handel at Boughton 展示说明",
+    "url": "https://www.boughtonhouse.co.uk/wp-content/uploads/sites/6/2022/03/Handel-A0-All-Panels_lower-res.pdf",
+    "type": "archive",
+    "accessed": "2026-11-28",
+    "use": "核卡斯特鲁奇兄弟与亨德尔乐队，不推定小说合奏。"
+  },
+  {
+    "id": "loc-sankey-533",
+    "title": "美国国会图书馆，Ira D. Sankey，Sacred Songs and Solos",
+    "url": "https://www.loc.gov/item/unk84138931/",
+    "type": "archive",
+    "accessed": "2026-11-28",
+    "use": "核圣歌曲集著录及桑凯姓；未核小说内句对应曲名。"
+  },
+  {
+    "id": "abbey-findlater-533",
+    "title": "都柏林 Abbey Presbyterian Church，History",
+    "url": "https://www.abbeychurch.ie/history",
+    "type": "primary",
+    "accessed": "2026-11-28",
+    "use": "核教堂自述别称 Findlater’s Church。"
+  },
+  {
+    "id": "york-little-church-533",
+    "title": "York 大学图书馆，《The little church around the corner》",
+    "url": "https://yorkspace.library.yorku.ca/items/e7dc65af-77fb-45ae-b95d-88e8d0023e39",
+    "type": "archive",
+    "accessed": "2026-11-28",
+    "use": "核相同教堂称谓另见老歌谱题。"
   }
 ]

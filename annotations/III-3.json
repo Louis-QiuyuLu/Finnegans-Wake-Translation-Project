@@ -18733,9 +18733,10 @@
       "id": "fw-iii3-529-01-n02",
       "lemma": "Shaun Shemsen",
       "kind": "wordplay",
-      "text": "肖恩（Shaun）与谢姆（Shem）双胞兄弟之合体，指代二人在电台广播与市井喧嚣中化生为不可分割的对立统一体。",
+      "text": "Shaun 与 Shem 同挤一串拟姓名，sen 可听姓尾。这里紧邻平常货、报价与倒酒回声，所指未定。",
       "source_ids": [
-        "joyce-fp"
+        "jjda-iii3b-1939-532",
+        "gordon-iii3b-533-relay"
       ],
       "certainty": "proposal"
     },
@@ -18743,9 +18744,10 @@
       "id": "fw-iii3-529-01-n03",
       "lemma": "Big Butter Boost",
       "kind": "culture",
-      "text": "章末此句与电台般短促报词并置。本项目暂作黄油促销口号读；未核到具体广告，不指定农业部或黄油协会。",
+      "text": "三声 B 近促销口号，Gordon 又听出电台 boost。译「黄油大大推」，未核到具体广告或播出机构。",
       "source_ids": [
-        "joyce-fp"
+        "jjda-iii3b-1939-532",
+        "gordon-iii3b-533-relay"
       ],
       "certainty": "proposal"
     },
@@ -18776,9 +18778,10 @@
       "id": "fw-iii3-529-01-n06",
       "lemma": "saywhen saywhen",
       "kind": "wordplay",
-      "text": "倒酒习语“够了请说”（say when），在电报代码与酒吧喧闹中化作充满暗示的重复接头暗号。",
+      "text": "倒酒时说够了请出声，连说两遍，后面又答谢你、今儿就这。Gordon 以倒酒回声和市场广播并读，正文不据此增写斟满。",
       "source_ids": [
-        "joyce-fp"
+        "jjda-iii3b-1939-532",
+        "gordon-iii3b-533-relay"
       ],
       "certainty": "proposal"
     },
@@ -20189,6 +20192,274 @@
         "jjda-iii3b-1939-532"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-529-01-n131",
+      "lemma": "private chaplain of Lambeyth and Dolekey, bishopregionary",
+      "kind": "wordplay",
+      "text": "private chaplain 突出私聘，未说随军。Lambeyth、Dolekey 可回听兰贝斯和多尔基，后接拟教阶。底本此处断行 bishop-／regionary，照章稿拼合。",
+      "source_ids": [
+        "jjda-iii3b-1939-532",
+        "gordon-iii3b-533-relay"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-529-01-n132",
+      "lemma": "lutestring pewcape with tabinet band",
+      "kind": "wordplay",
+      "text": "lutestring 有亮丝料义，也带鲁特琴弦声；tabinet 为水波纹丝毛织物。pewcape 仍近长椅、披肩，2010 改 dewcape。正文译座披、漾纹带。",
+      "source_ids": [
+        "jjda-iii3b-1939-532",
+        "jjda-iii3b-compare-532",
+        "dsl-lutestring-533",
+        "wehd-tabinet-533"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-529-01-n133",
+      "lemma": "our various hard hearts and reins by imposition of fufuf fingers",
+      "kind": "allusion",
+      "text": "《诗篇》7:9 经文并举 hearts 和 reins，后者字面是肾，也代内心。imposition 带宗教按手语气，fufuf 结巴。译作探心肾、按指，保两层。",
+      "source_ids": [
+        "jjda-iii3b-1939-532",
+        "kjv-hearts-reins-533"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-529-01-n134",
+      "lemma": "olso haddock's fumb, in that Upper Room",
+      "kind": "wordplay",
+      "text": "fumb 近 thumb，haddock 字面黑线鳕。Upper Room 可连《马可福音》14:15 等楼上房间，旧稿添「马可楼」太定；此处译房，注列经文。",
+      "source_ids": [
+        "jjda-iii3b-1939-532",
+        "gordon-iii3b-533-relay",
+        "bible-upper-room-533"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-529-01-n135",
+      "lemma": "some quite complimentary things about my clean charactering",
+      "kind": "wordplay",
+      "text": "charactering 可听人品亦可听表演式塑造。2010 改 characteracting，与 dark 改 dusk 相伴。止于被撞见而不指明撞见者，正文保暧昧。",
+      "source_ids": [
+        "jjda-iii3b-1939-532",
+        "jjda-iii3b-compare-532",
+        "gordon-iii3b-533-relay"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-529-01-n136",
+      "lemma": "Frankfurters, numborines, why drive fear",
+      "kind": "wordplay",
+      "text": "Frankfurters 夹香肠，numborines 可听号码及铃鼓，问句可听 why drive fear。2010 改 numbourines 并改句末标点，正文保提问。",
+      "source_ids": [
+        "jjda-iii3b-1939-532",
+        "jjda-iii3b-compare-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-529-01-n137",
+      "lemma": "our fourposter tunies chantreying under Castrucci Sinior and De Mellos",
+      "kind": "allusion",
+      "text": "四柱床、曲调、唱经叠在一起。Boughton 展板记皮耶特罗和普罗斯佩罗·卡斯特鲁奇兄弟与亨德尔乐队，小说仍保 Sinior 与 De Mellos，未核定后一名或具体合奏。",
+      "source_ids": [
+        "jjda-iii3b-1939-532",
+        "gordon-iii3b-533-relay",
+        "castrucci-boughton-533"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-529-01-n138",
+      "lemma": "those whapping oldsteirs, with sycamode euphonium in either notation",
+      "kind": "wordplay",
+      "text": "oldsteirs 带老人与楼梯声，sycamode 近 sycamore 和 mode，euphonium 是悠风号，也贴悦耳音。either notation 保两种记谱，不补单簧管。",
+      "source_ids": [
+        "jjda-iii3b-1939-532",
+        "gordon-iii3b-533-relay"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-529-01-n139",
+      "lemma": "our altogether cagehaused duckyheim on Goosna Greene",
+      "kind": "wordplay",
+      "text": "cage、Haus、鸭、Heim 连缀，Goosna 又近鹅。Gordon 提出《野鸭》、私奔地和都柏林地名等候选，本轮不定地望。2010 在 duckkyheim 后添 gleegloom，本段保底本。",
+      "source_ids": [
+        "jjda-iii3b-1939-532",
+        "jjda-iii3b-compare-532",
+        "gordon-iii3b-533-relay"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-529-01-n140",
+      "lemma": "that cabinteeny homesweetened through affection's hoardpayns",
+      "kind": "wordplay",
+      "text": "cabinteeny 缩成小舱，homesweetened 可听《Home, Sweet Home》。hoardpayns 叠藏积与疼痛，也可能连阵痛。译「情爱攒着一阵阵疼」，不把缘由落实成某次分娩。",
+      "source_ids": [
+        "jjda-iii3b-1939-532",
+        "gordon-iii3b-533-relay",
+        "loc-home-sweet-home-398"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-529-01-n141",
+      "lemma": "First Murkiss, or so they sankeyed",
+      "kind": "allusion",
+      "text": "Murkiss 可听 first kiss 及人名称号，sankeyed 像桑凯其名作唱词的动词。美国国会图书馆著录 Ira David Sankey 的圣歌曲集，只证名和圣歌背景。2010 将括内声音移到格言后。",
+      "source_ids": [
+        "jjda-iii3b-1939-532",
+        "jjda-iii3b-compare-532",
+        "gordon-iii3b-533-relay",
+        "loc-sankey-533"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-529-01-n142",
+      "lemma": "Dodo! O Clearly! And Gregorio at front with Johannes far in back. Aw, aw!",
+      "kind": "wordplay",
+      "text": "照底本保呼语与前后站位。Gregorio 或带格里高利圣咏声，Johannes 保名；Gordon 另听唱声和驴鸣。未核具体曲目。",
+      "source_ids": [
+        "jjda-iii3b-1939-532",
+        "jjda-iii3b-compare-532",
+        "gordon-iii3b-533-relay"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-529-01-n143",
+      "lemma": "gleeglom there's gnome sweepplaces like theresweep Nowhergs",
+      "kind": "wordplay",
+      "text": "底本声口像 there’s no place like home，gnome 又有家中小灵，sweep 是扫，Nowhergs 可联 nowhere。译保扫与无处，不把这一句简化为打扫告终。",
+      "source_ids": [
+        "jjda-iii3b-1939-532",
+        "gordon-iii3b-533-relay",
+        "loc-home-sweet-home-398"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-529-01-n144",
+      "lemma": "my Kerk Findlater's, ye litel chuch rond ye coner",
+      "kind": "allusion",
+      "text": "都柏林 Abbey Presbyterian 自述旧称 Findlater’s Church。York 大学另藏同声歌题 The little church around the corner；两线均有文献，尚无证据判定小说指定哪首歌。",
+      "source_ids": [
+        "jjda-iii3b-1939-532",
+        "abbey-findlater-533",
+        "york-little-church-533"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-529-01-n145",
+      "lemma": "K. K. Katakasm enjoineth in the Belief",
+      "kind": "wordplay",
+      "text": "Katakasm 混 catechism 与灾变声。Gordon 又联三个 K 的家庭口号；本文保缩写和问经，不自动展开。2010 在 enjoineth 后添受训诫者，本段不添。",
+      "source_ids": [
+        "jjda-iii3b-1939-532",
+        "jjda-iii3b-compare-532",
+        "gordon-iii3b-533-relay"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-529-01-n146",
+      "lemma": "my youngend from an early peepee period while still to hedjeskool, intended for broadchurch",
+      "kind": "wordplay",
+      "text": "youngend 擦着德语 Jugend 和幼年尾音，peepee 是童语；hedjeskool 近 hedge school，broadchurch 夹宽派教会与宽泛声。正文保断续叙事。",
+      "source_ids": [
+        "jjda-iii3b-1939-532",
+        "gordon-iii3b-533-relay"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-529-01-n147",
+      "lemma": "parruchially confirmed in Caulofat's bed by our bujibuji beloved curate-author",
+      "kind": "wordplay",
+      "text": "parruchially 近本堂区，confirmed 带坚振礼。Caulofat 夹脂网 caul fat 和人名音，保床上施礼的突兀，未指定哪位牧师或脂肪用途。",
+      "source_ids": [
+        "jjda-iii3b-1939-532",
+        "gordon-iii3b-533-relay"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-529-01-n148",
+      "lemma": "Michael Engels is your man. Let Michael relay Sutton",
+      "kind": "wordplay",
+      "text": "Gordon 听出米开朗琪罗与大天使米迦勒，也联萨顿中继点和驱逐撒但的祈祷。relay 的无线电义随下文放大声成立，人物、台址仍待核。",
+      "source_ids": [
+        "jjda-iii3b-1939-532",
+        "gordon-iii3b-533-relay"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-529-01-n149",
+      "lemma": "the phoney habit (it was remarketable) in his clairaudience",
+      "kind": "wordplay",
+      "text": "phoney 同听 phone 和造假，remarketable 又搀 remarkable 与 market。clairaudience 既像灵听也像收音清楚。译以「话机、假声」「值得报」「灵听」串接。",
+      "source_ids": [
+        "jjda-iii3b-1939-532",
+        "gordon-iii3b-533-relay"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-529-01-n150",
+      "lemma": "reicherout at superstation, to bring ruptures to our roars how I am amp amp amplify",
+      "kind": "wordplay",
+      "text": "reicherout 可听 reach out 与 Reich，ruptures／roars 夹裂和吼。末尾 amp 两声才到 amplify，译保「放、放、放大」。本段广播电台未定。",
+      "source_ids": [
+        "jjda-iii3b-1939-532",
+        "gordon-iii3b-533-relay"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-529-01-n151",
+      "lemma": "Hiemlancollin. Pimpim's Ornery forninehalf",
+      "kind": "wordplay",
+      "text": "首声可读 Heimatland calling。后接似货名和报价的报词，2010 将 forninehalf 改 fortninehalf；本段不加币种或商品量。",
+      "source_ids": [
+        "jjda-iii3b-1939-532",
+        "jjda-iii3b-compare-532",
+        "gordon-iii3b-533-relay"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-529-01-n152",
+      "lemma": "Holmstock unsteaden. Livpoomark lloyrge hoggs one four tupps noying",
+      "kind": "wordplay",
+      "text": "stock 夹证券或畜群声，后报利物浦、大猪和叠数字。tupps 可听 tuppence，one four 分读或连读均未明。译保数字顺序、两便士声与喧响。",
+      "source_ids": [
+        "jjda-iii3b-1939-532",
+        "gordon-iii3b-533-relay"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-529-01-n153",
+      "lemma": "Thnkyou! Thatll beall fortody",
+      "kind": "wordplay",
+      "text": "三处挤短音节，末句又在下一页接着收声。2010 把 fortody 写 fortoday；译用「谢你！今儿就这」。",
+      "source_ids": [
+        "jjda-iii3b-1939-532",
+        "jjda-iii3b-compare-532",
+        "gordon-iii3b-533-relay"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iii3-534-01": [
@@ -20196,9 +20467,10 @@
       "id": "fw-iii3-534-01-n01",
       "lemma": "muddy crushmess",
       "kind": "wordplay",
-      "text": "泥泞圣诞节（muddy Christmas / crush-mess），讽喻都柏林冬日潮湿泥泞的节日宿醉与秩序溃散。",
+      "text": "crushmess 同听 Christmas、挤压和乱子；底本写 crushmess，2010 转录写 chrushmess。作收台尾音，不定城市天气或节后醉态。",
       "source_ids": [
-        "joyce-fp"
+        "jjda-iii3b-1939-532",
+        "jjda-iii3b-compare-532"
       ],
       "certainty": "proposal"
     },
@@ -20251,6 +20523,18 @@
         "joyce-fp"
       ],
       "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-534-01-n07",
+      "lemma": "Abbreciades anew York gustoms. Kyow! Tak",
+      "kind": "wordplay",
+      "text": "Gordon 听作再次感谢惠顾，并听纽约。gustoms 兼 custom、customers、口味声，Kyow 缩短谢语，Tak 又可听作带异语口音的谢声。译保仓促谢幕与塔克声，未指定异地台址。",
+      "source_ids": [
+        "jjda-iii3b-1939-532",
+        "jjda-iii3b-compare-532",
+        "gordon-iii3b-533-relay"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iii3-539-01": [
