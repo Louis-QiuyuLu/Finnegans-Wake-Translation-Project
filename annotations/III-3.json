@@ -16787,6 +16787,220 @@
         "gordon-iii3b-520-testimony"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-519-01-521-truth",
+      "lemma": "Rootha prootha. There you have me! Vurry nothing, O potators",
+      "kind": "sound",
+      "text": "叠声像 truth／proof，又让口供一开头就含混。potators 可牵 potatoes，也和喝酒相邻。中文用短叠句，留土豆。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-519-01-521-bridges",
+      "lemma": "yous Essexelcy, and I am not swallowing my air, the Golden Bridge's truth",
+      "kind": "wordplay",
+      "text": "Essexelcy 揉 Essex 与 Excellency。Gordon 并读都柏林一带的桥名；Golden Bridge 也能照字面读。swallowing my air 保吞气动作，未指定他压住哪句话。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "mink-sandulescu-521-places",
+        "gordon-iii3b-521-pay"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-519-01-521-lucan",
+      "lemma": "nada in pounds or pence. Not a glass of Lucan",
+      "kind": "wordplay",
+      "text": "nada 说全无，镑和便士两级一并落空。Mink 对 Lucan 记地名；Gordon 也提酒读法。中文保地名与杯，不指定麦酒或葡萄酒。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "mink-sandulescu-521-places",
+        "gordon-iii3b-521-pay"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-519-01-521-crowns",
+      "lemma": "a highlandman's trousertree or the three crowns round your draphole (isn't it dram disgusting?)",
+      "kind": "wordplay",
+      "text": "高地佬的裤树与三冠都拿来估价。三冠又见于邓维尔威士忌旧报道和芒斯特纹章索引。dram 是一小杯酒，draphole 兼引酒入口、滴落及厕孔。正文保三冠、酒与洞。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "mink-sandulescu-521-places",
+        "gordon-iii3b-521-pay",
+        "dunville-three-crowns-521"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-519-01-521-motto",
+      "lemma": "Pro tanto quid retribuamus?",
+      "kind": "allusion",
+      "text": "贝尔法斯特市政厅所录市徽铭言，市方系于《诗篇》116:12。拉丁 quid 是「什么」，Gordon 兼听英镑俚称 quid；在问酬处又像问回多少镑。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3b-521-pay",
+        "belfast-civic-motto-521"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-519-01-521-pictail",
+      "lemma": "on your scotty pictail",
+      "kind": "wordplay",
+      "text": "scotty 牵苏格兰，pictail 把皮克特和 pigtail 挤成一词。正文留凭辫起誓的滑稽劲。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "mink-sandulescu-521-places"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-519-01-521-promised",
+      "lemma": "you were promised fines times with some staggerjuice or deadhorse, on strip or in larges",
+      "kind": "wordplay",
+      "text": "fines 像好时光也像罚款，staggerjuice 把酒和醉步黏住。deadhorse 仍存死马形，账义可供比读。on strip／in larges 的具体买法未定，正文留条、把两种量感。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3b-521-pay"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-519-01-521-raven-loaf",
+      "lemma": "at the Raven and Sugarloaf, either Jones's lame or Jamesy's gait, anyhow?",
+      "kind": "wordplay",
+      "text": "渡鸦与糖锥保店号。Mink 在两种跛步下另辨 John’s Lane 与 James’s Gate，并系两处酒厂；正文叠跛与巷、步与门，未把两处写成同一家酒馆。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "mink-sandulescu-521-places"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-519-01-521-bush",
+      "lemma": "Bushmillah! Do you think for a moment? Yes, by the way. How very necessarily true! Give me fair play. When?",
+      "kind": "sound",
+      "text": "Bushmillah 近 Bushmills，酒厂自载其地名与酒名；Gordon 也听 Bushwa 的驳斥声。后接疑问、佯认、讨公道、反问时间，语气反复。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "mink-sandulescu-521-places",
+        "gordon-iii3b-521-pay",
+        "bushmills-legacy-521"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-519-01-521-dove",
+      "lemma": "At the Dove and Raven tavern, no, ah? To wit your wizzend?",
+      "kind": "allusion",
+      "text": "《创世记》8:7–8 先放渡鸦，后放鸽。酒馆倒列二鸟，no, ah 可连听 Noah。wizzend 可牵干皱、湿喉与 wits’ end；正文先行在饮酒一层，后接水声。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "mink-sandulescu-521-places",
+        "gordon-iii3b-521-pay",
+        "kjv-genesis-8-birds-521"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-519-01-521-water",
+      "lemma": "Water, water, darty water! Up Jubilee sod! Beet peat wheat treat!",
+      "kind": "sound",
+      "text": "水连喊三次，darty 像 dirty，也带急射声。Jubilee sod 可保节庆与地皮，Gordon 引 Chapelizod 近声。后三个名物连 treat 押韵，译文补尾拍。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3b-521-pay"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-519-01-521-harm",
+      "lemma": "What harm wants but demands it!",
+      "kind": "wordplay",
+      "text": "harm 在 want／demand 中像人名。Gordon 提 Harmsworth 线索，正文用「害先生」兼保害意，未指名认定报业人物。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3b-521-pay"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-519-01-521-power",
+      "lemma": "Ghazi Power, my tristy minstrel, if yur not freckened of frank comment? —Not afrightened of Frank Annybody's gaspower or illconditioned ulcers neither.",
+      "kind": "allusion",
+      "text": "《爱尔兰传记辞典》记 Frank Power 的 Ghazi 署名，并转述 Healy 所记疮疖冒充枪伤。frank 由直率转为 Frank，Ghazi／gaspower 换声。tristy 可听 trusty，也可带忧愁，译文两存。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3b-521-pay",
+        "dib-frank-power-521"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-519-01-521-gullet",
+      "lemma": "—Your uncles! —Your gullet!",
+      "kind": "sound",
+      "text": "叔伯与嗓子分作两轮回呛，声尾相应。JJDA 比较本改首句尾标点，底本两句皆叹号。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-519-01-521-provinces",
+      "lemma": "leinconnmuns? —After you've shouted a few? I will when it suits me, hulstler. —Guid! We make fight! Three to one! Raddy?",
+      "kind": "wordplay",
+      "text": "Mink 将 leinconnmuns 拆为伦斯特、康诺特、芒斯特，hulstler 读出阿尔斯特；后者又近 hustler。三省相对一省，给三对一添地理层。shout 在酒馆语境也可听作请一轮，正文先保喊叫。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "mink-sandulescu-521-places",
+        "gordon-iii3b-521-pay"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-519-01-521-emania",
+      "lemma": "Emania Raffaroo! What do you have? What mean you, august one? Fairplay for Finnians!",
+      "kind": "allusion",
+      "text": "Mink 识别 Emania，北爱遗址资料列 Emain Macha。Raffaroo 在正文留作呼声；Finnians 可牵 Fenians 与 Finn 一系，中文保芬尼安与下轮应得公道的说法。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "mink-sandulescu-521-places",
+        "navan-emain-macha-412",
+        "gordon-iii3b-521-pay"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-519-01-521-sailing",
+      "lemma": "and moll me roon? Tell Queen's road I am seilling. Farewell, but whenever! Buy!",
+      "kind": "wordplay",
+      "text": "moll me roon 的句义近使人陷入困境，细部存疑。Mink 指贝尔法斯特女王路。seilling 兼 sailing 和 selling，Buy 又抢 Bye 的告别尾声，译作「卖航」「买咯」。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "mink-sandulescu-521-places",
+        "gordon-iii3b-521-pay"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-519-01-521-grill",
+      "lemma": "Ef I chuse to put a bullet like yu through the grill for heckling what business is that of yours, yu bullock?",
+      "kind": "syntax",
+      "text": "like yu 可贴 bullet 或 heckling。grill 是栅格，Gordon 联想到告解室；正文只留栅格。bullet 与 bullock 回响，下轮忽转称大人。此注跨入 522.01–02。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3b-521-pay"
+      ],
+      "certainty": "uncertain"
     }
   ],
   "fw-iii3-524-01": [

@@ -13901,7 +13901,7 @@
   },
   {
     "id": "jjda-iii3a-1939-474",
-    "title": "James Joyce Digital Archive，III.3A 1939 年初印转录，474.01–521.02",
+    "title": "James Joyce Digital Archive，III.3A 1939 年初印转录，474.01–522.03",
     "url": "https://jjda.ie/f/flex/ra/l39ra.htm",
     "type": "primary",
     "accessed": "2026-11-20",
@@ -13909,7 +13909,7 @@
   },
   {
     "id": "jjda-iii3a-compare-474",
-    "title": "James Joyce Digital Archive，III.3A 1939／2010 比较，474.01–521.02",
+    "title": "James Joyce Digital Archive，III.3A 1939／2010 比较，474.01–522.03",
     "url": "https://jjda.ie/f/flex/ra/ra10.htm",
     "type": "primary",
     "accessed": "2026-11-20",
@@ -16058,5 +16058,61 @@
     "type": "archive",
     "accessed": "2026-11-28",
     "use": "实读档案条目概要，核纪念对象与禁酒活动，未据此认定书中人物。"
+  },
+  {
+    "id": "gordon-iii3b-521-pay",
+    "title": "John Gordon，III.3b 随文注，521.03–522.03",
+    "url": "https://johngordonfinnegan.weebly.com/book-iii/iii3b",
+    "type": "commentary",
+    "accessed": "2026-11-28",
+    "use": "核报酬、酒名、城市铭言、驳话、疮疖和起哄处释读。"
+  },
+  {
+    "id": "mink-sandulescu-521-places",
+    "title": "C. George Sandulescu 编，Louis Mink 地名索引对照，Episode Fifteen，印页 129–131",
+    "url": "https://www.editura.mttlc.ro/carti/c_g_sandulescu_vol_28_geographical_allusions_ep_15.pdf",
+    "type": "commentary",
+    "accessed": "2026-11-28",
+    "use": "核酒厂、四省混名、女王路及 521 末行。"
+  },
+  {
+    "id": "belfast-civic-motto-521",
+    "title": "贝尔法斯特市政厅，市徽与铭言",
+    "url": "https://www.belfastcity.gov.uk/things-to-do/city-hall/history-of-belfast-city-hall",
+    "type": "primary",
+    "accessed": "2026-11-28",
+    "use": "核拉丁铭言原文及市方列明的经文出处。"
+  },
+  {
+    "id": "dunville-three-crowns-521",
+    "title": "The Making of Dunville’s Whisky，旧报道转录",
+    "url": "https://www.dumville.org/stories/making.html",
+    "type": "primary",
+    "accessed": "2026-11-28",
+    "use": "核邓维尔有 Three Crowns 酒款；报道由家族史网站转录。"
+  },
+  {
+    "id": "bushmills-legacy-521",
+    "title": "Bushmills，酒厂历史",
+    "url": "https://bushmills.com/pages/legacy",
+    "type": "primary",
+    "accessed": "2026-11-28",
+    "use": "核酒名及安特里姆产地，未援引最早执照宣传。"
+  },
+  {
+    "id": "kjv-genesis-8-birds-521",
+    "title": "《创世记》8:6–12，KJV",
+    "url": "https://www.biblegateway.com/passage/?search=Genesis+8%3A6-12&version=KJV",
+    "type": "primary",
+    "accessed": "2026-11-28",
+    "use": "核渡鸦、鸽子先后。"
+  },
+  {
+    "id": "dib-frank-power-521",
+    "title": "Dictionary of Irish Biography，Frank le Poer Power",
+    "url": "https://www.dib.ie/biography/power-frank-le-poer-a7453",
+    "type": "commentary",
+    "accessed": "2026-11-28",
+    "use": "核 Ghazi 署名，并注明疮疖轶事来自 Healy 回忆。"
   }
 ]
