@@ -13901,7 +13901,7 @@
   },
   {
     "id": "jjda-iii3a-1939-474",
-    "title": "James Joyce Digital Archive，III.3A 1939 年初印转录，474.01–524.08",
+    "title": "James Joyce Digital Archive，III.3A 1939 年初印转录，474.01–525.05",
     "url": "https://jjda.ie/f/flex/ra/l39ra.htm",
     "type": "primary",
     "accessed": "2026-11-20",
@@ -13909,7 +13909,7 @@
   },
   {
     "id": "jjda-iii3a-compare-474",
-    "title": "James Joyce Digital Archive，III.3A 1939／2010 比较，474.01–524.08",
+    "title": "James Joyce Digital Archive，III.3A 1939／2010 比较，474.01–525.05",
     "url": "https://jjda.ie/f/flex/ra/ra10.htm",
     "type": "primary",
     "accessed": "2026-11-20",
@@ -16210,5 +16210,45 @@
     "type": "lexicon",
     "accessed": "2026-11-28",
     "use": "核吸收障碍与腹泻义。"
+  },
+  {
+    "id": "gordon-iii3b-524-herring",
+    "title": "John Gordon，III.3b 随文注，524.08–525.05",
+    "url": "https://johngordonfinnegan.weebly.com/book-iii/iii3b",
+    "type": "commentary",
+    "accessed": "2026-11-28",
+    "use": "核考平格、鱼群动作、黄道、冷水热荐拟词；未采表层产卵解释。"
+  },
+  {
+    "id": "noaa-atlantic-herring-bottom-524",
+    "title": "NOAA Fisheries，Atlantic Herring",
+    "url": "https://www.fisheries.noaa.gov/species/atlantic-herring/seafood",
+    "type": "primary",
+    "accessed": "2026-11-28",
+    "use": "核生物栏所列海底产卵资料，区别叙述声音和鱼类事实。"
+  },
+  {
+    "id": "loc-copinger-524",
+    "title": "美国国会图书馆，Rosenwald 馆藏图录",
+    "url": "https://tile.loc.gov/storage-services/service/rbc/rbc0001/2007/2007rosecat/2007rosecat.pdf",
+    "type": "catalog",
+    "accessed": "2026-11-28",
+    "use": "核 Walter A. Copinger 补编 Hain 书目。"
+  },
+  {
+    "id": "royalsociety-rutty-525",
+    "title": "英国皇家学会档案，John Rutty 矿泉水论文目录，L&P/3/396",
+    "url": "https://makingscience.royalsociety.org/items/l-and-p_3_396/paper-thoughts-on-the-impregnation-of-mineral-waters-concerning-sulphur-by-john-rutty",
+    "type": "archive",
+    "accessed": "2026-11-28",
+    "use": "查询目录索引，核 1759 年论文题名及档号，未查原件。"
+  },
+  {
+    "id": "essex-wildlife-naze-524",
+    "title": "Essex Wildlife Trust，The Naze 自然中心",
+    "url": "https://www.essexwt.org.uk/nature-reserves/naze",
+    "type": "primary",
+    "accessed": "2026-11-28",
+    "use": "核 Walton-on-the-Naze 海岬地名，仅供近形参考。"
   }
 ]

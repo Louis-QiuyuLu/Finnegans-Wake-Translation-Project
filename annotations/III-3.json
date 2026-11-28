@@ -17539,6 +17539,243 @@
         "gordon-iii3b-523-grammar"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-524-01-524-obliging",
+      "lemma": "as was most obliging, 'pon my sam, in this matter of his explanations affirmative, negative and limitative",
+      "kind": "sound",
+      "text": "上一行末 as was 连本页下行，所述热心者顺承考平格。肯定、否定、限定照留三个；’pon my sam 近赌咒并把 Sam 摆成拟名。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3b-524-herring"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-524-01-524-book",
+      "lemma": "what the good book says of toooldaisymen, concerning the merits of early bisectualism",
+      "kind": "wordplay",
+      "text": "Good Book 可指《圣经》，toooldaisymen 层叠 too old 和 daisy。bisectualism 同时似 bisect 与 bisexualism，使用题中拟词，中文两次均作「两分性」。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3b-524-herring"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-524-01-524-copinger",
+      "lemma": "approved lectionary example given by a valued friend",
+      "kind": "structure",
+      "text": "释义从《善书》过渡到经课例，再入证人话。Gordon 将考平格与编早期印本书目者对读，国会图书馆目录可核其编目工作。本文保拟名及传话层，未把二人等同。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3b-524-herring",
+        "loc-copinger-524"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-524-01-524-villa",
+      "lemma": "Mr J. P. Cockshott, reticent of England, as owns a pretty maisonette, Quis ut Deus, fronting on to the Soussex Bluffs",
+      "kind": "wordplay",
+      "text": "reticent 指少言，也像 resident，紧接住宅。拉丁宅名问谁如天主。Soussex 带 Sussex 地名与 sex 字形，Bluffs 是高崖，亦可带虚张声势。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3b-524-herring"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-524-01-524-belt",
+      "lemma": "as he had his assignation with, present holder by deedpoll and indenture of the swearing belt",
+      "kind": "wordplay",
+      "text": "约会、单方契据、分执契约与誓带并列。holder 依原句挨着考克肖特；中间代词未全然可靠，正文维持转述语气。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3b-524-herring"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-524-01-524-miles",
+      "lemma": "he tells him hypothetic, the reverend Mr Coppinger, hereckons himself disjunctively with his windwarrd eye up to a dozen miles",
+      "kind": "wordplay",
+      "text": "假定、析取式口气与迎风眼并排。2010 把 hereckons 拆开，改 windwarrd 拼法。十二英里是估数，正文未指定鱼群的总长或视距。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3b-524-herring"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-524-01-524-shoal",
+      "lemma": "a cunifarm school of herring, passing themselves supernatently",
+      "kind": "wordplay",
+      "text": "cunifarm 带楔形字 cuneiform 与农场 farm。supernatently 像浮在上层，2010 改词尾；此处仅译叙述者所见。NOAA 记大西洋鲱鱼把卵产在海底，Gordon 对表层产卵的解释不采用。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3b-524-herring",
+        "noaa-atlantic-herring-bottom-524"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-524-01-524-naze",
+      "lemma": "by the Bloater Naze from twelve and them mayridinghim by the silent hour.",
+      "kind": "wordplay",
+      "text": "bloater 指熏鲱，Naze 可联想海角，埃塞克斯有真实近形地名 The Naze，非定位证据。从十二点起及寂静时辰照存。2010 拆 mayriding him，底本连字仍带 him。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3b-524-herring",
+        "essex-wildlife-naze-524"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-524-01-524-actions",
+      "lemma": "Butting, charging, bracing, backing, springing, shrinking, swaying, darting, shooting, bucking and sprinkling their dossies sodouscheock with the twinx of their taylz.",
+      "kind": "sound",
+      "text": "十个 -ing 动作后是 sprinkling，再到双尾。Gordon 转述 McHugh 的十二宫读法，顶撞、泼水与双尾各有对应线索。twinx／taylz 另嵌字母尾声，中文保动作顺序、双数与闪动。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3b-524-herring"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-524-01-524-sun",
+      "lemma": "reverend, he says, summat problematical, by yon socialist sun, gut me",
+      "kind": "sound",
+      "text": "三轮「他说」中第一回还有疑问，随后加硬。社会主义太阳照直译；gut me 兼起誓与剖鱼动作。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3b-524-herring"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-524-01-524-kipper",
+      "lemma": "them errings was as gladful as Wissixy kippers could be considering, flipping their little coppingers",
+      "kind": "wordplay",
+      "text": "errings 让 herring 也带犯错声，Wissixy 近 Wessex；kipper 在这一处作熏鲱。鱼身上的 coppingers 借考平格名字。2010 添 well。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3b-524-herring"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-524-01-524-fish-list",
+      "lemma": "pot em, the fresh little flirties, the dirty little gillybrighteners, pickle their spratties, the little smolty gallockers",
+      "kind": "sound",
+      "text": "pot 和 pickle 各自带动作；brighteners 贴鳃，spratties 带黍鲱，smolty 可牵烟熏和幼鱼读法。正文保鲜／脏、小称、装罐与腌渍。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3b-524-herring"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-524-01-524-zeus",
+      "lemma": "more assertitoff, zwelf me Zeus",
+      "kind": "sound",
+      "text": "assertitoff 把肯定态扭成重音，zwelf 可听德语 zwölf，与前两处十二相扣。保宙斯并用「十二个我」留突响。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3b-524-herring"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-524-01-524-smell",
+      "lemma": "lettin olfac be the extench of the supperfishies, lamme the curves of their scaligerance and pesk the everurge flossity of their pectoralium",
+      "kind": "wordplay",
+      "text": "嗅觉、范围与臭味缀合，supperfishies 可同时在晚饭端与表面声里。scaligerance 含鳞，pectoralium 牵胸鳍，flossity 带丝绒感。两处拟命令均不抹平。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3b-524-herring"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-524-01-524-oath",
+      "lemma": "them little salty populators, says he, most apodictic, as sure as my briam eggs is on cockshot under noose",
+      "kind": "wordplay",
+      "text": "由假定走到断然。salty populators 将鱼群与繁殖叠起，briam 可听 bream 或拟名，cockshot 回考克肖特，也有身体隐语。保卵、套圈和人名声，不定射中对象。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3b-524-herring"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-524-01-524-party",
+      "lemma": "all them little upandown dippies they was all of a libidous pickpuckparty and raid on a wriggolo finsky doodah in testimonials to their early bisectualism",
+      "kind": "sound",
+      "text": "翻潜、扑啪聚会及突袭共用同一鱼群；尾声靠双音拟词维持。Gordon 比 II.2 的滴水声，2010 改双词连写和 party 拼法。末句再提「早期两分性」。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3b-524-herring"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-524-01-524-sermon",
+      "lemma": "Such, he says, is how the reverend Coppinger, he visualises the hidebound homelies of creed crux ethics.",
+      "kind": "wordplay",
+      "text": "Such, he says 跨页接 is how。hidebound 兼皮封与拘泥，homelies 混家常与讲道。正文仍说考平格如何见其成形，非作者为证词背书。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3b-524-herring"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-524-01-524-morning",
+      "lemma": "Watsch yourself tillicately every morkning in your bracksullied twilette.",
+      "kind": "wordplay",
+      "text": "Watsch 并听 watch 与 wash，morkning 带昏暗的晨声。Gordon 在 twilette 听盥洗、厕所与薄暮，bracksullied 有咸水与污色，正文保暮／厕并用。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3b-524-herring"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-524-01-524-rutty",
+      "lemma": "The use of cold water, testificates Dr Rutty, may be warmly recommended for the sugjugation of cungunitals loosed.",
+      "kind": "allusion",
+      "text": "Rutty 可牵 rut；皇家学会档案载都柏林医师 John Rutty 的矿泉水论文，此记录仅证其研究，未证这里的拟荐语出自其著作。testificates 有作证和睾丸声，冷水与热荐相撞。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3b-524-herring",
+        "royalsociety-rutty-525"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-524-01-524-bell",
+      "lemma": "Tolloll, schools!",
+      "kind": "sound",
+      "text": "toll 像钟响，也像歌声衬字，接 schools 可听下课。下句 Tallhell 回同一口形，仍另开话轮。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3b-524-herring"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iii3-529-01": [

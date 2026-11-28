@@ -471,6 +471,7 @@
 - 2026-11-28 修订 III.3 521.03–522.03，核报酬、酒馆、四省斗嘴及跨页驳话，补18注。续核 522.04 —Gently, gently Northern Ire! Love that red hand!，见 reports/reviews/2026-11-28-iii3-521-03-522-03.r0.md。
 - 2026-11-28 修订 III.3 522.04–523.04，核红手、炉栏、两项指控、驴声及记者换音，补21注。续核 523.05 —A pwopwo of haster meets waster，见 reports/reviews/2026-11-28-iii3-522-04-523-04.r0.md。
 - 2026-11-28 修订 III.3 523.05–524.08，核受罪与作恶、真名词、种马、十二病与跨段规程，补19注、修4注。续核 524.08 行中 as was most obliging, 'pon my sam,，见 reports/reviews/2026-11-28-iii3-523-05-524-08.r0.md。
+- 2026-11-28 修订 III.3 524.08 行中–525.05，核证词转述、十二英里、双尾动作、三次口气和冷水热荐，补20注。续核 525.06 —Tallhell and Barbados wi ye and your Errian coprulation!，见 reports/reviews/2026-11-28-iii3-524-08-525-05.r0.md。
 
 ## 下次如何继续
 
