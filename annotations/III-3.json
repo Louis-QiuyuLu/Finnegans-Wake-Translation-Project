@@ -20982,6 +20982,268 @@
         "gordon-iii3b-534-535-thom"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-534-01-n47",
+      "lemma": "Whosaw the jackery dares at handgripper thisa breast",
+      "kind": "wordplay",
+      "text": "handgripper 回应上一段 handshakey，握手变攥。Gordon 联克拉达戒的双手捧心，馆藏图样可核；胸口动作仍可有多解。",
+      "source_ids": [
+        "jjda-iii3b-1939-532",
+        "gordon-iii3b-535-whitehowth",
+        "galway-claddagh-464"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-534-01-n48",
+      "lemma": "Dose makkers ginger",
+      "kind": "wordplay",
+      "text": "三个词各留一拍。Gordon 转引 Christiani 作近于一匹瘦马的北欧语读法；本轮未核其词形，正文只保音和 ginger 的姜味。2010 读 ginder，未混入。",
+      "source_ids": [
+        "jjda-iii3b-1939-532",
+        "jjda-iii3b-compare-532",
+        "gordon-iii3b-535-whitehowth"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-534-01-n49",
+      "lemma": "Some one we was with us all fours",
+      "kind": "wordplay",
+      "text": "all fours 可听四个人，也作四肢着地。we／us 代词反复，主从不齐。译保一伙及四脚，不增外人是谁。",
+      "source_ids": [
+        "jjda-iii3b-1939-532",
+        "gordon-iii3b-535-whitehowth"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-534-01-n50",
+      "lemma": "Adversarian! The spiking Duyvil! First liar in Londsend",
+      "kind": "wordplay",
+      "text": "Adversarian 起口近 adversary，也带宗派后缀。spiking Duyvil 可按刺与魔鬼，也近 speak of the devil；Londsend 似地名与伦敦尾混声，正文保第二层，未考定地点。",
+      "source_ids": [
+        "jjda-iii3b-1939-532",
+        "gordon-iii3b-535-whitehowth"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-534-01-n51",
+      "lemma": "Wulv! See you scargore on that skeepsbrow",
+      "kind": "wordplay",
+      "text": "Wulv、skeep 可听狼与羊，scargore 把伤疤和血拧到一起。2010 把 you 换作 yon，底本保朝人发问的语气。",
+      "source_ids": [
+        "jjda-iii3b-1939-532",
+        "jjda-iii3b-compare-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-534-01-n52",
+      "lemma": "And those meisies! Sulken taarts",
+      "kind": "wordplay",
+      "text": "meisies 带姑娘称谓，taarts 可听挞也带叫骂，Sulken 蹭酸与闷气。译「几个姑娘」「闷酸挞」，不定两短语是否同指。",
+      "source_ids": [
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-534-01-n53",
+      "lemma": "Man sicker at I ere bluffet konservative",
+      "kind": "wordplay",
+      "text": "保疑问和 konservative 的变形；Gordon 在这组拟北欧语里读抗议。sicker 既像更病，也可听肯定之感；正文暂从唬人与保守声重叠，整句句法未定。",
+      "source_ids": [
+        "jjda-iii3b-1939-532",
+        "jjda-iii3b-compare-532",
+        "gordon-iii3b-535-whitehowth"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-534-01-n54",
+      "lemma": "ratshause bugsmess",
+      "kind": "wordplay",
+      "text": "貌似德语 Rathaus（市政厅），又有 rat house，bugsmess 夹臭虫及乱账。正文取「鼠屋臭虫乱账」，市政厅声留注。",
+      "source_ids": [
+        "jjda-iii3b-1939-532",
+        "gordon-iii3b-535-whitehowth"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-534-01-n55",
+      "lemma": "Lowest basemeant in hystry! Ibscenest nansence! Noksagt",
+      "kind": "wordplay",
+      "text": "basemeant 如 basement（地窖）又露 base，Ibscenest 可听 Ibsen 与 obscene 的叠声。Noksagt 近北欧语说够了，与段尾 Enouch 回应，未指定所指剧本。",
+      "source_ids": [
+        "jjda-iii3b-1939-532",
+        "gordon-iii3b-535-whitehowth"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-534-01-n56",
+      "lemma": "Per Peeler and Pawr",
+      "kind": "wordplay",
+      "text": "保拟誓与两名音。Peeler 也可作旧称警察；这不证明 Pawr 是与警察同列的真实人物。",
+      "source_ids": [
+        "jjda-iii3b-1939-532",
+        "duchas-peeler-goat-522"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-534-01-n57",
+      "lemma": "The brokerheartened shugon! Hole affair is rotten muckswinish porcupig's draff",
+      "kind": "wordplay",
+      "text": "brokerheartened 像 broken-hearted 心碎，也擦 broker；shugon 带幕将的读音。Hole／whole、猪、豪猪、糟粕相继。正文保一串责骂，不续成事件说明。",
+      "source_ids": [
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-534-01-n58",
+      "lemma": "Is that yu, Whitehed",
+      "kind": "wordplay",
+      "text": "短问自己占一段。Whitehed 保白头声，下一长段变 Whitehowth；2010 校为 Whitehead，中文两拟名不合并。",
+      "source_ids": [
+        "jjda-iii3b-1939-532",
+        "jjda-iii3b-compare-532",
+        "gordon-iii3b-535-whitehowth"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-534-01-n59",
+      "lemma": "Have you headnoise now",
+      "kind": "wordplay",
+      "text": "问头里有无杂声，可指耳中所闻，亦与电台杂音相通。正文照问句，不下耳鸣诊断。",
+      "source_ids": [
+        "jjda-iii3b-1939-532",
+        "gordon-iii3b-535-whitehowth"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-534-01-n60",
+      "lemma": "Give us your mespilt reception, will yous",
+      "kind": "wordplay",
+      "text": "mespilt 可听错接与泼洒，reception 保接收声。后一句递鱼另换一声。译「错泼的收听声」，未作人名。",
+      "source_ids": [
+        "jjda-iii3b-1939-532",
+        "gordon-iii3b-535-whitehowth"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-534-01-n61",
+      "lemma": "Old Whitehowth he is speaking again. Ope Eustace tube",
+      "kind": "wordplay",
+      "text": "Whitehowth 混白头与 Howth，爱尔兰地名库可核后者。Eustace tube 近耳咽管 Eustachian tube，又可听电子管。正文保「尤斯塔斯管」，不指定接收站。",
+      "source_ids": [
+        "jjda-iii3b-1939-532",
+        "gordon-iii3b-535-whitehowth",
+        "logainm-howth-535",
+        "pmc-eustachian-anatomy"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-534-01-n62",
+      "lemma": "Pity poor whiteoath! Dear gone mummeries, goby",
+      "kind": "wordplay",
+      "text": "whiteoath 承前两种白声，又生誓；mummeries 近戏演与 memories。Gordon 将 goby 和后文读作鼻音含混。2010 在 mummeries 前加 mumum，本文留底本一声。",
+      "source_ids": [
+        "jjda-iii3b-1939-532",
+        "jjda-iii3b-compare-532",
+        "gordon-iii3b-535-whitehowth"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-534-01-n63",
+      "lemma": "Tell the woyld I have lived true thousand hells",
+      "kind": "allusion",
+      "text": "Gordon 联系马洛《浮士德博士》，1604 年本写梅菲斯托受万重地狱之苦。小说却写 true thousand，没有直写 two。译「真千重地狱」，不确立数值。",
+      "source_ids": [
+        "jjda-iii3b-1939-532",
+        "gordon-iii3b-535-whitehowth",
+        "marlowe-faustus-1604-535"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-534-01-n64",
+      "lemma": "poor O.W. in this profundust snobbing I have caught",
+      "kind": "allusion",
+      "text": "O.W. 可连王尔德。1923 年《Occult Review》刊过号称出自王尔德的自动书写及字盘讯息；刊物只是灵媒文献见证。snobbing 可听抽泣、鼻音及势利，译保鼻抽泣，未把 O.W. 全写为本人。",
+      "source_ids": [
+        "jjda-iii3b-1939-532",
+        "gordon-iii3b-535-whitehowth",
+        "occult-review-wilde-1923-535"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-534-01-n65",
+      "lemma": "Nine dirty years mine age, hairs hoar, mummery failend, snowdrift to my ellpow, deff as Adder",
+      "kind": "allusion",
+      "text": "Nine 与 dirty 贴数词和脏声，底本不写 ninety。mummery 回戏演和记忆，ellpow 留肘。《诗篇》58:4 英译可核聋蝰蛇。译保九、脏、肘和聋，不替说话人算年纪。",
+      "source_ids": [
+        "jjda-iii3b-1939-532",
+        "gordon-iii3b-535-whitehowth",
+        "kjv-psalm-adder-535"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-534-01-n66",
+      "lemma": "judge on my tree by our fruits. I gave you of the tree",
+      "kind": "allusion",
+      "text": "《马太福音》7:16–20 由果认人，又明说果树。小说刻意写 my tree 和 our fruits，并省略第二句给了树上的何物，中文随底本保咱的果及省语。",
+      "source_ids": [
+        "jjda-iii3b-1939-532",
+        "kjv-matthew-fruits-535"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-534-01-n67",
+      "lemma": "I gave two smells, three eats. My freeandies, my celeberrimates",
+      "kind": "wordplay",
+      "text": "两嗅三吃挨着自述，数量照留。freeandies 可听朋友和零嘴，celeberrimates 可牵名流、伙伴及果实莓音。译取朋友宝贝、名流同伴，馋味进注。",
+      "source_ids": [
+        "jjda-iii3b-1939-532",
+        "gordon-iii3b-535-whitehowth"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-534-01-n68",
+      "lemma": "my happy bossoms, my allfalling fruits of my boom",
+      "kind": "allusion",
+      "text": "可听膨盛期、胸腹及落果。Gordon 据 McHugh 连《圣母经》的腹中之果，梵蒂冈礼书可核该句。正文保自述人称及齐落声，不改成祝告。",
+      "source_ids": [
+        "jjda-iii3b-1939-532",
+        "gordon-iii3b-535-whitehowth",
+        "vatican-ave-fructus-535"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-534-01-n69",
+      "lemma": "Pity poor Haveth Childers Everywhere with Mudder",
+      "kind": "wordplay",
+      "text": "Haveth Childers Everywhere 起首拼 HCE，也可直听各处有儿郎。Mudder 可作鼻化 mother，也擦泥声。with 仍保附带母亲，不另添父亲称呼。",
+      "source_ids": [
+        "jjda-iii3b-1939-532",
+        "gordon-iii3b-535-whitehowth"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iii3-539-01": [
