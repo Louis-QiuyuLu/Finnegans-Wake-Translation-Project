@@ -23027,6 +23027,203 @@
         "jjda-iii3b-1939-532"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-539-01-n47",
+      "lemma": "This seat of our city it is of all sides",
+      "kind": "syntax",
+      "text": "city 后 it 回指，像招徕人再指眼前一处。译作「咱这城坐落得好」，后排四面形容，不添城基故事。",
+      "source_ids": [
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-539-01-n48",
+      "lemma": "If champain land, it lieth of all parts.",
+      "kind": "wordplay",
+      "text": "champain land 是开阔平地，If 后省去动词。译文与想翻山、观海等条件句同口气。",
+      "source_ids": [
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-539-01-n49",
+      "lemma": "called of Ptolemy the Libnia Labia",
+      "kind": "allusion",
+      "text": "托勒密《地理志》2.2 在爱尔兰东岸列 Libnius 河口。Joyce 写作 Libnia Labia，Labia 还可牵出唇形义。正文保存拟双名，不直接换作利菲河。",
+      "source_ids": [
+        "ptolemy-libnius-540",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-539-01-n50",
+      "lemma": "Give heed!",
+      "kind": "structure",
+      "text": "招徕由导览散文转成四行。Faded Page 每行各立一段，后又从 Things are not as they were 换回人声。译文照排。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-539-01-n51",
+      "lemma": "Do Drumcollogher whatever you do!",
+      "kind": "allusion",
+      "text": "Drumcollogher 与利默里克郡的 Dromcolliher 对读。地名库列爱尔兰语 Drom Collachair；地方资料载 Percy French 歌咏此村，小说为何用作此城招徕仍留疑。",
+      "source_ids": [
+        "logainm-dromcolliher-540",
+        "limerick-dromcollogher-540",
+        "gordon-iii3b-540-city-calls"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-539-01-n52",
+      "lemma": "Visitez Drumcollogher-la-Belle!",
+      "kind": "wordplay",
+      "text": "法语 Visitez 直接招徕游客，la-Belle 将镇子说成美城。中文用另一种告示腔接第一句。",
+      "source_ids": [
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-539-01-n53",
+      "lemma": "Be suke and sie so ersed Drumcollogher!",
+      "kind": "wordplay",
+      "text": "Be suke 近 Be sure，也可听异语访问声。sie 可联 see，ersed 又像 Erse。句内音源未定，正文以「爱尔士」保拟语感。",
+      "source_ids": [
+        "jjda-iii3b-1939-532",
+        "jjda-iii3b-compare-532"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-539-01-n54",
+      "lemma": "Vedi Drumcollogher e poi Moonis.",
+      "kind": "allusion",
+      "text": "意大利语框架近「看那不勒斯，然后死」的说法。Moonis 沿拟词音读，不预定就是死亡。利默里克地方资料另记 1926 年火灾，关联仍存疑。2010 本收叹号。",
+      "source_ids": [
+        "gordon-iii3b-540-city-calls",
+        "jjda-iii3b-compare-532",
+        "limerick-dromcollogher-540"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-539-01-n55",
+      "lemma": "Things are not as they were. Let me briefly survey.",
+      "kind": "structure",
+      "text": "导览喊完，重新拿起巡览声口。Faded Page 以破折号另起；2010 本在这一转折省去破折号。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3b-compare-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-539-01-n56",
+      "lemma": "Pro clam a shun! Pip! Peep! Pipitch!",
+      "kind": "sound",
+      "text": "proclamation 拆成喊得出的音节，接三次短促的尖声。中文以「宣、告、示」分拍。",
+      "source_ids": [
+        "jjda-iii3b-1939-532",
+        "gordon-iii3b-540-city-calls"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-539-01-n57",
+      "lemma": "Ubipop jay piped, ibipep goes the whistle.",
+      "kind": "sound",
+      "text": "Ubipop 与 ibipep 互应，动词和 whistle 随声来。可闻 ubi／ibi（哪里／那里），不明指某件风笛。",
+      "source_ids": [
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-539-01-n58",
+      "lemma": "Tyeburn throttled, massed murmars march",
+      "kind": "allusion",
+      "text": "伦敦博物馆资料把 Tyburn 绞架定位于今大理石拱门附近。throttled 可勒颈，也牵车辆节气阀，Gordon 联读后文巴士；2010 本改 marmurs。",
+      "source_ids": [
+        "london-museum-tyburn-540",
+        "gordon-iii3b-540-city-calls",
+        "jjda-iii3b-compare-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-539-01-n59",
+      "lemma": "where the bus stops there shop I: here which ye see, yea reste.",
+      "kind": "wordplay",
+      "text": "stops 和 shop 近声，先说巴士停、店便开，再叫听众歇脚。2010 本在 stops 后去逗号。",
+      "source_ids": [
+        "jjda-iii3b-1939-532",
+        "jjda-iii3b-compare-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-539-01-n60",
+      "lemma": "On me, your sleeping giant.",
+      "kind": "syntax",
+      "text": "your sleeping giant 可复指说话者，前一句又说歇脚。「靠着我」保身体与城市的互叠。",
+      "source_ids": [
+        "jjda-iii3b-1939-532",
+        "gordon-iii3b-540-city-calls"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-539-01-n61",
+      "lemma": "Estoesto! Estote sunto!",
+      "kind": "sound",
+      "text": "esto、estote、sunto 像拉丁语命令式残片，Gordon 由笛声听见 SOS。正文存拟音，未按一种信号逐字解开。",
+      "source_ids": [
+        "gordon-iii3b-540-city-calls",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-539-01-n62",
+      "lemma": "the hold of my capt in altitude till the mortification that's my fate",
+      "kind": "wordplay",
+      "text": "hold 可指堡垒或船舱，capt 又像 cap 或 captain。Gordon 听到由头至脚；fate 近 feet，mortification 又有肉体死亡与羞辱义。译用「帽头」「死脚」撑起两端。",
+      "source_ids": [
+        "gordon-iii3b-540-city-calls",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-539-01-n63",
+      "lemma": "The end of aldest mosest ist the beginning of all thisorder",
+      "kind": "allusion",
+      "text": "mosest 带 Moses 字形。thisorder 同时像这一秩序与 disorder，正文译「乱秩序」。2010 本在 aldest 前添 our。",
+      "source_ids": [
+        "jjda-iii3b-compare-532",
+        "gordon-iii3b-540-city-calls"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-539-01-n64",
+      "lemma": "the last of their hansbailis shall the first in our sheriffsby.",
+      "kind": "allusion",
+      "text": "「末者为首」可对《马太福音》20.16。hansbailis 与 sheriffsby 把先后颠倒落实在差吏及官署，仍有拟地名尾音。",
+      "source_ids": [
+        "usccb-matthew-20-540",
+        "gordon-iii3b-540-city-calls"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iii3-544-01": [
