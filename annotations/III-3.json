@@ -22633,6 +22633,168 @@
         "jjda-iii3b-1939-532"
       ],
       "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-539-01-n11",
+      "lemma": "honestly, on my honour of a Nearwicked",
+      "kind": "wordplay",
+      "text": "honestly 与 honour 连声作保证。Nearwicked 当头却先说几乎坏了，口头担保打了折；拟称还可当姓，所指未定。",
+      "source_ids": [
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-539-01-n12",
+      "lemma": "in a wordworth's",
+      "kind": "wordplay",
+      "text": "wordworth 把话按「一字值几何」来量，又让 Wordsworth 入声。2010 本另作 wordsworth 并将这段话括起。",
+      "source_ids": [
+        "jjda-iii3b-1939-532",
+        "jjda-iii3b-compare-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-539-01-n13",
+      "lemma": "that primed favourite continental poet",
+      "kind": "syntax",
+      "text": "that 与单数 poet 先框定一位，后列一串拟名。中文保这个单数外壳，让几个人声同出一称。primed 有备好、上膛的可能。",
+      "source_ids": [
+        "jjda-iii3b-1939-532",
+        "jjda-iii3b-compare-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-539-01-n14",
+      "lemma": "Daunty, Gouty and Shopkeeper, A. G.",
+      "kind": "wordplay",
+      "text": "Daunty 和 Gouty 可分别听成 Dante 与 Goethe，表面又可听出吓人及痛风。Shopkeeper 保店掌柜，另有拟名可能，A. G. 留缩写。",
+      "source_ids": [
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-539-01-n15",
+      "lemma": "whom the generality admoyers in this that is and that this is to come",
+      "kind": "sound",
+      "text": "admoyers 近 admires。关系从句接前面的诗人称呼，时间拖成「今时」「将来」两个回环。",
+      "source_ids": [
+        "jjda-iii3b-1939-532",
+        "gordon-iii3b-539-poet-policy"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-539-01-n16",
+      "lemma": "my palmer's past policy",
+      "kind": "wordplay",
+      "text": "palmer 可指朝圣者。policy 一面讲旧谋略，一面启下文保单。p 在三词间反复，译作「朝圣老保单」以保两类话语碰头。",
+      "source_ids": [
+        "gordon-iii3b-539-poet-policy",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-539-01-n17",
+      "lemma": "my best master's lessons, as the public he knows",
+      "kind": "syntax",
+      "text": "lessons 保复数，the public he 又把公众当一人复指。2010 本作 lesson，且在 knows 后断句。",
+      "source_ids": [
+        "jjda-iii3b-1939-532",
+        "jjda-iii3b-compare-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-539-01-n18",
+      "lemma": "do you know, homesters",
+      "kind": "wordplay",
+      "text": "homesters 像把 home 变成人的称呼。Gordon 联读家户保险，并与 539.16 的 hotelmen 对比。",
+      "source_ids": [
+        "gordon-iii3b-539-poet-policy"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-539-01-n19",
+      "lemma": "failed lamentably by accident benefits",
+      "kind": "wordplay",
+      "text": "accident benefits 直指保险语域的意外给付。败于给付与下文兑账相接。字面不明说发言者究竟投保还是承保。",
+      "source_ids": [
+        "gordon-iii3b-539-poet-policy",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-539-01-n20",
+      "lemma": "shintoed, spitefired, perplagued and cramkrieged",
+      "kind": "allusion",
+      "text": "四个叠词兼教派、火、瘟疫与战祸。Gordon 转述 McHugh 的《启示录》骑者读法；核第六章，那里有征战、饥荒及死亡等意象，和原句词形不能逐项对配。",
+      "source_ids": [
+        "gordon-iii3b-539-poet-policy",
+        "usccb-revelation-6-539"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-539-01-n21",
+      "lemma": "I am doing my dids bits and have made of my prudentials good.",
+      "kind": "wordplay",
+      "text": "dids bits 咬住 doing，make good 可说弥补、兑付。prudentials 兼审慎盘算与保险商名的声音。英国 Prudential 的公司史只用作名称与行业对照。",
+      "source_ids": [
+        "gordon-iii3b-539-poet-policy",
+        "prudential-uk-history-539"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-539-01-n22",
+      "lemma": "stolemines or something of that sorth in the sooth of Spainien",
+      "kind": "wordplay",
+      "text": "stolemines 可听成偷来的矿，也有不同矿种的声音，正文保「偷矿」。sorth、sooth、Spainien 不按标准英语顺译；后者接南西班牙的方位。Gordon 旁提直布罗陀，小说没有写定地点。",
+      "source_ids": [
+        "gordon-iii3b-539-poet-policy",
+        "jjda-iii3b-1939-532",
+        "jjda-iii3b-compare-532"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-539-01-n23",
+      "lemma": "Hohohoho! Have I said ogso",
+      "kind": "sound",
+      "text": "四声笑逐拍发出，再转为反问。ogso 似 also，不抹去前置的自我追问。",
+      "source_ids": [
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-539-01-n24",
+      "lemma": "abhor myself vastly (truth to tell) and do repent",
+      "kind": "wordplay",
+      "text": "abhor 说厌憎，Gordon 另听到 adore 的反声。保直说、括语与随后忏悔口气。",
+      "source_ids": [
+        "gordon-iii3b-539-poet-policy",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-539-01-n25",
+      "lemma": "to my netherheart of suntry clothing",
+      "kind": "wordplay",
+      "text": "netherheart 把深心压低，suntry 似 sundry 又贴衣裳。忏悔对象仍是衣着，不另补出具体罪行。2010 本把 netherheart 拆为两词。",
+      "source_ids": [
+        "jjda-iii3b-1939-532",
+        "jjda-iii3b-compare-532"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iii3-544-01": [
