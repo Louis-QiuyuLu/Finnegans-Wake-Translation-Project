@@ -14920,21 +14920,23 @@
   "fw-iii3-514-01": [
     {
       "id": "fw-iii3-514-01-n01",
-      "lemma": "Normand",
+      "lemma": "Normand, Desmond, Osmund and Kenneth.",
       "kind": "allusion",
-      "text": "待核联想：诺曼底人（Normand）与四老审判团成员之交织，暗指爱尔兰历史上的诺曼征服血脉。本轮仅核见证本文字，外部史实、词源及确切所指尚未核证。",
+      "text": "四名依底本列序，照诺曼德、德斯蒙德、奥斯蒙德、肯尼思。Normand 带诺曼声，四者名号不是可逐一落实的征服者名单。",
       "source_ids": [
-        "joyce-fp"
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-514-515-announcement"
       ],
-      "certainty": "uncertain"
+      "certainty": "proposal"
     },
     {
       "id": "fw-iii3-514-01-n02",
-      "lemma": "mejical history",
+      "lemma": "Making mejical history all over the show!",
       "kind": "wordplay",
-      "text": "复合魔幻（magical）、医疗（medical）与中世纪历史（medieval history），讽喻审讯证词充满怪诞传奇色彩。",
+      "text": "mejical 近 magical，又有 medical 形影，his-tory 夹在戏场喝声中。中文试合为「魔医史」，词形是否另牵中世纪仍存疑。",
       "source_ids": [
-        "joyce-fp"
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-514-515-announcement"
       ],
       "certainty": "proposal"
     },
@@ -14975,6 +14977,287 @@
       "text": "复合基督徒（Christians）与圣诞节（Christmas），指代朝圣聚会与节日宴饮中的信众群氓。",
       "source_ids": [
         "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-514-01-514-familiar",
+      "lemma": "They were simple scandalmongers, that familiar, and all!",
+      "kind": "wordplay",
+      "text": "that familiar 可作「亲昵到那个地步」的插话。Gordon 听作指责其冒失自熟。2010 版在此先插一句赞同，底本无。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-514-515-announcement"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-514-01-514-hum",
+      "lemma": "In sum, some hum? And other marrage feats?",
+      "kind": "wordplay",
+      "text": "sum／some／hum 连响，marrage 像 marriage，也带不匀整的声形。保总括又嗡哼的问法。",
+      "source_ids": [
+        "jjda-iii3a-1939-474"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-514-01-514-stakes",
+      "lemma": "All our stakes they were astumbling round the ranky roars assumbling when Big Arthur flugged the field at Annie's courting.",
+      "kind": "wordplay",
+      "text": "stakes 可指桩、赌注；2010 改 statues。ranky／roars／assumbling 叠行列、吼声及集结。flugged the field 暂读挥动或掀翻场面；Annie 保求亲。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-514-01-514-clay",
+      "lemma": "Suddenly some wellfired clay was cast out through the schappsteckers of hoy's house?",
+      "kind": "wordplay",
+      "text": "wellfired 同时带烧成与掷发。Gordon 比书首 misfired brick。schappsteckers 的确切构形未定，照窗孔方向译；2010 改 schaapsteckers。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-514-515-announcement"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-514-01-514-wasistas",
+      "lemma": "Schottenly there was a hellfire club kicked out through the wasistas of Thereswhere.",
+      "kind": "wordplay",
+      "text": "Schottenly 拟 suddenly 又带 Scot 声；wasistas 指小气窗，可同时联想德语问句。hellfire club 兼火棍与社团名形，正文保踢出的物件，社团声见注。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-514-515-announcement"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-514-01-514-anvil",
+      "lemma": "Like Heavystost's envil catacalamitumbling. Three days three times into the Vulcuum?",
+      "kind": "wordplay",
+      "text": "《神谱》720–25 行以铜砧落九昼夜、十日抵达比天地和塔耳塔罗斯的距离。VI.B.30.068(e) 经弗拉马里翁摘录此说，校录还连到本句手稿。小说另叠 Hephaestus／heaven-tossed、anvil／evil 与 Vulcan／vacuum，保三天三次。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "hesiod-theogony-anvil-514",
+        "gjs-macarthur-braslasu-vib30-513",
+        "gordon-iii3-514-515-announcement"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-514-01-514-punch",
+      "lemma": "Punch!",
+      "kind": "wordplay",
+      "text": "一声可作拳击、潘趣酒，亦可听木偶庞奇。下文重出 punch 作酒场声，此处译并保动作及拟名。",
+      "source_ids": [
+        "jjda-iii3a-1939-474"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-514-01-514-noe",
+      "lemma": "Or Noe et Ecclesiastes, nonne?",
+      "kind": "wordplay",
+      "text": "Noe、Ecclesiastes、nonne 形成诺亚、《传道书》及反问。2010 复制了 Noe et Ecclesiastes，底本只一遍；后话又以 no hay／Eccles 接音。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-514-01-514-hostel",
+      "lemma": "Ninny, there is no hay in Eccles's hostel.",
+      "kind": "wordplay",
+      "text": "no hay 续 Noe 的音，Eccles’s 将 Ecclesiastes 缩成店主似的称名。Gordon 又比埃克尔斯街及 HCE 的客店，正文保干草和客店。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-514-515-announcement"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-514-01-514-acquaint",
+      "lemma": "scrape out his acquinntence? Name or redress him and we'll call it a night!",
+      "kind": "wordplay",
+      "text": "acquinntence 可带 acquaintance，并被 Gordon 听出 quintessence。redress 兼纠正与重述 address 声。底本在前问用问号，2010 改句号。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-514-515-announcement"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-514-01-514-dots",
+      "lemma": ".i..'. .o..l.",
+      "kind": "wordplay",
+      "text": "残字答辞循 Faded Page 与 JJDA 所见字母、点号及撇号，保两组间距。人名无从确证。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-514-01-514-palms",
+      "lemma": "a shuler's shakeup or a plighter's palming or a winker's wake etcaetera etcaeterorum you were at?",
+      "kind": "wordplay",
+      "text": "三组复起声。Gordon 分读摇醒、订亲、唤醒，且比《罗密欧与朱丽叶》1.5 掌心相贴的朝圣者之吻。wake 也接守灵。叠等等以应两重拟拉丁辞。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "folger-romeo-juliet-1-5-514",
+        "gordon-iii3-514-515-announcement"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-514-01-514-hora",
+      "lemma": "Hora pro Nubis, Thundersday, at A Little Bit Of Heaven Howth",
+      "kind": "wordplay",
+      "text": "hora 为时，Nubis 擦云与婚问。Thundersday 带雷与星期四。Howth 是霍斯；地点连招牌式短语。Gordon 解作婚礼、报生与守灵三式同叠，译保混合。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-514-515-announcement"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-514-01-514-birth",
+      "lemma": "the wife of Deimetuus (D'amn), Earl Adam Fitzadam, of a Tartar (Birtha)",
+      "kind": "wordplay",
+      "text": "婚讯句法跳成报生。D’amn 保咒音；Birtha 能读拟名 Bertha，又见 birth。Earl Adam Fitzadam 原位保留，人物关系随断句存疑。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-514-515-announcement"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-514-01-514-auspice",
+      "lemma": "at the Auspice for the Living, Bonnybrook, by the river",
+      "kind": "wordplay",
+      "text": "Auspice 兼吉兆与 hospice 近音，Gordon 比收留临终者的机构，Living 使方向反转。Bonnybrook 保地名声。river 紧邻后句人名，Gordon 另听 reverend。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-514-515-announcement",
+        "jjda-iii3a-compare-474"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-514-01-514-birds",
+      "lemma": "guardian of the birdsmaids and deputiliser for groom. Pontifical mess.",
+      "kind": "wordplay",
+      "text": "birdsmaids 换出鸟喙，续 bridesmaids。deputiliser 带代理，groom 保新郎。mess 扭 mass，又指闹成一团，译合教宗仪式与混乱。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-514-515-announcement"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-514-01-514-schott",
+      "lemma": "Or (soddenly) Schott, furtivfired by the riots. No flies. Agreest?",
+      "kind": "wordplay",
+      "text": "Schott 兼拟姓及 shot。soddenly 可听 suddenly 加湿土；furtivfired 带偷偷打枪或火。No flies 可同时读没有苍蝇与无可挑剔。Agreest 继续迫问。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-514-515-announcement"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-514-01-514-loans",
+      "lemma": "Mayhem. Also loans through the post. With or without security. Everywhere. Any amount.",
+      "kind": "wordplay",
+      "text": "Mayhem 是大乱，也反扣前轮 Mayhap。《尤利西斯·独眼巨人》亦以邮递贷款、数额不限、无需担保列广告语。本处保有无担保均可。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-514-515-announcement",
+        "ulysses-cyclops-post-loans-514"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-514-01-514-mofsovitz",
+      "lemma": "Mofsovitz, swampstakers, purely providential.",
+      "kind": "wordplay",
+      "text": "Braslasu 与 MacArthur 从都柏林目录考出放贷人 Michael Mofsovitz。小说把姓与押注、沼地及天意连在一起，正文保并列。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gjs-mofsovitz-514",
+        "gordon-iii3-514-515-announcement"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-514-01-514-pint",
+      "lemma": "Flood's. The pinkman, the squeeze, the pint with the kick. Gaa.",
+      "kind": "wordplay",
+      "text": "Flood’s 可指店招，也接弗勒德姓名。pint with the kick 留酒劲和踢声，Gordon 又提酒瓶底凹槽。Gaa 可向盖尔体育缩写读，正文保突兀一声。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-514-515-announcement"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-514-01-514-lamp",
+      "lemma": "The lady with the lamp. The boy in the barleybag. The old man on his ars.",
+      "kind": "wordplay",
+      "text": "三个人物短列，灯、麦袋、臀三像连排。ars 留屁股声。正文保点名节奏，未定每人的身份。",
+      "source_ids": [
+        "jjda-iii3a-1939-474"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-514-01-514-shields",
+      "lemma": "'Tis we and you and ye and me and hymns and hurts and heels and shields.",
+      "kind": "wordplay",
+      "text": "人称与物件一项挨一项。hymns、hurts、heels、shields 复起 h 或尾音，脚跟与盾牌回到斗殴。",
+      "source_ids": [
+        "jjda-iii3a-1939-474"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-514-01-514-race",
+      "lemma": "The eirest race, the ourest nation, the airest place that erestationed.",
+      "kind": "wordplay",
+      "text": "三连最高级形串同押；eirest 听 Éire，ourest 听 our，airest 有空气和派头，erestationed 再合驻扎及开头声音。Gordon 另听种族话语，正文留拟级，不译作客观排行。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-514-515-announcement"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-514-01-514-belle",
+      "lemma": "He was culping for penance while you were ringing his belle.",
+      "kind": "wordplay",
+      "text": "culping 像 culpa 认罪，penance 指补赎。belle 挪 bell，Gordon 又听美人及性双关。译用「美人的铃」保两物相叠。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-514-515-announcement"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-514-01-514-kickee",
+      "lemma": "Did the kickee, goodman rued fox, say anything important? Clam or cram, spick or spat?",
+      "kind": "wordplay",
+      "text": "kickee 是挨踢者，goodman rued fox 回接 511.09 的红狐堂役。clam 可想缄口的贝，cram 有硬塞声，spick／spat 像说、啐两响。保成对，续接贝螺答句。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-514-515-announcement",
+        "jjda-iii3a-compare-474"
       ],
       "certainty": "proposal"
     }
