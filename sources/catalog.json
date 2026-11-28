@@ -13901,7 +13901,7 @@
   },
   {
     "id": "jjda-iii3a-1939-474",
-    "title": "James Joyce Digital Archive，III.3A 1939 年初印转录，474.01–528.13",
+    "title": "James Joyce Digital Archive，III.3A 1939 年初印转录，474.01–529.01",
     "url": "https://jjda.ie/f/flex/ra/l39ra.htm",
     "type": "primary",
     "accessed": "2026-11-20",
@@ -13909,7 +13909,7 @@
   },
   {
     "id": "jjda-iii3a-compare-474",
-    "title": "James Joyce Digital Archive，III.3A 1939／2010 比较，474.01–528.13",
+    "title": "James Joyce Digital Archive，III.3A 1939／2010 比较，474.01–529.01",
     "url": "https://jjda.ie/f/flex/ra/ra10.htm",
     "type": "primary",
     "accessed": "2026-11-20",
@@ -15681,7 +15681,7 @@
     "url": "https://bible.usccb.org/bible/matthew/7",
     "type": "primary",
     "accessed": "2026-11-28",
-    "use": "实读眼中木梁和小刺。"
+    "use": "实读眼中木梁和小刺。 另核 7:7 敲门便开，与 528.21 相照。"
   },
   {
     "id": "plutarch-caesar50-512",
@@ -16378,5 +16378,61 @@
     "type": "primary",
     "accessed": "2026-11-28",
     "use": "核托尔卡河与都柏林地理。"
+  },
+  {
+    "id": "gordon-iii3b-528-knock-radio",
+    "title": "John Gordon，III.3b 随文注，528.14–529.01",
+    "url": "https://johngordonfinnegan.weebly.com/book-iii/iii3b",
+    "type": "commentary",
+    "accessed": "2026-11-28",
+    "use": "读欧萨皮亚、克诺克、2RN、歌童、牌局及谷仓线索；谷仓肇事归属未采。"
+  },
+  {
+    "id": "cambridge-palladino-528",
+    "title": "Science in Context，Becoming Eusapia",
+    "url": "https://www.cambridge.org/core/journals/science-in-context/article/becoming-eusapia-the-rise-of-the-diva-of-scientists/D73C08D019A4FFF6729FB5A1B3479013",
+    "type": "article",
+    "accessed": "2026-11-28",
+    "use": "核 Palladino 的姓名与历史通灵活动。"
+  },
+  {
+    "id": "knock-shrine-account-528",
+    "title": "Knock Shrine，History",
+    "url": "https://www.knockshrine.ie/history",
+    "type": "primary",
+    "accessed": "2026-11-28",
+    "use": "核圣堂公布的 1879 年显现见证与调查叙述。"
+  },
+  {
+    "id": "irish-crown-act-1542-528",
+    "title": "Crown of Ireland Act 1542，法令原文",
+    "url": "https://www.legislation.gov.uk/aip/Hen8/33/1?view=extent",
+    "type": "primary",
+    "accessed": "2026-11-28",
+    "use": "核英王兼称爱尔兰国王条。"
+  },
+  {
+    "id": "nls-moore-minstrel-528",
+    "title": "Thomas Moore，《吟游少年》，The Minstrelsy of Ireland，第 244 页",
+    "url": "https://deriv.nls.uk/dcn23/9138/91381973.23.pdf",
+    "type": "primary",
+    "accessed": "2026-11-28",
+    "use": "核首句行语及谱下注 Moreen。"
+  },
+  {
+    "id": "old-ross-scullabogue-528",
+    "title": "Epitaph of 1798，奥尔德罗斯谷仓纪念碑照片",
+    "url": "https://republicanarchive.com/wp-content/uploads/2024/10/epitaph-of-1798.pdf",
+    "type": "archive",
+    "accessed": "2026-11-28",
+    "use": "核照片所录 Scullabogue Barn 与 1798 年 6 月 5 日火灾纪文。"
+  },
+  {
+    "id": "dsl-kail-brose-529",
+    "title": "Dictionaries of the Scots Language，brose",
+    "url": "https://dsl.ac.uk/entry/snd/brose",
+    "type": "lexicon",
+    "accessed": "2026-11-28",
+    "use": "核 kale brose 的方言例与 kail-brose 交叉条。"
   }
 ]

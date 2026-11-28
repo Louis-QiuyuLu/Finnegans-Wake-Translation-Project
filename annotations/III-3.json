@@ -17492,29 +17492,35 @@
       "id": "fw-iii3-524-01-n04",
       "lemma": "Jump the railchairs",
       "kind": "wordplay",
-      "text": "待核联想：越过铁轨座垫/法庭围栏（railchairs），隐喻破坏法庭既定秩序与冲决制度藩篱。本轮仅核见证本文字，外部史实、词源及确切所指尚未核证。",
+      "text": "railchair 是承托铁轨的轨座；Gordon 比 jump the rails 脱轨。正文同时保跨越和后句直接拿走的两条路。",
       "source_ids": [
-        "joyce-fp"
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3b-528-knock-radio"
       ],
-      "certainty": "uncertain"
+      "certainty": "proposal"
     },
     {
       "id": "fw-iii3-524-01-n05",
       "lemma": "queskins",
       "kind": "wordplay",
-      "text": "待核联想：盘问质询（questions）与兽皮小囊（skins）复合，指庭审中连番抛出的刁钻盘诘细节。本轮仅核见证本文字，外部史实、词源及确切所指尚未核证。",
+      "text": "queskins 扭 questions，可能有小称。2010 在前加 answer；底本仍留转折口吃。正文把问话吆喝出来。",
       "source_ids": [
-        "joyce-fp"
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3b-528-knock-radio"
       ],
-      "certainty": "uncertain"
+      "certainty": "proposal"
     },
     {
       "id": "fw-iii3-524-01-n06",
       "lemma": "skullabogue cheek",
       "kind": "allusion",
-      "text": "待核联想：典出1798年爱尔兰起义中的斯卡拉博格谷仓惨案（Skullabogue Massacre），怒斥证人肆无忌惮的狂妄厚颜。本轮仅核见证本文字，外部史实、词源及确切所指尚未核证。",
+      "text": "保厚脸皮及斯卡拉博格拟名。奥尔德罗斯纪念碑照片记 1798 年谷仓起火、关押者遇害，并载爱尔兰联合会方面的悔恨。此处只作地名与烧锅相照，未沿用 Gordon 对肇事方的归属。",
       "source_ids": [
-        "joyce-fp"
+        "jjda-iii3a-1939-474",
+        "gordon-iii3b-528-knock-radio",
+        "old-ross-scullabogue-528"
       ],
       "certainty": "uncertain"
     },
@@ -18508,6 +18514,207 @@
         "dcc-tolka-528"
       ],
       "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-524-01-528-eusapia",
+      "lemma": "Eusapia! Fais-le, tout-tait! Languishing hysteria? The clou historique?",
+      "kind": "allusion",
+      "text": "Eusapia 可比意大利灵媒 Eusapia Palladino，历史论文核姓名及其降神活动。后接法语做与静的短促命令；clou 可指钉，也可指节目的高潮。hysteria 接上页濒退的 hister，仍是盘问语。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3b-528-knock-radio",
+        "cambridge-palladino-528"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-524-01-528-dads",
+      "lemma": "Is dads the thing in such or are tits the that?",
+      "kind": "wordplay",
+      "text": "dads／tits 把 this／that 类指示声扭向父亲与乳房，连着 such、thing 的空泛指称。正文保两项，不补血缘判断。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3b-528-knock-radio"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-524-01-528-suora",
+      "lemma": "Hear we here her first poseproem of suora unto suora?",
+      "kind": "sound",
+      "text": "hear we here her 四拍相磨。suora 是意大利语修女，unto 表互向，poseproem 叠姿势与序诗。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3b-528-knock-radio"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-524-01-528-alice",
+      "lemma": "Alicious, twinstreams twinestraines, through alluring glass or alas in jumboland?",
+      "kind": "allusion",
+      "text": "alluring glass 比卡罗尔镜书，Alicious 又把爱丽丝揉进诱引语。Gordon 另比《尤利西斯》〈独眼巨人〉的大象。双溪、双缠及悲声均照留。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3b-528-knock-radio",
+        "carroll-through-looking-glass"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-524-01-528-bell",
+      "lemma": "Ding dong! Where's your pal in silks alustre?",
+      "kind": "sound",
+      "text": "铃声落在丝绸闪光前，也为后轮 Dang 打底。pal 保友伴，Gordon 另作字母重排，正文未定姓名。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3b-528-knock-radio"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-524-01-528-feasts",
+      "lemma": "Think of a maiden, Presentacion. Double her, Annupciacion. Take your first thoughts away from her, Immacolacion.",
+      "kind": "wordplay",
+      "text": "三个拟礼名分别邻圣母献堂、领报及始胎无染原罪。Annupciacion 还牵 nuptial，配 Double；最后照留收回念头的命令。页内 An- nupciacion 是折行。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3b-528-knock-radio"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-524-01-528-knock",
+      "lemma": "Knock and it shall appall unto you!",
+      "kind": "allusion",
+      "text": "对读《马太福音》7:7，敲便给开门；此处改用使人骇然的 appall。Knock 又是爱尔兰地名，当地圣堂保存 1879 年显现见证的历史记录。正文先留敲击与骇白。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3b-528-knock-radio",
+        "usccb-matthew7-beam-512",
+        "knock-shrine-account-528"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-524-01-528-shine",
+      "lemma": "Who shone yet shimmers will be e'er scheining. Cluse her, voil her, hild her hindly.",
+      "kind": "sound",
+      "text": "shone、shimmers、scheining 让亮声沿时序闪动。Cluse、voil、hild 扭 close、veil、hold，三动作不并成一个。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3b-528-knock-radio"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-524-01-528-vals",
+      "lemma": "After liryc and themodius soft aglo iris of the vals.",
+      "kind": "sound",
+      "text": "liryc、themodius 像 lyric 与 melodious／theme；aglo iris 让余光和彩虹叠现，vals 近圆舞曲。正文保断句。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3b-528-knock-radio"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-524-01-528-barlady",
+      "lemma": "This young barlady, what, euphemiasly? Is she having an ambidual act herself in apparition with herself as Consuelas to Sonias may?",
+      "kind": "wordplay",
+      "text": "euphemiasly 牵委婉语；ambidual 兼双重与模棱，herself 两处仍指向自身。拟名各留，不确定显现中的一对是谁。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3b-528-knock-radio"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-524-01-528-dang",
+      "lemma": "Dang! And tether, a loguy O!",
+      "kind": "sound",
+      "text": "Dang 可作轻骂，又接丁东铃。tether／loguy 留拴缆木的声形，可比收尾唱腔，确词未定。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3b-528-knock-radio"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-524-01-528-radio",
+      "lemma": "Dis and dat and dese and dose! Your crackling out of your turn, my Moonster firefly, like always. And 2 R.N. and Longhorns Connacht, stay off my air!",
+      "kind": "wordplay",
+      "text": "四个指示词一齐变声，crackling 引电波杂音，out of turn 又接下方牌局。RTÉ 档案证 2RN 1926 年从都柏林首播，不能据此为小说中的诸省各立电台。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3b-528-knock-radio",
+        "rte-2rn-389"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-524-01-528-capital",
+      "lemma": "You've grabbed the capital and you've had the lion's shire since 1542 but there's all the difference in Ireland between your borderation, my chatty cove, and me.",
+      "kind": "wordplay",
+      "text": "capital 兼都城与资本，lion’s shire 居郡与 share 之际。1542 年法令原文定英王兼称爱尔兰国王；并不证明本段哪省夺都城。borderation 叠边界和烦扰，cove 可作汉子或港湾。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3b-528-knock-radio",
+        "irish-crown-act-1542-528"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-524-01-528-minstrel",
+      "lemma": "The leinstrel boy to the wall is gone and there's moreen astoreen for Monn and Conn.",
+      "kind": "allusion",
+      "text": "苏格兰国家图书馆所藏歌谱第 244 页，摩尔题作《吟游少年》，首句写歌童赴战。这里改 leinstrel 与 wall；moreen 亦是该歌曲调名。astoreen 可听小心肝与 in store，Monn／Conn 仍保拟省名。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3b-528-knock-radio",
+        "nls-moore-minstrel-528"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-524-01-528-dog",
+      "lemma": "With the tyke's named moke. Doggymens' nimmer win!",
+      "kind": "wordplay",
+      "text": "狗崽与驽马混名，Doggymens 兼狗和文书的近声。Gordon 将之比 Document Number One，正文保狗文拟声，政治所指存疑。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3b-528-knock-radio"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-524-01-528-trump",
+      "lemma": "You last led the first when we last but we'll first trump your last with a lasting.",
+      "kind": "wordplay",
+      "text": "first／last 轮换叠加，lead 与 trump 像牌桌先领和用王牌盖过。lasting 仍带长久。中文保先后逆转。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3b-528-knock-radio"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-524-01-528-jack",
+      "lemma": "foxyjack",
+      "kind": "wordplay",
+      "text": "foxy 写狐黠，jack 可指人又可指牌面。Gordon 比《一个青年艺术家的画像》狐狸话及绰号，未据此指定眼前人物。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3b-528-knock-radio"
+      ],
+      "certainty": "uncertain"
     }
   ],
   "fw-iii3-529-01": [
@@ -18545,11 +18752,13 @@
       "id": "fw-iii3-529-01-n04",
       "lemma": "kalebrose",
       "kind": "culture",
-      "text": "待核联想：卷心菜燕麦肉汤（kale-brose），苏格兰与爱尔兰乡野贫民的传统廉价吃食，在此用作粗鄙世俗的象征。本轮仅核见证本文字，外部史实、词源及确切所指尚未核证。",
+      "text": "苏格兰语词典收 kail-brose，引旧例说用煮熟叶菜拌燕麦粉。正文接前页的锅，译为甘蓝燕麦糊。",
       "source_ids": [
-        "joyce-fp"
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "dsl-kail-brose-529"
       ],
-      "certainty": "uncertain"
+      "certainty": "proposal"
     },
     {
       "id": "fw-iii3-529-01-n05",
