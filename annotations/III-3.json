@@ -14072,6 +14072,286 @@
         "gordon-iii3-510-feast"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-509-01-511-widdershins",
+      "lemma": "widdershins there about the right reverence.",
+      "kind": "wordplay",
+      "text": "逆行或逆钟向，接上一页右敬牧师与新娘的左声。Gordon 又听向右行礼；正文让左、右和驳话同时接缝。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-511-testimony"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-509-01-511-beastman",
+      "lemma": "Magraw for the Northwhiggern cupteam was wedding beastman, papers before us carry.",
+      "kind": "wordplay",
+      "text": "beastman 改 best man「伴郎」，给麦格劳加兽声。Gordon 比挪威船长；正文保北、辉格和杯队。2010 给 wedding 补属格，文书句保持倒装语气。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-511-testimony"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-509-01-511-hurried",
+      "lemma": "You saw him hurriedly, or did you if thatseme's not irrelevant?",
+      "kind": "wordplay",
+      "text": "先认定匆匆看见，又把认定收回。thatseme’s 连缀的相关性插话也保留。2010 拆成 that seme’s 且补逗号。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-509-01-511-hammer",
+      "lemma": "With Slater's hammer perhaps? Or he was in serge?",
+      "kind": "wordplay",
+      "text": "Slater 可作姓，也可读铺石板瓦者。Gordon 比奥斯卡·斯莱特案；1910 年庭审汇编导言记搜出一把羊角锤，控方将其当作凶器。这里只保猜问。serge 是哔叽，又接下段 in search。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "trial-oscar-slater-hammer-511",
+        "gordon-iii3-511-testimony"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-509-01-511-dozen",
+      "lemma": "I horridly did. On the stroke of the dozen.",
+      "kind": "wordplay",
+      "text": "回答承 hurriedly 而改 horridly。stroke 可指报时一击，也可指鞭打。Gordon 并读敲钟和以打计数的鞭击；底本未注明正午。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-511-testimony"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-509-01-511-stammer",
+      "lemma": "in search of a stammer, kuckkuck kicking the bedding out of the old sexton",
+      "kind": "wordplay",
+      "text": "serge／search、hammer／stammer 彼此弹回。kuckkuck 带结巴、踢打与鸟叫，也扭 kick the stuffing out of。译保铺盖与咯咯声。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-511-testimony"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-509-01-511-sexton",
+      "lemma": "red-Fox Good-man around the sacristy",
+      "kind": "wordplay",
+      "text": "sacristy 是圣器室，sexton 是照料教堂的堂役。底本自 red-Fox 起分写 Good-man，2010 改 red-Fox-Goodman。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-509-01-511-blue",
+      "lemma": "bullbeadle black and bufeteer blue",
+      "kind": "wordplay",
+      "text": "black and blue 指青黑伤痕，也让执法差役制服、牛肉近音同现。Gordon 并提 beadle、Beefeater、bully beef 和 beef tea。译文保两色及职位声。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-511-testimony"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-509-01-511-gackles",
+      "lemma": "jazzlike brollies and sesuos, was gickling his missus to gackles in the hall",
+      "kind": "wordplay",
+      "text": "brollies 可指雨伞；sesuos 暂听 sousaphone 与 Sousa 声。gickling／gackles 把搔痒、咯咯笑同前段咯咯踢连起来。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-511-testimony"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-509-01-511-lamp",
+      "lemma": "(she's a lamp in her throth)",
+      "kind": "wordplay",
+      "text": "throth 可向 troth「信实」读，仍像喉头；灯光、喉笑叠在插话里。正文保括号。",
+      "source_ids": [
+        "jjda-iii3a-1939-474"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-509-01-511-lach",
+      "lemma": "her cygncygn leckle and her twelve pound lach.",
+      "kind": "wordplay",
+      "text": "cygncygn 双叠天鹅词根。Gordon 将 lach 比 look，并指巴里短剧《十二英镑的神色》。剧本版权代理简介记凯特攒十二英镑买打字机而离开丈夫。拟词也近笑声，合译「十二英镑的笑相」。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "concord-barrie-twelve-pound-511",
+        "gordon-iii3-511-testimony"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-509-01-511-whoop",
+      "lemma": "A loyal wifish woman cacchinic wheepingcaugh! While she laylylaw was all their rage.",
+      "kind": "wordplay",
+      "text": "cacchinic 带笑，wheepingcaugh 并哭、咳与 whooping cough。she laylylaw 像 shillelagh law，又可拆她躺着与规矩。2010 连写 shelaylylaw。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-511-testimony"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-509-01-511-point",
+      "lemma": "In epexegesis or on a point of order?",
+      "kind": "wordplay",
+      "text": "一端是补释，一端是程序异议。后答连换 epexegesis／pigs of cheesus 与 point of order／pint of porter。保问答从故作文雅折到猪颊与啤酒。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-511-testimony"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-509-01-511-pond",
+      "lemma": "That perkumiary pond is beyawnd my pinnigay pretonsions.",
+      "kind": "wordplay",
+      "text": "perkumiary 近 pecuniary，pond 和 pound 可互听，亦接 point。beyawnd 露 Yawn 音，pinnigay 近 penny。译作钱款潭子与几便士。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-511-testimony"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-509-01-511-cheesus",
+      "lemma": "I am resting on a pigs of cheesus but I've a big suggestion it was about the pint of porter.",
+      "kind": "wordplay",
+      "text": "Gordon 以 pigs of cheesus 比猪颊并对前问的详疏。cheesus 也擦过 cheese、Jesus；译保猪颊奶酪。那一品脱为波特酒。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-511-testimony"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-509-01-511-oska",
+      "lemma": "You are a suckersome! But this all, as airs said to oska,",
+      "kind": "wordplay",
+      "text": "suckersome 可听好上钩，也可连书中 Sackerson。Gordon 将 airs／oska 比起止语，并回扣 Oscar Slater。2010 作 avis，正文照底本音。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-511-testimony"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-509-01-511-letties",
+      "lemma": "that childbearer might blogas well sidesplit? Where letties hereditate a dark mien swart hairy?",
+      "kind": "wordplay",
+      "text": "sidesplit 可听捧腹笑，blogas 拆法待核。letties 有 ladies 声，hereditate 将遗传与思虑靠拢。正文保对身体的问话，角色说法不作事实。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-511-testimony"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-509-01-511-woman",
+      "lemma": "'Twas womans' too woman with mans' throw man.",
+      "kind": "wordplay",
+      "text": "woman、man 各回两次，throw 留抛掷声。句式本就错落，正文保两个半句和男、女回环。",
+      "source_ids": [
+        "jjda-iii3a-1939-474"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-509-01-511-decks",
+      "lemma": "Bully burley yet hardly hurley. The saloon bulkhead, did you say, or the tweendecks? —Between drinks,",
+      "kind": "wordplay",
+      "text": "burley／hurley 可听作魁梧与赫尔利球戏，且近 hurly-burly。bulkhead 为隔壁，tweendecks 为甲板夹层。答句以杯酒之间，换掉舱层之间。",
+      "source_ids": [
+        "jjda-iii3a-1939-474"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-509-01-511-drawers",
+      "lemma": "shubladey's tiroirs in humour of her hubbishobbis, Massa's star stellar?",
+      "kind": "wordplay",
+      "text": "Gordon 听 shubladey 为擦地女工。法语 tiroirs「抽屉」借英语 drawers 转底裤。hubbishobbis 叠丈夫与好癖，Massa 带 master 的俗拼。star／stellar 又叠星声。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-511-testimony"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-509-01-511-panel",
+      "lemma": "Mrs Tan-Taylour? Just a floating panel, secretairslidingdraws",
+      "kind": "wordplay",
+      "text": "拟姓近 tailor，2010 为 Tarr-Taylour。浮摆板在裙幅、家具板之间，secretairslidingdraws 扭写字桌滑抽屉，也续衣裤义。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-511-testimony"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-509-01-511-clips",
+      "lemma": "a budge of klees on her schalter, a siderbrass sehdass on her anulas findring and forty crocelips in her curlingthongues.",
+      "kind": "wordplay",
+      "text": "钥匙、肩带、环指和四十枚发夹依次出场。Gordon 比 shoulder、halter、婚戒及卷发钳。材质、夹形属拟词暂译，2010 另改指环词形及 crocelips。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-511-testimony"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-509-01-511-ruck",
+      "lemma": "the dope that woolied the cad that kinked the ruck that noised the rape that tried the sap that hugged the mort?",
+      "kind": "wordplay",
+      "text": "连续五个 that 让一事引另一事，照应公园流言及审讯。dope 兼药和内情，sap 是傻汉也可指树液，mort 可指女人又露死亡声。汉译逐项相扣。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-511-testimony"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-509-01-511-bilked",
+      "lemma": "That legged in the hoax that joke bilked.",
+      "kind": "wordplay",
+      "text": "legged、hoax、joke、bilked 接动作、骗局与欺瞒。比较页所录 2010 将 Joke 大写，底本小写。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-511-testimony"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-509-01-511-wrapper",
+      "lemma": "The jest of junk the jungular? —Jacked up in a jock the wrapper.",
+      "kind": "wordplay",
+      "text": "末两轮 j 起声连打。Gordon 听 jest／gist、jungular／jocular／jugular，继而比 Jack the Ripper。正文用笑梗、颈脉、杰克和裹衣保近响；特指仍存疑。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-511-testimony"
+      ],
+      "certainty": "uncertain"
     }
   ],
   "fw-iii3-514-01": [
