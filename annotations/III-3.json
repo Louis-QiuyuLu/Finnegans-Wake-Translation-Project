@@ -17776,6 +17776,224 @@
         "gordon-iii3b-524-herring"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-524-01-525-curse",
+      "lemma": "Tallhell and Barbados wi ye and your Errian coprulation! Pelagiarist! Remonstrant Montgomeryite!",
+      "kind": "wordplay",
+      "text": "Tallhell 接上句 Tolloll。Errian 同时牵 Erin、erring 和 Arian；coprulation 混 copulation 与粪义词首 copro-。Pelagiarist 将异端派名同剽窃者压在一声，蒙哥马利留派名，地名层可比 Gordon。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3b-525-fish"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-524-01-525-tongue",
+      "lemma": "absexed, so y'are, with mackerglosia and mickroocyphyllicks",
+      "kind": "wordplay",
+      "text": "absexed 2010 改 obsexed；mackerglosia 近巨舌，也像 mackerel。后词牵小头和梅毒声，Gordon 另列读法。正文留骂声和鱼影。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3b-525-fish"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-524-01-525-leixlep",
+      "lemma": "Wait now, leixlep! I scent eggoarchicism.",
+      "kind": "wordplay",
+      "text": "leixlep 近 Leixlip，基尔代尔所载地名释为鲑跃；2010 拼 Leixlip。eggoarchicism 掺 egg 和 ego，紧接产卵话头。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3b-525-fish",
+        "kildare-leixlip-525"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-524-01-525-names",
+      "lemma": "Was it esox lucius or salmo ferax?",
+      "kind": "wordplay",
+      "text": "美国鱼类及野生动物管理局名录确认 Esox lucius 为白斑狗鱼。Lewis & Short 收 ferax 为多产、丰饶，正文按字义译鲑名，保拟学名口吻。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "usfws-pike-525",
+        "lewis-short-ferax-525"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-524-01-525-tax",
+      "lemma": "You are taxing us into the driven future, are you not, with this ruttymaid fishery?",
+      "kind": "wordplay",
+      "text": "tax 兼苛责与课税，承下文男爵和兰尼米德。ruttymaid 回拉特姓名与发情声，正文保渔场。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3b-525-fish"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-524-01-525-lola",
+      "lemma": "Lalia Lelia Lilia Lulia and lively lovely Lola Montez.",
+      "kind": "sound",
+      "text": "四声拟名逐一换元音，后跟 lively lovely Lola 三声 L 音。英国国家肖像馆目录核 Montez 为舞者、演员。2010 移此句次序，本文从底本。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3b-525-fish",
+        "npg-montez-525"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-524-01-525-irrelly",
+      "lemma": "Gubbernathor! That they say is a fenian on the secret. Named Parasol Irelly.",
+      "kind": "wordplay",
+      "text": "Gubbernathor 近 governor，疑闻用 they say 引出。Parasol Irelly 似 Persse O’Reilly，回 I.2 霍斯蒂歌谣，仍保伞形拟名。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "joyce-fp",
+        "gordon-iii3b-525-fish"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-524-01-525-monach",
+      "lemma": "Spawning ova and fry like a marrye monach all amanygoround his seven parish churches!",
+      "kind": "wordplay",
+      "text": "卵和幼鱼分列。marrye monach 可听 merry monarch，也露 marry 和修士之形。Gordon 比读两代英王，不钉死一人。七座堂区教堂照录。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3b-525-fish"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-524-01-525-baronies",
+      "lemma": "peopling the ribald baronies with dans, oges and conals!",
+      "kind": "wordplay",
+      "text": "ribald 兼粗野与淫戏，和 robber barons 近声，三个小名可听人群滋生。译文保三个名字与男爵领。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3b-525-fish"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-524-01-525-carta",
+      "lemma": "For a runnymede landing! A dondhering vesh vish, Magnam Carpam, es hit neat zoo?",
+      "kind": "allusion",
+      "text": "英国国家档案馆所载 1215 年宪章文本在兰尼米德落款。Magnam Carpam 让 Magna Carta 变成大鲤，landing 兼登岸和拉鱼。末组又近德语否定反问，zoo 仍有动物园声。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3b-525-fish",
+        "tna-magna-carta-525"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-524-01-525-verse",
+      "lemma": "There's an old psalmsobbing lax salmoner fogeyboren Herrin Plundehowse.",
+      "kind": "structure",
+      "text": "底本斜体分四句唱词，1939 转录也逐句列，2010 收前两句为连续话。lax 有鲑鱼声，fogey／fog 把老古董与雾同卷。中文仍分四行。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "joyce-fp",
+        "gordon-iii3b-525-fish"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-524-01-525-eel",
+      "lemma": "Who went floundering with his boatloads of spermin spunk about. Leaping freck after every long tom and wet lissy between Howth and Humbermouth. Our Human Conger Eel!",
+      "kind": "wordplay",
+      "text": "floundering 兼扑腾与鲽鱼，freck 带冒进声。两拟名保长与湿，2010 改 lizzy。Human Conger Eel 首字仍排 HCE，中文以人身鳗收歌。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3b-525-fish"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-524-01-525-line",
+      "lemma": "Up wi'yer whippy! Hold that lad! Play him, Markandeyn! Bullhead!",
+      "kind": "wordplay",
+      "text": "whippy 可作有弹性的鱼竿，play 指遛鱼。Markandeyn 2010 改 Markandeya，Gordon 比印度传说人名。牛头既像骂声也可作鱼俗名。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3b-525-fish"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-524-01-525-island",
+      "lemma": "Longeal of Malin, he'll cry before he's flayed. And his tear make newisland.",
+      "kind": "wordplay",
+      "text": "Longeal 叠长鳗，2010 作 Longeel。tear 可作泪也可作撕裂，译文取哭泪造岛的直读。Gordon 另比创世传说与爱尔兰造岛故事，尚不认定独指。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3b-525-fish"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-524-01-525-manu",
+      "lemma": "Way, lungfush! The great fin may cumule! Three threeth o'er the wild! Manu ware!",
+      "kind": "wordplay",
+      "text": "cumule 联积聚与云，fin 兼鳍与 Finn 的声影。Gordon 比 three sheets to the wind，并读 Manu、beware 与 man-of-war。中文保三、帆与摩奴喊声。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3b-525-fish"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-524-01-525-dee",
+      "lemma": "He missed her mouth and stood into Dee, Romunculus Remus, plying the rape",
+      "kind": "wordplay",
+      "text": "mouth 让嘴和河口同形，stood into 按航行转向读。Romunculus 将罗马双子和小人词尾挤在一起，也可听 Uncle Remus。plying the rape 保原有暴力，同时比 playing the rake。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3b-525-fish"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-524-01-525-skate",
+      "lemma": "No, he skid like a skate and berthed on her byrnie",
+      "kind": "wordplay",
+      "text": "skate 是鳐类又是冰刀，berthed 指船靠泊，byrnie 是甲衣。2010 把反驳另起一轮，底本在同一话轮中。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3b-525-fish"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-524-01-525-time",
+      "lemma": "land him yet, slitheryscales on liffeybank, times and times and halve a time with a pillow of sand to polster him.",
+      "kind": "allusion",
+      "text": "跨页补拉鱼上岸、河岸、沙枕。时间短语可比《但以理书》7:25 的一时、数时与半时；halve 在底本是动词形，2010 改 half。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3b-525-fish",
+        "usccb-daniel-time-526"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iii3-529-01": [

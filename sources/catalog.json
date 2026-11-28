@@ -13901,7 +13901,7 @@
   },
   {
     "id": "jjda-iii3a-1939-474",
-    "title": "James Joyce Digital Archive，III.3A 1939 年初印转录，474.01–525.05",
+    "title": "James Joyce Digital Archive，III.3A 1939 年初印转录，474.01–526.04",
     "url": "https://jjda.ie/f/flex/ra/l39ra.htm",
     "type": "primary",
     "accessed": "2026-11-20",
@@ -13909,7 +13909,7 @@
   },
   {
     "id": "jjda-iii3a-compare-474",
-    "title": "James Joyce Digital Archive，III.3A 1939／2010 比较，474.01–525.05",
+    "title": "James Joyce Digital Archive，III.3A 1939／2010 比较，474.01–526.04",
     "url": "https://jjda.ie/f/flex/ra/ra10.htm",
     "type": "primary",
     "accessed": "2026-11-20",
@@ -16250,5 +16250,61 @@
     "type": "primary",
     "accessed": "2026-11-28",
     "use": "核 Walton-on-the-Naze 海岬地名，仅供近形参考。"
+  },
+  {
+    "id": "gordon-iii3b-525-fish",
+    "title": "John Gordon，III.3b 随文注，525.06–526.04",
+    "url": "https://johngordonfinnegan.weebly.com/book-iii/iii3b",
+    "type": "commentary",
+    "accessed": "2026-11-28",
+    "use": "读神学骂词、拟鱼名、四句唱词及鳗鱼戏。"
+  },
+  {
+    "id": "usfws-pike-525",
+    "title": "美国鱼类及野生动物管理局，Northern Pike",
+    "url": "https://www.fws.gov/species/northern-pike-esox-lucius",
+    "type": "primary",
+    "accessed": "2026-11-28",
+    "use": "核 Esox lucius 学名。"
+  },
+  {
+    "id": "lewis-short-ferax-525",
+    "title": "Lewis & Short，ferax 词条",
+    "url": "https://alatius.com/ls/index.php?l=ferax",
+    "type": "lexicon",
+    "accessed": "2026-11-28",
+    "use": "核肥沃、多产义。"
+  },
+  {
+    "id": "npg-montez-525",
+    "title": "英国国家肖像馆，Lola Montez，NPG D11164",
+    "url": "https://www.npg.org.uk/collections/search/portrait/mw57526/Lola-Montez-Elizabeth-Rosanna-Gilbert",
+    "type": "catalog",
+    "accessed": "2026-11-28",
+    "use": "核舞者艺名与本名。"
+  },
+  {
+    "id": "tna-magna-carta-525",
+    "title": "英国国家档案馆，Magna Carta 1214–1225",
+    "url": "https://www.nationalarchives.gov.uk/education/teaching-resources/magna-carta-1214-1225/",
+    "type": "archive",
+    "accessed": "2026-11-28",
+    "use": "核 1215 年文书和兰尼米德落款。"
+  },
+  {
+    "id": "usccb-daniel-time-526",
+    "title": "USCCB，《但以理书》第七章",
+    "url": "https://bible.usccb.org/bible/daniel/7",
+    "type": "primary",
+    "accessed": "2026-11-28",
+    "use": "核 7:25 及半时释注。"
+  },
+  {
+    "id": "kildare-leixlip-525",
+    "title": "基尔代尔郡公开规划档案，Leixlip Archaeological Impact Assessment",
+    "url": "https://consult.kildarecoco.ie/ga/system/files/materials/9860/25.%20Archaeological%20Impact%20Assessment%20-%2022%20june%2023-AC.pdf",
+    "type": "archive",
+    "accessed": "2026-11-28",
+    "use": "据可查索引核地名 Salmon Leap 释义。"
   }
 ]
