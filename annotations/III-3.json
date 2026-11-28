@@ -12074,9 +12074,10 @@
       "id": "fw-iii3-504-01-n03",
       "lemma": "arpists",
       "kind": "wordplay",
-      "text": "待核联想：爱尔兰传统竖琴乐师（harpists）与艺术家（artists）之融合，暗指宫廷行吟乐手与法庭作证者。本轮仅核见证本文字，外部史实、词源及确切所指尚未核证。",
+      "text": "arpists 可听 harpists，黑白既点演奏者衣肤，也可比琴键。Gordon 提 Hans Arp 的黑白作品及钢琴与竖琴形制的联想。汉译保黑白与竖琴，画家所指存疑。",
       "source_ids": [
-        "joyce-fp"
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-508-pq"
       ],
       "certainty": "uncertain"
     },
@@ -12084,31 +12085,35 @@
       "id": "fw-iii3-504-01-n04",
       "lemma": "liszted",
       "kind": "wordplay",
-      "text": "待核联想：名录登记（listed）与匈牙利钢琴大师李斯特（Franz Liszt）谐音，借音乐术语化作法庭聆讯场景。本轮仅核见证本文字，外部史实、词源及确切所指尚未核证。",
+      "text": "如 Gordon 所读，liszted 将 Liszt 塞进 listened，中文暂拟「李斯听」。底本以逗号隔开 I, languised, liszted，2010 改 languished 并撤两顿。",
       "source_ids": [
-        "joyce-fp"
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-508-pq",
+        "jjda-iii3a-compare-474"
       ],
-      "certainty": "uncertain"
+      "certainty": "proposal"
     },
     {
       "id": "fw-iii3-504-01-n05",
       "lemma": "Etoudies",
       "kind": "wordplay",
-      "text": "待核联想：法语练习曲（études）与学术研究（studies）交织，指钢琴指法练习曲与案情推演。本轮仅核见证本文字，外部史实、词源及确切所指尚未核证。",
+      "text": "Etoudies 保 études「练习曲」的声形，又可听 studies。右手限定原有，照译。Gordon 提及右手练习谱例，本文未核为此句特指曲谱。",
       "source_ids": [
-        "joyce-fp"
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-508-pq"
       ],
-      "certainty": "uncertain"
+      "certainty": "proposal"
     },
     {
       "id": "fw-iii3-504-01-n06",
       "lemma": "Gels bach",
       "kind": "wordplay",
-      "text": "本项目暂听作girls与Bach相碰，保留少女与音乐两层。未核词源，不把Gels标作德语“少女”。",
+      "text": "Gels 似 girls，bach 接后文李斯特与练习曲。译作「巴赫小妞」，并保拟唱名；词组是否另指特定语言或人名，仍待核。",
       "source_ids": [
-        "joyce-fp"
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-508-pq"
       ],
-      "certainty": "proposal"
+      "certainty": "uncertain"
     },
     {
       "id": "fw-iii3-504-01-504-leave",
@@ -13246,6 +13251,221 @@
       "source_ids": [
         "jjda-iii3a-1939-474",
         "gordon-iii3-507-508-testimony"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-504-01-508-culious",
+      "lemma": "How culious an epiphany!",
+      "kind": "wordplay",
+      "text": "culious 扭 curious，Gordon 听出法语 cul「屁股」，衔上轮衣物坠落。epiphany 既指显露，又可回扣婚礼所说圣诞第十二日。首字 H–C–E。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-508-pq"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-504-01-508-casus",
+      "lemma": "Hodie casus esobhrakonton?",
+      "kind": "wordplay",
+      "text": "Hodie 是「今日」，casus 可指坠落或格。三词又排 H–C–E。末词确切拆法待核；循 Gordon 所述裤子线索，译成「裤坠现」，保问声。2010 版去掉本轮领头破折号。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-508-pq",
+        "jjda-iii3a-compare-474"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-504-01-508-needer",
+      "lemma": "Needer knows necess and neither garments.",
+      "kind": "wordplay",
+      "text": "Needer、necess 带匮乏声，neither 又摆出否定。末尾只剩 garments，中文保所缺与衣裳并列。",
+      "source_ids": [
+        "jjda-iii3a-1939-474"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-504-01-508-meagher",
+      "lemma": "the Meagher, wat? Wooly? Walty?",
+      "kind": "wordplay",
+      "text": "书内 61 页已有 Walt 与两位未婚妻，Gordon 以此解 Wally 和裤料的近声。保三短问。2010 去 the，并改 wat、Wooly 的拼写。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-508-pq"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-504-01-508-button",
+      "lemma": "another good button gone wrong",
+      "kind": "wordplay",
+      "text": "好扣却扣错，Gordon 听作上一页 back buckons 的误听；中文接「背后扣扣子」。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-508-pq"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-504-01-508-blond",
+      "lemma": "Blondman's blaff!",
+      "kind": "wordplay",
+      "text": "拟 blind man’s buff「蒙眼捉人」，blond 又露金发，blaff 让 bluff「诈唬」近响。旧译「盲人摸象」换去了游戏。",
+      "source_ids": [
+        "jjda-iii3a-1939-474"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-504-01-508-pause",
+      "lemma": "Like a skib leaked lintel the arbour leidend with . . .?",
+      "kind": "wordplay",
+      "text": "skib 可听作船，leaked、lintel 连出漏与门楣，leidend 接 laden。Faded Page 分列三个点，JJDA 比较版所录 1939 合排三点、2010 排六点；问尾保底本留白。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-504-01-508-list",
+      "lemma": "Pamelas, peggylees, pollywollies, questuants, quaintaquilties, quickamerries.",
+      "kind": "wordplay",
+      "text": "六项前三个 P、后三个 Q。Gordon 比作 61 页 Puella／Questa 人名的增殖；中文前三保拟名，后三保问求、绗衣与欢快，字母列序见原。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-508-pq"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-504-01-508-spheres",
+      "lemma": "Concaving now convexly to the semidemihemispheres",
+      "kind": "wordplay",
+      "text": "凹、凸在同一动作中，semi、demi、hemi 连减三层。译文保「半半半球」及两向曲面；2010 另添 And 与逗号，中文依底本接问。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-508-pq"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-504-01-508-ligate",
+      "lemma": "music minnestirring, were the subligate sisters, P. and Q.",
+      "kind": "wordplay",
+      "text": "Gordon 听 minnesinger「抒情歌手」，又比乐谱连音，兼看绑束与谱面。中文保乐音与联扣。底本 P. 和 Q. 各有句点，2010 以反向 P 形换 Q。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-508-pq"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-504-01-508-clopatrick",
+      "lemma": "Clopatrick's cherierapest, mutatis mutandis",
+      "kind": "wordplay",
+      "text": "Clopatrick 露出 Patrick 与 Cleopatra 近声；cherierapest 暂听 chérie「亲爱的」与侵夺的不安声。mutatis mutandis 是「作必要改换」，亦引下一轮 mute antes。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-508-pq"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-504-01-508-peach",
+      "lemma": "the same pickle, the peach of all piedom, the quest of all quicks?",
+      "kind": "wordplay",
+      "text": "pickle 是腌菜，也指困境；peach 既是桃，又可夸人。piedom 接派、quest／quick 回接上轮 Q 名，快者之外亦可指活着的人。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-508-pq"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-504-01-508-peequeen",
+      "lemma": "Peequeen ourselves, the prettiest pickles",
+      "kind": "wordplay",
+      "text": "Peequeen 带 P、Q 与 queen 的连音，也露出 pee、peek 近声。译作拟名「皮窥后」。2010 以 pickling 换 pickles，底本保腌货复现。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-508-pq"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-504-01-508-mutande",
+      "lemma": "unmatchemable mute antes I ever bopeeped at, seesaw shallshee",
+      "kind": "wordplay",
+      "text": "Gordon 转述 McHugh 以意大利语 mutande 比内裤，又指出跷跷板可供偷看。unmatchemable 扭 unmatchable，并可听 unmentionable；中文保难配、闷声和偷瞄。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-508-pq"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-504-01-508-quaine",
+      "lemma": "since the town go went gonning on Pranksome Quaine.",
+      "kind": "wordplay",
+      "text": "go went 在相邻位置复现，续接 gonning。保三次往去。Pranksome Quaine 暂拟人名，Gordon 另听作镇上绿地之名。2010 省 go。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-508-pq"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-504-01-508-silks",
+      "lemma": "Silks apeel and sulks alusty? —Boy and giddle, gape and bore.",
+      "kind": "wordplay",
+      "text": "silks／sulks 连滑，apeel 有剥落及吸引的声音。第二轮保男、女和开口、钻孔并列；Gordon 用本页凹凸相照读。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-508-pq"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-504-01-508-collins",
+      "lemma": "the two Collinses don't leg a bail to shoot him.",
+      "kind": "wordplay",
+      "text": "leg、bail、shoot 在一个动作链，保腿、保释及开枪。Gordon 比歌舞艺人洛蒂·柯林斯。《一个青年艺术家的画像》第五章亦有她丢短裤的打趣诗，此处两名柯林斯具体所指仍待核。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-508-pq",
+        "joyce-portrait-v-collins-508"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-504-01-508-cloever",
+      "lemma": "at cloever spilling, knickt?",
+      "kind": "wordplay",
+      "text": "cloever 在 clover 与 clever 间，Gordon 又想到 clavier「键盘」。spilling 兼泄出或拼读的声影。knickt 当短问，亦可听踢腿声；底本 spilling，比较页所录 2010 作 spillin。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-508-pq"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-504-01-508-watcher",
+      "lemma": "were they watching you as watcher as well?",
+      "kind": "wordplay",
+      "text": "两个 watching／watcher 借同根词翻回问话对象。中文保看者亦在目光中，与 509 页首三次看守声相连。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-508-pq"
       ],
       "certainty": "proposal"
     }
