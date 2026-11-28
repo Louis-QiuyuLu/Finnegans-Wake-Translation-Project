@@ -22795,6 +22795,238 @@
         "jjda-iii3b-compare-532"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-539-01-n26",
+      "lemma": "The amusin part is, I will say, hotelmen, that since I",
+      "kind": "syntax",
+      "text": "以插话称呼旅店人，that since I 领起长段。读到 540.01 才见龙虫与 has seceded 相接，开头的「我」并非末尾两个陈述的主语。",
+      "source_ids": [
+        "jjda-iii3b-1939-532",
+        "gordon-iii3b-539-540-settlement"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-539-01-n27",
+      "lemma": "over the deep drowner Athacleeath to seek again Irrlanding",
+      "kind": "allusion",
+      "text": "deep drowner 把水域叫作淹人者。爱尔兰地名库列 Dublin 的 Baile Átha Cliath，Athacleeath 与该名后部音近。Irrlanding 同时露出 Ireland 与 landing。",
+      "source_ids": [
+        "gordon-iii3b-539-540-settlement",
+        "logainm-dublin-539"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-539-01-n28",
+      "lemma": "three plunges of my ruddertail, yet not a bottlenim",
+      "kind": "wordplay",
+      "text": "舵尾三扎近航行口令。Gordon 旁解 E 三横或三个孩子，正文存动作。bottlenim 语根未定。2010 本把 yetnot a bottlenim 挪到 since I 之后。",
+      "source_ids": [
+        "gordon-iii3b-539-540-settlement",
+        "jjda-iii3b-compare-532"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-539-01-n29",
+      "lemma": "vanced imperial standard by weaponright and platzed mine residenze",
+      "kind": "wordplay",
+      "text": "vanced 省去 advanced 开头，standard 在征战处是旗。weaponright 假武力行权，platzed 与 residenze 让安家也带异语音。",
+      "source_ids": [
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-539-01-n30",
+      "lemma": "taking bourd and burgage under starrymisty",
+      "kind": "culture",
+      "text": "bourd 可闻 board（食宿）。Blackstone《英国法释义》卷二第六章将 burgage 列作城镇 socage，明载定租；仅用作辨租制。「星雾」留 star 与 mist。",
+      "source_ids": [
+        "jjda-iii3b-1939-532",
+        "blackstone-socage-539"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-539-01-n31",
+      "lemma": "brixtol selection here at thollstall",
+      "kind": "wordplay",
+      "text": "brixtol 同时牵 Bristol、Brixton，Gordon 加 Brighton；2010 本大写。thollstall 可听成收税亭，也有厅堂回声。译名保拼接声。",
+      "source_ids": [
+        "gordon-iii3b-539-540-settlement",
+        "jjda-iii3b-compare-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-539-01-n32",
+      "lemma": "for mean straits male with evorage fimmel",
+      "kind": "wordplay",
+      "text": "mean 与 evorage 可同指均值。原句又让男女称呼夹在穷窘词中，「均」在两边复现。",
+      "source_ids": [
+        "gordon-iii3b-539-540-settlement",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-539-01-n33",
+      "lemma": "in commune soccage among strange and enemy",
+      "kind": "culture",
+      "text": "Blackstone 区分普通乡地 socage 与城镇 burgage，说明前者以确定的役务或给付持地。commune 还带共同声，不能据此判作现代共有产权。",
+      "source_ids": [
+        "blackstone-socage-539",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-539-01-n34",
+      "lemma": "in Poplinstown, alore Fort Dunlip, then-on-sea",
+      "kind": "wordplay",
+      "text": "三处接写地点与时层，then-on-sea 将「那时」塞进滨海地名样式。围绕都柏林的实指仍待核。2010 本首词作 at。",
+      "source_ids": [
+        "jjda-iii3b-1939-532",
+        "jjda-iii3b-compare-532",
+        "gordon-iii3b-539-540-settlement"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-539-01-n35",
+      "lemma": "hole of Serbonian bog, now city of magnificent distances, goodwalldabout",
+      "kind": "allusion",
+      "text": "弥尔顿《失乐园》第二卷以塞尔博尼沼泽比深渊，整支军队可陷下。这里用 before/now 的口气从泥坑跳到环墙广城。",
+      "source_ids": [
+        "milton-serbonian-539",
+        "gordon-iii3b-539-540-settlement"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-539-01-n36",
+      "lemma": "talus and counterscarp and pale of palisades",
+      "kind": "culture",
+      "text": "三项逐个相加，斜堤、壕的外侧斜面和尖木栅围界。pale 兼边界义；未凭此指认后世地名。",
+      "source_ids": [
+        "gordon-iii3b-539-540-settlement",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-539-01-n37",
+      "lemma": "upon martiell siegewin, with Abbot Warre to blesse, on yon slauchterday of cleantarriffs",
+      "kind": "wordplay",
+      "text": "军事围攻、院长祝福、屠日与关税缀成一串。Gordon 联克朗塔夫战阵；《阿尔斯特编年史》核 1014 年布赖恩之战，正文仍保拟称。2010 本将围城串移往句首。",
+      "source_ids": [
+        "gordon-iii3b-539-540-settlement",
+        "annals-ulster-clontarf-539",
+        "jjda-iii3b-compare-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-539-01-n38",
+      "lemma": "in that year which I have called myriabellous",
+      "kind": "wordplay",
+      "text": "近 annus mirabilis（奇年）的夸口，又有 myriad 和 bell-，可读万般战争，亦近本书 Plurabelle。译作「万战奇年」，不在正文添 1014。",
+      "source_ids": [
+        "gordon-iii3b-539-540-settlement",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-539-01-n39",
+      "lemma": "the soord on Whencehislaws was mine and mine the prusshing stock of Allbrecht the Bearn",
+      "kind": "wordplay",
+      "text": "mine 两次交错。soord 近剑，Whencehislaws 有姓名及 laws 回声。stock 可指硬领或血统，正文借 Gordon 所举普鲁士衣领的读法，余义待核。",
+      "source_ids": [
+        "gordon-iii3b-539-540-settlement",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-539-01-n40",
+      "lemma": "under patroonshaap of our good kingsinnturns",
+      "kind": "wordplay",
+      "text": "patroonshaap 近领主式庇护。kingsinnturns 可拆王、旅店、轮换；也有都柏林法律名称 King’s Inns 的形。逐项听取，未定一所机构。",
+      "source_ids": [
+        "gordon-iii3b-539-540-settlement",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-539-01-n41",
+      "lemma": "T. R. H. Urban First and Champaign Chollyman and Hungry the Loaved and Hangry the Hathed",
+      "kind": "wordplay",
+      "text": "T. R. H. 像复数敬称，随后四个拟名并排。Champaign 可闻香槟，末两项在饥饿、面包、爱、憎与亨利诸声间转。有人名联想，未给四项各定一王。",
+      "source_ids": [
+        "gordon-iii3b-539-540-settlement",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-539-01-n42",
+      "lemma": "my tenenure of office and my toils of domestication",
+      "kind": "wordplay",
+      "text": "tenenure 叠 tenure，任职也和上文地权词并响。domestication 写安家劳役，还可指驯养。",
+      "source_ids": [
+        "jjda-iii3b-1939-532",
+        "gordon-iii3b-539-540-settlement"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-539-01-n43",
+      "lemma": "weight of woman my skat and skuld but Flukie of the Ravens as my sure piloter",
+      "kind": "allusion",
+      "text": "女性之重挨着贡赋和债的声形，but 又转鸦舵手。《殖民记》记 Flóki 带三鸦探路，第三鸦指向陆地；仅作对读。",
+      "source_ids": [
+        "gordon-iii3b-539-540-settlement",
+        "landnamabok-floki-539"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-539-01-n44",
+      "lemma": "famine with Englisch sweat and oppedemics",
+      "kind": "wordplay",
+      "text": "英语汗病与瘟疫报语挤在饥荒旁。famine 也近 farming，中文留灾名，句中身份未强行坐实。",
+      "source_ids": [
+        "gordon-iii3b-539-540-settlement",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-539-01-n45",
+      "lemma": "twotoothed dragon worms with allsort serpents, has compolitely seceded",
+      "kind": "wordplay",
+      "text": "跨 539.36 至 540.01。双牙龙虫和群蛇主控后面的退出，原句数不齐；compolitely 将 completely 与 politely 相叠。2010 本改 Dragonworms。",
+      "source_ids": [
+        "gordon-iii3b-539-540-settlement",
+        "jjda-iii3b-compare-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-539-01-n46",
+      "lemma": "this landleague of many nations and open and notorious naughty livers are found not on our rolls",
+      "kind": "wordplay",
+      "text": "土地盟同多国并称。句末把放荡者排出名册，livers 仍带「如何过活」一声。名册清白由发言者自述。",
+      "source_ids": [
+        "gordon-iii3b-539-540-settlement",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iii3-544-01": [
