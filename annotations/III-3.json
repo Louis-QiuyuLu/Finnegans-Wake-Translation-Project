@@ -12687,6 +12687,295 @@
         "gordon-iii3-505-506-tree-fall"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-504-01-506-coldpall",
+      "lemma": "Finlay's coldpalled!",
+      "kind": "wordplay",
+      "text": "coldpalled 让 cold 与 pall「殓布」相碰。芬利之名也可能唤起全书开头的芬尼根；此句保底本拟名。",
+      "source_ids": [
+        "jjda-iii3a-1939-474"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-504-01-506-begatem",
+      "lemma": "Ahday's begatem!",
+      "kind": "wordplay",
+      "text": "begatem 带家谱常用 begat，也可拆 begat + em。保突兀生育呼声，阿代是否特指亚当仍待核。",
+      "source_ids": [
+        "jjda-iii3a-1939-474"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-504-01-506-hehr",
+      "lemma": "Were you there, eh Hehr?",
+      "kind": "wordplay",
+      "text": "盘问两次问人在不在。Hehr 像呼名，也与 here、Herr 等近声。JJDA 比较页所录 2010 改 Jerh，正文循底本。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-504-01-506-coombe",
+      "lemma": "lagged um through the coombe?",
+      "kind": "wordplay",
+      "text": "Gordon 释 lagged 为拘捕。都柏林街名库收 The Coombe／An Com；底本小写，2010 大写。译作库姆街，低谷语感见原。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-506-507-thom",
+        "sraidainm-coombe-506"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-504-01-506-psalm",
+      "lemma": "Wo wo! Who who! Psalmtimes it grauws on me to ramble, ramble, ramble.",
+      "kind": "wordplay",
+      "text": "前两组叫声在哀叹与询问间换音，下一轮再拼作 Woe。Psalmtimes 把 psalm 塞入 sometimes，末尾三叠 ramble。",
+      "source_ids": [
+        "jjda-iii3a-1939-474"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-504-01-506-fellers",
+      "lemma": "the foerst of our treefellers?",
+      "kind": "wordplay",
+      "text": "foerst 兼 first 与 forest，treefellers 可听砍树者和 trefoils。Gordon 并提见树不见林的成语。译文先保「头一个」与伐木，林与三叶留注。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-506-507-thom"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-504-01-506-sober",
+      "lemma": "in the absence of any soberiquiet",
+      "kind": "wordplay",
+      "text": "将 sober、quiet 连成一体，又可听见 sobriquet「绰号」。2010 词尾添 s。正文先保无清醒与安静，另与前文 nickelname 呼应。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-506-507-thom"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-504-01-506-fallus",
+      "lemma": "the fanest of our truefalluses. Bapsbaps Bomslinger!",
+      "kind": "wordplay",
+      "text": "fanest 带 fane「神殿」声。truefalluses 让 fall 与 phallus 叠在一起，Gordon 还提 true fallacies。2010 改 fairst、truephalluses，并改末行首呼；译文保跌坠、阳根与叠爆声。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-506-507-thom"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-504-01-506-cape",
+      "lemma": "capocapo promontory, sir?",
+      "kind": "wordplay",
+      "text": "capo 重叠，promontory 指岬角。原文尚有 sir；2010 改为带 of 和 promontoryism 的问式。正文保对人的呼语及岬头复声。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-504-01-506-habitual",
+      "lemma": "There do be days of dry coldness",
+      "kind": "wordplay",
+      "text": "Gordon 指出 do be、does be 带爱尔兰英语习惯体语感。下文白日干冷、夜间湿风轮番出现。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-506-507-thom"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-504-01-506-lodging",
+      "lemma": "a lidging house far far astray",
+      "kind": "wordplay",
+      "text": "lidging 扭 lodging，2010 写 lodging。far far 再拉长距离，客舍所在恍惚。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-506-507-thom",
+        "jjda-iii3a-compare-474"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-504-01-506-onions",
+      "lemma": "making me onions woup all kinds of ways",
+      "kind": "wordplay",
+      "text": "woup 可带 weep 与 soup 声。Gordon 比洋葱催泪，也提洋葱汤和咸泪。译文让洋葱哭，汤义见注。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-506-507-thom"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-504-01-506-murk",
+      "lemma": "mehrer the murk, Lansdowne Road.",
+      "kind": "wordplay",
+      "text": "mehrer 近 nearer，又带 more、德语 mehr 声。原文把兰斯当路紧缀在昏暗后，译文保其突兀。",
+      "source_ids": [
+        "jjda-iii3a-1939-474"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-504-01-506-pippin",
+      "lemma": "pippin's thereabouts and they've cropped up tooth oneydge with hates to leaven this socried isle.",
+      "kind": "wordplay",
+      "text": "pippin 指苹果，pip 指籽，cropped up 又带作物出土。tooth oneydge 扭 set the teeth on edge 的酸涩语感，接恨意发酵。socried 可听 sacred 与 cried。2010 分写 on eydge。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-506-507-thom"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-504-01-506-thorn",
+      "lemma": "thornyborn, follow the spotlight, please! Concerning a boy.",
+      "kind": "wordplay",
+      "text": "灯光口令后突然改问小子。Gordon 将 thornyborn 同荆棘下出生的联想并读，也指出后来盘问的仍是五十岁上下的汉子。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-506-507-thom"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-504-01-506-touch",
+      "lemma": "a pagany, vicariously known as Toucher 'Thom' who is. I suggest Finoglam as his habitat.",
+      "kind": "wordplay",
+      "text": "Gordon 听 vicariously 与 variously 相近。底本把 who is. 截成残句，2010 改问号，Finoglam 也换 Finolan。Toucher 保触碰义，是否暗指借钱待后文核定。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-506-507-thom"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-504-01-506-motto",
+      "lemma": "on the stand now and watch your words, take my advice. Let your motto be: Inter nubila numbum.",
+      "kind": "wordplay",
+      "text": "on the stand 转作证人口吻。Inter nubila 可读「在云中」，numbum 像英语 numb 加拟拉丁词尾。正文保拟拉丁格言，出处待核。",
+      "source_ids": [
+        "jjda-iii3a-1939-474"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-504-01-506-advice",
+      "lemma": "my mother or her hopitout. I consider if I did, I would feel frightfully ashamed of admired vice.",
+      "kind": "wordplay",
+      "text": "hopitout 有 hop 的蹦跳，与 habitat 近声；admired vice 又拆响前轮 my advice。译作讨人喜欢的坏事，保褒贬打架。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-506-507-thom"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-504-01-506-pekoe",
+      "lemma": "a man of around fifty, struck on Anna Lynsha's Pekoe with milk and whisky",
+      "kind": "wordplay",
+      "text": "around fifty 是五十上下。struck on 擦 stuck on，可指迷恋。白毫茶与安娜·林莎之名相连，加奶和威士忌。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-506-507-thom"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-504-01-506-messuages",
+      "lemma": "who does messuages",
+      "kind": "wordplay",
+      "text": "底本 messuages 指住宅及附地，又像 messages「信件」。2010 改 messages。译文取递信一层，房产义见注。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-504-01-506-thim",
+      "lemma": "\"Thom\" or \"Thim\" of the fishy stare who belongs to Kimmage, a crofting district",
+      "kind": "wordplay",
+      "text": "两种叫法并列，鱼眼接着地名。爱尔兰地名库收都柏林 Kimmage／Camaigh。crofting 指经营小块佃地。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-506-507-thom",
+        "logainm-kimmage-507"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-504-01-506-self",
+      "lemma": "is not all there, and is all the more himself since he is not so",
+      "kind": "wordplay",
+      "text": "not all there 可指神智少一窍，也可字面读成未全在场。缺一分，反更像自己；2010 在 himself 前添 to。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-504-01-506-closing",
+      "lemma": "steals, pawns, belches and is a curse, drinking gaily two hours after closing time",
+      "kind": "wordplay",
+      "text": "四项并排，前有偷与典当，后为嗳气与祸害。两小时从打烊时起算，仍在喝。",
+      "source_ids": [
+        "jjda-iii3a-1939-474"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-504-01-506-coat",
+      "lemma": "the coat on him skinside out against rapparitions, with his socks outsewed his springsides",
+      "kind": "wordplay",
+      "text": "skinside 给外翻衣裳添皮面，Gordon 又联想到羊皮纸的书写面。springsides 可读弹力侧边，具体鞋式存疑。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-506-507-thom"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-504-01-506-catgut",
+      "lemma": "slapping greats and littlegets soundly with his cattegut belts, flapping baresides",
+      "kind": "wordplay",
+      "text": "cattegut 扭 catgut「肠线」，Gordon 又比九尾鞭及前文 catastripes。大、小并写，保鞭打与裸侧。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-506-507-thom"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-504-01-506-font",
+      "lemma": "waltzywembling about in his accountrements always in font of the tubbernuckles, like a longarmed lugh",
+      "kind": "wordplay",
+      "text": "waltz 蹒跚，accountrements 像行头又隐约见账目；2010 改 accoutrements。in font of 挪 in front of，tubbernuckles 可听 tabernacle。长臂卢格的神话影与 lug「笨汉」并存，所指存疑。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-506-507-thom"
+      ],
+      "certainty": "uncertain"
     }
   ],
   "fw-iii3-509-01": [
