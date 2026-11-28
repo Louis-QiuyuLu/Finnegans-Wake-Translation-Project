@@ -14944,29 +14944,32 @@
       "id": "fw-iii3-514-01-n03",
       "lemma": "In voina viritas",
       "kind": "wordplay",
-      "text": "待核联想：拉丁语格言In vino veritas（酒后吐真言）与俄语война（战争）结合，扭曲为“战火之中见真理”。本轮仅核见证本文字，外部史实、词源及确切所指尚未核证。",
+      "text": "改写 In vino veritas。voina 像俄语 война（战争），viritas 则改 veritas 的元音。正文沿「酒后吐真言」的格言口气，换成战中吐真言。",
       "source_ids": [
-        "joyce-fp"
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474"
       ],
-      "certainty": "uncertain"
+      "certainty": "proposal"
     },
     {
       "id": "fw-iii3-514-01-n04",
       "lemma": "Ab chaos lex",
       "kind": "allusion",
-      "text": "待核联想：拟拉丁语“律法源于混沌”，谐仿创世格言Ab chao lux（光出自混沌），指四老法庭秩序自无序争吵中确立。本轮仅核见证本文字，外部史实、词源及确切所指尚未核证。",
+      "text": "拟拉丁语，可读作乱中出律。句尾 neat wehr 可听德语 nicht wahr 和 Wehr，追问连着军事声。2010 拆该句另起一轮。",
       "source_ids": [
-        "joyce-fp"
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474"
       ],
-      "certainty": "uncertain"
+      "certainty": "proposal"
     },
     {
       "id": "fw-iii3-514-01-n05",
       "lemma": "Thanksbeer to Balbus",
       "kind": "wordplay",
-      "text": "待核联想：拉丁圣咏Deo gratias（感谢上帝）与啤酒（beer）及罗马筑墙传奇人物巴尔布斯（Balbus）融汇，指守夜饮宴后的筑墙防卫。本轮仅核见证本文字，外部史实、词源及确切所指尚未核证。",
+      "text": "Thanks be to 混入 beer，谢辞转出酒声。Gordon 并读上句的墙、手球和行走。Balbus 照拟名落笔，具体所指待考。",
       "source_ids": [
-        "joyce-fp"
+        "jjda-iii3a-1939-474",
+        "gordon-iii3b-518-parley"
       ],
       "certainty": "uncertain"
     },
@@ -14974,9 +14977,11 @@
       "id": "fw-iii3-514-01-n06",
       "lemma": "christmians",
       "kind": "wordplay",
-      "text": "复合基督徒（Christians）与圣诞节（Christmas），指代朝圣聚会与节日宴饮中的信众群氓。",
+      "text": "Christians 与 Christmas 交叠。Gordon 比《尤利西斯》〈游岩〉的地狱开门用语。下页改以 neuropeans 作答，勿将此处坐实为节日人群。",
       "source_ids": [
-        "joyce-fp"
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3b-518-parley"
       ],
       "certainty": "proposal"
     },
@@ -16031,6 +16036,233 @@
         "jjda-iii3a-compare-474"
       ],
       "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-514-01-518-time",
+      "lemma": "Dunsink, rugby, ballast and ball",
+      "kind": "wordplay",
+      "text": "接格林尼治与四更。邓辛克曾定都柏林旧时，英国天文台记录拉格比无线时号自 1927 年 12 月启播。rugby 又是球类，ballast 又把船舷带回。正文保四项，ball 不专指一物。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "dcc-dublin-time-517",
+        "greenwich-rugby-time-518"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-514-01-518-mars",
+      "lemma": "allsfare for the loathe of Marses ambiviolent",
+      "kind": "wordplay",
+      "text": "allsfare 像 all’s fair in love and war，loathe 倒转 love，Marses 与 ambiviolent 叠入战争和两面性。2010 改 Mauses，正文依底本留火星。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-514-01-518-dust",
+      "lemma": "a hundred foot later, struggling diabolically over this, that and the other, their virtues pro and his principality con, near the Ruins, Drogheda Street, and kicking up the devil's own dust for the Milesian wind?",
+      "kind": "syntax",
+      "text": "later 把百英尺当时间说。virtues 用复数、principality 用单数，pro／con 分站两边。Gordon 比读《失乐园》天战与火药，属互文线索。都柏林档案将 Drogheda Street 交叉索引至 Sackville／O’Connell Street，正文留旧名。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3b-518-parley",
+        "dcc-drogheda-street-518"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-514-01-518-oath",
+      "lemma": "So wreck me Ghyllygully!",
+      "kind": "sound",
+      "text": "誓语把求助反作求毁。JJDA 1939 转录作 wreek，底本作 wreck，且在拟名后用叹号。正文依底本。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-514-01-518-stone",
+      "lemma": "on the headlong stone of kismet",
+      "kind": "allusion",
+      "text": "kismet 指命数；headlong 使石也似迎面坠落。Gordon 比布拉尼吻石；鞋尖穿舌这道动作照留，石头仍无确名。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3b-518-parley"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-514-01-518-will",
+      "lemma": "the will of Whose B. Dunn",
+      "kind": "wordplay",
+      "text": "Gordon 听出 whose will be done，与《马太福音》6:10 的 your will be done 相照。正文兼存旨意及 B. Dunn 拟名。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3b-518-parley",
+        "usccb-matthew6-will-467"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-514-01-518-lorcan",
+      "lemma": "Weepin Lorcans!",
+      "kind": "sound",
+      "text": "Weepin 近 weapon，哭声先行，兵器随后。2010 补 g。Lorcans 保复数拟称，确指存疑。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-514-01-518-meat",
+      "lemma": "meatierities forces vegateareans",
+      "kind": "wordplay",
+      "text": "肉与蔬食相对，meatierities 又近 meteorites，接上文坠石；forces 既像战力，又挨着 versus 的对阵声。2010 两名另有拼法。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3b-518-parley"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-514-01-518-fender",
+      "lemma": "illegallooking range or fender, alias turfing iron",
+      "kind": "wordplay",
+      "text": "range 可作炉灶，fender 指炉前栏，or fender 又近 offender，呼应犯禁。正文让三件器具随话转形。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3b-518-parley"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-514-01-518-swap",
+      "lemma": "changed feet several times as briars revalvered during the weaponswap",
+      "kind": "wordplay",
+      "text": "原文让惯语 change hands 换成 feet。Gordon 并举荆杖与石楠烟斗；revalvered 转出 revolver，weaponswap 在议和处又成兵器交换。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3b-518-parley"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-514-01-518-puff",
+      "lemma": "Puff! Excuse yourself. It was an ersatz lottheringcan.",
+      "kind": "sound",
+      "text": "Puff 回接问句 Piff，也可接烟斗。ersatz 指代用品，lottheringcan 可比 watering can。Excuse yourself 把请人见谅倒成叫对方自辩。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3b-518-parley"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-514-01-518-bottles",
+      "lemma": "berebelling or bereppelling one another by chance or necessity with sham bottles, mere and woiney",
+      "kind": "wordplay",
+      "text": "rebelling／repelling 反复卷舌，前缀 be- 共用。woiney 挨 wine，mere 可让人听见水；假瓶并无清楚酒单。偶然／必然两项照存。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3b-518-parley"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-514-01-518-ruman",
+      "lemma": "Picturshirts and Scutticules like their caractacurs in an Irish Ruman to sorowbrate the expeltsion of the Danos",
+      "kind": "wordplay",
+      "text": "彩衫和短裙可能叠皮克特人与斯科特人；caractacurs 牵角色和漫画脸，Ruman 借传奇又引下句罗马尼亚语。sorowbrate 把悲哀黏上庆祝，expeltsion 可听 expel 与 pelt。2010 移两队拟名位置。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-514-01-518-limba",
+      "lemma": "Limba romena in Bucclis tucsada. Farcing gutterish.",
+      "kind": "sound",
+      "text": "Limba romena 近罗马尼亚语自称 limba română。Gordon 另读 limbs 和 tuxedo。正文音写保两路；gutterish 间有 gutter 和 guttural 的声影。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3b-518-parley"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-514-01-518-finnish",
+      "lemma": "in finnish? —I know you don't, in Feeney's.",
+      "kind": "sound",
+      "text": "finnish 同时像芬兰语和 finish，Feeney’s 接回近声并换场。2010 拆出 In Feeney’s。菲尼处的具体营生未定。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-514-01-518-feet",
+      "lemma": "The mujic of the footure on the barbarihams of the bashed? Co Canniley? —Da Donnuley.",
+      "kind": "wordplay",
+      "text": "music 带 mujik 的声影，future 插入 foot，barbarihams 把蛮人扭成臀肉。后一句 Da 可能兼俄语「是」。两处拟名未认定实人。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3b-518-parley"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-514-01-518-meed",
+      "lemma": "Yet this war has meed peace?",
+      "kind": "wordplay",
+      "text": "meed 兼报酬和 made 的近声，战争仿佛挣来和平。Gordon 比读塔西佗笔下卡尔加库斯的讥语。2010 将问句移至下一轮，正文仍留此。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3b-518-parley"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-514-01-518-bella",
+      "lemma": "O bella! O pia! O pura! Amem.",
+      "kind": "wordplay",
+      "text": "bella 可作美，也可听作拉丁语战争复数；pia、pura 接祷文节奏。Amem 把 Amen 尾辅音换成 m，正文作「阿闷」。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3b-518-parley"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-514-01-518-amokst",
+      "lemma": "Handwalled amokst us.",
+      "kind": "wordplay",
+      "text": "Gordon 听出 walked amongst us，也听手球与筑墙。amokst 把 amok 塞入 amongst；正文让手、墙、乱走同在一句。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3b-518-parley"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-514-01-518-clang",
+      "lemma": "clang houlish like Hull hopen for christmians",
+      "kind": "sound",
+      "text": "clang 留撞击声；houlish 带鬼气或嚎声，2010 改 howlish。Hull／hell、hopen／open 叠地名、地狱、盼与开。页后用 cling／hellish 反拨。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3b-518-parley"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iii3-519-01": [
