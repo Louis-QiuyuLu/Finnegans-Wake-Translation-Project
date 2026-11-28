@@ -17001,6 +17001,252 @@
         "gordon-iii3b-521-pay"
       ],
       "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-519-01-522-red-hand",
+      "lemma": "Gently, gently Northern Ire! Love that red hand!",
+      "kind": "wordplay",
+      "text": "Ire 兼怒与 Ireland，前接阿尔斯特斗嘴，正文借「爱怒兰」保声义。旗帜登记图确有阿尔斯特省旗红手，Gordon 又听 red-handed，保涉案语气。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "mink-sandulescu-521-places",
+        "gordon-iii3b-522-hear",
+        "flag-institute-ulster-hand-522"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-519-01-522-tales",
+      "lemma": "There are sordidly tales within tales, you clearly understand that?",
+      "kind": "syntax",
+      "text": "tales 互套，sordidly 以副词突插。可带案中脏事，又显说话人拼缀生硬，未限定案数。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-519-01-522-fingers",
+      "lemma": "whether by melanodactylism or purely libationally",
+      "kind": "wordplay",
+      "text": "melano- 连黑色，dactyl 连指，亦可听故作学术的占法；libation 有奠酒及饮酒层。正文用「黑指」对「喝酒」，避开单指定式手相。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3b-522-hear"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-519-01-522-crimeans",
+      "lemma": "that one of these two Crimeans with the fender, the taller man",
+      "kind": "wordplay",
+      "text": "Crimeans 指克里米亚人，同时露 crime。Gordon 比读公园冲突和 II.3 俄国将军情节。with the fender 修饰这两人，后置 taller man 指其中较高者。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "mink-sandulescu-521-places",
+        "gordon-iii3b-522-hear"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-519-01-522-charges",
+      "lemma": "a certain offence or of a choice of two serious charges, as skirts were divided on the subject",
+      "kind": "syntax",
+      "text": "一宗罪与两项重罪是盘问者轮换的说法，skirts 可借衣衫指姑娘。译回两说，保「裙子各执一词」。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3b-522-hear"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-519-01-522-bushes",
+      "lemma": "(and serially now) bushes have eyes, don't forget. Hah!",
+      "kind": "wordplay",
+      "text": "serially 回响上轮 serious，灌木充作见证者。Gordon 比 I.1 007.35 的 ombushes；这声哈还会复来。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3b-522-hear"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-519-01-522-hindlegs",
+      "lemma": "Playing bull before shebears or the hindlegs off a clotheshorse?",
+      "kind": "wordplay",
+      "text": "bull 对母熊，也接上文 bullock。clotheshorse 原是晾衣架，此处长出马后腿，又可听 talk the hind legs off a donkey 的夸语。正文沿两问共用「耍」字。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3b-522-hear"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-519-01-522-peelers",
+      "lemma": "orangepeelers or greengoaters appear periodically up your sylvan family tree",
+      "kind": "allusion",
+      "text": "orangepeelers 可同时剥橙和做巡警，greengoaters 里有颜色与羊。Gordon 引民歌相照；爱尔兰民俗档案 0575 卷第 96 页所录歌本，巡警确扣住山羊并以罪相威。periodically 留重复冒出之意。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3b-522-hear",
+        "duchas-peeler-goat-522"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-519-01-522-silver",
+      "lemma": "how much family silver you want for a nass-and-pair. Hah!",
+      "kind": "wordplay",
+      "text": "family silver 接 sylvan family。Gordon 比双驾轻车，又保 ass 的岔路。正文作「驴双驾」，不另定车轮或驴的数目。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3b-522-hear"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-519-01-522-hah",
+      "lemma": "behind your hah! You don't hah to do thah, you know, snapograph.",
+      "kind": "sound",
+      "text": "首个 hah 像笑声，后两处挤进 have／that。snapograph 牵快拍与成像仪器，Gordon 继而联想 X 光。正文用「哈」改口，不坐实机器。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3b-522-hear"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-519-01-522-blot",
+      "lemma": "Only a bone moving into place. Blotogaff. Hahah! —Whahat?",
+      "kind": "sound",
+      "text": "骨头归位还是话声受阻，Gordon 兼看。Blotogaff 回拍照声，又像 blot 与 gaffe；Whahat 把哈挤进 what。两轮留突响。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3b-522-hear"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-519-01-522-inside",
+      "lemma": "I didn't say it aloud, sir. I have something inside of me talking to myself.",
+      "kind": "structure",
+      "text": "句首否认出声，继而说内里有东西向自己说话。未给内声署名。I.3 061.06 附近有近似换声，留待下页对接。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "joyce-fp",
+        "gordon-iii3b-522-hear"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-519-01-522-third",
+      "lemma": "third degree witness, faith! But this is no laughing matter.",
+      "kind": "wordplay",
+      "text": "third degree 可指厉声逼供，也可听第三等／三度。Gordon 将几何维度连前文成像。译文取逼供而保数字，紧接几次哈声。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3b-522-hear"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-519-01-522-prain",
+      "lemma": "tonedeafs in our noses to boot? Can you not distinguish the sense, prain, from the sound, bray?",
+      "kind": "sound",
+      "text": "鼻子也不辨调，嗅听交叉。prain 扭 brain，Gordon 另听 pray；bray 既是响声，也是驴鸣，回 520.20。正文保脑／嗷两声。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3b-522-hear"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-519-01-522-catheis",
+      "lemma": "homosexual catheis of empathy between narcissism of the expert and steatopygic invertedness",
+      "kind": "wordplay",
+      "text": "catheis 近 cathexis，APA 词典释精神能量的投注，2010 改作 cathexis。expert 亦改 exvert，牵 invertedness。全文戏拟旧式心理诊断，这串贬称出自盘问者。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3b-522-hear",
+        "apa-cathexis-522"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-519-01-522-analyse",
+      "lemma": "Get yourself psychoanolised!",
+      "kind": "sound",
+      "text": "psychoanolised 扭 psychoanalysed，也可听 anal；2010 作 psychoanalysed。正文以「心肝剖析」衔接下轮自剖。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3b-522-hear"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-519-01-522-quadroons",
+      "lemma": "expert nursis symaphy from yours broons quadroons",
+      "kind": "wordplay",
+      "text": "nursis 与 symaphy 滑近 nurses 和 sympathy，也可带假情态度。quadroon 是旧时按非洲血统比例分类的冒犯称谓，broons 带褐色。保这一回合的骂口，未指定所骂每人出身。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3b-522-hear"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-519-01-522-soak",
+      "lemma": "I can psoakoonaloose myself any time I want (the fog follow you all!) without your interferences or any other pigeonstealer.",
+      "kind": "wordplay",
+      "text": "psoakoonaloose 回应 psychoanolised，兼浸泡、剖析、松脱声。2010 加连字符。雾的插语与偷鸽贼都照留。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3b-522-hear"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-519-01-522-sample",
+      "lemma": "—Sample! Sample!",
+      "kind": "structure",
+      "text": "另起一轮，两声都要举例。2010 每声加撇号，可让人听到 example 词首滑落。下一问当场接入。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3b-522-hear"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-519-01-522-reporter",
+      "lemma": "Have you ever weflected, wepowtew,",
+      "kind": "sound",
+      "text": "weflected 和 wepowtew 的换音回 I.3 061.06–08 西尔维娅·赛伦斯问话，同有 wepowtew。底本此处仍作 ever，2010 改 evew。可以听出回声，发言者仍不点名。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "joyce-fp",
+        "gordon-iii3b-522-hear"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-519-01-522-good",
+      "lemma": "that the evil what though it was willed might nevewtheless lead somehow on to good towawd the genewality?",
+      "kind": "syntax",
+      "text": "问有意之恶是否仍可能导向众人之善，保让步、或然与路径未定。下轮沿同一换音进入举手公投。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3b-522-hear"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iii3-524-01": [

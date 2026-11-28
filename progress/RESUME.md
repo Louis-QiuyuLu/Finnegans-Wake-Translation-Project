@@ -469,6 +469,7 @@
 - 2026-11-28 修订 III.3 519.01–36，核拟钟反声、云炮、指趾及晴雨盘问，补19注、修4注。续核 520.01 is doing a walk, says she, in the feelmick's park，见 reports/reviews/2026-11-28-iii3-519-01-36.r0.md。
 - 2026-11-28 修订 III.3 520.01–521.02，核传话、三先令、假面弥撒、驴声及问酬，补21注。续核 521.03 —Rootha prootha. There you have me!，见 reports/reviews/2026-11-28-iii3-520-01-521-02.r0.md。
 - 2026-11-28 修订 III.3 521.03–522.03，核报酬、酒馆、四省斗嘴及跨页驳话，补18注。续核 522.04 —Gently, gently Northern Ire! Love that red hand!，见 reports/reviews/2026-11-28-iii3-521-03-522-03.r0.md。
+- 2026-11-28 修订 III.3 522.04–523.04，核红手、炉栏、两项指控、驴声及记者换音，补21注。续核 523.05 —A pwopwo of haster meets waster，见 reports/reviews/2026-11-28-iii3-522-04-523-04.r0.md。
 
 ## 下次如何继续
 
