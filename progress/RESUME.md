@@ -463,6 +463,7 @@
 - 2026-11-28 修订 III.3 513.03–36，核入水、舞步、圣诞拟剧及四象十二柱，补22注、修3注。续核 514.01 —They were simple scandalmongers,，见 reports/reviews/2026-11-28-iii3-513-03-36.r0.md。
 - 2026-11-28 修订 III.3 514.01–515.03，核四老、坠砧、残字、混合告示与邮贷，补25注、修2注。续核 515.04 —No more than Richman's periwhelker.，见 reports/reviews/2026-11-28-iii3-514-01-515-03.r0.md。
 - 2026-11-28 修订 III.3 515.04–516.02，核去元音、庭讯、葬礼竞技及跨页草句，补22注。续核 516.03 —Faith, then, Meesta Cheeryman,，见 reports/reviews/2026-11-28-iii3-515-04-516-02.r0.md。
+- 2026-11-28 修订 III.3 516.03–36，核长证词、骨哨脱帽、时数、地名及联唱，补23注。续核 517.01 —Truly. That I may never!，见 reports/reviews/2026-11-28-iii3-516-03-36.r0.md。
 
 ## 下次如何继续
 
