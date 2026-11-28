@@ -20508,9 +20508,10 @@
       "id": "fw-iii3-534-01-n05",
       "lemma": "Tiktak",
       "kind": "sound",
-      "text": "拟声钟表嘀嗒节拍（tick-tock），象征降神会中幽灵传讯的电报脉冲与死亡倒计时。",
+      "text": "Tiktak 与 Tikkak 各拟一声，第二声偏离第一声。2010 两次都写 Tiktak。本段保底本变声，钟声、接线或其他声源存疑。",
       "source_ids": [
-        "joyce-fp"
+        "jjda-iii3b-1939-532",
+        "jjda-iii3b-compare-532"
       ],
       "certainty": "proposal"
     },
@@ -20533,6 +20534,214 @@
         "jjda-iii3b-1939-532",
         "jjda-iii3b-compare-532",
         "gordon-iii3b-533-relay"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-534-01-n08",
+      "lemma": "Awind abuzz awater falling",
+      "kind": "wordplay",
+      "text": "两个 a- 起头相应，先嗡风、再落水；底本另起一声。译「风一阵嗡，水一阵落」，不加风力、水声或地点。",
+      "source_ids": [
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-534-01-n09",
+      "lemma": "Poor a cowe his jew placator",
+      "kind": "wordplay",
+      "text": "Poor a 可挨着 pour 的音；cowe 与 his jew placator 并排，关系没有说齐。正文保称谓和不圆的句口。2010 比较页改 cowe 为 cows。",
+      "source_ids": [
+        "jjda-iii3b-1939-532",
+        "jjda-iii3b-compare-532"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-534-01-n10",
+      "lemma": "It's the damp damp damp",
+      "kind": "wordplay",
+      "text": "damp 三次重复，亦回 533.33 amp amp amplify 的放大声。Gordon 也作这层呼应，正文短三拍。",
+      "source_ids": [
+        "jjda-iii3b-1939-532",
+        "gordon-iii3b-534-caveat"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-534-01-n11",
+      "lemma": "Calm has entered. Big big Calm, announcer",
+      "kind": "wordplay",
+      "text": "Calm 大写，可以是静，也像进入演播场的人物名。底本有对话破折号，2010 比较页去掉并大写第二个 Big。译把「静」当作能进场的称号。",
+      "source_ids": [
+        "jjda-iii3b-1939-532",
+        "jjda-iii3b-compare-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-534-01-n12",
+      "lemma": "ernst terooly a moresome intartenment",
+      "kind": "allusion",
+      "text": "Gordon 并读王尔德剧题 Earnest 及为《尤利西斯》辩护的 Morris Ernst。1933 判决可核律师姓名与法院论述，两线有文本，小说拟语未指定其一；intartenment 又近娱乐和走样的口音。",
+      "source_ids": [
+        "jjda-iii3b-1939-532",
+        "gordon-iii3b-534-caveat",
+        "wilde-earnest-534",
+        "woolsey-ulysses-534"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-534-01-n13",
+      "lemma": "Colt's tooth! I will give tandsel to it",
+      "kind": "wordplay",
+      "text": "colt’s tooth 可照马驹牙，也可能隐指年长者仍恋青春。tandsel 可听牙和 handsel。苏格兰语词典收 handsel 作启始贺礼或定钱；正文用「开牙礼」。",
+      "source_ids": [
+        "jjda-iii3b-1939-532",
+        "gordon-iii3b-534-caveat",
+        "dsl-handsel-534"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-534-01-n14",
+      "lemma": "luttrelly not one teaspoonspill of evidence at bottomlie to my babad",
+      "kind": "wordplay",
+      "text": "luttrelly 带 literally 的硬调，teaspoonspill 有量也有泼。Gordon 提出 bottomlie 在床底以及 Bottomley 姓两个读法。正文保坏床与床底赖，不补既成案发经过。",
+      "source_ids": [
+        "jjda-iii3b-1939-532",
+        "gordon-iii3b-534-caveat"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-534-01-n15",
+      "lemma": "Keemun Lapsang of first pickings",
+      "kind": "culture",
+      "text": "Keemun 和 Lapsang 可分别听作祁门红茶和正山小种。原文直接拼两名，无 and；头摘保采摘声，也挨着前文的茶匙与证据。",
+      "source_ids": [
+        "jjda-iii3b-1939-532",
+        "gordon-iii3b-534-caveat"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-534-01-n16",
+      "lemma": "contango can take off my dudud dirtynine articles of quoting",
+      "kind": "allusion",
+      "text": "contango 的起口打结，take off 可脱衣，dirtynine 引向 thirty-nine，articles 可为条款或衣件，quoting 又贴引用与 clothing 声。教会原文可核《三十九条信纲》，不表示人物真在公园引用全部条款。2010 添 I 和 my。",
+      "source_ids": [
+        "jjda-iii3b-1939-532",
+        "jjda-iii3b-compare-532",
+        "gordon-iii3b-534-caveat",
+        "coe-39-articles-534"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-534-01-n17",
+      "lemma": "Pynix Park before those in heaven to provost myself",
+      "kind": "wordplay",
+      "text": "Pynix Park 近 Phoenix Park，仍写拟音。provost 有官职形，又与 prove／protest 同句；译并出「作证作官」，未替说话人补宣誓程序。",
+      "source_ids": [
+        "jjda-iii3b-1939-532",
+        "gordon-iii3b-534-caveat",
+        "opw-phoenix-park"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-534-01-n18",
+      "lemma": "by gramercy of justness, I mean veryman and moremon",
+      "kind": "wordplay",
+      "text": "gramercy 古语含谢意，justness 听正义。moremon 擦过 more man 和 Mormon；veryman 保人称及真实声，2010 改 virgoman。不据此断宗派归属。",
+      "source_ids": [
+        "jjda-iii3b-1939-532",
+        "jjda-iii3b-compare-532",
+        "gordon-iii3b-534-caveat"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-534-01-n19",
+      "lemma": "advicies from Misrs Norris, Southby, Yates and Weston, Inc, to their favoured client",
+      "kind": "wordplay",
+      "text": "advicies 夹 advice 与名词形式，名串搭上 Inc，像商号或代理机构。Gordon 把 Norris 连到 Morris Ernst；2010 写 Sotheby，并重复当事人一节。底本译索思比，未硬定为现实律师楼。",
+      "source_ids": [
+        "jjda-iii3b-1939-532",
+        "jjda-iii3b-compare-532",
+        "gordon-iii3b-534-caveat",
+        "woolsey-ulysses-534"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-534-01-n20",
+      "lemma": "my preprotestant caveat against the pupup publication of libel",
+      "kind": "allusion",
+      "text": "caveat 在此像预先抗辩或阻止，preprotestant 带抗议、新教和似是而非的声响。档案可证王尔德曾起诉诽谤；《尤利西斯》案意见也用 libel，但案件术语和情节不同。本句只保可能的回声。",
+      "source_ids": [
+        "jjda-iii3b-1939-532",
+        "gordon-iii3b-534-caveat",
+        "tna-wilde-libel-534",
+        "woolsey-ulysses-534"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-534-01-n21",
+      "lemma": "tixtim tipsyloon or tobtomtowley of Keisserse Lean",
+      "kind": "wordplay",
+      "text": "两串名字各折出蒂姆、汤姆；tipsy 明带醉意。Gordon 将巷名读作 Keysar’s Lane 谐声，人物与具体地望待核；正文保两个人名槽及或字。",
+      "source_ids": [
+        "jjda-iii3b-1939-532",
+        "gordon-iii3b-534-caveat"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-534-01-n22",
+      "lemma": "a bloweyed lanejoymt, waring lowbelt suit, with knockbrecky kenees and bullfist rings round him and a fallse roude axehand",
+      "kind": "wordplay",
+      "text": "bloweyed 可听 blue 和 blow，knockbrecky 听磕膝与及膝裤；axehand 可听斧头手，也可牵 accent。rings 只说在周身，不擅接拳指。2010 将括内肖像移到 534.26 之后，本段留原位。",
+      "source_ids": [
+        "jjda-iii3b-1939-532",
+        "jjda-iii3b-compare-532",
+        "gordon-iii3b-534-caveat"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-534-01-n23",
+      "lemma": "he is cunvesser to Saunter's Nocelettres and the Poe's Toffee's Directory in his pisness",
+      "kind": "wordplay",
+      "text": "cunvesser 可听 confessor，Nocelettres 同闻法语婚事与信札，Poe’s Toffee’s 近 Post Office。pisness 添 business 里的尿声。正文留拟书名和告解话头，不肯定卖书职业。",
+      "source_ids": [
+        "jjda-iii3b-1939-532",
+        "gordon-iii3b-534-caveat"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-534-01-n24",
+      "lemma": "the best begrudged man in Belgradia who doth not belease to our paviour",
+      "kind": "wordplay",
+      "text": "Belgradia 可联 Belgravia，仍保变体；belease 可能同时扯信从与租赁，paviour 贴铺路工与 saviour。形容词相互拧着，译保顶招忌与铺路救主。",
+      "source_ids": [
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-534-01-n25",
+      "lemma": "my nonesuch, that highest personage at moments holding down the throne",
+      "kind": "wordplay",
+      "text": "nonesuch 可自夸无可比拟；holding down the throne 夹占位、压住与坐镇声。整串回到受诽谤的一方，底本两层括号均在其前。",
+      "source_ids": [
+        "jjda-iii3b-1939-532",
+        "jjda-iii3b-compare-532"
       ],
       "certainty": "proposal"
     }
