@@ -22157,6 +22157,160 @@
         "gordon-iii3b-537-538-frick"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-534-01-n153",
+      "lemma": "Or to have ochtroyed to resolde or borrough",
+      "kind": "syntax",
+      "text": "Or to have 承 537.16 的否认式，断句及插话隔开后又续一项。ochtroyed 近法语 octroyer（授予权利等），Gordon 另听见旧种族标签 octoroon。borrough 近 borrow，又露 borough 拼形。",
+      "source_ids": [
+        "jjda-iii3b-1939-532",
+        "gordon-iii3b-538-07-17",
+        "cnrtl-octroyer-538"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-534-01-n154",
+      "lemma": "by exchange same super melkkaart, means help",
+      "kind": "wordplay",
+      "text": "super melkkaart 可听到 supermarket，也像奶卡。Gordon 转引 Glasheen 联想提尔神 Melqart；译作奶卡，神名层暂记于注。means help 仍像发言者给交易换个说法。",
+      "source_ids": [
+        "gordon-iii3b-538-07-17",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-534-01-n155",
+      "lemma": "best Brixton high yellow, no outings",
+      "kind": "culture",
+      "text": "这串话像拍卖叫价。high yellow 是按浅肤色给黑人分等的旧称，此处与 best 相接，译出买卖话语把人当货的语气。no outings 保字面禁限，具体指称待核。",
+      "source_ids": [
+        "gordon-iii3b-538-07-17",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-534-01-n156",
+      "lemma": "cent for cent on Auction's Bridge",
+      "kind": "wordplay",
+      "text": "cent for cent 兼分文与百分比例。Auction’s Bridge 同时带拍卖场面与 Auction Bridge 牌名。Milton C. Work 书末收当时牌规；未据此为小说句子分派牌局。",
+      "source_ids": [
+        "gordon-iii3b-538-07-17",
+        "work-auction-bridge-538"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-534-01-n157",
+      "lemma": "'Twere a honnibel crudelty wert so tentement",
+      "kind": "wordplay",
+      "text": "honnibel 拼形近 horrible，后有迦太基声形，Gordon 又听出 Hannibal。tentement 似关注或盯住，仍留假设句。",
+      "source_ids": [
+        "gordon-iii3b-538-07-17",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-534-01-n158",
+      "lemma": "their naktlives and scatab orgias",
+      "kind": "wordplay",
+      "text": "naktlives 像裸露与生命相接，scatab orgias 又令污物混进狂欢。lives 保为「命」，用蹩口连缀回应原句。",
+      "source_ids": [
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-534-01-n159",
+      "lemma": "mightyevil roohms of encient cartage",
+      "kind": "wordplay",
+      "text": "mightyevil 兼盛大与邪恶，cartage 既像运输，也近 Carthage。2010 本作 enceint Cartage，留下另一层字形。译作「迦太货」兼顾古城与转运。",
+      "source_ids": [
+        "gordon-iii3b-538-07-17",
+        "jjda-iii3b-compare-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-534-01-n160",
+      "lemma": "Utterly improperable!",
+      "kind": "wordplay",
+      "text": "improper 接一截 able，像在斥不合体统，又发不可能之声。独立感叹照录。",
+      "source_ids": [
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-534-01-n161",
+      "lemma": "old Crusos or white soul of gold",
+      "kind": "allusion",
+      "text": "Crusos 近 Crusoe，Gordon 另读葡萄牙币名 crusado；2010 本将 old 改作 alled。金魂意象可能另有礼仪出处，本轮未核原页。",
+      "source_ids": [
+        "gordon-iii3b-538-07-17",
+        "jjda-iii3b-compare-532"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-534-01-n162",
+      "lemma": "A pipple on the panis, two claps on the cansill",
+      "kind": "wordplay",
+      "text": "pipple 可作小疙瘩，panis 兼近拉丁语面包与英语 penis。claps 既可拍击，又可听到旧病名；cansill 则让窗槛入声。译文一半留身体，一半留门窗。",
+      "source_ids": [
+        "gordon-iii3b-538-07-17",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-534-01-n163",
+      "lemma": "three pock pocks cassey knocked on the postern",
+      "kind": "wordplay",
+      "text": "pock pocks 同时像敲击与疱疹。postern 指后小门；knocked 在上文拍卖口吻中也可能听作落槌。2010 本把头一个 pock 写成 pack。",
+      "source_ids": [
+        "gordon-iii3b-538-07-17",
+        "jjda-iii3b-compare-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-534-01-n164",
+      "lemma": "one testey tickey culprik's coynds ore",
+      "kind": "wordplay",
+      "text": "testey、tickey、culprik 将小钱、性器及过错声形搅在一起。coynds 近 coins，ore 可当矿石，也承接 or。2010 本将 coynds 改为 coynde。",
+      "source_ids": [
+        "gordon-iii3b-538-07-17",
+        "jjda-iii3b-compare-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-534-01-n165",
+      "lemma": "all ecus in cunziehowffse",
+      "kind": "allusion",
+      "text": "ecus 是法语旧币名 écu 的无重音拼法。苏格兰语历史词典 Cunȝiehous 条释为铸币所。2010 本给 écus 加重音。",
+      "source_ids": [
+        "cnrtl-ecu-538",
+        "dsl-cunziehous-538",
+        "jjda-iii3b-compare-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-534-01-n166",
+      "lemma": "So hemp me Cash! I meanit.",
+      "kind": "wordplay",
+      "text": "现金坐进 So help me God 的誓词，hemp 添麻绳及绞索回声，meanit 将末句挤作一词。2010 本写 hump。依 Faded Page，末句后另起段。",
+      "source_ids": [
+        "gordon-iii3b-538-07-17",
+        "jjda-iii3b-compare-532"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iii3-539-01": [
