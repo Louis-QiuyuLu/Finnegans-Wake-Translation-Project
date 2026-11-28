@@ -12976,6 +12976,278 @@
         "gordon-iii3-506-507-thom"
       ],
       "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-504-01-507-brambles",
+      "lemma": "As mad as the brambles he is. Touch him.",
+      "kind": "wordplay",
+      "text": "brambles 接上页 thornyborn。Touch him 反扣绰号 Toucher；Gordon 提向人开口借钱的口语读法，触碰与情事也仍可读。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-507-508-testimony"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-504-01-507-lawyers",
+      "lemma": "the lawyers sticking to his trewsershins",
+      "kind": "wordplay",
+      "text": "lawyers 保律师，sticking 可想债务纠缠，也可想粘物。trewsershins 把裤管与胫骨扣在一起。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-507-508-testimony"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-504-01-507-beret",
+      "lemma": "the swatmenotting on the basque of his beret",
+      "kind": "wordplay",
+      "text": "贝雷帽与 Basque 的联系隐在 basque。Gordon 读 not／knot 并比「别碰我」，可对照《约翰福音》20:17 耶稣对抹大拉马利亚说的话。译文合为帽沿结。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-507-508-testimony",
+        "usccb-john-20-didymus"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-504-01-507-glad",
+      "lemma": "if I did commit gladrolleries may the loone forgive it!",
+      "kind": "wordplay",
+      "text": "Gordon 并听 idolatries、adulteries。loone 带 lune／loon 声，可比月亮与疯人；正文用拟称，赦免对象仍是说话人所犯之事。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-507-508-testimony",
+        "jjda-iii3a-compare-474"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-504-01-507-yet",
+      "lemma": "We are not going yet.",
+      "kind": "wordplay",
+      "text": "短促插话保 not，同后轮 You’re not! 与帽沿中的 not 声相接。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-507-508-testimony"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-504-01-507-snooks",
+      "lemma": "what he done, as snooks as I am saying so!",
+      "kind": "wordplay",
+      "text": "语法与 as snooks as 带戏仿口语。中文用两次「真」代誓音；JJDA 所录 2010 移动 my dear。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-504-01-507-sprogue",
+      "lemma": "the hottest worked word of ur sprogue. You're not!",
+      "kind": "wordplay",
+      "text": "sprogue 可听 brogue「口音」。Gordon 还比 Erse 与 your not 的误听。2010 将评语移至 507.30 前并改 part 为 pert；底本仍置在此。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-507-508-testimony"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-504-01-507-odd",
+      "lemma": "Unhindered and odd times? Mere thumbshow? Lately?",
+      "kind": "wordplay",
+      "text": "开头可听成 hundred and odd，尾串三短问。Gordon 列 101、111 两种读法，本文用含混的「一百挂零回」。thumbshow 保拇指动作。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-507-508-testimony"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-504-01-507-billet",
+      "lemma": "Such my billet. Buy a barrack pass.",
+      "kind": "wordplay",
+      "text": "billet 有军人宿处义，接 barrack pass 出营许可。底本 Such 是短语，2010 改 Search，旧译「差事」失去宿处。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-507-508-testimony"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-504-01-507-horneys",
+      "lemma": "Ask the horneys. Tell the robbers.",
+      "kind": "wordplay",
+      "text": "horneys 暂可听作警员相关拟称，也留 horn 的声影。第二句用 Tell，保持「问／告诉」并排。",
+      "source_ids": [
+        "jjda-iii3a-1939-474"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-504-01-507-lower",
+      "lemma": "the picking pockets in Lower O'Connell Street?",
+      "kind": "wordplay",
+      "text": "都柏林市图书馆档案记有 Lower O’Connell Street 32 号。此处追问沿街扒窃；pockets 还要与下句 packet 连响。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "dcc-lower-oconnell-507"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-504-01-507-luding",
+      "lemma": "illuding to the Pekin packet but I am eluding from Laura Connor's treat.",
+      "kind": "wordplay",
+      "text": "alluding／illuding／eluding 换首辅音或元音；picking pockets／Pekin packet、Lower O’Connell Street／Laura Connor’s treat 两组亦互换声形。用「说／说岔／说着躲开」带出三转。",
+      "source_ids": [
+        "jjda-iii3a-1939-474"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-504-01-507-memory",
+      "lemma": "wash and brush up your memoirias a little bit",
+      "kind": "wordplay",
+      "text": "wash、brush 是清洗动作，又套法庭提示回忆之语。memoirias 带 memoir 和 memory。Gordon 认为洗话接洗衣妇声。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-507-508-testimony"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-504-01-507-pater",
+      "lemma": "the pater of the present man, an erely demented brick thrower",
+      "kind": "wordplay",
+      "text": "pater 是拉丁语「父」，erely 可听 early 与 eerie。底本 brick thrower 分写；2010 合拼。Gordon 并提前文 cemented brick 的反响。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-507-508-testimony"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-504-01-507-arc",
+      "lemma": "qua our arc of the covenant",
+      "kind": "wordplay",
+      "text": "arc 近 ark。对读《撒母耳记下》6:14–15 迎约柜与《创世记》9:12–16 以云中之弓为盟约记号。Gordon 并提二者，故译名保虹弧及约柜。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "usccb-2samuel-6-ark-507",
+        "usccb-genesis-9-bow-507",
+        "gordon-iii3-507-508-testimony"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-504-01-507-alias",
+      "lemma": "Toucher, a methodist, whose name, as others say, is not really 'Thom'",
+      "kind": "wordplay",
+      "text": "小写 methodist 可向循道宗或讲方法者读。as others say 交代消息转述，正文把真名疑问留在整段问句内。",
+      "source_ids": [
+        "jjda-iii3a-1939-474"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-504-01-507-salt",
+      "lemma": "this salt son of a century from Boaterstown, Shivering William",
+      "kind": "wordplay",
+      "text": "salt、Boaterstown 与下句 sea 交成水手语。地名库有都柏林 Booterstown；小说改 Boater，译名露出「船」。century 保百年说法，叙事未核岁数。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "logainm-booterstown-507",
+        "gordon-iii3-507-508-testimony"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-504-01-507-fork",
+      "lemma": "the sealiest old forker ever hawked crannock",
+      "kind": "wordplay",
+      "text": "sealiest 有 sea、seal、silliest 的声影；forker 带叉与粗话边音。crannock 可比 Ó Dónaill 的 crannóg，义含木器、桅顶瞭望台及湖居，故正文音译，保持所卖物不定。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "teanglann-crannog-507",
+        "gordon-iii3-507-508-testimony"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-504-01-507-dog",
+      "lemma": "at the Big Elm and the Arch after his teeth were shaken out of their suckets by the wrang dog",
+      "kind": "wordplay",
+      "text": "依 Faded Page，此句在大榆树及拱门之后接掉牙。JJDA 所录 2010 把掉牙从句前移。wrang 扭 wrong，译「歪狗」；suckets 扭 sockets。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-504-01-507-pints",
+      "lemma": "5 pints 73 of none Eryen blood in him abaft the seam level",
+      "kind": "wordplay",
+      "text": "Gordon 试读 5.73 品脱，并比 Erin／Aryan。原文把数值拆写，译作「五品脱七三」。abaft 又带船尾方位。带种族话语的拟词留在角色供词。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-507-508-testimony"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-504-01-507-clothes",
+      "lemma": "the scatterling, wearing his cowbeamer and false clothes of a brewer's grains pattern with back buckons",
+      "kind": "wordplay",
+      "text": "scatterling 指漂零者。cowbeamer 有牛与光束或横梁声；brewer’s grains 是酿酒余糟。back buckons 带背后扣物与扣错的近音，下一页仍会说纽扣。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-507-508-testimony"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-504-01-507-yule",
+      "lemma": "Yule Remember, ostensibly for that occasion only of the twelfth day Pax and Quantum wedding",
+      "kind": "wordplay",
+      "text": "Yule 与 you’ll 相碰。twelfth day 可接圣诞第十二日和下句主显节声；Pax、Quantum 暂按婚礼题名读，和平与量额还在原字。JJDA 所录 1939 合写 occasiononly，Faded Page 与 2010 此处均分写。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-507-508-testimony",
+        "jjda-iii3a-compare-474"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-504-01-507-wander",
+      "lemma": "I'm wondering. —I bet you are. Well, he was wandering, you bet",
+      "kind": "wordplay",
+      "text": "wondering 与 wandering 一换元音，从问话人心想转被问者走神；you bet 复现。正文以「琢磨／打转」转接。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-507-508-testimony",
+        "jjda-iii3a-compare-474"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-504-01-507-evoe",
+      "lemma": "hullo and evoe, they were coming down from off him.",
+      "kind": "wordplay",
+      "text": "两个呼声夹在披露中。Gordon 由下文猜 they 指衣物，尤其裤子；此处先留「那些」，等下轮才挑明。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-507-508-testimony"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iii3-509-01": [
