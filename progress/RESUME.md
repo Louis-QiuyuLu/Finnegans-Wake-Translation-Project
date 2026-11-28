@@ -457,6 +457,7 @@
 - 2026-11-28 修订 III.3 507.13–508.10，核碰触、街名近声、弧约柜与跨页供词，补24注。续核 508.11 —How culious an epiphany!，见 reports/reviews/2026-11-28-iii3-507-13-508-10.r0.md。
 - 2026-11-28 修订 III.3 508.11–36，核裤坠、三点留白、P／Q 及琴曲，补19注、修4注。分段校至末，续核 509.01 —Where do you get that wash?，见 reports/reviews/2026-11-28-iii3-508-11-36.r0.md。
 - 2026-11-28 修订 III.3 509.01–36，核看守三叠、俄声、日晕帽和触碰尾句，补22注、修3注。续核 510.01 —Booms of bombs and heavy rethudders?，见 reports/reviews/2026-11-28-iii3-509-01-36.r0.md。
+- 2026-11-28 修订 III.3 510.01–36，核雷响问答、舞会、守灵、投瓶及婚宴，补26注。续核 511.01 —I think you're widdershins there about the right reverence.，见 reports/reviews/2026-11-28-iii3-510-01-36.r0.md。
 
 ## 下次如何继续
 
