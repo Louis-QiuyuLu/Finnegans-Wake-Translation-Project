@@ -13508,31 +13508,34 @@
       "id": "fw-iii3-509-01-n04",
       "lemma": "Kerry quadrilles",
       "kind": "culture",
-      "text": "待核联想：爱尔兰西南部凯里郡乡村四对舞（quadrilles），象征四位老者围坐步调杂乱却自成阵式的滑稽动作。本轮仅核见证本文字，外部史实、词源及确切所指尚未核证。",
+      "text": "quadrille 常为四对成方阵的交际舞。《The Royal Ball-Room Guide》第47页见相关舞式说明。此处 Kerry 保凯里地名，具体地方舞谱待核。",
       "source_ids": [
-        "joyce-fp"
+        "jjda-iii3a-1939-474",
+        "loc-royal-ball-room-guide-513"
       ],
-      "certainty": "uncertain"
+      "certainty": "proposal"
     },
     {
       "id": "fw-iii3-509-01-n05",
       "lemma": "Listowel lancers",
       "kind": "culture",
-      "text": "原文将此词与Kerry quadrilles并列，描摹四老边饮边舞。本轮未核具体地方舞谱，不把lancers断言为轻骑兵舞曲。",
+      "text": "Lancers 是方阵舞名。国会图书馆藏《The Royal Ball-Room Guide》第47页专列 Lancers’ Quadrille 及五组舞步。底本将之冠以利斯托尔地名，当地版本待核。",
       "source_ids": [
-        "joyce-fp"
+        "jjda-iii3a-1939-474",
+        "loc-royal-ball-room-guide-513"
       ],
       "certainty": "proposal"
     },
     {
       "id": "fw-iii3-509-01-n06",
-      "lemma": "mastersinging",
+      "lemma": "mastersinging always with that consecutive fifth of theirs",
       "kind": "allusion",
-      "text": "待核联想：德意志名歌手（Meistersinger）歌唱传统，在此反讽四老走调刺耳、执着于连续平行五度的合唱。本轮仅核见证本文字，外部史实、词源及确切所指尚未核证。",
+      "text": "mastersinging 有行家唱腔，又像 Meistersinger。consecutive fifth 可向连续五度读，Gordon 另比爱尔兰传说第五省。保乐理数词，不凭两词定为瓦格纳作品。",
       "source_ids": [
-        "joyce-fp"
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-513-dance"
       ],
-      "certainty": "uncertain"
+      "certainty": "proposal"
     },
     {
       "id": "fw-iii3-509-01-509-wash",
@@ -14667,6 +14670,249 @@
       "source_ids": [
         "jjda-iii3a-1939-474",
         "gordon-iii3-512-513-navigators"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-509-01-513-drought",
+      "lemma": "Your time of immersion? We are still in drought of . . . ?",
+      "kind": "wordplay",
+      "text": "immersion 可指入水、受洗。drought 又临 doubt，缺水也缺答。Gordon 接前页 Sirius 声与洪水。保问内三点和未说出的宾语。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-513-dance"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-509-01-513-amnis",
+      "lemma": "Amnis Dominae, Marcus of Corrig. A laughin hunter and Purty Sue.",
+      "kind": "wordplay",
+      "text": "amnis 是河，Dominae 可读女主所有，未成完整句。后列马库斯、猎手和苏，笑与俏随拟口语保留。",
+      "source_ids": [
+        "jjda-iii3a-1939-474"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-509-01-513-jorn",
+      "lemma": "crazyheaded Jorn, the bulweh born?",
+      "kind": "wordplay",
+      "text": "Jorn 可似北欧人名。bulweh 暂向 bulwark「堡垒」读，是否具体地名待核。旧译的出生意象依 born 保留。",
+      "source_ids": [
+        "jjda-iii3a-1939-474"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-509-01-513-flute",
+      "lemma": "Fluteful as his orkan. Ex ugola lenonem.",
+      "kind": "wordplay",
+      "text": "Fluteful 叠 flute「笛」与德语 Flut「洪水」。orkan 可听 organ，又近暴风词；ugola 指向喉舌，lenonem 带拉丁语皮条客。保拟断句。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-513-dance"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-509-01-513-jambs",
+      "lemma": "Jambs, of Delphin's Bourne or (as olders lay) of Tophat?",
+      "kind": "wordplay",
+      "text": "Jambs 擦 James 与法语 jambes「腿」，译作詹腿姆斯。Gordon 视 Tophat 为舞蹈背景下可能的电影回声。国会图书馆藏舞场照片，小说所指仍待核。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-513-dance",
+        "loc-top-hat-513"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-509-01-513-knees",
+      "lemma": "Dawncing the kniejinksky choreopiscopally like an easter sun round the colander, the vice!",
+      "kind": "wordplay",
+      "text": "dawn 与 dance 叠，kniejinksky 牵膝、跳与舞者尼金斯基，choreopiscopally 混编舞和主教。Gordon 将 colander「漏筛」听向 calendar，保复活节历与绕筛。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-513-dance"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-509-01-513-taranta",
+      "lemma": "Taranta boontoday!",
+      "kind": "wordplay",
+      "text": "Gordon 并读塔兰泰拉舞和塔拉地名。boontoday 可听 boon、today，又有问候音。这里保舞名起声及今儿大吉的喊调。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-513-dance"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-509-01-513-polcat",
+      "lemma": "You should pree him prance the polcat, you whould sniff him wops around",
+      "kind": "wordplay",
+      "text": "先看跳跃，后闻绕场。polcat 带 polecat 的鼬声与气味。wops 亦可作针对意大利人的旧蔑称，正文仅留意大利舞语的「意味」。2010 换 whould sniff 为 whiff。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-513-dance"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-509-01-513-skimp",
+      "lemma": "you should hear his piedigrotts schraying as his skimpies skirp a . . .",
+      "kind": "wordplay",
+      "text": "第三步才听。Gordon 将 piedigrotts 比意大利 Piedigrotta 歌舞，并释 skimpies 为内裤。末尾 a 未完，保三点和悬空动作。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-513-dance"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-509-01-513-corumbas",
+      "lemma": "Crashedafar Corumbas! A Czardanser indeed! Dervilish glad too.",
+      "kind": "wordplay",
+      "text": "回叠 512.07 的哥伦布式喊声。Czardanser 同露 czar 与 csárdás 一类舞声。Dervilish 擦 dervish、devilish，汉译并保托钵僧和魔鬼。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-513-dance"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-509-01-513-reel",
+      "lemma": "Ortovito semi ricordo.",
+      "kind": "wordplay",
+      "text": "semi ricordo 可向「半记起」读，Ortovito 仍拟音，所指待核。译保前后两拍。",
+      "source_ids": [
+        "jjda-iii3a-1939-474"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-509-01-513-pantaglionic",
+      "lemma": "The pantaglionic affection through his blood like a bad influenza in a leap at bounding point?",
+      "kind": "wordplay",
+      "text": "Gordon 并读 affection／infection。pantaglionic 可听裤装、庞大者或潘塔格吕埃尔名声，所指待核。译作「庞大裤怪的情染」。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-513-dance"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-509-01-513-priam",
+      "lemma": "Out of Prisky Poppagenua, the palsied old priamite",
+      "kind": "wordplay",
+      "text": "Gordon 比 Propaganda 教廷称号及 primate「教长」。priamite 又露 Priam 旧王名。照拟名保颤病与老教长，人物仍存疑。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-513-dance"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-509-01-513-gaiety",
+      "lemma": "Edwin Hamilton's Christmas pantaloonade, Oropos Roxy and Pantharhea at the Gaiety",
+      "kind": "wordplay",
+      "text": "盖蒂剧院档案说明其圣诞滑稽剧传统。Rinaldi 区分真实演出背景与小说拟题，并将拟题比衔尾蛇、万物流变和罗克西影院。正文保拟题而不替换成正式剧名。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gaiety-christmas-panto-513",
+        "rinaldi-films-at-the-wake-513"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-509-01-513-heirs",
+      "lemma": "trippudiating round the aria, with his fiftytwo heirs of age!",
+      "kind": "wordplay",
+      "text": "trippudiating 把跳步拧进 tripping 一类声形。fiftytwo 修饰 heirs，of age 可指成年，并擦 years of age。译文保继承人和年岁关系。",
+      "source_ids": [
+        "jjda-iii3a-1939-474"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-509-01-513-shin",
+      "lemma": "They may reel at his likes but it's Noeh Bonum's shin do.",
+      "kind": "wordplay",
+      "text": "reel 兼舞步、摇晃，又似 rail。Gordon 听 shin do 像 shindy「闹会」。Noeh 像诺亚，Bonum 带善义；译保拟人名。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-513-dance"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-509-01-513-maideve",
+      "lemma": "Lillabil Issabil maideve, maid at?",
+      "kind": "wordplay",
+      "text": "名字双叠，maid／maideve 反复，Gordon 比伴娘。译入夏娃声，保问正忙什么。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-513-dance"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-509-01-513-trains",
+      "lemma": "Trists and thranes and trinies and traines.",
+      "kind": "wordplay",
+      "text": "四词连续以 tr 或 thr 起。可听幽会、哀曲、三联与列队／裙裾；译也让四项挨次叠声。",
+      "source_ids": [
+        "jjda-iii3a-1939-474"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-509-01-513-page",
+      "lemma": "A take back to the virgin page, darm it! —Ay, graunt ye.",
+      "kind": "wordplay",
+      "text": "take back 可指回翻或收回，virgin page 是空白页又带处女。底本 take back 两词，2010 合写。graunt ye 回以允诺。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-513-dance"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-509-01-513-quartet",
+      "lemma": "The quobus quartet were there too, if I mistake not, as a sideline but, pace the contempt of senate, well to the fore",
+      "kind": "wordplay",
+      "text": "原句把四人留在旁支又推到前面。pace 是敬语式插说，contempt of senate 换法庭藐视声。quobus 的拆音存疑，正文以阔步接舞。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-513-dance"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-509-01-513-meeting",
+      "lemma": "in an amenessy meeting, metandmorefussed to decide whereagainwhen to meet themselves, flopsome and jerksome, lubber and deliric",
+      "kind": "wordplay",
+      "text": "amenessy 可听 amnesty 与 amnesia。开会是为决定再开会；whereagainwhen 把地点、再度、时间连作一团。2010 将 amenessy 改 amnessy。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-513-dance"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-509-01-513-elephants",
+      "lemma": "Like four wise elephants inandouting under a twelvepodestalled table?",
+      "kind": "wordplay",
+      "text": "MacArthur 与 Braslasu 对校笔记 VI.B.30.068 的「十二柱」和「四象」两条，并追至弗拉马里翁《大众天文学》第6页。书中两种地球旧说并列，乔伊斯让象在桌下出入，译文保四、十二及反复。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gjs-macarthur-braslasu-vib30-513",
+        "gordon-iii3-513-dance"
       ],
       "certainty": "proposal"
     }
