@@ -21937,6 +21937,226 @@
         "jjda-iii3b-compare-532"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-534-01-n133",
+      "lemma": "Frick's Flame, Uden Sulfer",
+      "kind": "allusion",
+      "text": "Gordon 转引 Christiani，以 Frigg 之火、无硫作参照。译文留「弗里克」及「乌登·苏尔弗」的称呼口气；神名关系仍待核。",
+      "source_ids": [
+        "gordon-iii3b-537-538-frick",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-534-01-n134",
+      "lemma": "who strikest only on the marryd bokks",
+      "kind": "wordplay",
+      "text": "strikest 承上起火，也像擦火柴。marryd 与 married 相近，bokks 字形近 books，也可回听 536.19 的 bock。此处用「成婚本子」留两组声形中的直读。",
+      "source_ids": [
+        "jjda-iii3b-1939-532",
+        "gordon-iii3b-537-538-frick"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-534-01-n135",
+      "lemma": "enquick me",
+      "kind": "wordplay",
+      "text": "quick 可指活，置于无硫之焰旁又带点火意味。「点活」兼收两义。2010 本作 entquick。",
+      "source_ids": [
+        "jjda-iii3b-compare-532",
+        "gordon-iii3b-537-538-frick"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-534-01-n136",
+      "lemma": "I did cophetuise milady's maid!",
+      "kind": "allusion",
+      "text": "丁尼生《乞女》写柯菲图阿王誓立赤脚乞女为后。cophetuise 把王名用作动词，Gordon 另听见 covet。这里仍是带 if 的自问。Faded Page 将叹号落在 maid 后，JJDA 1939 转录此处作逗号。",
+      "source_ids": [
+        "tennyson-beggar-maid-537",
+        "jjda-iii3b-1939-532",
+        "jjda-iii3b-compare-532",
+        "gordon-iii3b-537-538-frick"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-534-01-n137",
+      "lemma": "In spect of her beavers",
+      "kind": "wordplay",
+      "text": "In spect 可听成 in respect，也像 inspect。beavers 露出海狸拼形，又近发言者评行为的 behaviour。Gordon 旁及女巫胡须，正文只存「海狸举止」。",
+      "source_ids": [
+        "jjda-iii3b-1939-532",
+        "gordon-iii3b-537-538-frick"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-534-01-n138",
+      "lemma": "a womanly and sacret",
+      "kind": "wordplay",
+      "text": "womanly 悬在冠词后。sacret 在 sacred 与 secret 间摆动，「又妇人又圣秘」留悬空的词性及错声。",
+      "source_ids": [
+        "jjda-iii3b-1939-532",
+        "gordon-iii3b-537-538-frick"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-534-01-n139",
+      "lemma": "Such wear a frillick for my comic strip",
+      "kind": "wordplay",
+      "text": "wear 与 were 同音，可指穿戴，也可接「这便是」。frillick 近 frolic，亦露 frill 的饰边拼形。",
+      "source_ids": [
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-534-01-n140",
+      "lemma": "Mons Meg's Monthly",
+      "kind": "allusion",
+      "text": "Mons Meg 是爱丁堡城堡所藏大炮之名。这里又像一本押头音的月刊。2010 本把刊名及出刊语括起，译文依 Faded Page 的逗号。",
+      "source_ids": [
+        "edinburgh-mons-meg-537",
+        "jjda-iii3b-compare-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-534-01-n141",
+      "lemma": "aich Fanagan's Weck",
+      "kind": "wordplay",
+      "text": "aich 近 each，Weck 同时近 week 与 Wake。月报逢每个守灵周出刊，保刊期之间的龃龉。",
+      "source_ids": [
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-534-01-n142",
+      "lemma": "bray at by clownsillies in Donkeybrook Fair",
+      "kind": "wordplay",
+      "text": "Donkeybrook 拟都柏林 Donnybrook，嵌 donkey。bray 给小丑添一口驴叫，clownsillies 把小丑和傻气挤在一起。",
+      "source_ids": [
+        "gordon-iii3b-537-538-frick",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-534-01-n143",
+      "lemma": "lackin mackin Hodder's and Cocker's erithmatic",
+      "kind": "allusion",
+      "text": "Hodder 与 Cocker 各有算术书。霍德据 Folger 所录 1667 年第四版，科克据电子书目所录第五十四版。本轮核书名；erithmatic 留错音。",
+      "source_ids": [
+        "folger-hodder-537",
+        "cocker-arithmetick-catalog-537",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-534-01-n144",
+      "lemma": "The unpurdonable preempson of all of her of yourn",
+      "kind": "wordplay",
+      "text": "句子跨页。preempson 接买卖语境可拟 pre-emption（先买），也近 presumption（妄断）。她属于谁，原句连用 of 依旧拗口。",
+      "source_ids": [
+        "jjda-iii3b-1939-532",
+        "gordon-iii3b-537-538-frick"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-534-01-n145",
+      "lemma": "Juno Moneta",
+      "kind": "allusion",
+      "text": "Moneta 是朱诺称号。牛津阿什莫林馆藏卡里西乌斯银币，正面著录朱诺·莫内塔，背面著录模具、钳、锤。此处誓词接买卖与对价。",
+      "source_ids": [
+        "ashmolean-moneta-538",
+        "gordon-iii3b-537-538-frick"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-534-01-n146",
+      "lemma": "irished Marryonn Teheresiann",
+      "kind": "wordplay",
+      "text": "irished 把爱尔兰化写成动作。玛丽翁·特蕾西亚恩依词形译，未坐实历史人物，也未将她与前述人名并作一人。",
+      "source_ids": [
+        "jjda-iii3b-1939-532",
+        "gordon-iii3b-537-538-frick"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-534-01-n147",
+      "lemma": "disposed of for her consideration",
+      "kind": "wordplay",
+      "text": "consideration 可指交易对价，也可指顾念。语境继续说转手，取对价义，保发言者借词淡化买卖的口气。",
+      "source_ids": [
+        "gordon-iii3b-537-538-frick",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-534-01-n148",
+      "lemma": "Ledwidge Salvatorious, am tradefully unintiristid",
+      "kind": "wordplay",
+      "text": "Salvatorious 可听出救世名号，tradefully 把口头声明拽回交易。unintiristid 拟 uninterested，中文以「一毫也不关心」留金钱回声。",
+      "source_ids": [
+        "gordon-iii3b-537-538-frick",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-534-01-n149",
+      "lemma": "talc slopping over her cocoa contours",
+      "kind": "wordplay",
+      "text": "白滑石粉与可可色相叠。slopping 写洒扑的动作，词句也可暗示肤色伪装；动机待核。",
+      "source_ids": [
+        "gordon-iii3b-537-538-frick"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-534-01-n150",
+      "lemma": "I hwat mick angars, am strongly of opinion why I should not be.",
+      "kind": "syntax",
+      "text": "I 出现在插语前，be 后留空。从前句可补不感兴趣或何以不该感兴趣，两种方向都保留。「不该」后不补宾项。",
+      "source_ids": [
+        "jjda-iii3b-1939-532",
+        "jjda-iii3b-compare-532",
+        "gordon-iii3b-537-538-frick"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-534-01-n151",
+      "lemma": "Inprobable! I do not credit one word",
+      "kind": "wordplay",
+      "text": "Faded Page 用 Inprobable，2010 本用 Improbable。credit 从不信又牵出信用，与前文交易相应。",
+      "source_ids": [
+        "jjda-iii3b-1939-532",
+        "jjda-iii3b-compare-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-534-01-n152",
+      "lemma": "Just feathers! Nanenities!",
+      "kind": "sound",
+      "text": "羽毛接上争辩轻薄之声。Nanenities 近 inanities，译成带口头停顿的「呐，空话」。",
+      "source_ids": [
+        "gordon-iii3b-537-538-frick"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iii3-539-01": [
