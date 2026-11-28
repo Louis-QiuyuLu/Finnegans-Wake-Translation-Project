@@ -451,6 +451,7 @@
 - 2026-11-26 修订 III.3 501.01–36，核接线、静默、幕令与篝火问答，增20注。续核 502.01 —Plenty. If you wend farranoch.，见 reports/reviews/2026-11-26-iii3-501-01-36.r0.md。
 - 2026-11-26 修订 III.3 502.01–503.02，核风雪、四次晚早及舞台音效，增19注。续核 503.03 —No here. Under the blunkets.，见 reports/reviews/2026-11-26-iii3-502-01-503-02.r0.md。
 - 2026-11-26 修订 III.3 503.03–504.02，核旧地、墓铭与树皮接缝，增15注、修4注。续核 504.03 —Now, no hiding your wren，见 reports/reviews/2026-11-26-iii3-503-03-504-02.r0.md。
+- 2026-11-28 修订 III.3 504.03–505.13，核鹪鹩问答、树上名录及围树尾唱，增23注、修1注。续核 505.14 —Is it so exaltated，见 reports/reviews/2026-11-28-iii3-504-03-505-13.r0.md。
 
 ## 下次如何继续
 

@@ -12061,9 +12061,12 @@
       "id": "fw-iii3-504-01-n02",
       "lemma": "bushle",
       "kind": "allusion",
-      "text": "待核联想：蒲式耳（bushel）与灌木丛（bush）复合，化用《新约·马太福音》“人点灯不放在斗底下”之语。本轮仅核见证本文字，外部史实、词源及确切所指尚未核证。",
+      "text": "bushle 合 bush 与 bushel。对读《马太福音》5:15 斗下之灯，此处换成鹪鹩，并接前段 cran。中文合「斗篱」，保容器和灌木声影。",
       "source_ids": [
-        "joyce-fp"
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-504-505-tree",
+        "usccb-matthew5-504"
       ],
       "certainty": "uncertain"
     },
@@ -12115,6 +12118,272 @@
       "source_ids": [
         "jjda-iii3a-1939-474",
         "jjda-iii3a-compare-474"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-504-01-504-seasons",
+      "lemma": "In Summerian sunshine? —And in Cimmerian shudders.",
+      "kind": "wordplay",
+      "text": "Summerian 近 summer 与 Sumerian，Cimmerian 带古地名与幽暗寒颤。保两问答的双声与冷热反折。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-504-01-504-hiding",
+      "lemma": "You saw it visibly from your hidingplace? —No. From my invisibly lyingplace.",
+      "kind": "wordplay",
+      "text": "visibly、hidingplace 到 invisibly、lyingplace 交错。lying 兼躺与说谎，正文保卧位与看不见，第二层留注。",
+      "source_ids": [
+        "jjda-iii3a-1939-474"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-504-01-504-stereo",
+      "lemma": "took down in stereo what took place being tunc committed?",
+      "kind": "wordplay",
+      "text": "took down 与 took place 叠回，stereo 是立体声，tunc 是拉丁语「当时」。committed 可指做下，也近罪案用语。",
+      "source_ids": [
+        "jjda-iii3a-1939-474"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-504-01-504-takenplace",
+      "lemma": "I then tuk my takenplace lying down, I thunk I told you. Solve it!",
+      "kind": "wordplay",
+      "text": "把上一句 took place 的「发生」扭成自己的占位，tuk／thunk 再换两次元音。Solve 既解谜，也接下一问的数。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-504-505-tree"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-504-01-504-arber",
+      "lemma": "ouragan of spaces. Just how grand in cardinal rounders is this preeminent giant, sir Arber?",
+      "kind": "wordplay",
+      "text": "ouragan 可听法语飓风，Gordon 又听猿人音。cardinal 兼基数与红衣主教，Arber 近 arbor 树。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-504-505-tree"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-504-01-504-conclave",
+      "lemma": "Your bard's highview, avis on valley! I would like to hear you burble to us in strict conclave, purpurando",
+      "kind": "wordplay",
+      "text": "高处鸟看谷，avis 留翼影。conclave 可指闭门会议或选教宗集会，purpurando 夹紫袍。Gordon 又听广播节目名。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-504-505-tree"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-504-01-504-interference",
+      "lemma": "italiote interfairance, what you know in petto about our sovereign beingstalk, Tonans Tomazeus. O dite!",
+      "kind": "wordplay",
+      "text": "interfairance 带串台，in petto 是私心所知，beingstalk 夹茎与至高存在。Tonans 是雷鸣称号，Tomazeus 留托马与宙斯声。译本依底本，不添 2010 所增纬度问。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-504-505-tree"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-504-01-504-andy",
+      "lemma": "Corcor Andy, Udi, Udite! Your Ominence, Your Imminence and delicted fraternitrees!",
+      "kind": "wordplay",
+      "text": "说与听互答。Gordon 读出广播杂讯中 Amos and Andy 的影，Ominence／Imminence 分留预兆和临近；fraternitrees 叠兄弟会、树。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-504-505-tree"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-504-01-504-babies",
+      "lemma": "tuodore queensmaids and Idahore shopgirls and they woody babies growing upon her",
+      "kind": "wordplay",
+      "text": "三类分列。tuodore 带 Tudor，Idahore 有 Idaho 声。woody babies 仍是木娃娃，代词用她。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-504-505-tree"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-504-01-504-flamingans",
+      "lemma": "bird flamingans sweenyswinging fuglewards on the tipmast",
+      "kind": "wordplay",
+      "text": "fugle 可听鸟，flamingans 有火与芬尼根声影。Gordon 提不死鸟，译保火芬尼鸟和梢桅，不定物种。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-504-505-tree"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-504-01-504-apples",
+      "lemma": "Orania epples playing hopptociel bommptaterre",
+      "kind": "wordplay",
+      "text": "Orania 可闻奥兰治，epples 近苹果；ciel、terre 为天、地，pomme de terre 亦从撞地声里出来。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-504-505-tree"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-504-01-504-tyburn",
+      "lemma": "Tyburn fenians snoring in his quickenbole and crossbones strewing its holy floor",
+      "kind": "wordplay",
+      "text": "Gordon 对读泰伯恩绞架的树名与 quicken boughs。保打鼾者、楸干与交叉骨，树仍在他、它之间变称。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-504-505-tree"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-504-01-504-school",
+      "lemma": "culprines of Erasmus Smith's burstall boys with their underhand leadpencils climbing to her crotch for the origin of spices",
+      "kind": "wordplay",
+      "text": "《爱尔兰传记词典》记 Erasmus Smith 资助文法学校；burstall 另近管训所 Borstal，故用管训声影。culprines、crotch 并留罪、树杈与身体，spices 又近 species。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-504-505-tree",
+        "dib-erasmus-smith-504"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-504-01-504-charlotte",
+      "lemma": "charlotte darlings with silk blue askmes chattering in dissent to them",
+      "kind": "wordplay",
+      "text": "askmes 可读招呼，也可随 Gordon 听蓝眼勾问。保夏洛特与反调，丝带未见于底本。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-504-505-tree"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-504-01-504-factions",
+      "lemma": "gibbonses and gobbenses, guelfing and ghiberring proferring praydews to their anatolies and blighting findblasts on their catastripes",
+      "kind": "wordplay",
+      "text": "归尔甫与吉伯林派名动词化。praydews 叠祷与露，anatolies 指东曙；catastripes 驳灾难和条纹鞭痕。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-504-505-tree"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-504-01-504-pensioners",
+      "lemma": "the killmaimthem pensioners chucking overthrown milestones up to her to fall her cranberries and her pommes annettes",
+      "kind": "wordplay",
+      "text": "Kilmainham 皇家医院曾安置退伍者，killmaimthem 又可听杀伤。保里程石、cran 的树声及安妮小苹果。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-504-505-tree",
+        "opw-kilmainham-504"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-504-01-504-eggs",
+      "lemma": "cock robins muchmore hatching most out of his missado eggdrazzles for him",
+      "kind": "wordplay",
+      "text": "雄知更鸟照留，muchmore／most 递增。eggdrazzles 可听蛋与 Yggdrasil；前页世界树读法可参 Brick。missado 暂听缺弥撒。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-504-505-tree",
+        "gjs-brick-503"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-504-01-504-pinning",
+      "lemma": "the sun and moon pegging honeysuckle and white heather down and timtits tapping resin there and tomahawks watching tar elsewhere",
+      "kind": "wordplay",
+      "text": "跨页合 white heather，保两种花。timtits、tomahawks 成对，后者兼斧与鹰，树脂、焦油各归一处。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-504-505-tree"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-504-01-504-roots",
+      "lemma": "hollow mid ivy, for to claw and rub, hermits of the desert barking their infernal shins over her triliteral roots",
+      "kind": "wordplay",
+      "text": "常春藤中空，抓与蹭分写。barking 可听树皮、擦破与吠；triliteral 保三字根，不指定语族。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-504-505-tree"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-504-01-504-plenty",
+      "lemma": "his acorns and pinecorns shooting wide all sides out of him, plantitude outsends of plenty to thousands",
+      "kind": "wordplay",
+      "text": "两种果、四面迸射与成千留序。plantitude 夹 plant、plenitude。2010 pinecones 且增 on，底本保 pinecorns。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "jjda-iii3a-compare-474",
+        "gordon-iii3-504-505-tree"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-504-01-504-gown",
+      "lemma": "snakedst-tu-naughsy whimmering woman't seeleib such a fashionaping sathinous dress out of that exquisitive creation",
+      "kind": "wordplay",
+      "text": "夹蛇、裸、淘气，套着问句声。fashionaping 是仿式，sathinous 可听撒旦及缎，exquisitive 叠好奇与精巧。Gordon 对读伊甸及叶衣。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-504-505-tree"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-504-01-504-leaves",
+      "lemma": "her leaves, my darling dearest, sinsinsinning since the night of time",
+      "kind": "wordplay",
+      "text": "sins 与 since、树叶窸窣连读。时间由惯说的黎明改成暗夜，亲昵称呼插在其间。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-504-505-tree"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-504-01-504-branches",
+      "lemma": "their branches meeting and shaking twisty hands all over again in their new world through the germination of its gemination from Ond's outset till Odd's end. And encircle him circuly. Evovae!",
+      "kind": "wordplay",
+      "text": "枝手扭握，germination／gemination 叠发芽及成双。保两个拟名的始末互照、再围成圈及尾唱 Evovae。中世纪圣咏用 Euouae 或异拼标记 seculorum amen 的元音与收束调式，正文保字母。",
+      "source_ids": [
+        "jjda-iii3a-1939-474",
+        "gordon-iii3-504-505-tree",
+        "uw-chant-euouae-505",
+        "simssa-differentiae-505"
       ],
       "certainty": "proposal"
     }
