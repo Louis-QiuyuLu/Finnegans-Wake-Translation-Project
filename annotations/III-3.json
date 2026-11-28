@@ -21734,6 +21734,209 @@
         "gordon-iii3b-536-537-prayer"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-534-01-n114",
+      "lemma": "A man should stump up",
+      "kind": "structure",
+      "text": "stump up 指掏钱。前面还说要找记事法官抗议，这里已肯认账。",
+      "source_ids": [
+        "gordon-iii3b-537-trade"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-534-01-n115",
+      "lemma": "trade price for my glueglue gluecose, peebles",
+      "kind": "wordplay",
+      "text": "glue 与 glucose 叠口，黏胶攀上葡萄糖。peebles 既近 people，又像 pebbles，逗号隔开，译作呼语「诸位石民」。",
+      "source_ids": [
+        "jjda-iii3b-1939-532",
+        "gordon-iii3b-537-trade"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-534-01-n116",
+      "lemma": "legal eric for infelicitous conduict",
+      "kind": "culture",
+      "text": "爱尔兰旧法的 eric 可指杀伤赔偿。此处发言者淡说举止不妥，却要付法定 eric。引 P. W. Joyce 旧法述略，未读本条对应原法。",
+      "source_ids": [
+        "gordon-iii3b-537-trade",
+        "pwjoyce-eric-537"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-534-01-n117",
+      "lemma": "here incloths placefined my pocketanchoredcheck",
+      "kind": "wordplay",
+      "text": "incloths 近信函的 enclose，又塞入 cloth。placefined 挟罚款，支票还在口袋抛锚。Gordon 也从 check 听出格纹手巾。",
+      "source_ids": [
+        "gordon-iii3b-537-trade"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-534-01-n118",
+      "lemma": "discontinue entyrely all practices",
+      "kind": "wordplay",
+      "text": "entyrely 露出 tyre，先说全盘停掉，几行后便来火车旅客。译文添「收轮」补轮音。",
+      "source_ids": [
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-534-01-n119",
+      "lemma": "I deny wholeswiping in toto at my own request in all stoytness",
+      "kind": "syntax",
+      "text": "先立叠加否认，随后用两项不定式牵交易与贱卖。in toto 与 wholeswiping 都带扫清一切的声势。stoytness 读法待核。2010 本省 wholeswiping。",
+      "source_ids": [
+        "jjda-iii3b-1939-532",
+        "jjda-iii3b-compare-532"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-534-01-n120",
+      "lemma": "confermentated and confoederated and agreed",
+      "kind": "wordplay",
+      "text": "confer、ferment 与联伙相绊，动词三重相接，像辩词层层补足。",
+      "source_ids": [
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-534-01-n121",
+      "lemma": "waders for the trainsfolk",
+      "kind": "wordplay",
+      "text": "waders 可指涉水长靴，也可指涉水鸟。此处跟搭火车的人并列，正文取靴义。",
+      "source_ids": [
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-534-01-n122",
+      "lemma": "Mr Billups, pulleter, my quarterbrother",
+      "kind": "wordplay",
+      "text": "pulleter 带 pullet（小母鸡）词形。quarterbrother 将亲属切作四分，与后面四分份额呼应。Gordon 另提种族分类旧称的联想，身份仍待核。",
+      "source_ids": [
+        "gordon-iii3b-537-trade",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-534-01-n123",
+      "lemma": "doing my locum for me on a grubstake",
+      "kind": "culture",
+      "text": "locum 指暂替职务的人。grubstake 带供口粮、出本钱的意思；具体交易方式未定。",
+      "source_ids": [
+        "gordon-iii3b-537-trade",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-534-01-n124",
+      "lemma": "cleped constoutuent",
+      "kind": "wordplay",
+      "text": "cleped 是旧式称呼动词。constoutuent 近 constituent，却紧接替班职务。Gordon 读作代理。",
+      "source_ids": [
+        "gordon-iii3b-537-trade"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-534-01-n125",
+      "lemma": "at goodbuy cootcoops byusucapiture",
+      "kind": "allusion",
+      "text": "goodbuy 既像买得便宜，也像道别。byusucapiture 拟 usucapion。查士丁尼《法学阶梯》2.6 列时效取得的条件及排除对象，可供辨认术语。2010 本重分 cootcoop by usucapiture。",
+      "source_ids": [
+        "gordon-iii3b-537-trade",
+        "jjda-iii3b-compare-532",
+        "justinian-usucapion-537"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-534-01-n126",
+      "lemma": "a mouthless niggeress, Blanchette Brewster",
+      "kind": "translation",
+      "text": "发言者用蔑称，再把女子分份计价。中译用「黑婆」留轻蔑口吻；Blanchette 的白色联想靠注释补足。",
+      "source_ids": [
+        "gordon-iii3b-537-trade",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-534-01-n127",
+      "lemma": "Cherna Djamja, Blawlawnd-viaBrigstow",
+      "kind": "culture",
+      "text": "依章稿定位词目。见证在 via 后行末还有连字符，JJDA 1939 转录作 Blawlawnd-via-Brigstow。本次存异于注，地名确指待核。",
+      "source_ids": [
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-534-01-n128",
+      "lemma": "to illsell my fourth part in her",
+      "kind": "syntax",
+      "text": "or 另引贱卖她身上四分之一的份额，仍归前文 deny 管辖。旧稿让交易与引经挤成一句。",
+      "source_ids": [
+        "jjda-iii3b-1939-532",
+        "gordon-iii3b-537-trade"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-534-01-n129",
+      "lemma": "Deuterogamy as in several places of Scripture",
+      "kind": "allusion",
+      "text": "deuterogamy 指再婚，拼形又近 Deuteronomy（《申命记》）。21.15–17 谈有两妻时的长子继承，24.1–4 谈离婚后再嫁的具体情形。小说让辩者挪用经文为买卖张目。",
+      "source_ids": [
+        "gordon-iii3b-537-trade",
+        "usccb-deuteronomy-21-537",
+        "usccb-deuteronomy-24-537"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-534-01-n130",
+      "lemma": "excluded books (they should quite rightly verbanned be)",
+      "kind": "wordplay",
+      "text": "excluded books 可想作未入经的书。verbanned 把说话与查禁拴在一起，故作「说禁掉」。",
+      "source_ids": [
+        "gordon-iii3b-537-trade"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-534-01-n131",
+      "lemma": "eggseggs excessively haroween to my feelimbs",
+      "kind": "wordplay",
+      "text": "eggseggs 打结后又说 excessively。feelimbs 让感受长出手脚，haroween 近 harrowing，2010 本写 harroween。",
+      "source_ids": [
+        "gordon-iii3b-537-trade",
+        "jjda-iii3b-compare-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-534-01-n132",
+      "lemma": "two punt scotch, one pollard and a crockard or three pipples on the bitch",
+      "kind": "wordplay",
+      "text": "币名一路滑到身体。pollard 近 dollar，crockard 带币名腔，正文保两拟称。Gordon 把 pipples 听作 nipples，联系女巫标记；译存乳头和疙瘩两层。2010 本用 twa 和 crocard。",
+      "source_ids": [
+        "gordon-iii3b-537-trade",
+        "jjda-iii3b-compare-532"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iii3-539-01": [
