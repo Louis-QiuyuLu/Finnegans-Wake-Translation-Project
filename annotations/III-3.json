@@ -27016,6 +27016,190 @@
         "jjda-iii3b-1939-532"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-549-01-n19",
+      "lemma": "in Wastewindy tarred strate",
+      "kind": "wordplay",
+      "text": "Wastewindy 可听西风及荒耗，tarred 是涂沥青。Gordon 转述麦克休的纽约西二十三街读法，正文保风和街道，未把拟名还原为门牌。2010 本大写 Tarred Strate。",
+      "source_ids": [
+        "gordon-iii3b-549-electric-estuary",
+        "jjda-iii3b-compare-532",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-549-01-n20",
+      "lemma": "Elgin's marble halles",
+      "kind": "allusion",
+      "text": "大理石厅可听埃尔金从雅典运走并由英国议会买下的雕塑。馆方资料可核 1816 年购入。halles 也留大厅和演出厅声，所指建筑未定。",
+      "source_ids": [
+        "bm-elgin-549",
+        "gordon-iii3b-549-electric-estuary",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-549-01-n21",
+      "lemma": "lamping limp from black to block",
+      "kind": "sound",
+      "text": "灯、跛步、黑、街区组近音。译用断续亮起，保黑与街区的递变。",
+      "source_ids": [
+        "jjda-iii3b-1939-532",
+        "gordon-iii3b-549-electric-estuary"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-549-01-n22",
+      "lemma": "through all Livania's volted ampire, from anodes to cathodes",
+      "kind": "wordplay",
+      "text": "volt、ampere 和 empire 叠进电照帝国，复接阳极、阴极。Livania 可听前段利夫兰、利菲和莉薇娅，正文仍作拟名。",
+      "source_ids": [
+        "gordon-iii3b-549-electric-estuary",
+        "jjda-iii3b-1939-532",
+        "latvia-history-livland-548"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-549-01-n23",
+      "lemma": "the topazolites of Mourne, Wykinloeflare",
+      "kind": "wordplay",
+      "text": "宝石色与灯光相叠，黄晶接莫恩，焰接维克洛。爱尔兰航标机构可核 Wicklow Head 灯塔。Gordon 提北欧拟形，不据此断定古词源。",
+      "source_ids": [
+        "irishlights-wicklow-549",
+        "gordon-iii3b-549-electric-estuary",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-549-01-n24",
+      "lemma": "Arklow's sapphire siomen's lure",
+      "kind": "wordplay",
+      "text": "Gordon 听 seaman、semen 和 Siemens。爱尔兰电力档案可核西门子参与香农水电及发施工报告，无法据此推出它建了本句所涉灯塔。译取水手与西门两层，精液回声入注。",
+      "source_ids": [
+        "esb-siemens-shannon-549",
+        "wicklow-arklow-harbour",
+        "gordon-iii3b-549-electric-estuary"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-549-01-n25",
+      "lemma": "Wexterford's hook and crook lights",
+      "kind": "culture",
+      "text": "韦克斯福德的 Hook Head 灯塔有航标机构资料。Gordon 也提出 Crookhaven，词组还近不择手段的习语。译保钩、弯，不把两个灯塔定成这一段实际航线。",
+      "source_ids": [
+        "irishlights-hook-549",
+        "gordon-iii3b-549-electric-estuary",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-549-01-n26",
+      "lemma": "the polders of Hy Kinsella",
+      "kind": "culture",
+      "text": "polder 是围垦地。Hy Kinsella 有爱尔兰地域名声形，正文拟音，未把整片围垦地落在同一地点。",
+      "source_ids": [
+        "jjda-iii3b-1939-532",
+        "gordon-iii3b-549-electric-estuary"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-549-01-n27",
+      "lemma": "avenyue ceen my peurls ahumming, the crown to my estuarine munipicence?",
+      "kind": "allusion",
+      "text": "大道、曾见的问声、嗡响珠灯相接。乔伊斯〈两位浪荡子〉开头也把高杆街灯比作亮珠，街上人群声接在后面。munipicence 近城市夸饰与慷慨，正文选河口城堂皇，未认作实物王冠。",
+      "source_ids": [
+        "joyce-two-gallants-549",
+        "gordon-iii3b-549-electric-estuary",
+        "jjda-iii3b-compare-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-549-01-n28",
+      "lemma": "three firths of the sea I swept with draughtness",
+      "kind": "wordplay",
+      "text": "三海湾写扫荡，draught 兼吃水、生啤，也可能带牵引或抽取。Gordon 以本句与下句桶装／瓶装对读。原句未写渔网，译保吃水与生啤。",
+      "source_ids": [
+        "gordon-iii3b-549-electric-estuary",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-549-01-n29",
+      "lemma": "all ennempties I bottled em up in bellomport",
+      "kind": "wordplay",
+      "text": "敌声与空瓶挤在 ennempties；bottled up 兼装瓶和封锁在港。bellomport 译拟音，可能有战争、美好与港口互响。",
+      "source_ids": [
+        "gordon-iii3b-549-electric-estuary",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-549-01-n30",
+      "lemma": "when I stabmarooned jack and maturin I was a bad boy's bogey",
+      "kind": "wordplay",
+      "text": "marooned 是弃置，stab 像刀刺，Sandulescu 经邻词检索另提示德语 Stab。译试合刀与放逐；jack、maturin 所指仍未核，不把名字锁到特定著作。",
+      "source_ids": [
+        "sandulescu-german-549",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-549-01-n31",
+      "lemma": "when I went on to sankt piotersbarq that they gave my devil his dues",
+      "kind": "wordplay",
+      "text": "圣彼得堡地名可听见，barq 又像船，译合成「圣彼得船堡」。后句倒用给魔鬼应得之份的成语。they 的身份照存空泛。",
+      "source_ids": [
+        "sandulescu-german-549",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-549-01-n32",
+      "lemma": "what is seizer can hack in the old wold a sawyer may hew in the green",
+      "kind": "wordplay",
+      "text": "seizer 近 Caesar，sawyer 既锯木也可唤汤姆之姓。hack、hew 对举。old wold 留老原野，green 同时见青绿新林。Gordon 提旧世界、新世界读法。",
+      "source_ids": [
+        "gordon-iii3b-549-electric-estuary",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-549-01-n33",
+      "lemma": "on the island of Breasil the wildth of me perished",
+      "kind": "culture",
+      "text": "美国国会图书馆地图藏品介绍列 Breasal 等写法，传说岛见于爱尔兰近海旧图。正文译布雷西尔，保其与巴西声形交叠，未把地点定为南美。",
+      "source_ids": [
+        "loc-hy-brasil-549",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-549-01-n34",
+      "lemma": "I took my plowshure sadly, feeling pity for me sored",
+      "kind": "allusion",
+      "text": "plowshure 近 plowshare，sored 可听 sore，也挨剑声。《以赛亚书》2.4 打剑为犁可对读。正文让放下野劲、拿犁与自伤同现；不增说他已把自己的剑锻成犁。",
+      "source_ids": [
+        "usccb-isaiah-2-549",
+        "gordon-iii3b-549-electric-estuary",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
     }
   ]
 }
