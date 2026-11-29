@@ -27200,6 +27200,188 @@
         "jjda-iii3b-1939-532"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-549-01-n35",
+      "lemma": "where bold O'Connee weds on Alta Mahar, the tawny sprawling beside that silver burn",
+      "kind": "syntax",
+      "text": "姓名与地名先拟音。weds 只明写成婚，并无直接宾语可以把 Alta Mahar 定为新娘。burn 是溪，tawny 所指未明，正文暂让色泽沿溪伸展。",
+      "source_ids": [
+        "jjda-iii3b-1939-532",
+        "gordon-iii3b-549-550-pageants"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-549-01-n36",
+      "lemma": "I sate me and settled with the little crither of my hearth",
+      "kind": "allusion",
+      "text": "说话者从先前扬帆、扫海转入坐定、定居。crither 可听小活物与蟋蟀，可对读狄更斯《炉边蟋蟀》开头的壶与蟋蟀，未认作同一人物。",
+      "source_ids": [
+        "dickens-cricket-549",
+        "gordon-iii3b-549-550-pageants",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-549-01-n37",
+      "lemma": "her intellects I charmed with I calle them utile thoughts",
+      "kind": "syntax",
+      "text": "I calle them 像临时插说，utile 近有用。夸口者先让她着迷，继由自己为这些念头定名。正文不替他说成劝学箴言。",
+      "source_ids": [
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-549-01-n38",
+      "lemma": "her turlyhyde I plumped with potatums for amiens pease in plenty",
+      "kind": "wordplay",
+      "text": "躯体、皮、土豆与鼓胀连出。Amiens 与 peace 同响，pease 仍见豌豆，正文保亚眠、豌豆、太平。条约或身体所指仍待证。",
+      "source_ids": [
+        "gordon-iii3b-549-550-pageants",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-549-01-n39",
+      "lemma": "my biblous beadells shewed her triumphs of craftygild pageantries",
+      "kind": "wordplay",
+      "text": "bibulous 带嗜饮，beadells 近执事，craftygild 像手艺行会也露镀金。由家中转到展示队列，中文保看客与执事。",
+      "source_ids": [
+        "gordon-iii3b-549-550-pageants",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-549-01-n40",
+      "lemma": "loftust Adam, duffed our cousterclother, Conn and Owel with cortoppled baskib",
+      "kind": "sound",
+      "text": "底本 Adam 后有逗号。Gordon 对听 duffed 与 dubbed；中文暂从穿戴一层。Conn、Owel 与歪篮保拟声，人物、物件关系仍存疑。",
+      "source_ids": [
+        "gordon-iii3b-549-550-pageants",
+        "jjda-iii3b-compare-532",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-549-01-n41",
+      "lemma": "Sire Noeh Guinnass, exposant of his bargeness",
+      "kind": "allusion",
+      "text": "《创世记》9.20–23 有诺亚饮醉露体，爱尔兰国图著录利菲河吉尼斯驳船。Gordon 并听 barge、大屁股和展示，译让驳船与露臀叠合。",
+      "source_ids": [
+        "nli-guinness-barge-549",
+        "usccb-genesis-9-549",
+        "gordon-iii3b-549-550-pageants"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-549-01-n42",
+      "lemma": "Lord Joe Starr to hump the body of the camell",
+      "kind": "wordplay",
+      "text": "camell 先读骆驼，hump 同时是隆起与驼峰。句中人名照译，尚未查明原型。",
+      "source_ids": [
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-549-01-n43",
+      "lemma": "I screwed the Emperor down with ninepins gaelic with sixpennyhapennies for his hanger on",
+      "kind": "allusion",
+      "text": "跨页的 sixpenny-／hapennies 按章稿合词。Gordon 联系拿破仑墓，军博资料可核墓地，但螺钉属小说动作。九、六组合可回听 1769，解释存疑；中文保游戏、钱和跟班。",
+      "source_ids": [
+        "musee-armee-dome-549",
+        "gordon-iii3b-549-550-pageants",
+        "joyce-fp",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-549-01-n44",
+      "lemma": "my worthies were bissed and trissed from Joshua to Godfrey",
+      "kind": "allusion",
+      "text": "大都会馆藏说明列约书亚与布永的戈弗雷在九杰之中。莎士比亚《爱的徒劳》5.1 亦排演九杰。bissed、trissed 由二、三转再来声，译文把掌声还给观众。",
+      "source_ids": [
+        "met-nine-heroes-550",
+        "folger-loves-labors-lost-550",
+        "gordon-iii3b-549-550-pageants"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-549-01-n45",
+      "lemma": "my processus prophetarum they would have plauded to perpetuation",
+      "kind": "allusion",
+      "text": "先知列队可与中世纪 Ordo Prophetarum 礼仪戏对读，Laon 263 有一个实例。原文没定哪一部脚本。would have 留假设，和前句已有喝彩相别。",
+      "source_ids": [
+        "laon-ordo-prophetarum-550",
+        "gordon-iii3b-549-550-pageants",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-549-01-n46",
+      "lemma": "Moral: book to besure, see press.",
+      "kind": "wordplay",
+      "text": "Moral 像戏末寓意，又忽接订座和报知。book 亦可听成书，正文暂随演出语境取订座，保末尾报章指示。",
+      "source_ids": [
+        "gordon-iii3b-549-550-pageants",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-549-01-n47",
+      "lemma": "—He's not all buum and bully.",
+      "kind": "sound",
+      "text": "buum 有轰声和夸口，bully 近逞强。先否定全然如此，译用「也有几分」，留下反驳口气。",
+      "source_ids": [
+        "jjda-iii3b-1939-532",
+        "jjda-iii3b-compare-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-549-01-n48",
+      "lemma": "—But his members handly food him.",
+      "kind": "wordplay",
+      "text": "members 可作肢体，也可指团体成员。handly 与 food 把手和喂食接进来，中文保肢体义及 his／him 的同一性。",
+      "source_ids": [
+        "jjda-iii3b-1939-532",
+        "jjda-iii3b-compare-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-549-01-n49",
+      "lemma": "—Steving's grain for's greet collegtium.",
+      "kind": "wordplay",
+      "text": "粮、献纳、集祷与学院音并在，Gordon 提祷文 Collect 及斯蒂芬绿地。译暂从礼文，未补受粮者的身份。",
+      "source_ids": [
+        "gordon-iii3b-549-550-pageants",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-549-01-n50",
+      "lemma": "—The S. S. Paudraic's in the harbour.",
+      "kind": "culture",
+      "text": "S. S. 作蒸汽船前缀，港内为状态。Gordon 另联帕德里克·科勒姆，正文保船名，未坐实同人。四句插话各自成段。",
+      "source_ids": [
+        "gordon-iii3b-549-550-pageants",
+        "joyce-fp",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
     }
   ]
 }
