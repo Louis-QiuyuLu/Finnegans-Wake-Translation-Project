@@ -27710,6 +27710,168 @@
         "gordon-iii3b-550-551-saloons"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-549-01-n79",
+      "lemma": "in our windtor palast",
+      "kind": "allusion",
+      "text": "Gordon 对听 Windsor 与 Winter Palace。英国王室藏品机构及圣彼得堡旅游文化资料分别核两座建筑，正文作「温冬宫」，保存两名相叠。",
+      "source_ids": [
+        "rct-windsor-551",
+        "spb-winter-palace-551",
+        "gordon-iii3b-551-palace"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-549-01-n80",
+      "lemma": "it vampared for elenders, we lubded Sur Gudd for the sleep and the ghoasts",
+      "kind": "wordplay",
+      "text": "vampared 有吸血鬼声，elenders 可听德语流离与凄惨字样，2010 栏作 elenden 并改 for、Sur。译留空主语和睡／鬼，未坐实异客正受害还是受招待。",
+      "source_ids": [
+        "jjda-iii3b-compare-532",
+        "gordon-iii3b-551-palace",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-549-01-n81",
+      "lemma": "she chauffed her fuesies at my Wigan's jewels",
+      "kind": "wordplay",
+      "text": "chauffed 取取暖，fuesies 像脚，也挂燃料声。威根档案可核煤业背景，宝石可读煤粒，故保宝石之名，让发热带出煤读。2010 本 fuesies 改 feusies。",
+      "source_ids": [
+        "wigan-archive-coal-551",
+        "gordon-iii3b-551-palace",
+        "jjda-iii3b-compare-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-549-01-n82",
+      "lemma": "she skalded her mermeries on my Snorryson's Sagos",
+      "kind": "allusion",
+      "text": "skalded 可听烫煮和北欧吟游诗人。国会图书馆著录《挪威诸王列传》的一段归于斯诺里·斯图鲁松。正文取烫回忆、拟姓和萨迦，未指认一则。",
+      "source_ids": [
+        "loc-snorri-551",
+        "heimskringla-rolf-ganger",
+        "gordon-iii3b-551-palace"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-549-01-n83",
+      "lemma": "in paycook's thronsaale she domineered",
+      "kind": "wordplay",
+      "text": "paycook 近 peacock，并可听付账与厨役；thronsaale 像王座厅。中文先取孔雀和御座，保夸张掌权。2010 栏在 domineered 后标冒号，底本连续下读。",
+      "source_ids": [
+        "jjda-iii3b-compare-532",
+        "gordon-iii3b-551-palace",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-549-01-n84",
+      "lemma": "lecking icies off the dormer panes all admired her in camises",
+      "kind": "syntax",
+      "text": "Gordon 将舔冰者连到 all，亦可顺读前句 she。正文暂让旁人舔冰，保睡窗和内衫；in camises 又有衣装／镜头之回声。",
+      "source_ids": [
+        "gordon-iii3b-551-palace",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-549-01-n85",
+      "lemma": "on Rideau Row Duanna dwells, you merk well what you see",
+      "kind": "allusion",
+      "text": "Rideau 帷幕也近骑乘音。Gordon 联海德公园马道及偷见狄安娜，皇家公园和大都会馆藏可核相应地名与故事。本稿用「帘骑街」，保杜安娜拟名及瞧仔细的语气。",
+      "source_ids": [
+        "royalparks-rotten-row-551",
+        "met-diana-actaeon-551",
+        "gordon-iii3b-551-palace"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-549-01-n86",
+      "lemma": "let wellth were I our pantocreator would theirs be tights for the gods",
+      "kind": "wordplay",
+      "text": "wellth 叠富与好，pantocreator 有全能造主和百戏声，tights 同为衣物与戏服。译保假设及其后神穿紧身裤的落差。",
+      "source_ids": [
+        "gordon-iii3b-551-palace",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-549-01-n87",
+      "lemma": "in littleritt reddinghats and cindery yellows and tinsel and glitter and bibs under hoods",
+      "kind": "sound",
+      "text": "小红帽、灰烬黄、金箔、闪光、围嘴分项列出，保帽兜下的位置。littleritt 模仿复沓，中文小小红红补偿响度。",
+      "source_ids": [
+        "jjda-iii3b-1939-532",
+        "gordon-iii3b-551-palace"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-549-01-n88",
+      "lemma": "I made nusance of many well pressed champdamors and peddled freely in the scrub",
+      "kind": "wordplay",
+      "text": "nusance 可听 nuisance 及 use。pressed、champdamors 近熨衣、田野和情郎。peddled 又能听走路、兜卖及撒尿。2010 本删去这段动作，正文依见证保。",
+      "source_ids": [
+        "jjda-iii3b-compare-532",
+        "gordon-iii3b-551-palace",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-549-01-n89",
+      "lemma": "I foredreamed for thee and more than fullmaked: I prevened for thee",
+      "kind": "structure",
+      "text": "两个 for thee 保第二人称，中间以先梦和多做相接，prevened 又带提早。2010 本改两处 thee 为 her，底本保直接呼语。",
+      "source_ids": [
+        "jjda-iii3b-compare-532",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-549-01-n90",
+      "lemma": "the haunts that joybelled frail lighta-leaves for sturdy traemen",
+      "kind": "sound",
+      "text": "喜钟、轻叶、壮树互挤，lighta-leaves 也可听轻浮情爱，traemen 又有 tree 与男人。中文先呈枝叶比喻，未把场景认死为园中具体一案。",
+      "source_ids": [
+        "gordon-iii3b-551-palace",
+        "jjda-iii3b-compare-532",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-549-01-n91",
+      "lemma": "pelves ad hombres sumus",
+      "kind": "wordplay",
+      "text": "pelves、ad、sumus 近拉丁词形，hombres 属西班牙语。中文按趋向读作「朝着男人的骨盆」，未将混语整成规范拉丁句。",
+      "source_ids": [
+        "jjda-iii3b-compare-532",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-549-01-n92",
+      "lemma": "the shiftless prostitute; let me be your fodder; and to rodies and prater brothers; Chau, Camerade!",
+      "kind": "wordplay",
+      "text": "shiftless 可读无着落，也近没有衬衣，接前衣物列。prater 近闲谈、祈祷。译保两个受话对象和饲料、问候的转声，未把 rodies 定作姓名。",
+      "source_ids": [
+        "jjda-iii3b-1939-532",
+        "gordon-iii3b-551-palace"
+      ],
+      "certainty": "proposal"
     }
   ]
 }

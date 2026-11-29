@@ -520,6 +520,7 @@
 - 2026-11-29 修订 III.3 549.27 行末–550.07，核归家、行会游行和四句插话，补16注。续核 550.08 —And after these things，见 reports/reviews/2026-11-29-iii3-549-27-550-07.r0.md。
 - 2026-11-29 修订 III.3 550.08–550.22 行中，核节期食物及盥洗清单，补15注。续核 550.22 行中 and, my shopsoiled doveling，见 reports/reviews/2026-11-29-iii3-550-08-22.r0.md。
 - 2026-11-29 修订 III.3 550.22 行中–551.01 行中，核沙龙、宾客与舞步，补13注。续核 551.01 行中 in our windtor palast，见 reports/reviews/2026-11-29-iii3-550-22-551-01.r0.md。
+- 2026-11-29 修订 III.3 551.01 行中–551.16 行中，核温冬宫、炉火与呼语，补14注。续核 551.16 行中 evangel of good tidings，见 reports/reviews/2026-11-29-iii3-551-01-16.r0.md。
 
 ## 下次如何继续
 
