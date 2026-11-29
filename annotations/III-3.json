@@ -22575,21 +22575,22 @@
       "id": "fw-iii3-539-01-n05",
       "lemma": "Roe's distillery",
       "kind": "culture",
-      "text": "待核联想：乔治·罗氏蒸馏酿酒厂（George Roe & Co Distillery），都柏林托马斯街著名的威士忌酒厂，曾为欧洲最大蒸馏工场。本轮仅核见证本文字，外部史实、词源及确切所指尚未核证。",
+      "text": "名录核托马斯街罗氏蒸馏厂。Gordon 对读 get on like a house on fire，「过得火旺」兼顺遂与着火。未核厂内火灾。",
       "source_ids": [
-        "joyce-fp"
+        "niah-roe-distillery-543",
+        "gordon-iii3b-543-544-tenements"
       ],
-      "certainty": "uncertain"
+      "certainty": "proposal"
     },
     {
       "id": "fw-iii3-539-01-n06",
       "lemma": "correspondence courses",
       "kind": "culture",
-      "text": "待核联想：函授培训课程，十九至二十世纪初爱尔兰城市平民自修提升身份的典型文化路径。本轮仅核见证本文字，外部史实、词源及确切所指尚未核证。",
+      "text": "指函授课程。其后跟撂工与接见，用名册的栏目口气逐项点数。",
       "source_ids": [
-        "joyce-fp"
+        "jjda-iii3b-1939-532"
       ],
-      "certainty": "uncertain"
+      "certainty": "proposal"
     },
     {
       "id": "fw-iii3-539-01-n07",
@@ -24692,6 +24693,68 @@
         "jjda-iii3b-compare-532"
       ],
       "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-539-01-n198",
+      "lemma": "eldest son will not serve but peruses Big-man-upin-the-Sky scraps",
+      "kind": "wordplay",
+      "text": "serve 可指服役，也可指侍奉。大人物之上浮天，scraps 留为零页。章稿在行末接合 up- 与 in，不重添连字符；2010 本以 Big-Man 标出大写。",
+      "source_ids": [
+        "jjda-iii3b-compare-532",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-539-01-n199",
+      "lemma": "anoopanadoon lacking backway, quasi respectable",
+      "kind": "wordplay",
+      "text": "拟词近 an up-and-a-down，可听上下，也像住宅口语；紧接无后路。quasi 令体面打折。",
+      "source_ids": [
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-539-01-n200",
+      "lemma": "pays ragman in bones for faded windowcurtains",
+      "kind": "wordplay",
+      "text": "Gordon 指收旧布和骨头的叫法。骨头是付给收破烂者的东西，换回褪色窗帘。",
+      "source_ids": [
+        "gordon-iii3b-543-544-tenements"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-539-01-n201",
+      "lemma": "staircase continually lit up with guests, particularly respectable",
+      "kind": "structure",
+      "text": "客人和照亮楼梯同现，又作一条体面评语，随下条垃圾转腔。",
+      "source_ids": [
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-539-01-n202",
+      "lemma": "slovenly wife active with the jug, in business for himself, has a tenth illegitimate coming",
+      "kind": "syntax",
+      "text": "此处只在 wife 明标一人。后两栏主语省略，译照录谋生和将出生的第十个孩子，不定为同一人。jug 可指大壶或酒壶。",
+      "source_ids": [
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-539-01-n203",
+      "lemma": "chucked work over row, both",
+      "kind": "structure",
+      "text": "为争吵撂工。both 在页末，下页接 cheeks；中文把「两」随颊连读。",
+      "source_ids": [
+        "jjda-iii3b-1939-532",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iii3-544-01": [
@@ -24699,9 +24762,10 @@
       "id": "fw-iii3-544-01-n01",
       "lemma": "late marquess of Zetland",
       "kind": "allusion",
-      "text": "待核联想：劳伦斯·登达斯，第一代泽特兰侯爵（Lawrence Dundas, 1st Marquess of Zetland），1889至1892年任爱尔兰总督，代表英国维多利亚晚期爱尔兰贵族统治。本轮仅核见证本文字，外部史实、词源及确切所指尚未核证。",
+      "text": "传记核第一代侯爵 Lawrence Dundas 于 1929 年去世，曾任爱尔兰总督；这里只核头衔背景，未见接见会上亲颊的记录。",
       "source_ids": [
-        "joyce-fp"
+        "dib-zetland-dundas-544",
+        "jjda-iii3b-1939-532"
       ],
       "certainty": "uncertain"
     },
@@ -24709,11 +24773,11 @@
       "id": "fw-iii3-544-01-n02",
       "lemma": "Baltic dishes",
       "kind": "culture",
-      "text": "待核联想：波罗的海菜肴，借指都柏林下层移民杂居区散发的异国腌鱼与香料气味，勾勒出贫民窟的生活图景。本轮仅核见证本文字，外部史实、词源及确切所指尚未核证。",
+      "text": "门厅敞开，波罗的海菜气冲鼻。底本未说明具体菜式及何人烹煮。",
       "source_ids": [
-        "joyce-fp"
+        "jjda-iii3b-1939-532"
       ],
-      "certainty": "uncertain"
+      "certainty": "proposal"
     },
     {
       "id": "fw-iii3-544-01-n03",
@@ -24754,6 +24818,137 @@
         "joyce-fp"
       ],
       "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-544-01-n07",
+      "lemma": "sharing closet which is profusely written over with eleven other subscribers",
+      "kind": "wordplay",
+      "text": "with 可接分享，也贴近写满字。subscriber 可作签名者或使用者；保人多与涂写，不硬分谁写。",
+      "source_ids": [
+        "gordon-iii3b-543-544-tenements",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-544-01-n08",
+      "lemma": "bangs kept woman's head against wall thereby disturbing neighbours",
+      "kind": "syntax",
+      "text": "前为暴力，后果却只按扰邻记账。kept woman 指供养中的情妇。译按名册口气，无据不添行为者姓名。",
+      "source_ids": [
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-544-01-n09",
+      "lemma": "private chapel occupies return landing, removal every other quarter day",
+      "kind": "wordplay",
+      "text": "return landing 指楼梯转折处。removal 近搬迁，也可能接后文清夜粪；Gordon 取清理读法，动作对象原句不说定。every other 指隔一次季度日。",
+      "source_ids": [
+        "gordon-iii3b-543-544-tenements",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-544-01-n10",
+      "lemma": "case one of peculiar hopelessness, most respectable",
+      "kind": "wordplay",
+      "text": "case one 可作个案一号，也可读「其中一个尤无望的个案」。most respectable 紧跟，保文书评语。",
+      "source_ids": [
+        "gordon-iii3b-543-544-tenements",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-544-01-n11",
+      "lemma": "nightsoil has to be removed through snoring household",
+      "kind": "culture",
+      "text": "nightsoil 是收运的粪污。through snoring household 明写运送穿过入睡住家，接上公厕与夜间劳役。",
+      "source_ids": [
+        "jjda-iii3b-1939-532",
+        "celt-connolly-closet-543"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-544-01-n12",
+      "lemma": "eccentric naval officer not quite steady enjoys weekly churchwarden",
+      "kind": "culture",
+      "text": "churchwarden 可指教会执事，也指长柄烟斗。Science Museum Group 有器物著录。Gordon 从 not quite steady 听出站不稳及醉态。",
+      "source_ids": [
+        "gordon-iii3b-543-544-tenements",
+        "science-museum-churchwarden-544"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-544-01-n13",
+      "lemma": "reading foreign pictorials on clumpstump before door, known as the trap",
+      "kind": "wordplay",
+      "text": "读画报、坐木墩与门挤作一项。the trap 近 trapdoor；known as 最可能贴门，词组仍可滑到人。",
+      "source_ids": [
+        "jjda-iii3b-1939-532",
+        "gordon-iii3b-543-544-tenements"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-544-01-n14",
+      "lemma": "widow rheumatic and chars, haunted, condemned and execrated",
+      "kind": "wordplay",
+      "text": "chars 可作当杂工。以下三个词可读人受排斥，亦似房子闹鬼、判弃、挨骂，译分列两种对象。",
+      "source_ids": [
+        "jjda-iii3b-1939-532",
+        "gordon-iii3b-543-544-tenements"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-544-01-n15",
+      "lemma": "tools too costly pledged or uninsured",
+      "kind": "syntax",
+      "text": "too costly 横在典当、未投保之前，无逗号定界。只列工具、价格与两种状态。",
+      "source_ids": [
+        "jjda-iii3b-1939-532",
+        "gordon-iii3b-543-544-tenements"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-544-01-n16",
+      "lemma": "reformed philanthropist whenever feasible takes advantage of unfortunates against dilapidating ashpits",
+      "kind": "wordplay",
+      "text": "慈善家改过的自称接剥削，Gordon 反读改掉的是慈善。ashpits 为积灰处；against 的关系仍留悬。",
+      "source_ids": [
+        "gordon-iii3b-543-544-tenements",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-544-01-n17",
+      "lemma": "serious student is eating his last dinners",
+      "kind": "wordplay",
+      "text": "last dinners 可作最后若干顿，也可牵即将受罚者的末餐。保一人、复数，具体身份待核。",
+      "source_ids": [
+        "gordon-iii3b-543-544-tenements",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-544-01-n18",
+      "lemma": "floor dangerous for unaccompanied old clergymen, thoroughly respectable, many uncut pious books in evidence",
+      "kind": "structure",
+      "text": "地板险、体面、书摆齐三栏并排。uncut 可指未裁开书页，说明陈列而非阅读。",
+      "source_ids": [
+        "gordon-iii3b-543-544-tenements",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iii3-549-01": [
