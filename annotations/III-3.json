@@ -25571,6 +25571,145 @@
         "jjda-iii3b-1939-532"
       ],
       "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-544-01-n76",
+      "lemma": "Quo warranto",
+      "kind": "culture",
+      "text": "拉丁问语，意即凭何权据。布莱克斯通《英国法释义》第三卷第十七章以此名令状，追问某人行使官职或特权有何根据。此处刚夸完王权，忽插一问。",
+      "source_ids": [
+        "blackstone-quo-warranto-546",
+        "gordon-iii3b-546-arms"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-544-01-n77",
+      "lemma": "has his greats my soliven and puissant lord V. king regards for me",
+      "kind": "syntax",
+      "text": "连缀近把敬称、领主对国王的案名及君王垂顾挤作一串。Gordon 释 V. 为 versus，soliven 近 solemn；正文保「领主对国王」这层突入声，不补君臣身份。2010 本作大写 King。",
+      "source_ids": [
+        "gordon-iii3b-546-arms",
+        "jjda-iii3b-1939-532",
+        "jjda-iii3b-compare-532"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-544-01-n78",
+      "lemma": "my necknamesh (flister it!)",
+      "kind": "sound",
+      "text": "necknamesh 歪写 nickname，也听得见 neck。flister 像低语；中文保颈与绰号，括号内另压低声。",
+      "source_ids": [
+        "gordon-iii3b-546-arms",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-544-01-n79",
+      "lemma": "second fiddler to nomen",
+      "kind": "wordplay",
+      "text": "second fiddle 可指居次席。nomen 是名，也近 no man。小名在正名下拉第二把提琴，也可听成「谁也压不住我」；正文取前层。",
+      "source_ids": [
+        "gordon-iii3b-546-arms",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-544-01-n80",
+      "lemma": "These be my genteelician arms.",
+      "kind": "wordplay",
+      "text": "名门、绅士和族属叠进 genteelician。此处转入纹章口吻。莎士比亚家族授纹稿以 gentleman 称约翰，和《尤利西斯》论莎士比亚求纹章处可对读。",
+      "source_ids": [
+        "gordon-iii3b-546-arms",
+        "folger-shakespeare-arms-546",
+        "ulysses-scylla-arms-546"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-544-01-n81",
+      "lemma": "At the crest, two young frish, etoiled, flappant",
+      "kind": "wordplay",
+      "text": "crest 指盾上盔饰。frish 有 fresh 与 fish 的音形，Gordon 联想公园两姑娘；星与扑翅都像纹章术语。正文取「嫩鱼鲜」，留鱼和翅相错。",
+      "source_ids": [
+        "jjda-iii3b-1939-532",
+        "gordon-iii3b-546-arms"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-544-01-n82",
+      "lemma": "devoiled of their habiliments, vested sable, withdrewers argent",
+      "kind": "wordplay",
+      "text": "脱衣又披黑，withdrewers 夹抽退与衬裤。黑、银也是莎翁家徽所用术语；《尤利西斯》9 章亦列黑斜带与银尖矛。小说将黑银移到衣物上。",
+      "source_ids": [
+        "gordon-iii3b-546-arms",
+        "folger-shakespeare-arms-546",
+        "ulysses-scylla-arms-546"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-544-01-n83",
+      "lemma": "For the boss a coleopter, pondant, partifesswise",
+      "kind": "wordplay",
+      "text": "boss 先取盾心，coleopter 取甲虫；pondant 可联悬垂、重量及后文沼地。partifesswise 像 per fess，即横向分上下；正文保所分对象含混。2010 本作 partifessewise。",
+      "source_ids": [
+        "jjda-iii3b-1939-532",
+        "jjda-iii3b-compare-532",
+        "gordon-iii3b-546-arms"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-544-01-n84",
+      "lemma": "blazoned sinister, at the slough, proper",
+      "kind": "culture",
+      "text": "sinister 从执盾者看是左侧，观者所见相反；亦带不祥。proper 在纹章中可指本色。Gordon 另联左斜带与非婚生，原句未明写斜带，译保盾左和泥泽。",
+      "source_ids": [
+        "folger-shakespeare-arms-546",
+        "gordon-iii3b-546-arms",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-544-01-n85",
+      "lemma": "a terce of lanciers, shaking unsheathed shafts",
+      "kind": "allusion",
+      "text": "三名枪骑摇枪。Gordon 对读小说公园场面，也听到 shake-spear。1596 年授纹稿可见盾上金矛与盔饰银隼托矛；《尤利西斯》亦叙该家纹。",
+      "source_ids": [
+        "folger-shakespeare-arms-546",
+        "ulysses-scylla-arms-546",
+        "gordon-iii3b-546-arms"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-544-01-n86",
+      "lemma": "their arms crossed in saltire, embusked, sinople",
+      "kind": "culture",
+      "text": "arms 是手臂也指纹章。saltire 作斜交叉，字典释 sinople 为纹章绿。embusked 可听藏入草丛，照应埋伏。",
+      "source_ids": [
+        "academie-sinople-546",
+        "gordon-iii3b-546-arms",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-544-01-n87",
+      "lemma": "Motto, in letters portent: Hery Crass Evohodie.",
+      "kind": "sound",
+      "text": "大字铭辞保原音。Gordon 听出 heavy cross、Evoe 呼声与日常之意；hodie 本有今日之意。铭句也可跟本书 455.13–14 对听，几层未能同时入译。",
+      "source_ids": [
+        "gordon-iii3b-546-arms",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "uncertain"
     }
   ],
   "fw-iii3-549-01": [
