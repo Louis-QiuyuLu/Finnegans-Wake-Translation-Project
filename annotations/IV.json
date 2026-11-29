@@ -577,6 +577,144 @@
         "jjda-iv1-compare-593"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n52",
+      "lemma": "Gaunt grey\nghostly gossips growing grubber in the glow.",
+      "kind": "sound",
+      "text": "一串 g 音挤在破晓，灰、鬼、低语和暗影成组。Gordon 对读又亮又暗的相反作用；译保「瘦灰鬼婆咕哝」与亮后更黯。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n53",
+      "lemma": "Past now pulls.",
+      "kind": "syntax",
+      "text": "往昔与现在撞在同一短句；pulls 不带宾语，译暂不替它补拉扯对象。",
+      "source_ids": [
+        "jjda-iv1-compare-593",
+        "gordon-iv-opening-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n54",
+      "lemma": "Cur one beast, even Dane the Great, may treadspath with\nsniffer he snout impursuant to byelegs.",
+      "kind": "wordplay",
+      "text": "Dane the Great 既像尊号，也倒置大丹犬名称。Gordon 从末词听规章、后腿与追迹。译用大丹王、循章和后腿保并读。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n55",
+      "lemma": "Edar's chuckal humuristic.",
+      "kind": "allusion",
+      "text": "Edar 可接霍斯爱尔兰语名 Binn Éadair，地名档案可核。译在正文仍作埃达尔，chuckal 写笑，humuristic 保怪声。",
+      "source_ids": [
+        "logainm-howth-535",
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n56",
+      "lemma": "But why pit the cur afore the noxe?",
+      "kind": "wordplay",
+      "text": "可能把车放牛前的俗语推成狗在牛前，语内也有夜声潜伏。正文让问句落在狗与牛，保反常次序。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n57",
+      "lemma": "Let shrill their duan\nGallus, han, and she, hou the Sassqueehenna, makes ducksruns\nat crooked.",
+      "kind": "wordplay",
+      "text": "duan 可读歌。Gallus 与鸡声相连，Sassqueehenna 同时近 Susquehanna 河名与 hen。所指不必离开鸡鸭队列，译留拟声、河声与歪跑。",
+      "source_ids": [
+        "teanglann-song-594",
+        "srbc-susquehanna-594",
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n58",
+      "lemma": "Once for the chantermale, twoce for the pother\nand once twoce threece for the waither.",
+      "kind": "allusion",
+      "text": "计数从一、二再连数到三，先为歌唱的雄者。Gordon 提到公鸡 Chanticleer；乔叟文本可核其善鸣与名字。译不径换成故事原名。",
+      "source_ids": [
+        "harvard-chanticleer-594",
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n59",
+      "lemma": "an inedible yellowmeat\nturns out the invasable blackth.",
+      "kind": "wordplay",
+      "text": "Gordon 从 yellowmeat 读蛋黄及朝阳，inedible 又近 indelible。invasable 同时带侵入与不可见的听法，译把黄食与乌黑并列。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n60",
+      "lemma": "Alliman, saelior, a turnkeyed trot to Seapoint, pierrotettes, means\nNoel's Bar and Julepunsch",
+      "kind": "wordplay",
+      "text": "Gordon 在俗语、小跑、旋转间听成套舞步，并牵 II.3 挪威水手。都柏林湾沿岸确有 Seapoint。酒名并留尤尔与潘趣酒声，酒吧地址仍未确定。",
+      "source_ids": [
+        "dlr-seapoint-594",
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n61",
+      "lemma": "by Joge, if you've tippertaps in your\nhead or starting kursses, tailour, you're silenced at Henge Ceolleges,",
+      "kind": "wordplay",
+      "text": "嘴里的誓声、舞步与裁缝口令杂响。Henge 可接巨石阵与课场，史料仅核巨石阵与日出相关。2010 本另加沉默权用语；正文守底本噤声。",
+      "source_ids": [
+        "eh-stonehenge-solstice-594",
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n62",
+      "lemma": "Exmooth, Ostbys for ost, boys, each and one?",
+      "kind": "sound",
+      "text": "换页不断句。Exmooth 的嘴声与地名相叠，Ostbys 又把东与 boys 挨紧。Gordon 在句内另听自家独立口号，正文先留呼点。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iv-593-01-n63",
+      "lemma": "Death banes\nand the quick quoke. But life wends and the dombs spake!",
+      "kind": "sound",
+      "text": "死亡与活人对举，颤抖接后句生命继续。dombs 暂听哑者，也可能带坟墓声；译保开口与前文噤声回照。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iv-597-01": [
