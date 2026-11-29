@@ -26089,6 +26089,204 @@
         "jjda-iii3b-1939-532"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-544-01-n121",
+      "lemma": "But I was firm with her.",
+      "kind": "syntax",
+      "text": "firm with 可谓管束从严。下接遮面、裹耳与拖带，支持译作严管；也可听自称坚定。底本连下句同段，2010 本另起。",
+      "source_ids": [
+        "jjda-iii3b-1939-532",
+        "jjda-iii3b-compare-532",
+        "gordon-iii3b-547-river-bride"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-544-01-n122",
+      "lemma": "the reached of my delights, my jealousy",
+      "kind": "syntax",
+      "text": "先用 reached 像「伸手所及」，随即自称妒心。两串词可作并列，也可作叠指，译保断顿。",
+      "source_ids": [
+        "jjda-iii3b-1939-532",
+        "gordon-iii3b-547-river-bride"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-544-01-n123",
+      "lemma": "ymashkt, beyashmakt, earswathed, snoutsnooded",
+      "kind": "wordplay",
+      "text": "前两词叠 mask、yashmak 等声，后两词转耳与口鼻。Gordon 提出四词可绕面纱打转；修饰她还是前面的欢喜与妒心，句面未明。中文省主语。",
+      "source_ids": [
+        "gordon-iii3b-547-river-bride",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-544-01-n124",
+      "lemma": "did raft her flumingworthily and did leftlead her overland the pace",
+      "kind": "wordplay",
+      "text": "raft 既能成筏，也近 reft；水里载她，陆上领跑。flumingworthily 近河道与妥当；leftlead 留左向，未据字面画路线。",
+      "source_ids": [
+        "gordon-iii3b-547-river-bride",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-544-01-n125",
+      "lemma": "from lacksleap up to liffsloup, tiding down",
+      "kind": "culture",
+      "text": "Gordon 提 Leixlip 到跨利菲河的 Loop Line 铁路桥。地名库及建筑名录可核两端地标。up 与 down 连出，译保「向上到」与落潮两个方向信号；2010 本作 lachsleap。",
+      "source_ids": [
+        "logainm-leixlip-540",
+        "niah-liffey-viaduct-547",
+        "gordon-iii3b-547-river-bride",
+        "jjda-iii3b-compare-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-544-01-n126",
+      "lemma": "as portreeve should",
+      "kind": "culture",
+      "text": "港或城邑长官自称理当如此。译「港吏」扣本段河路；此词的辖地不限于港口。",
+      "source_ids": [
+        "jjda-iii3b-1939-532",
+        "gordon-iii3b-547-river-bride"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-544-01-n127",
+      "lemma": "whimpering by Kevin's creek and Hurdlesford and Gardener's Mall",
+      "kind": "culture",
+      "text": "三个地点连进呜咽声。Gordon 提凯文街与加德纳道。TII 发掘报告 §3.2.1 核旧篱渡近马修神父桥上游，不钉死在桥脚。2010 本 Hurdlesfjord 又添峡湾声。",
+      "source_ids": [
+        "tii-hurdles-ford-547",
+        "niah-liffey-viaduct-547",
+        "gordon-iii3b-547-river-bride",
+        "jjda-iii3b-compare-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-544-01-n128",
+      "lemma": "long rivierside drive, embankment large, to Ringsend Flott and Ferry",
+      "kind": "allusion",
+      "text": "河路、大堤、浮体与渡船依次来。Ringsend 沿用「环端」并存环字。乔伊斯《一次遭遇》亦写眺望环端、乘船过利菲河；短篇没有明说小说此处 Flott 指哪件设施。",
+      "source_ids": [
+        "gordon-iii3b-547-river-bride",
+        "dubliners-encounter-ferry-547",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-544-01-n129",
+      "lemma": "where she began to bump a little bit, my dart to throw",
+      "kind": "wordplay",
+      "text": "轻颠转入掷镖。Gordon 提掷标界定城市水界的读法。中文用待掷，存动作将发，未写成已经射出。",
+      "source_ids": [
+        "gordon-iii3b-547-river-bride",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-544-01-n130",
+      "lemma": "by wavebrink, on strond of south, with mace to masthigh",
+      "kind": "sound",
+      "text": "浪沿接南岸，mace 与 mast 并起近声，权杖同船桅叠高。strond 近 strand，也略带北欧词形，正文取沙岸。",
+      "source_ids": [
+        "jjda-iii3b-1939-532",
+        "gordon-iii3b-547-river-bride"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-544-01-n131",
+      "lemma": "taillas Cowhowling, quailless Highjakes",
+      "kind": "allusion",
+      "text": "两个绰号平行。Cowhowling 既似牲畜嗥叫，又近库霍林；CELT 所收《库霍林求婚》亦写以暗语求爱和乘船。这里只对读，不把说话者认作库霍林。高杰克所指存疑。",
+      "source_ids": [
+        "celt-wooing-emer-547",
+        "gordon-iii3b-547-river-bride",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-544-01-n132",
+      "lemma": "did I upreized my magicianer's puntpole",
+      "kind": "wordplay",
+      "text": "同一杆既撑船，也似术士举杖。《出埃及记》14.16 的举杖分海可对读。2010 本改 upreize，底本保尾 d。",
+      "source_ids": [
+        "kjv-exodus-14-547",
+        "jjda-iii3b-compare-532",
+        "gordon-iii3b-547-river-bride"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-544-01-n133",
+      "lemma": "the tridont sired a tritan stock, farruler",
+      "kind": "allusion",
+      "text": "三叉戟借父系字 sired 转生族裔。Gordon 联系波塞冬与特里同，并听出特里斯坦。far ruler 或 ferrule 亦可听见，中文暂写远威之君，未定修饰所指。",
+      "source_ids": [
+        "gordon-iii3b-547-river-bride",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-544-01-n134",
+      "lemma": "seas to retire with hemselves from os (rookwards, thou seasea stamoror!)",
+      "kind": "sound",
+      "text": "海命自退，括号立刻口吃。os 可近 us，也可按 Gordon 读水口；中文取「咱跟前」。rookwards 可能多出乌鸦声，译文以退退、海海留连结。",
+      "source_ids": [
+        "gordon-iii3b-547-river-bride",
+        "jjda-iii3b-1939-532",
+        "kjv-exodus-14-547"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-544-01-n135",
+      "lemma": "I abridged with domfine norsemanship till I had done abate her maidan race",
+      "kind": "wordplay",
+      "text": "abridged 从缩短也可听架桥，norsemanship 把北人、航海与骑马叠在一道，maidan race 兼首跑、少女与赛程。译用「抄近」又续赛跑。",
+      "source_ids": [
+        "gordon-iii3b-547-river-bride",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-544-01-n136",
+      "lemma": "my baresark bride, and knew her fleshly when with all my bawdy did I her whorship, min bryllupswibe",
+      "kind": "wordplay",
+      "text": "baresark 可听见露身、短衫与狂战士。knew her fleshly 露性关系。英国国教《公祷书》传统婚礼在授戒时说以身体敬奉配偶，此处把 body 和 worship 改作 bawdy 与 whorship，令誓词沾上秽声。末尾北欧化婚妻称谓待核全词。",
+      "source_ids": [
+        "gordon-iii3b-547-river-bride",
+        "jjda-iii3b-1939-532",
+        "coe-bcp-matrimony-547"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-544-01-n137",
+      "lemma": "Heaven, he hallthundered; Heydays, he flung blissforhers.",
+      "kind": "sound",
+      "text": "Heaven／Heydays 两呼，he 两出。轰雷与掷福照骑船抛掷连响。JJDA 比较页列 1939 本作逗号，2010 本与 Faded Page 此处均作分号。",
+      "source_ids": [
+        "jjda-iii3b-1939-532",
+        "jjda-iii3b-compare-532",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iii3-549-01": [
