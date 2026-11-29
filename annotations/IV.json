@@ -440,6 +440,143 @@
         "jjda-iv1-compare-593"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n40",
+      "lemma": "See but! Lever hulme! Take\nin.",
+      "kind": "wordplay",
+      "text": "看与领会夹住人名。Bolton 馆方确认 William Lever 获封 Leverhulme，亦建太阳港；厂史可核太阳皂。底本分写两音，译以中点保分开，也让人名接前面的太阳皂。",
+      "source_ids": [
+        "bolton-leverhulme-594",
+        "unilever-sunlight-517",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n41",
+      "lemma": "Respassers should be pursaccoutred.",
+      "kind": "wordplay",
+      "text": "Gordon 以瑞典语 respass 作路引或护照，旧词表实收此形。英文另近 trespassers，后词兼 purse 和 accoutred。正文取持路引与配钱囊，亦留过客。",
+      "source_ids": [
+        "saol-respass-594",
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n42",
+      "lemma": "Qui stabat Meins quantum\nqui stabat Peins.",
+      "kind": "syntax",
+      "text": "两次 qui stabat 都留站立，quantum 暂作等同。Meins、Peins 用音译；2010 本改两词的中部字母，不能据异文直接改定语义。",
+      "source_ids": [
+        "jjda-iv1-compare-593",
+        "gordon-iv-opening-593"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iv-593-01-n43",
+      "lemma": "As of yours. We annew.",
+      "kind": "sound",
+      "text": "短句从你的或你那边转到重新。译先留对话口气，再接集体新生，不补定说话角色。",
+      "source_ids": [
+        "jjda-iv1-compare-593",
+        "gordon-iv-opening-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n44",
+      "lemma": "Our shades of\nminglings mengle them and help help horizons.",
+      "kind": "wordplay",
+      "text": "shades 同时可指阴影和亡魂，后文节火偏向破晓。译用影子保可见与无形两面，help 的重复不省。",
+      "source_ids": [
+        "jjda-iv1-compare-593",
+        "gordon-iv-opening-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n45",
+      "lemma": "A flasch and,\nrasch, it shall come to pasch, as hearth by hearth leaps live.",
+      "kind": "allusion",
+      "text": "闪、速、节三次押响，炉火一处接一处。复活节宣报以一火分光，亦追述逾越节。译「复活逾节」兼两义，压短两下光声。",
+      "source_ids": [
+        "usccb-exsultet",
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n46",
+      "lemma": "the tanderest stock with the rosinost top Ahlen Hill's, clubpubber,\nin general stores and.",
+      "kind": "wordplay",
+      "text": "stock 可听树干、货品与股票。rosinost 牵松脂，clubpubber 合会馆与酒馆。Ahlen Hill 暂保拟名；底本在 and 后截住，译保「还有」突停。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iv-593-01-n47",
+      "lemma": "Atriathroughwards, Lugh the\nBrathwacker will be the listened after",
+      "kind": "allusion",
+      "text": "先穿庭，再听卢格。爱尔兰叙事《莫伊图拉之战》可核 Lug/Lugh 名，Brathwacker 听审判及鞭击；译作审日鞭手，具体出处未定。",
+      "source_ids": [
+        "celt-lug-594",
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n48",
+      "lemma": "larruping sparks out\nof his teiney ones.",
+      "kind": "wordplay",
+      "text": "抽击下迸火星。爱尔兰语 tine 意为火，teiney 也近 tiny。译用小火童留幼小与火声，角色身份未定。",
+      "source_ids": [
+        "odon-tine-594",
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n49",
+      "lemma": "The spearspid of dawnfire totouches ain the\ntablestoane ath the centre of the great circle of the macroliths of\nHelusbelus",
+      "kind": "wordplay",
+      "text": "晨光成矛，spearspid 又可听蜘蛛。totouches 重触，中心是桌形石。Gordon 提出雅典娜矛尖反光可对读，地名仍随拟音。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iv-593-01-n50",
+      "lemma": "in the boshiman brush on this our peneplain by Fangaluvu\nBight whence the horned cairns erge, stanserstanded,",
+      "kind": "structure",
+      "text": "灌丛、近夷平面、弯湾与石堆逐一展开。horned 留角，站立留叠音；Fangaluvu 未定址，保拟名。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iv-593-01-n51",
+      "lemma": "to floran frohn, idols of isthmians. Overwhere.",
+      "kind": "sound",
+      "text": "朝向花发与欢欣，立石又像地峡居民的偶像。句末改 everywhere 形，译把短句单独落下。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iv-597-01": [
