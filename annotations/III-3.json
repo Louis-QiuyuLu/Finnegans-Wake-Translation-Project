@@ -28173,6 +28173,160 @@
         "jjda-iii3b-1939-532"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-549-01-n118",
+      "lemma": "sept up twinminsters, the pro and the con",
+      "kind": "wordplay",
+      "text": "sept 近 set，Gordon 又读为教堂围隔。双堂一赞一反。2010 本改 set，正文从底本。",
+      "source_ids": [
+        "gordon-iii3b-552-church",
+        "jjda-iii3b-compare-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-549-01-n119",
+      "lemma": "stavekirks wove so norcely of peeled wands and attachatouchy floodmud",
+      "kind": "wordplay",
+      "text": "stave 与 kirk 把木桩和教堂相连，norcely 兼北欧与做得好。Gordon 从枝条牵都柏林的爱尔兰语名，再从泥声牵查塔胡奇河。地名文献可核都柏林异名，河名联想仍待证。",
+      "source_ids": [
+        "logainm-dublin-552",
+        "gordon-iii3b-552-church",
+        "jjda-iii3b-compare-532"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-549-01-n120",
+      "lemma": "now all loosebrick and stonefest, freely masoned",
+      "kind": "wordplay",
+      "text": "松砖与坚石对举，freely masoned 可顺着砌筑读，也露 Freemason 的词形；正文用「放手砌就」，保前景的筑材。",
+      "source_ids": [
+        "gordon-iii3b-552-church",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-549-01-n121",
+      "lemma": "arked for covennanters and shinners' rifuge",
+      "kind": "allusion",
+      "text": "句面筑成方舟供避难。苏格兰盟约派因《国家盟约》得名。《创世记》第九章又并见方舟和立约。shinners 可听 sinners，也可能另涉新芬党，译留罪与新两音。",
+      "source_ids": [
+        "hes-covenanters-552",
+        "usccb-gen9-552",
+        "gordon-iii3b-552-church",
+        "jjda-iii3b-compare-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-549-01-n122",
+      "lemma": "descent from above on us, Hagiasofia of Astralia",
+      "kind": "allusion",
+      "text": "圣索菲亚教堂名义为神圣智慧，穹顶又曾比作天穹。Astralia 据 Gordon 先读星土，另近 Australia。2010 本把 descent 改成 descend，更显祈使。",
+      "source_ids": [
+        "met-hagia-sophia-552",
+        "gordon-iii3b-552-church",
+        "jjda-iii3b-compare-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-549-01-n123",
+      "lemma": "our orisons thy nave and absedes, our aeone tone aeones thy studvaast vault",
+      "kind": "sound",
+      "text": "祷声与中殿、后殿平行，一音与长久时段回响，再落到穹顶。Gordon 另提耳语廊的声学联想，正文保教堂空间与声音相叠。",
+      "source_ids": [
+        "gordon-iii3b-552-church",
+        "met-hagia-sophia-552",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-549-01-n124",
+      "lemma": "Hams, circuitise! Shemites, retrace!",
+      "kind": "allusion",
+      "text": "《创世记》9.18 同列闪、含与雅弗。小说只发两道命令，一绕一返，译保次序，不补发令者。",
+      "source_ids": [
+        "usccb-gen9-552",
+        "gordon-iii3b-552-church",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-549-01-n125",
+      "lemma": "horns, hush! no barkeys! hereround is't holied!",
+      "kind": "sound",
+      "text": "三下喝止接在折返之后。barkeys 可听吠叫；末词兼圣化与围合，译从现场喝止口吻。",
+      "source_ids": [
+        "gordon-iii3b-552-church",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-549-01-n126",
+      "lemma": "all truanttrulls made I comepull, all rubbeling gnomes I pushed, gowgow",
+      "kind": "wordplay",
+      "text": "comepull 兼来、拉与强制，push 与之相反。gowgow 暂作两声催促。rubbeling 留碎石，未指定侏儒所指。",
+      "source_ids": [
+        "gordon-iii3b-552-church",
+        "jjda-iii3b-1939-532",
+        "jjda-iii3b-compare-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-549-01-n127",
+      "lemma": "Cassels, Redmond, Gandon, Deane, Shepperd, Smyth, Neville, Heaton, Stoney, Foley, Farrell, Vnost with Thorneycroft and Hogan too",
+      "kind": "allusion",
+      "text": "共十四名。McHugh 将名单联系在爱尔兰执业的建筑师与雕塑家，并展开 Cassels、Gandon、Vnost 等拟写。本译保召集唱名，不把正文改成全名名录。",
+      "source_ids": [
+        "mchugh-sigla-552",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-549-01-n128",
+      "lemma": "sprids serve me! gobelins guard!: tect my tileries",
+      "kind": "wordplay",
+      "text": "精怪 guard 转入瓦场。Gobelins 可听 goblins，也见挂毯工场名。卢浮宫资料分别证实杜伊勒里原址瓦窑及宫廷陈设中的戈布兰工艺。两义在译文同留。",
+      "source_ids": [
+        "louvre-tuileries-kilns-552",
+        "louvre-tuileries-gobelins-552",
+        "gordon-iii3b-552-church",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-549-01-n129",
+      "lemma": "keep my keep, the peace of my four great ways",
+      "kind": "sound",
+      "text": "keep 先作守护，再指城堡主楼。译叠守堡，也以四条大路照应前列四总站，不认作同一份清单。",
+      "source_ids": [
+        "gordon-iii3b-552-church",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-549-01-n130",
+      "lemma": "oathiose infernals to Booth Salvation, arcane celestials to Sweatenburgs Welhell",
+      "kind": "allusion",
+      "text": "布思照应前文济贫，斯韦登堡书目有《天堂与地狱》。Welhell 并置好与地狱，亦近惊叹口吻。2010 本作 Salivation，此处随底本 Salvation。",
+      "source_ids": [
+        "booth-in-darkest-england-551",
+        "swedenborg-writings-552",
+        "gordon-iii3b-552-church",
+        "jjda-iii3b-compare-532"
+      ],
+      "certainty": "proposal"
     }
   ]
 }
