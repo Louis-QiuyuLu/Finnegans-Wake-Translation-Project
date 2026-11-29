@@ -4,10 +4,12 @@
       "id": "fw-iv-593-01-n01",
       "lemma": "Sandhyas! Sandhyas! Sandhyas!",
       "kind": "culture",
-      "certainty": "uncertain",
-      "text": "原稿拟将Sandhyas连读为saṃdhyā，取晨昏交替及祈愿之意。本轮只核三次呼号与后续拂晓词群；确切梵语词形及仪轨尚未查证，不据此断言梦境已终结。",
+      "certainty": "supported",
+      "text": "Monier-Williams 词典收 saṃdhyā，兼昼夜交接、晨昏微光与祈祷仪式。晨、午、暮三时皆可行礼，本句独段三呼，译取拟音，暂不限定三声各指哪一时。",
       "source_ids": [
-        "joyce-fp"
+        "mw-samdhya-593",
+        "jjda-iv-guide-593",
+        "jjda-iv1-compare-593"
       ]
     },
     {
@@ -15,9 +17,11 @@
       "lemma": "Calling all downs. Calling all downs to dayne. Array! Surrection!",
       "kind": "wordplay",
       "certainty": "proposal",
-      "text": "本项目在downs、dayne、Surrection之间听群丘、羽绒、落下、Dane/dawn及起身、复起等回声。正文取唤醒群丘一路，其他声音仍有损失，不独指现实地名。",
+      "text": "downs 可指丘地，也带向下、羽绒声。Gordon 将句式对读当时的警匪广播；节目档案可核年代，化用仍属推测。Array 可听号令和一线光，Surrection 则悬在起事与复起之间。",
       "source_ids": [
-        "joyce-fp"
+        "ucsb-calling-all-cars-593",
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
       ]
     },
     {
@@ -25,9 +29,10 @@
       "lemma": "Eireweeker to the wohld bludyn world",
       "kind": "wordplay",
       "certainty": "proposal",
-      "text": "耳语客（Earwicker）谐音‘爱尔兰苏醒者’（Eire-waker），面向整座血红初升的血气世界（whole bloody world）宣告苏醒。",
+      "text": "Éire、Earwicker 与 wake 在名中并响。Gordon 又听德语 Wecker（闹钟）。译「爱尔醒客」，让一句既像来电自报，也像呼人起身。后一词组揉 whole bloody world 与古怪的世代音。",
       "source_ids": [
-        "joyce-fp"
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
       ]
     },
     {
@@ -69,6 +74,107 @@
       "source_ids": [
         "joyce-fp"
       ]
+    },
+    {
+      "id": "fw-iv-593-01-n08",
+      "lemma": "O rally, O rally, O\nrally! Phlenxty, O rally!",
+      "kind": "sound",
+      "text": "前三呼带集结和口头传声，第四声变调。Gordon 在第四声听出爱尔兰曲名及奥赖利姓氏，因此保前三声催聚，末声转似曲名。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n09",
+      "lemma": "To what lifelike thyne of the bird can\nbe. Seek you somany matters.",
+      "kind": "sound",
+      "text": "鸟声短句保持悬宕，下一句另催寻事。thyne 暂作曲调，尚可从词形听生命及物类的双关。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iv-593-01-n10",
+      "lemma": "Haze sea east to Osseania. Here!\nHere!",
+      "kind": "wordplay",
+      "text": "雾海朝东。Osseania 保大洋洲拟形，也可听奥西安。Gordon 的引词首字与底本不同，中文留底本雾声；两声 Here 又可听 Hear。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n11",
+      "lemma": "Tass, Patt, Staff, Woff, Havv, Bluvv and Rutter",
+      "kind": "allusion",
+      "text": "Gordon 转述 Epstein，把六个拟名与塔斯、波兰通讯社、斯泰法尼、沃尔夫、哈瓦斯及路透相联。Bluvv 暂无对应，正文按底本逐一唱名。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iv-593-01-n12",
+      "lemma": "The smog\nis lofting. And already the olduman's olduman has godden up on\nothertimes to litanate the bonnamours.",
+      "kind": "wordplay",
+      "text": "雾起接早起，连祷另带重复呼唤。olduman’s olduman 可指年长者的老仆或上一辈，译留两重老汉。Gordon 读为佣人重燃炉火，正文保起身和念祷，暂不添炉火。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n13",
+      "lemma": "Sonne feine, somme\nfeehn avaunt!",
+      "kind": "wordplay",
+      "text": "太阳、焚风及向前相连，Gordon 另外听见 Sinn Féin Amháin 的政治口号。2010 版改 feehn 为 foehn，正文先留天气声，口号存注。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n14",
+      "lemma": "Guld modning, have yous viewsed Piers' aube?",
+      "kind": "allusion",
+      "text": "Wellcome 藏 Pears 肥皂广告，先道早安，再问用过没有。此处把用与看、肥皂与曙光合写，取「晨皂」。Langland《农夫皮尔斯》序篇另有山丘晨景可对读，暂无直接用典证据。",
+      "source_ids": [
+        "wellcome-pears-593",
+        "utoronto-piers-prologue-593",
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n15",
+      "lemma": "Thane yaars agon we have used yoors up since when we have\nfused now orther.",
+      "kind": "wordplay",
+      "text": "年岁同所有格 yor 声挤在一起；从 used 到 fused 添一开头音，带入熔合和新秩序。Gordon 也听旧王名，所指存疑。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n16",
+      "lemma": "Calling all daynes. Calling all daynes to dawn.",
+      "kind": "sound",
+      "text": "回扣首段两次呼叫，换倒 dayne、dawn 的位置。daynes 又听得丹人；正文用丘、昼、晓回接，丹人留注。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iv-597-01": [
