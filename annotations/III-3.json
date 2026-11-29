@@ -27872,6 +27872,150 @@
         "gordon-iii3b-551-palace"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-549-01-n93",
+      "lemma": "evangel of good tidings, omnient as the Healer's word",
+      "kind": "wordplay",
+      "text": "evangel 本带好消息，随后又说 good tidings。omnient 可能兼 all 与知、在等尾义。正文保复说，并用「无往不到」承医者之言向外布散。",
+      "source_ids": [
+        "gordon-iii3b-551-relief-canal",
+        "jjda-iii3b-1939-532",
+        "joyce-haveth-childers-551"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-549-01-n94",
+      "lemma": "for the lost, loathsome and whomsoever will",
+      "kind": "allusion",
+      "text": "迷失者、可憎者和凡愿者并列。William Booth《最黑暗的英格兰及其出路》将世俗救济向凡愿者敞开，同用 Whosoever will。小说保宾格 whomsoever，未据典故改词。",
+      "source_ids": [
+        "booth-in-darkest-england-551",
+        "gordon-iii3b-551-relief-canal",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-549-01-n95",
+      "lemma": "in regimentation through liberal donation in coordination for organisation of their installation and augmentation",
+      "kind": "structure",
+      "text": "抽象名词成串，从捐输、列队到安置与增补。中文压短但保筹办口气与词项递进。与 Booth 救济方案对读，未将整串认作逐字引文。",
+      "source_ids": [
+        "booth-in-darkest-england-551",
+        "jjda-iii3b-1939-532",
+        "joyce-haveth-childers-551"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-549-01-n96",
+      "lemma": "plus some annexation and amplification without precipitation",
+      "kind": "sound",
+      "text": "并入、扩张与不仓促三项各自留着。句中 some 降调，中文「外加些」保此处像公文加列。",
+      "source_ids": [
+        "jjda-iii3b-1939-532",
+        "jjda-iii3b-compare-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-549-01-n97",
+      "lemma": "towards the culmination in latification of what was formerly their utter privation",
+      "kind": "wordplay",
+      "text": "culmination 像把前列节节推至顶点。latification 未定，近拉丁 laetificare 的使欢喜，也可能另有怪声。中文取「快慰之化」暂承前后，保它仍像造词。",
+      "source_ids": [
+        "jjda-iii3b-1939-532",
+        "joyce-haveth-childers-551",
+        "gordon-iii3b-551-relief-canal"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-549-01-n98",
+      "lemma": "competence, cheerfulness, usefulness and the meed",
+      "kind": "syntax",
+      "text": "competence 可指足够维生的资财。Gordon 对读 Booth 写重获生计、品格与用处。此处保四项，与前面的穷尽并列相照。",
+      "source_ids": [
+        "gordon-iii3b-551-relief-canal",
+        "booth-in-darkest-england-551",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-549-01-n99",
+      "lemma": "shall, in their second adams, all be made alive",
+      "kind": "allusion",
+      "text": "《哥林多前书》15.22 说众人在基督里复生，15.45–47 又有末后的亚当与第二个人。小说作复数 adams，译用「各自」，留集合动词的步调。2010 本大写 Adams。",
+      "source_ids": [
+        "usccb-1cor-15-551",
+        "gordon-iii3b-551-relief-canal",
+        "jjda-iii3b-compare-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-549-01-n100",
+      "lemma": "my tow tugs steered down canal grand, my lighters lay longside on Regalia Water",
+      "kind": "wordplay",
+      "text": "拖轮与平底驳船先行后泊。tow 可听 two，也有拖义，译「拖拖船」。Waterways Ireland 可核都柏林大运河，御水仍是拟名，对皇家运河的联想未定。",
+      "source_ids": [
+        "wi-grand-canal-history-551",
+        "gordon-iii3b-551-relief-canal",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-549-01-n101",
+      "lemma": "I built in Urbs in Rure, for minne elskede, my shiny brows",
+      "kind": "wordplay",
+      "text": "Urbs in Rure 取乡中城。minne elskede 近北欧亲称，后接亮眉，与之前的寒和宫中亮饰连声。正文保两重称谓，不指定城镇。",
+      "source_ids": [
+        "joyce-haveth-childers-551",
+        "jjda-iii3b-1939-532",
+        "sandulescu-german-549"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-549-01-n102",
+      "lemma": "under astrolobe from my upservatory, an erdcloset",
+      "kind": "wordplay",
+      "text": "astrolobe 近星盘，也露 lobe 的隆起。upservatory 将向上与观测相接，乡城宏制最后落在土厕。科学博物馆资料可核 earth closet 的器具类型，未替小说指定型号。",
+      "source_ids": [
+        "wam-astrolabe-551",
+        "smg-earth-closet-551",
+        "gordon-iii3b-551-relief-canal"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-549-01-n103",
+      "lemma": "with showne ejector wherewithin to be squatquit in most covenience",
+      "kind": "wordplay",
+      "text": "Shone 与 Ault 的专利用压缩空气提升污水，showne ejector 可能借 Shone 姓氏。squatquit 合蹲与完，covenience 又可听厕所委婉语及 coven。底本未明写抽水，译保排送动作和蹲便。",
+      "source_ids": [
+        "smg-earth-closet-551",
+        "shone-ault-patent-551",
+        "gordon-iii3b-551-relief-canal",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-549-01-n104",
+      "lemma": "from her sabbath needs, when open noise should stilled be:",
+      "kind": "wordplay",
+      "text": "sabbath 接 coven，既听安息日，又可有女巫聚会。句面保如厕与外放噪声收住的尴尬；中文暂作安息日。",
+      "source_ids": [
+        "gordon-iii3b-551-relief-canal",
+        "jjda-iii3b-1939-532",
+        "jjda-iii3b-compare-532"
+      ],
+      "certainty": "proposal"
     }
   ]
 }
