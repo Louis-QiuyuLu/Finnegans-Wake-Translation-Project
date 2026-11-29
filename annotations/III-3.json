@@ -27382,6 +27382,183 @@
         "jjda-iii3b-1939-532"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-549-01-n51",
+      "lemma": "I fed her, my carlen, my barelean linsteer",
+      "kind": "wordplay",
+      "text": "carlen 有老妇和亲称两层，barelean 可听见瘦、裸；linsteer 又像 Leinster。中文留老爱人与瘦小伦斯特并置，年龄抵牾仍在。",
+      "source_ids": [
+        "gordon-iii3b-550-feast-care",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-549-01-n52",
+      "lemma": "upon spiceries for her garbage breath, italics of knobby lauch",
+      "kind": "wordplay",
+      "text": "香料迎着馊气，italics 同时引斜体和意大利。德语 Knoblauch 为蒜，knobby lauch 又把块状重音拆开。2010 本合成一词，此处照底本析读。",
+      "source_ids": [
+        "duden-knoblauch-550",
+        "gordon-iii3b-550-feast-care",
+        "jjda-iii3b-compare-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-549-01-n53",
+      "lemma": "the rich morsel of the marrolebone and shains of garleeks",
+      "kind": "sound",
+      "text": "骨髓肥口接一串蒜。garleeks 也显露 leeks 葱韭声；译用蒜葱，保串字及从蒜到葱的混味。",
+      "source_ids": [
+        "jjda-iii3b-1939-532",
+        "gordon-iii3b-550-feast-care"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-549-01-n54",
+      "lemma": "swinespepper and gothakrauts and pinkee dillisks",
+      "kind": "wordplay",
+      "text": "猪椒、酸菜和粉红海藻各占一项。Gotha 在酸菜里保地名声。dillisk 词根可对读爱尔兰语 duileasc，词典和此前馆藏记录均支持海藻读法。",
+      "source_ids": [
+        "teanglann-duileasc-550",
+        "nmn-ulster-dillisk-392",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-549-01-n55",
+      "lemma": "primes of meshallehs and subleties in jellywork",
+      "kind": "wordplay",
+      "text": "好货与精作胶冻相接。meshallehs 所指未定，中文暂存音。2010 本在 meshallehs 后加逗号，并将 subleties 改 subtleties。",
+      "source_ids": [
+        "jjda-iii3b-compare-532",
+        "jjda-iii3b-1939-532",
+        "gordon-iii3b-550-feast-care"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-549-01-n56",
+      "lemma": "the feast of Saint Pancreas",
+      "kind": "wordplay",
+      "text": "Pancreas 是胰，与人名 Pancras 近形。圣日叠入口腹，译作「圣胰克拉斯」，照留错位。无从认作一张真实的圣日菜谱。",
+      "source_ids": [
+        "jjda-iii3b-1939-532",
+        "gordon-iii3b-550-feast-care"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-549-01-n57",
+      "lemma": "shortcake nutrients for Paas and Pingster's pudding",
+      "kind": "culture",
+      "text": "Paas 接荷兰语复活节词干，Pingster 近 Pinksteren。荷兰语正字指南列 paas、pinkster 用法。酥饼、布丁照次序保留。",
+      "source_ids": [
+        "taalunie-paas-pinkster-550",
+        "usccb-acts-2-550",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-549-01-n58",
+      "lemma": "bready and nutalled and potted fleshmeats from store dampkookin",
+      "kind": "wordplay",
+      "text": "面包、果仁、罐肉一路堆来。store 可作库，2010 本改 stove。Gordon 另听澳洲 damper 烤饼，译暂以蒸煮贴 damp，未指定烹法。",
+      "source_ids": [
+        "gordon-iii3b-550-feast-care",
+        "jjda-iii3b-compare-532",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-549-01-n59",
+      "lemma": "the drugs of Kafa and Jelupa and shallots out of Ascalon",
+      "kind": "allusion",
+      "text": "Kafa、Jelupa 保音，后者 2010 本作 Jelapa。法兰西学术院词典以拉丁语 ascalonia 释此类葱名的来历，Gordon 又对听 Tennyson 所写 Shalott。正文保阿斯卡隆和葱，诗为声形旁证。",
+      "source_ids": [
+        "academie-echalote-550",
+        "tennyson-shalott-550",
+        "gordon-iii3b-550-feast-care",
+        "jjda-iii3b-compare-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-549-01-n60",
+      "lemma": "feeding her food convenient herfor, to pass them into earth:",
+      "kind": "syntax",
+      "text": "后半 them 照见前列食物，pass 有通过、排出。译保入口、归土一线。JJDA 2010 栏此处改 them 为 then，注本转述的改写不据以补底本。",
+      "source_ids": [
+        "jjda-iii3b-compare-532",
+        "gordon-iii3b-550-feast-care",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-549-01-n61",
+      "lemma": "my saffronbreathing mongoloid, the skinsyg",
+      "kind": "wordplay",
+      "text": "前句馊气换此句番红花气，继起旧式贬称与皮字。中文「蒙古相」引号标出说话人口吻。称谓无从当作人物族属或病名。",
+      "source_ids": [
+        "gordon-iii3b-550-feast-care",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-549-01-n62",
+      "lemma": "Biorwik's powlver and Uliv's oils, unguents of cuticure",
+      "kind": "wordplay",
+      "text": "两个所有格各带粉、油。护肤词 cuticure 近 Cuticura，广告收藏目录可核旧品牌。译留拟名和护皮声，Biorwik、Uliv 是否商号待核。",
+      "source_ids": [
+        "cuticura-ad-catalogue-550",
+        "gordon-iii3b-550-feast-care",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-549-01-n63",
+      "lemma": "the swarthy searchall's face on her, with handewers and groinscrubbers",
+      "kind": "wordplay",
+      "text": "黝黑面孔、洗壶和刷胯并列，身体不净与容貌审视叠出。2010 本在此处改 with 为 and，底本保介词关系。",
+      "source_ids": [
+        "gordon-iii3b-550-feast-care",
+        "jjda-iii3b-compare-532",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-549-01-n64",
+      "lemma": "a carrycam to teaze her tussy out, the brown but combly",
+      "kind": "wordplay",
+      "text": "carrycam 似 currycomb，Gordon 读作理阴毛的马梳。tussy 所指带性暗示，combly 让梳和可爱同响。中文留小窝、棕色与梳理，未把所梳定作头发。",
+      "source_ids": [
+        "gordon-iii3b-550-feast-care",
+        "jjda-iii3b-compare-532",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-549-01-n65",
+      "lemma": "a mopsa's broom to duist her sate, and clubmoss and wolvesfoot for her more moister wards (amazing efficiencies!)",
+      "kind": "wordplay",
+      "text": "扫帚、座处、湿处及草名把身体续作室内空间。clubmoss、wolvesfoot 在词面各占一项，正文各译，未指定彼此为同一药粉。保广告式夸效括语。",
+      "source_ids": [
+        "gordon-iii3b-550-feast-care",
+        "jjda-iii3b-1939-532",
+        "jjda-iii3b-compare-532"
+      ],
+      "certainty": "proposal"
     }
   ]
 }
