@@ -1412,6 +1412,44 @@
         "swift-tale-of-a-tub-596"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n126",
+      "lemma": "By the antar of Yasas! Ruse made him worthily achieve inherited\nwish.",
+      "kind": "allusion",
+      "text": "祭坛誓声先起，机谋竟与当得并排。Gordon 将雅各以计取得长子祝福及在伯特利筑坛并读；两事分别见《创世记》27、35。大岛由纪夫直接取耶稣之声，中文留雅萨斯拟名。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593",
+        "oshima-iv-summary-596",
+        "usccb-genesis-27-342",
+        "usccb-genesis-35-596"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n127",
+      "lemma": "The drops upon that mantle rained never around\nFingal.",
+      "kind": "syntax",
+      "text": "否定落在雨滴落下之处。Fingal 仍可听人名或地名。大岛此处读作芬恩；正文保芬戈尔，留地点语势。",
+      "source_ids": [
+        "jjda-iv1-compare-593",
+        "oshima-iv-summary-596"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iv-593-01-n128",
+      "lemma": "Goute! Loughlin's Salts, Will, make a newman if anyworn.",
+      "kind": "wordplay",
+      "text": "Gordon 听见广告式许诺，产品实体待查。底本两个逗号夹 Will，可当呼名。2010 本在 Salts 后改句点，并删 Will 后逗号，转作将来式起句。大岛另读作斯堪的纳维亚智慧。通行排本将 anyworn 末部续印在 597.01，Faded Page 本页已收全词。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593",
+        "oshima-iv-summary-596",
+        "st-andrews-wake-newslitter-lamfadar-597"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iv-597-01": [
@@ -1474,6 +1512,115 @@
       "source_ids": [
         "joyce-fp"
       ]
+    },
+    {
+      "id": "fw-iv-597-01-n07",
+      "lemma": "Soe? La! Lamfadar's arm it has cocoincidences.",
+      "kind": "allusion",
+      "text": "Halper 从手臂与 Lamfadar 听长臂卢格，Rose 另将此句接草稿资料与布赖恩·博鲁。大岛以羔羊父亲读之。Sandulescu 从 cocoincidences 并听可可，中文先留重复的巧合与拟名。",
+      "source_ids": [
+        "st-andrews-wake-newslitter-lamfadar-597",
+        "sandulescu-total-lexicon-597",
+        "oshima-iv-summary-596",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n08",
+      "lemma": "You mean\nto see we have been hadding a sound night's sleep? You may so.",
+      "kind": "wordplay",
+      "text": "see 音近预期的 say，hadding 把过去式再加延续。酣睡的 sound 另带声音。应声省去所应对象，中文保半句问答。",
+      "source_ids": [
+        "sandulescu-total-lexicon-597",
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n09",
+      "lemma": "It is just, it is just about to, it is just about to rolywholyover.",
+      "kind": "sound",
+      "text": "前两次预备都落空，第三次才翻身。Gordon 兼听蛙求婚童谣；Caldecott 版实见 rowley-powley 副歌。「滚喽」补声，主语仍不定。",
+      "source_ids": [
+        "caldecott-frog-rowley-597",
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n10",
+      "lemma": "Svapnasvap.",
+      "kind": "wordplay",
+      "text": "Szczepanik 将词拆到梵语 svapna 的睡梦声，并与 595.30 的 Svap 并读。中文让梦与眠叠起回声。",
+      "source_ids": [
+        "szczepanik-indian-thought-596",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n11",
+      "lemma": "Of all the stranger things that ever not even in the\nhundrund and badst pageans of unthowsent and wonst nice or\nin eddas and oddes bokes of tomb, dyke and hollow to be have\nhappened!",
+      "kind": "wordplay",
+      "text": "不曾发生的句势层层绕入书名影子。《千夜一夜》与百数同现，badst 可听最糟与最佳，pageans 兼页、异教与场面。Gordon 另联想《十日谈》。正文仍留埃达、怪书和三种凹处。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "sandulescu-total-lexicon-597",
+        "oshima-iv-summary-596",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n12",
+      "lemma": "The untireties of livesliving being the one substrance\nof a streamsbecoming.",
+      "kind": "wordplay",
+      "text": "活过与活着互叠，substrance 似 substance 又有垫底之感，存在与流变分居两端。大岛取日常生活化成梦的材料，与 Gordon 的过去垫成将来可对读。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "oshima-iv-summary-596",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n13",
+      "lemma": "Totalled in toldteld and teldtold in tittletell\ntattle.",
+      "kind": "sound",
+      "text": "total 与 told、teld 来回挪音，既像计算又像叙说。2010 本并写末两词。译借「说了算、算了说」保倒序，末归碎话。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n14",
+      "lemma": "graced be Gad and all giddy gadgets,\nin whose words were the beginnings",
+      "kind": "allusion",
+      "text": "《创世记》30.11 把迦得的名字连到好运。《约翰福音》1.1 的单数道与开端，到此变成一串话与多个始点。译保迦得，并让后半像颂辞转入机件。",
+      "source_ids": [
+        "usccb-genesis-30-gad-597",
+        "usccb-john-1-word-487",
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n15",
+      "lemma": "there are two signs to turn\nto, the yest and the ist, the wright side and the wronged side,\nfeeling aslip and wauking up, so an, so farth.",
+      "kind": "wordplay",
+      "text": "大岛读西东，也见睡醒。yest 和 ist 另可听昨日与当下。wright、wronged 近对错，也连手艺与受屈；aslip 在睡与滑间走音。中文保两组方位及滑醒动作。",
+      "source_ids": [
+        "oshima-iv-summary-596",
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iv-602-01": [
