@@ -40,9 +40,10 @@
       "lemma": "Pu Nuseht",
       "kind": "allusion",
       "certainty": "proposal",
-      "text": "Pu Nuseht、Nuahs、Mehs 倒读，可分别听出 the sun up、Shaun、Shem。本项目将其视作日出与人物名号的倒写游戏；这里不把 Pu Nuseht 当作已核实的古埃及神名。Defmut 的神名或 deaf-mute 联想尚待外证。",
+      "text": "Nuahs、Mehs 将 Shaun、Shem 倒写；Pu Nuseht 倒读合成 the sun up，tohp 也带倒写 top(h) 的声音。译作恩肖、姆谢、升阳太，保次序翻转。Nuahs 另似 Noah，正文主取倒写肖恩。",
       "source_ids": [
-        "joyce-fp"
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
       ]
     },
     {
@@ -170,6 +171,122 @@
       "lemma": "Calling all daynes. Calling all daynes to dawn.",
       "kind": "sound",
       "text": "回扣首段两次呼叫，换倒 dayne、dawn 的位置。daynes 又听得丹人；正文用丘、昼、晓回接，丹人留注。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n17",
+      "lemma": "The old breeding bradsted culminwillth of natures to Foyn MacHooligan.",
+      "kind": "wordplay",
+      "text": "繁育、顶峰与意志相缠。Gordon 从末尾人名听粗莽的 hooligan，也同芬恩传说对读。译留福因与麦字头，以胡闹接尾。2010 版改 bradsted 的拼法。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n18",
+      "lemma": "The leader, the leader! Securest jubilends albas Temoram.",
+      "kind": "allusion",
+      "text": "两声领头夹在早报与号令间。albas 有白光与晨歌层，Temoram 可接《泰莫拉》。爱丁堡大学藏信可核书名，尚不能指定所引歌句。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "edinburgh-temora-letter-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n19",
+      "lemma": "Clogan slogan. Quake up, dim dusky, wook doom for\nhusky!",
+      "kind": "sound",
+      "text": "Gordon 从 Clogan 听小钟，slogan 接口号。唤醒、颤动与宿命在后半撞声，正文留祈使，并保昏暗和壮汉对响。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n20",
+      "lemma": "Billey Feghin be baallad out of his humuluation",
+      "kind": "wordplay",
+      "text": "人名不径改为蒂姆·芬尼根，译保比利·费根。baallad 牵歌谣、跳跃；humuluation 作屈辱声，译留从屈辱跳出再入歌。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv-guide-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n21",
+      "lemma": "Confindention to churchen.",
+      "kind": "sound",
+      "text": "紧跟复起口号，转成向教堂通报的短句。confindention 兼机密及宣布口吻，译用悄悄通报。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n22",
+      "lemma": "pewtewr publikumst of pratician pratyusers genghis\nis ghoon for you.",
+      "kind": "allusion",
+      "text": "白镴、会众席与公众几词挤作广播受众，praty 可听土豆。末句让成吉思压进 Guinness 广告口号，酒厂档案可核1929年宣传。拟声也可听朝受众而去，译并保好处与冲来。",
+      "source_ids": [
+        "guinness-ad-history-593",
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n23",
+      "lemma": "A hand from the cloud emerges, holding a chart expanded.",
+      "kind": "allusion",
+      "text": "云手展图独占一段。Gordon 转述 Epstein 对读都柏林史作者 Chart 和《启示录》6.14 的天卷。经文卷起、这里展开。作者姓名由书目核准为 D. A. Chart。是否也暗指家徽，仍待核原始纹章资料。",
+      "source_ids": [
+        "da-chart-story-dublin-593",
+        "usccb-revelation-6-539",
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n24",
+      "lemma": "The eversower of the seeds of light to the cowld owld sowls",
+      "kind": "sound",
+      "text": "永播光种与冷老魂隔空对响。cowld、owld、sowls 拉长尾音，译连读「冷老的魂」。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n25",
+      "lemma": "in the domnatory of Defmut",
+      "kind": "wordplay",
+      "text": "domnatory 兼寝室与受罚意味，译作寝墓。Defmut 可听聋哑，也近湿润女神 Tefnut。馆方资料证实神格，不能确定此处拟名身份。",
+      "source_ids": [
+        "met-tefnut-593",
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iv-593-01-n26",
+      "lemma": "lord of risings in the yonderworld\nof Ntamplin, tohp triumphant, speaketh.",
+      "kind": "wordplay",
+      "text": "异界、升起与登顶连成宣布。Ntamplin 可循 Gordon 提示听作都柏林，正文保陌生拟音。",
       "source_ids": [
         "gordon-iv-opening-593",
         "jjda-iv1-compare-593"
