@@ -23434,6 +23434,171 @@
         "jjda-iii3b-compare-532"
       ],
       "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-539-01-n84",
+      "lemma": "Seven ills so barely as centripunts havd I habt",
+      "kind": "wordplay",
+      "text": "ills 少了 hills 首音，既可数丘也可数病。centripunts 与 circumference 对举；havd I habt 把自称持有也说得磕绊。2010 本合 so barely 为 sobarely。",
+      "source_ids": [
+        "gordon-iii3b-541-hills-mint",
+        "jjda-iii3b-compare-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-539-01-n85",
+      "lemma": "seaventy seavens for circumference inkeptive",
+      "kind": "sound",
+      "text": "两个 seav- 连响。Gordon 另听见七重天。译作「七十重七」留数与叠声；inkeptive 的确切构词待核。",
+      "source_ids": [
+        "gordon-iii3b-541-hills-mint",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-539-01-n86",
+      "lemma": "Braid Blackfordrock, the Calton, the Liberton, Craig and Lockhart's",
+      "kind": "culture",
+      "text": "爱丁堡官方公园名可核 Braid、Blackford，市议会亦列 Craiglockhart。小说把 Craig 与 Lockhart 分写，正文依次列，未将全串还原为一份标准丘名表。2010 本用 Brayd，并于其后加逗号。",
+      "source_ids": [
+        "edinburgh-braid-blackford-541",
+        "edinburgh-craiglockhart-541",
+        "jjda-iii3b-compare-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-539-01-n87",
+      "lemma": "A. Costofino, R. Thursitt.",
+      "kind": "translation",
+      "text": "底本各保首字母及点号。借丘名队列出现，暂可当拟名，确切人物或地名仍待核。",
+      "source_ids": [
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-539-01-n88",
+      "lemma": "The chort of Nicholas Within was my guide",
+      "kind": "allusion",
+      "text": "爱尔兰建筑名录解释 Within 用以区别城墙外的同名教堂。chort 近 church 而错音，译「城内尼古拉堂」。",
+      "source_ids": [
+        "niah-nicholas-within-541",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-539-01-n89",
+      "lemma": "I raised a dome on the wherewithouts of Michan",
+      "kind": "allusion",
+      "text": "建筑名录著录都柏林圣米尚堂；Gordon 提醒它无穹顶。wherewithouts 又回响 Within，译存「没有的地基」，不把叙述当建筑实录。",
+      "source_ids": [
+        "niah-michan-541",
+        "gordon-iii3b-541-hills-mint"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-539-01-n90",
+      "lemma": "by awful tors my wellworth building",
+      "kind": "wordplay",
+      "text": "tors 指高岩，wellworth 既说造得值钱，又可听到 Woolworth 店名。「好值楼」保价钱一层。",
+      "source_ids": [
+        "gordon-iii3b-541-hills-mint",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-539-01-n91",
+      "lemma": "sky spearing spires, cloud cupoled campaniles: further this.",
+      "kind": "sound",
+      "text": "尖顶刺天、圆顶扣云，两处密集叠首音。2010 本将分隔冒号改句点，并大写 Further。",
+      "source_ids": [
+        "jjda-iii3b-1939-532",
+        "jjda-iii3b-compare-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-539-01-n92",
+      "lemma": "By fineounce and imposts I got and grew and by grossscruple gat I grown outreachesly",
+      "kind": "wordplay",
+      "text": "fineounce 可听出 finance 与 ounce；scruple 是微量单位，也指顾虑，和 gross 相抵。got／gat、grew／grown 互调，译用「取财」「攒财」复起。",
+      "source_ids": [
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-539-01-n93",
+      "lemma": "murage and lestage were my mains for Ouerlord's tithing",
+      "kind": "culture",
+      "text": "中世纪资料可核造墙相关征收及装船税义；《盎格鲁诺曼语词典》lastage 条亦列市场通行费。mains 接下文 drains，税源又像管道。",
+      "source_ids": [
+        "gatehouse-dublin-murage-541",
+        "and-lastage-541",
+        "gordon-iii3b-541-hills-mint"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-539-01-n94",
+      "lemma": "my drains for render and prender the doles and the tribute",
+      "kind": "wordplay",
+      "text": "drains 仍是城市沟渠，也是钱的去路。render／prender 对置交付和拿取，doles 与 tribute 分列。",
+      "source_ids": [
+        "gordon-iii3b-541-hills-mint",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-539-01-n95",
+      "lemma": "merely out of my mint with all the percussors on my braincap",
+      "kind": "wordplay",
+      "text": "out of my mint 近 out of my mind。脑盖让敲击落在头上，铸场与心神互穿。",
+      "source_ids": [
+        "jjda-iii3b-1939-532",
+        "gordon-iii3b-541-hills-mint"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-539-01-n96",
+      "lemma": "till I struck for myself and muched morely by token",
+      "kind": "wordplay",
+      "text": "struck 既是自己敲打，也是打制钱币。by token 可指凭信物或代币，跟红钱、欠据接声。",
+      "source_ids": [
+        "gordon-iii3b-541-hills-mint",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-539-01-n97",
+      "lemma": "Sirrherr of Gambleden ruddy money",
+      "kind": "wordplay",
+      "text": "Sirrherr 叠英语 sir 与德语 Herr，Gambleden 可闻 gambling den。Gordon 又听出钱带血色。2010 本作 Gambelden old，异文只记。",
+      "source_ids": [
+        "gordon-iii3b-541-hills-mint",
+        "jjda-iii3b-compare-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-539-01-n98",
+      "lemma": "Madame of Pitymount I loue yous.",
+      "kind": "wordplay",
+      "text": "Gordon 将 Pitymount 连到慈善典当，又从爱的呼语中听出 I.O.U.。译「爱欠您」，保两层，典当处实指待核。",
+      "source_ids": [
+        "gordon-iii3b-541-hills-mint",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iii3-544-01": [
