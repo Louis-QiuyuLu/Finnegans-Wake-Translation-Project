@@ -24418,6 +24418,127 @@
         "jjda-iii3b-1939-532"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-539-01-n173",
+      "lemma": "I have been reciping om omominous letters and widelysigned petitions",
+      "kind": "sound",
+      "text": "reciping 像 receiving，也可听接收之外的配方声。om 发起结巴，omominous 叠不祥与匿名。下一项却广有签名，对照清楚。",
+      "source_ids": [
+        "gordon-iii3b-543-petitions-lilies",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-539-01-n174",
+      "lemma": "pieces of pottery about my monumentalness as a thingabolls",
+      "kind": "wordplay",
+      "text": "pottery 写陶片，也近 poetry；Gordon 又读作可掷向人的碎块。monumentalness 与泛叫物件的 thingabolls 并列。中文保「诗陶」「玩意儿碑」，不添请愿者是歌颂还是抗议。",
+      "source_ids": [
+        "gordon-iii3b-543-petitions-lilies",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-539-01-n175",
+      "lemma": "inchanting causeries to the feshest cheoilboys",
+      "kind": "wordplay",
+      "text": "inchanting 牵吟唱、施魅；causeries 是法语闲谈。cheoilboys 可闻爱尔兰语音乐以及乐少年，Gordon 又和 Feis Ceoil 对读，正文不把人写定为教堂唱诗班。",
+      "source_ids": [
+        "gordon-iii3b-543-petitions-lilies",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-539-01-n176",
+      "lemma": "allcalling on me for the song of a birtch",
+      "kind": "allusion",
+      "text": "birtch 可听 bird 与 birch，Gordon 另听桦鞭声。Feis Ceoil 主办方记 Joyce 1904 年男高音赛铜牌，和 Gordon 所说第二名不同。赛事是对读线索。",
+      "source_ids": [
+        "gordon-iii3b-543-petitions-lilies",
+        "feis-ceoil-joyce-543"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-539-01-n177",
+      "lemma": "the more secretely bi built, the more openly palastered.",
+      "kind": "wordplay",
+      "text": "暗造再明抹，built 与 plastered 留建筑意，也近公开宣传。bi 与 palastered 保生涩，2010 本将整句后移至 mushroofs 之后。",
+      "source_ids": [
+        "jjda-iii3b-compare-532",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-539-01-n178",
+      "lemma": "Attent! Couch hear!",
+      "kind": "sound",
+      "text": "像吆喝人留心、就地听，Couch 又露卧榻。译「坐这儿听」，留招呼声。",
+      "source_ids": [
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-539-01-n179",
+      "lemma": "I have becket my vonderbilt hutch",
+      "kind": "allusion",
+      "text": "becket 或牵 Samuel Beckett，Gordon 提示。vonderbilt 夹 wonder、built 及 Vanderbilt；国会图书馆馆藏核该姓豪宅。hutch 又小似笼棚，具体建筑未定。",
+      "source_ids": [
+        "gordon-iii3b-543-petitions-lilies",
+        "loc-vanderbilt-breakers-543"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-539-01-n180",
+      "lemma": "in sunsmidnought and at morningrise was encampassed of mushroofs.",
+      "kind": "wordplay",
+      "text": "日头与子夜相抵，晨起又见帐围与蘑菇屋顶。mushroofs 并 mushroom、roof。2010 本补 I，并接迁来的公开抹灰句。",
+      "source_ids": [
+        "gordon-iii3b-543-petitions-lilies",
+        "jjda-iii3b-compare-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-539-01-n181",
+      "lemma": "Rest and bethinkful, with licence, thanks.",
+      "kind": "sound",
+      "text": "短促停歇与自省，with licence 留礼貌求准，thanks 紧接。译作发言者插话。",
+      "source_ids": [
+        "jjda-iii3b-1939-532",
+        "gordon-iii3b-543-petitions-lilies"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-539-01-n182",
+      "lemma": "I considered the lilies on the veldt",
+      "kind": "allusion",
+      "text": "《马太福音》6.28–29 连写野花与所罗门盛装。此处将田野改作 veldt，随后荣光从衣着转为脱衣。",
+      "source_ids": [
+        "bible-matthew-6-usccb",
+        "gordon-iii3b-543-petitions-lilies"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-539-01-n183",
+      "lemma": "unto Balkis did I disclothe mine glory.",
+      "kind": "allusion",
+      "text": "《列王纪上》10 章有示巴女王访所罗门。Kipling《跺脚的蝴蝶》称她 Balkis，也写百合。仅作称谓和意象对读；disclothe 让袒露与显露同在。2010 本之后另增一段话。",
+      "source_ids": [
+        "usccb-kings-sheba-543",
+        "kipling-balkis-543",
+        "jjda-iii3b-compare-532"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iii3-544-01": [
