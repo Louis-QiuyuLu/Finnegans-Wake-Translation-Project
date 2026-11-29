@@ -23766,6 +23766,181 @@
         "jjda-iii3b-compare-532"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-539-01-n114",
+      "lemma": "I made praharfeast upon acorpolous and fastbroke down in Neederthorpe.",
+      "kind": "wordplay",
+      "text": "祷与宴、禁食与破斋或早饭轮转。acorpolous 可听 acropolis 与 corpulent，保高处和肥躯；praharfeast 可能另有布拉格声，暂不写定地。",
+      "source_ids": [
+        "gordon-iii3b-541-542-sounds",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-539-01-n115",
+      "lemma": "I let faireviews in on slobodens",
+      "kind": "wordplay",
+      "text": "faireviews 可作漂亮景色，也可对都柏林 Fairview。Gordon 转引 slobodens 的泥滩读法。正文留进泥地的好景，地名只作声形线索。",
+      "source_ids": [
+        "gordon-iii3b-541-542-sounds",
+        "logainm-fairview-541"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-539-01-n116",
+      "lemma": "ranked rothgardes round wrathmindsers",
+      "kind": "sound",
+      "text": "成列、守卫、环绕三词头声推挤。wrathmindsers 带怒心，拟名及卫队实指仍待核。",
+      "source_ids": [
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-539-01-n117",
+      "lemma": "I bathandbaddend on mendicity",
+      "kind": "wordplay",
+      "text": "bath 在前，Gordon 还听作 batten（养肥）。mendicity 指乞求，又近 mendacity；中译保浴与养膘。",
+      "source_ids": [
+        "gordon-iii3b-541-542-sounds",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-539-01-n118",
+      "lemma": "corocured off the unoculated",
+      "kind": "wordplay",
+      "text": "cured 与 carried off（送走或夺命）两向。unoculated 像 uninoculated，译取未种与「治送走」。2010 本作 cowcured。",
+      "source_ids": [
+        "gordon-iii3b-541-542-sounds",
+        "jjda-iii3b-compare-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-539-01-n119",
+      "lemma": "I filled ad liptum on the plain of Soulsbury?",
+      "kind": "wordplay",
+      "text": "ad liptum 同时可听 ad libitum（随意）与 Lipton，后一声由传记茶业资料补核。Soulsbury 像 Salisbury 又嵌假想的灵魂；保问句，不定地。2010 本开头改 Can you。",
+      "source_ids": [
+        "gordon-iii3b-541-542-sounds",
+        "dib-lipton-288",
+        "jjda-iii3b-compare-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-539-01-n120",
+      "lemma": "With three hunkered peepers and twa and twas!",
+      "kind": "sound",
+      "text": "三与两两相叠。peepers 可作窥眼或窥看者，hunkered 带蹲伏。保数与复呼，不补场中人物。",
+      "source_ids": [
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-539-01-n121",
+      "lemma": "For sleeking beauties I spinned their nightinveils",
+      "kind": "allusion",
+      "text": "sleeking 交叠光鲜及睡去，spinned 牵纺锤。贝洛《林中睡美人》有手触纺锤昏倒；nightinveils 缀夜莺和面纱。",
+      "source_ids": [
+        "gordon-iii3b-541-542-sounds",
+        "perrault-sleeping-beauty-541"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-539-01-n122",
+      "lemma": "to slumbred beast I tummed the thief air",
+      "kind": "wordplay",
+      "text": "slumbred 既近 slumbered，也露 slum-bred。beast 为单数；air 可指空气、曲调，thief 写偷；2010 本改 beasts、tief。",
+      "source_ids": [
+        "gordon-iii3b-541-542-sounds",
+        "jjda-iii3b-compare-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-539-01-n123",
+      "lemma": "Round the musky moved a murmel but mewses whinninaird and belluas zoomed",
+      "kind": "sound",
+      "text": "先咕哝，后嘶鸣、轰响。mewses 可闻猫叫，Gordon 又提醒 mews 可指养马处；belluas 暂译群兽带拟音。",
+      "source_ids": [
+        "gordon-iii3b-541-542-sounds",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-539-01-n124",
+      "lemma": "tendulcis tunes like water parted fluted up from the westinders",
+      "kind": "allusion",
+      "text": "馆藏曲谱列 Arne《阿尔塔薛西斯》选曲 Water parted from the Sea。Gordon 以 tendulcis 对读歌者 Tenducci；只核曲名，未核其演出。westinders 可闻西区也近西印度，译存「西端」。",
+      "source_ids": [
+        "gordon-iii3b-541-542-sounds",
+        "jhu-water-parted-541"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-539-01-n125",
+      "lemma": "from gorges in the east came the strife of ourangoontangues.",
+      "kind": "wordplay",
+      "text": "gorges 既是峡，也可听见喉咙，ourangoontangues 把猩猩和舌头搅在一起。东边争吵与西端曲调相反。",
+      "source_ids": [
+        "gordon-iii3b-541-542-sounds",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-539-01-n126",
+      "lemma": "in my thicville Escuterre ofen was thorough fear",
+      "kind": "wordplay",
+      "text": "thorough fear 近 thoroughfare，将通路说成处处怕。Escuterre 可听盾或土地等形，拟城未定。",
+      "source_ids": [
+        "jjda-iii3b-1939-532",
+        "gordon-iii3b-541-542-sounds"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-539-01-n127",
+      "lemma": "in the meckling of my burgh Belvaros was the site forbed",
+      "kind": "wordplay",
+      "text": "forbed 兼床与禁止，译「禁床」。Gordon 提都柏林 Mecklenburg Street 等联想，正文未确定城堡和街的关系。2010 本 Burgh 大写。",
+      "source_ids": [
+        "gordon-iii3b-541-542-sounds",
+        "jjda-iii3b-compare-532"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-539-01-n128",
+      "lemma": "tuberclerosies I reized spudfully",
+      "kind": "wordplay",
+      "text": "从 541.36 跨页，reized 近 raised 和 razed；痨病瘤、块茎，以及种出与铲掉同在。「肺痨薯疙瘩」和「又刨又铲」分别托住两层。",
+      "source_ids": [
+        "gordon-iii3b-541-542-sounds",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-539-01-n129",
+      "lemma": "murphyplantz Hawkinsonia and berriberries from the pletoras of the Irish shou.",
+      "kind": "wordplay",
+      "text": "spud、murphyplantz 都牵马铃薯，Hawkinsonia 暂音译。berriberries 重莓，也可听病名 beriberi。shou 在土和炖羹之间未决，「壤羹」存并读。",
+      "source_ids": [
+        "gordon-iii3b-541-542-sounds",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "uncertain"
     }
   ],
   "fw-iii3-544-01": [
