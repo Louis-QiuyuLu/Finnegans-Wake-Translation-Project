@@ -23599,6 +23599,173 @@
         "jjda-iii3b-1939-532"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-539-01-n99",
+      "lemma": "Paybads floriners moved in hugheknots against us",
+      "kind": "wordplay",
+      "text": "floriners 让币名像一群人。Fitzwilliam 藏品核佛罗伦萨弗罗林币；hugheknots 可读结阵，又近 Huguenots。Paybads 指向未定，正文留拟名。",
+      "source_ids": [
+        "fitz-florin-541",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-539-01-n100",
+      "lemma": "I matt them, pepst to papst, barthelemew",
+      "kind": "wordplay",
+      "text": "matt 像 met，也可让马太进声。Papst 是德语教皇；pepst/papst 两声对面。barthelemew 可闻 Bartholomew；与胡格诺词音相邻，事件映射仍存疑。",
+      "source_ids": [
+        "gordon-iii3b-541-coins-battle",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-539-01-n101",
+      "lemma": "milreys (mark!) onfell, and (Luc!)",
+      "kind": "wordplay",
+      "text": "milreys 近 mil-réis（千雷伊斯），馆藏可核币名。mark 同时像看、马克及马可，Luc 近路加，也有 luck 和 lucre 的回声。译文保呼喝与钱声。",
+      "source_ids": [
+        "smithsonian-reis-541",
+        "gordon-iii3b-541-coins-battle",
+        "jjda-iii3b-compare-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-539-01-n102",
+      "lemma": "I arose Daniel in Leonden.",
+      "kind": "allusion",
+      "text": "《但以理书》6 记但以理从狮穴获救。Leonden 将 lion’s den 与伦敦声相叠，译为「狮敦」；底本句子让发言者自称但尼尔。",
+      "source_ids": [
+        "usccb-daniel-6-541",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-539-01-n103",
+      "lemma": "Bulafests onvied me, Corkcuttas graatched.",
+      "kind": "wordplay",
+      "text": "两项保并列的妒与嘎吱声。Bulafests 可闻节庆，Corkcuttas 露 Cork 和另一组地名音；来历未定。2010 本将 graatched 改作 graachted。",
+      "source_ids": [
+        "jjda-iii3b-1939-532",
+        "jjda-iii3b-compare-532"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-539-01-n104",
+      "lemma": "Atabey!",
+      "kind": "sound",
+      "text": "Gordon 听作 Attaboy!，同时保 bey 的拟称音。译沿其声。",
+      "source_ids": [
+        "gordon-iii3b-541-coins-battle",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-539-01-n105",
+      "lemma": "I braved Brien Berueme to berow him against the Loughlins",
+      "kind": "allusion",
+      "text": "Brien Berueme 近 Brian Boru，编年史 U1014.2 记布赖恩与斯堪的纳维亚兵众相战。braved、Brien、Berueme、berow 回声叠起；正文不将战阵落实为单次历史叙述。",
+      "source_ids": [
+        "annals-ulster-clontarf-539",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-539-01-n106",
+      "lemma": "all her tolkies shraking: Fugabollags!",
+      "kind": "allusion",
+      "text": "tolkies 可让人听见话音，shraking 带尖叫。Fugabollags 近爱尔兰语让路的 Fág an bealach；《尤利西斯》「瑙西卡」也有 Faugh a ballagh。",
+      "source_ids": [
+        "teanglann-fag-bealach-541",
+        "ulysses-nausicaa-faugh-541",
+        "gordon-iii3b-541-coins-battle"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-539-01-n107",
+      "lemma": "Lusqu'au bout!",
+      "kind": "wordplay",
+      "text": "可对法语 jusqu’au bout（直到尽头）。2010 本末词写 bou，失去词尾 t。依底本译「吕斯克到底」。",
+      "source_ids": [
+        "jjda-iii3b-1939-532",
+        "jjda-iii3b-compare-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-539-01-n108",
+      "lemma": "ire back of eyeball they got danage on front tooth",
+      "kind": "wordplay",
+      "text": "眼球后背与前齿相对，ire 像怒与爱尔兰，danage 近 damage 与 Danish；译留「爱尔怒火」「丹麦伤」。",
+      "source_ids": [
+        "jjda-iii3b-1939-532",
+        "gordon-iii3b-541-coins-battle"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-539-01-n109",
+      "lemma": "revelries at ridottos, here was rivalry in redoubt",
+      "kind": "wordplay",
+      "text": "ridotto 舞会与 redoubt 堡垒对照，revelry 又挨 rivalry。译文将那头与这头分开。",
+      "source_ids": [
+        "jjda-iii3b-1939-532",
+        "jjda-iii3b-compare-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-539-01-n110",
+      "lemma": "wegschicked Duke Wellinghof to reshockle Roy Shackleton",
+      "kind": "wordplay",
+      "text": "wegschicked 近德语打发之形。Wellinghof 和 Shackleton 用作拟名，Gordon 又听到 Sackerson，仍待核。2010 本将这一串提前到 Atabey! 之后。",
+      "source_ids": [
+        "gordon-iii3b-541-coins-battle",
+        "jjda-iii3b-compare-532"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-539-01-n111",
+      "lemma": "Walhalloo, Walhalloo, Walhalloo, mourn in plein!",
+      "kind": "sound",
+      "text": "保三呼。Walhalloo 有 Valhalla 和 halloo 的音，plein 可听开阔处。译「满野哀号」，不预定战场。",
+      "source_ids": [
+        "jjda-iii3b-1939-532",
+        "jjda-iii3b-compare-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-539-01-n112",
+      "lemma": "Under law's marshall and warschouw did I thole",
+      "kind": "wordplay",
+      "text": "law 与 marshall 提出军法、元帅，也可能含人名；warschouw 又近 Warsaw。苏格兰语 thole 有忍受义，正文保「熬」。",
+      "source_ids": [
+        "jjda-iii3b-1939-532",
+        "dsl-thole-541"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-539-01-n113",
+      "lemma": "till lead's plumbate, ping on pang, reliefed me.",
+      "kind": "sound",
+      "text": "lead 与 plumbate 双重铅形。两响紧跟，既可像落锤，也可像弹声，译文不定是哪种武器。reliefed 使发言人松脱。",
+      "source_ids": [
+        "jjda-iii3b-1939-532",
+        "jjda-iii3b-compare-532"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iii3-544-01": [
