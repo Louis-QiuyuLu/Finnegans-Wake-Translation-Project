@@ -24539,6 +24539,159 @@
         "jjda-iii3b-compare-532"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-539-01-n184",
+      "lemma": "And this. This missy, my laughters, and these man, my son",
+      "kind": "wordplay",
+      "text": "两次 this 指点，随即让这些男人与单数儿子并排。Faded Page 作 laughters，近 daughters 又有笑声；JJDA 所示转录用 taughters，2010 本另将 missy 改 mayds。译据底本。",
+      "source_ids": [
+        "gordon-iii3b-543-housing-roll",
+        "jjda-iii3b-compare-532",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-539-01-n185",
+      "lemma": "my fief of the villa of the Ostmanorum to Thorstan's",
+      "kind": "wordplay",
+      "text": "fief、villa 以封地与村落设界。Ostmanorum 可听东人。 Thorstan 仍作拟称，首尾地块确界待核。2010 本拼 Ostmannorum。",
+      "source_ids": [
+        "jjda-iii3b-1939-532",
+        "jjda-iii3b-compare-532"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-539-01-n186",
+      "lemma": "recte Thomars Sraid",
+      "kind": "culture",
+      "text": "recte 是「正名」提示，都柏林市电影办公室列 Thomas Street／Sráid Thomáis。原文把街名词和拟姓并列，译存「托马尔斯」。",
+      "source_ids": [
+        "dcc-thomas-street-543",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-539-01-n187",
+      "lemma": "from Huggin Pleaze to William Inglis his house",
+      "kind": "wordplay",
+      "text": "都柏林市档案的街道拓宽委员会地图目录载 College Green 又称 Hoggin Green。Huggin Pleaze 亦近 hugging place／please；William Inglis 依姓名，宅址未核。",
+      "source_ids": [
+        "dcc-hoggin-map-543",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-539-01-n188",
+      "lemma": "that man de Loundres, in all their barony of Saltus",
+      "kind": "culture",
+      "text": "de Loundres 可听来自伦敦，barony 是男爵领。Saltus 保声，未为领地和人名配历史实址。",
+      "source_ids": [
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-539-01-n189",
+      "lemma": "bonders and foeburghers, helots and zelots",
+      "kind": "wordplay",
+      "text": "bonders 可牵束缚与 bond，foeburghers 又在敌、假市民和 faubourg 间游移。helots 与 zelots 押近音，译作「奴民和狂民」。",
+      "source_ids": [
+        "gordon-iii3b-543-housing-roll",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-539-01-n190",
+      "lemma": "strutting oges and swaggering macks",
+      "kind": "sound",
+      "text": "两种趾高气扬的步态并列，oges、macks 拟称所指待核。",
+      "source_ids": [
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-539-01-n191",
+      "lemma": "the darsy jeamses, the drury joneses, redmaids and bleucotts",
+      "kind": "wordplay",
+      "text": "James 与 Jones 等名字成群，Gordon 听出 James 和 John。后接两种颜色，中文保红、蓝与群列。",
+      "source_ids": [
+        "gordon-iii3b-543-housing-roll",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-539-01-n192",
+      "lemma": "in hommage all and felony, all who have received tickets",
+      "kind": "syntax",
+      "text": "两次 all 先束众人效忠和重罪，再引领票者。hommage 保效忠口气，felony 仍原样入句，不改判为只可能发生的反叛。",
+      "source_ids": [
+        "jjda-iii3b-1939-532",
+        "jjda-iii3b-compare-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-539-01-n193",
+      "lemma": "fair home overcrowded, tidy but very little furniture, respectable",
+      "kind": "structure",
+      "text": "省动词与主语，像住户记录逐栏点验。尚算整洁与拥挤、家具少同列，其后多次 respectable 保一词重复。都柏林 1913–14 住房调查是体式背景，尚未找到逐户对应。",
+      "source_ids": [
+        "ilhs-dublin-inquiry-543",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-539-01-n194",
+      "lemma": "whole family attends daily mass and is dead sick of bread and butter",
+      "kind": "syntax",
+      "text": "信仰和食物挤入一栏。daily 只保天天，无清晨；dead sick 可说厌腻，也保近病的加强语气。",
+      "source_ids": [
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-539-01-n195",
+      "lemma": "mentally strained from reading work on German physics, shares closet with eight other dwellings",
+      "kind": "culture",
+      "text": "从读物跳到厕所。Connolly 所收调查摘文可核卫生栏目确有数户共用便所；八户是小说自己的记法，未作史实。",
+      "source_ids": [
+        "gordon-iii3b-543-housing-roll",
+        "celt-connolly-closet-543",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-539-01-n196",
+      "lemma": "more than respectable, getting comfortable parish relief, wageearner freshly shaven from prison, highly respectable",
+      "kind": "structure",
+      "text": "两处 respectable 递进，分夹教区救济与牢里出来的挣钱者。「体面」反复推进，freshly shaven 延续身体点验。2010 本将 wageearner 写作 wage-earner。",
+      "source_ids": [
+        "jjda-iii3b-1939-532",
+        "jjda-iii3b-compare-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-539-01-n197",
+      "lemma": "planning new departure in Mountgomery cyclefinishing",
+      "kind": "wordplay",
+      "text": "Mountgomery 容 Montgomery Street 写法回声，Gordon 另提 mount 的双关。cyclefinishing 留车轮完工和一轮收尾，未把小说登记坐实为企业史。",
+      "source_ids": [
+        "gordon-iii3b-543-housing-roll",
+        "jjda-iii3b-compare-532"
+      ],
+      "certainty": "uncertain"
     }
   ],
   "fw-iii3-544-01": [
