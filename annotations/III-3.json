@@ -28016,6 +28016,163 @@
         "jjda-iii3b-compare-532"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-549-01-n105",
+      "lemma": "festfix with mortarboard my unniversiries",
+      "kind": "wordplay",
+      "text": "mortarboard 既指方形学位帽，也指托灰板。unniversiries 把大学与周年庆挤在一起，festfix 又兼庆典声与固定动作。译把帽子端起来砌。",
+      "source_ids": [
+        "gordon-iii3b-551-52-civic",
+        "queens-cambridge-jargon-551",
+        "joyce-haveth-childers-551"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-549-01-n106",
+      "lemma": "wholly rational and gottalike",
+      "kind": "sound",
+      "text": "rational 与 gottalike 并列。gottalike 像 godlike，又露德语 Gott 的词形。译用可夸人也可挖苦的「神气」。",
+      "source_ids": [
+        "jjda-iii3b-1939-532",
+        "gordon-iii3b-551-52-civic"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-549-01-n107",
+      "lemma": "sophister agen sorefister, life sizars all?",
+      "kind": "wordplay",
+      "text": "Sophister 是旧制高于新生的学生等级，sizar 历史上可凭劳役或其他安排减免膳宿开支，非国家资助。Gordon 听出争辩与拳斗。2010 本改两处词形，译从底本。",
+      "source_ids": [
+        "cambridge-sophister-551",
+        "queens-cambridge-jargon-551",
+        "gordon-iii3b-551-52-civic",
+        "jjda-iii3b-compare-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-549-01-n108",
+      "lemma": "rosetted on two stellas of little egypt",
+      "kind": "allusion",
+      "text": "rosetted 可兼玫瑰饰与罗塞塔，stellas 既见星，又近刻碑 stela。馆藏罗塞塔碑只是一件实物。Gordon 另读一对埃及方尖碑及小埃及舞者，正文不指定所指。",
+      "source_ids": [
+        "bm-rosetta-guide-551",
+        "gordon-iii3b-551-52-civic",
+        "joyce-haveth-childers-551",
+        "jjda-iii3b-compare-532"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-549-01-n109",
+      "lemma": "rockcut readers, hieros, gregos and democriticos",
+      "kind": "wordplay",
+      "text": "石刻使 readers 像供人读的文字。罗塞塔碑同刻象形、世俗体和希腊文，与这里的圣、希、民三音可对读。democriticos 也像人名 Democritus，正文保第三项的民义。",
+      "source_ids": [
+        "bm-rosetta-guide-551",
+        "gordon-iii3b-551-52-civic",
+        "jjda-iii3b-compare-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-549-01-n110",
+      "lemma": "triscastellated, bimedallised",
+      "kind": "structure",
+      "text": "三、二依次落在堡楼与章牌，紧跟两座碑，下接七晷和十二针。Gordon 提出数字另有签名读法，尚待确证。",
+      "source_ids": [
+        "gordon-iii3b-551-52-civic",
+        "joyce-haveth-childers-551",
+        "jjda-iii3b-compare-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-549-01-n111",
+      "lemma": "my sevendialled changing charties Hibernska Ulitzas",
+      "kind": "allusion",
+      "text": "Seven Dials 是伦敦放射形街区，以日晷柱得名。charties 近地图和契据。Hibernska Ulitzas 可听爱尔兰街，也可据 Gordon 对读乔伊斯的《尤利西斯》，不据此认定地点。",
+      "source_ids": [
+        "seven-dials-history-551",
+        "gordon-iii3b-551-52-civic",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-549-01-n112",
+      "lemma": "made not I to pass through twelve Threadneedles",
+      "kind": "syntax",
+      "text": "not I 可随倒装读作我难道不，也可同不定式读成令非我穿越。后一路承 Gordon 所举奥德修斯自称无人；十二针又牵伦敦英格兰银行所在街道。两读并见于译句与注。",
+      "source_ids": [
+        "gordon-iii3b-551-52-civic",
+        "boe-threadneedle-551",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-549-01-n113",
+      "lemma": "Newgade and Vicus Veneris to cooinsight",
+      "kind": "wordplay",
+      "text": "Newgade 近 Newgate；Vicus Veneris 是维纳斯的街巷。末一词揉合鸽鸣、入眼及近音 coincide。Gordon 将两地读成相合的对象，正文不强断相合范围。",
+      "source_ids": [
+        "gordon-iii3b-551-52-civic",
+        "joyce-haveth-childers-551",
+        "jjda-iii3b-compare-532"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-549-01-n114",
+      "lemma": "my camels' walk, kolossa kolossa! no porte sublimer benared my ghates",
+      "kind": "allusion",
+      "text": "骆驼承前十二针，照见《马太福音》19.24。porte、ghates 双叠门，kolossa 重呼保巨像声势。benared 暂据近旁语势作相并，确义待核。",
+      "source_ids": [
+        "usccb-matt19-551",
+        "gordon-iii3b-551-52-civic",
+        "jjda-iii3b-compare-532"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-549-01-n115",
+      "lemma": "Oi polled ye many but my fews were chousen",
+      "kind": "allusion",
+      "text": "问票接上《马太福音》22.14 婚宴譬喻的众召少选。近尾把经文换成投票口气，中文保众与寡，不补明谁决定当选。",
+      "source_ids": [
+        "usccb-matt22-551",
+        "gordon-iii3b-551-52-civic",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-549-01-n116",
+      "lemma": "Voter, voter, early voter, he was never too oft for old Sarum",
+      "kind": "allusion",
+      "text": "议会曾以老萨勒姆说明选区失衡。括句催早投、反复投，Gordon 对读同类政治笑话。小说却写选民而非祈使命令，译保三呼选民。",
+      "source_ids": [
+        "hansard-sarum-552",
+        "gordon-iii3b-551-52-civic",
+        "joyce-haveth-childers-551"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-549-01-n117",
+      "lemma": "terminals four my staties were, the Geenar, the Greasouwea, the Debwickweck, the Mifgreawis",
+      "kind": "allusion",
+      "text": "四个拟名依次可拆读 Great Northern、Great Southern and Western、Dublin, Wicklow and Wexford、Midland Great Western。馆藏目录确列四家铁路公司，书中称总站，译保拟音，不把公司径换成确切站名。",
+      "source_ids": [
+        "nmni-irish-rail-552",
+        "gordon-iii3b-551-52-civic",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
     }
   ]
 }
