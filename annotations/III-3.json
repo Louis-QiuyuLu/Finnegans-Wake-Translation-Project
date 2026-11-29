@@ -26851,11 +26851,12 @@
       "id": "fw-iii3-549-01-n04",
       "lemma": "Madonna lanthorns",
       "kind": "culture",
-      "text": "待核联想：圣母壁灯（Madonna lanterns），爱尔兰天主教徒在沿街建筑与避风港湾前悬挂的庇护油灯。本轮仅核见证本文字，外部史实、词源及确切所指尚未核证。",
+      "text": "字面为圣母灯笼，lanthorns 又可见 horn。灯列只说挂在 quintacasas 前。Gordon 所引巴黎街角习俗可对读，正文未增写这是都柏林港湾特有庇护灯。",
       "source_ids": [
-        "joyce-fp"
+        "gordon-iii3b-549-lamps",
+        "jjda-iii3b-1939-532"
       ],
-      "certainty": "uncertain"
+      "certainty": "proposal"
     },
     {
       "id": "fw-iii3-549-01-n05",
@@ -26874,6 +26875,145 @@
       "text": "四福音长者中约翰（John/Johnny）名字的放声大笑，与马太、马可、路加合唱狂笑声为第三卷第三章画上句号。",
       "source_ids": [
         "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-549-01-n07",
+      "lemma": "with mare's greese cressets at Leonard's and Dunphy's",
+      "kind": "wordplay",
+      "text": "cressets 为盛火灯具，马膏中又可听鹅脂，回接前页涂膏。2010 本把 greese 改 grease。两处人名所有格照留，所指店名及地点待核。",
+      "source_ids": [
+        "gordon-iii3b-549-lamps",
+        "jjda-iii3b-compare-532",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-549-01-n08",
+      "lemma": "and tallonkindles spearhead syngeing nickendbookers",
+      "kind": "wordplay",
+      "text": "tallonkindles 近脂烛，又像爪、点燃。syngeing 是燎焦，nickendbookers 可见书页与灯火，也近 knickerbockers 的裤形。译用造名「尼肯册」和裤脚保两层，未定燎焦物。",
+      "source_ids": [
+        "gordon-iii3b-549-lamps",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-549-01-n09",
+      "lemma": "mhutton lightburnes dipdippingdownes in blackholes",
+      "kind": "sound",
+      "text": "羊脂灯与两次蘸、滴声连写。博物馆藏灯具说明可核脂浸芦髓这一种旧照明，仅作物证旁参。正文依原声保蘸和滴，未指为同一器具。",
+      "source_ids": [
+        "museum-wales-tallow-549",
+        "gordon-iii3b-549-lamps",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-549-01-n10",
+      "lemma": "the tapers of the topers and his buntingpall at hoist:",
+      "kind": "sound",
+      "text": "细烛 taper 与酒客 toper 押近音。bunting 是旗布，pall 像殓布；同页承降旗意象。底本保 hoist 后冒号，2010 本另写 Hoist,。",
+      "source_ids": [
+        "gordon-iii3b-549-lamps",
+        "jjda-iii3b-compare-532",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-549-01-n11",
+      "lemma": "for days there was no night for nights were days",
+      "kind": "allusion",
+      "text": "连日无夜，与《启示录》22.5 对听。经文不再需灯或日，小说先铺满人工灯。中文保夜成为日，不补神迹。",
+      "source_ids": [
+        "usccb-rev-22-549",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-549-01-n12",
+      "lemma": "our folk had rest from Blackheathen and the pagans from the prince of pacis",
+      "kind": "allusion",
+      "text": "后半省去 had rest，两方各有暂歇。KJV《以赛亚书》9.6 有太平王子，Gordon 读为反转挖苦。Blackheathen 可同时带地名及异教称呼，译暂取黑荒异教徒。",
+      "source_ids": [
+        "kjv-isa-9-549",
+        "gordon-iii3b-549-lamps",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-549-01-n13",
+      "lemma": "what was trembling sod quaked no more, what were frozen loins were stirred and lived",
+      "kind": "structure",
+      "text": "地不再动，冻住的身体反而动起来。两半都有过去与现在，中文保地和腰胯的逆向动作。",
+      "source_ids": [
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-549-01-n14",
+      "lemma": "gone the septuor, dark deadly dismal doleful desolate dreadful desperate",
+      "kind": "sound",
+      "text": "七个 d 起头词列七位。septuor 也像法语七重奏。Gordon 提七国地理线索，正文只写「七个」与原列，不指认死神。",
+      "source_ids": [
+        "gordon-iii3b-549-lamps",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-549-01-n15",
+      "lemma": "no more the tolvmaans, bloody gloomy hideous fearful furious alarming terrible mournful sorrowful frightful appalling",
+      "kind": "structure",
+      "text": "挪威语 tolv 为十二。Faded Page 这列只有十一项，JJDA 2010 栏添 horrible，凑成十二项。正文依底本译十一项，未认作十二门徒。",
+      "source_ids": [
+        "ordbokene-tolv-549",
+        "jjda-iii3b-compare-532",
+        "joyce-fp",
+        "gordon-iii3b-549-lamps"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-549-01-n16",
+      "lemma": "peace, perfect peace:",
+      "kind": "allusion",
+      "text": "此复唱与 Bickersteth 圣诗开头相合。1892 年圣诗集可核原词。小说用冒号引入挂月，保平安两叠，未补问句。",
+      "source_ids": [
+        "hymnary-perfect-peace-549",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-549-01-n17",
+      "lemma": "I hung up at Yule my duindleeng lunas, helphelped of Kettil Flashnose",
+      "kind": "allusion",
+      "text": "挂起复数月，月却渐亏。helphelped 可同时听帮手与呼救。Flashnose 似改写《拉克斯河谷萨迦》的 Ketil Flatneb，正文保闪鼻，未用萨迦确指小说人物。2010 本 Yule 作 Yul。",
+      "source_ids": [
+        "laxdaela-ketil-549",
+        "gordon-iii3b-549-lamps",
+        "jjda-iii3b-compare-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-549-01-n18",
+      "lemma": "for the souperhore of my frigid one, coloumba mea, frimosa mea",
+      "kind": "wordplay",
+      "text": "souperhore 可拆汤、晚餐时分，也有秽声。后两项拟拉丁语鸽与美人，frimosa 连冷意。《雅歌》6.9–10 并出鸽、佳偶与月光，可供对听，未据译本校正拼法。",
+      "source_ids": [
+        "gordon-iii3b-549-lamps",
+        "usccb-song-6-549",
+        "jjda-iii3b-1939-532"
       ],
       "certainty": "proposal"
     }
