@@ -15,9 +15,10 @@
       "lemma": "Eve and Adam's",
       "kind": "culture",
       "certainty": "supported",
-      "text": "FinnegansWiki 将此语联系到都柏林 Adam and Eve’s 教堂。Joyce 倒置人名，仍让读者听见《创世记》。正文保留倒序，暂不补出“教堂”。教堂沿革仍待查原始资料。",
+      "text": "都柏林商人码头的圣母无染原罪堂俗称 Adam and Eve’s。方济各会沿革记载，旧小堂曾借同名旅店作入口。小说把亚当与夏娃倒过来，译文照排，留教堂与《创世记》两层。",
       "source_ids": [
-        "fw-eve",
+        "ofm-adam-eve-003",
+        "jjda-i1-compare-003",
         "joyce-fp"
       ]
     },
@@ -36,9 +37,10 @@
       "lemma": "commodius",
       "kind": "wordplay",
       "certainty": "supported",
-      "text": "底本文字是 commodius，勿按常见英语 commodious 自动更正。FinnegansWiki 汇集其拉丁词形及英语“宽舒”联想；此处暂取宽舒，未穷尽其他读法。",
+      "text": "Faded Page 与 JJDA 所列 1939 版均作 commodius，2010 版作 commodious。正文暂译「宽舒」，以底本原形保留其他读法。",
       "source_ids": [
         "joyce-fp",
+        "jjda-i1-compare-003",
         "fw-vicus"
       ]
     },
@@ -57,10 +59,11 @@
       "lemma": "recirculation",
       "kind": "structure",
       "certainty": "supported",
-      "text": "末页停在 the，开篇从小写 riverrun 接起，首尾可连读。JJDA 导读指出这层回环；它与河流入海、再返的意象相应。",
+      "text": "把 628.16 的 the 接到小写 riverrun，末句便流回本页。Danis Rose 的导读也从这处接缝说起。中文将末尾「长长一脉」连到开头「河水流」，同样跨页续句。",
       "source_ids": [
         "joyce-fp",
-        "jjda-i1"
+        "jjda-i1",
+        "jjda-i1-compare-003"
       ]
     },
     {

@@ -522,7 +522,7 @@
       "page_col_line": "628.15",
       "kind": "structure",
       "certainty": "supported",
-      "text": "原著末尾留在 the，没有句号。此处也不补句号；读罢可跳回 003.01。页行定位只覆盖末尾片段，不代表本段独白完整译出。",
+      "text": "这条页行坐标只标收束的短句。此前独白已收入 625.01–628.14 段。本页止于 the，既无句号，也未交代后接名词。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -533,7 +533,7 @@
       "page_col_line": "628.15",
       "kind": "wordplay",
       "certainty": "proposal",
-      "text": "拆开的词群可听成 away、alone、along。试译保留短促分节，以“一路／独行／长长沿着”承接离去、孤独与延续，英语 a 音反复仍有损失。",
+      "text": "拆开的词群可连听 away、alone、along。译以「一路、独行、长长」留方向、独身及延宕，用「一脉」把末尾引向首句河水。英语 a 音反复留在原文。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -555,10 +555,11 @@
       "page_col_line": "628.16",
       "kind": "structure",
       "certainty": "proposal",
-      "text": "将“长长沿着”与首句“河水流”接读，可听见水势续行。中文接缝尚显生硬，留作两处联动修订；不得单独把末尾补成完整句。",
+      "text": "末尾「长长一脉」与 003.01「河水流」连读，末字没有句号。以「一脉」接水流名词，换取跨页句法，沿行义交给开头的「流」。",
       "source_ids": [
         "joyce-fp",
-        "jjda-i1"
+        "jjda-i1",
+        "jjda-i1-compare-003"
       ]
     },
     {
