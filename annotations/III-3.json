@@ -27559,6 +27559,157 @@
         "jjda-iii3b-compare-532"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-549-01-n66",
+      "lemma": "my shopsoiled doveling, when weeks of kindness kinly civicised",
+      "kind": "wordplay",
+      "text": "shopsoiled 可指货物陈列沾污，回接商店语气，doveling 又是小鸽。kinly 保亲与善两层；2010 本作 skinly。civicised 留城邑礼数和规训两义。",
+      "source_ids": [
+        "gordon-iii3b-550-551-saloons",
+        "jjda-iii3b-compare-532",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-549-01-n67",
+      "lemma": "our saloons esquirial, with fineglas bowbays, draped embrasures and giltedged librariums",
+      "kind": "wordplay",
+      "text": "esquirial 可听乡绅称号与 Escorial 宫名。弧凸窗、帘盖窗龛、金边书室排成室内清单。译保宫名声，未将沙龙定址。",
+      "source_ids": [
+        "gordon-iii3b-550-551-saloons",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-549-01-n68",
+      "lemma": "I did devise my telltale sports at evenbread to wring her withers limberly",
+      "kind": "wordplay",
+      "text": "evenbread 像暮餐又有面包。withers 是马肩隆，wring 可拧、扭。Gordon 指出招待口气与动作不协调，中文留拧肩。2010 本在 telltale 前添 prizeless。",
+      "source_ids": [
+        "gordon-iii3b-550-551-saloons",
+        "jjda-iii3b-compare-532",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-549-01-n69",
+      "lemma": "wheatears, slapbang, drapier-cut-dean, bray, nap, spinado and ranter-go-round",
+      "kind": "structure",
+      "text": "七项游戏依次入译。wheatears 可听谷穗、耳或鸟名。bray 保驴叫，nap 也可指牌戏，译先拟音。末尾留旋转与闹声，规则没有明写。",
+      "source_ids": [
+        "gordon-iii3b-550-551-saloons",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-549-01-n70",
+      "lemma": "drapier-cut-dean",
+      "kind": "allusion",
+      "text": "Gordon 联系 diamond cut diamond 及斯威夫特两个身份。斯威夫特档案可核半便士书信署 M. B. Drapier；正文用「布商剪教长」，兼留人和动词。",
+      "source_ids": [
+        "swift-drapier-550",
+        "gordon-iii3b-550-551-saloons",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-549-01-n71",
+      "lemma": "our lewd mayers and our lairdie meiresses kiotowing and smuling fullface on us",
+      "kind": "wordplay",
+      "text": "市政称谓与 lewd、laird 混写。kiotowing 近 kowtow，smuling 近 smiling，保向咱叩头、满脸笑。",
+      "source_ids": [
+        "gordon-iii3b-550-551-saloons",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-549-01-n72",
+      "lemma": "out of their framous latenesses, oilclothed over for cohabitation and allpointed by Hind",
+      "kind": "wordplay",
+      "text": "framous 近 frame 与 famous，latenesses 可能改写称衔。Gordon 把油布与油画并读。Hind 归属未明，allpointed 留任命或点派，中文不补庇佑。",
+      "source_ids": [
+        "gordon-iii3b-550-551-saloons",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-549-01-n73",
+      "lemma": "Tamlane the Cussacke, Dirk Wettingstone, Pieter Stuyvesant, Outlawrie O'Niell",
+      "kind": "culture",
+      "text": "Tamlane 近民谣 Tam Lin，亦可听帖木儿；Cussacke 近哥萨克。Dirk 与磨石可成磨刃双关。纽约市档可核斯泰弗森职衔，另两名的历史原型仍待核。",
+      "source_ids": [
+        "nyc-stuyvesant-550",
+        "loc-tam-lin-550",
+        "gordon-iii3b-550-551-saloons",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-549-01-n74",
+      "lemma": "Mrs Currens, Mrs Reyson-Figgis, Mrs Dattery, and Mrs Pruny-Quetch",
+      "kind": "wordplay",
+      "text": "四个姓似 currants、raisins／figs、dates、prunes／quetsch 等果物，续前文菜单。中文先译果物声，未指认宾客。2010 本省 Dattery 后逗号。",
+      "source_ids": [
+        "jjda-iii3b-1939-532",
+        "jjda-iii3b-compare-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-549-01-n75",
+      "lemma": "in hym we trust, footwash and sects principles, apply to overseer, Amos five six",
+      "kind": "allusion",
+      "text": "hym 兼 him 与 hymn，sects 也可能带 sex 声。引《阿摩司书》5.6 可核寻主而得生及火临约瑟家。正文留招贴式找监督、洗足与章节号。2010 本添 the。",
+      "source_ids": [
+        "usccb-amos-5-550",
+        "jjda-iii3b-compare-532",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-549-01-n76",
+      "lemma": "she had dabblingtime for exhibiting her grace of aljambras",
+      "kind": "wordplay",
+      "text": "dabbling 可听消遣及涉水，grace 兼身段与礼称。aljambras 与 Alhambra 近形，又用复尾。译留宫苑风姿，未定位为实地。",
+      "source_ids": [
+        "gordon-iii3b-550-551-saloons",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-549-01-n77",
+      "lemma": "duncingk the bloodanoobs in her vauxhalls",
+      "kind": "allusion",
+      "text": "拟舞声与血、蓝、多瑙相挤。维也纳图书馆可核小约翰·施特劳斯圆舞曲初版题名，伦敦博物馆藏版画可核沃克斯霍尔乐园与演奏处。中文用《血蓝多瑙》保声音碰撞。",
+      "source_ids": [
+        "london-vauxhall-550",
+        "vienna-strauss-danube-550",
+        "gordon-iii3b-550-551-saloons"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-549-01-n78",
+      "lemma": "dizzed and dazed by the lumpty thumpty of our interloopings, fell clocksure off my ballast:",
+      "kind": "sound",
+      "text": "眩声、砰声和环圈接在一起。clocksure 近 cocksure 又见钟，ballast 是压舱物。跨页仍连一句，译照留舞步转船身失衡。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iii3b-1939-532",
+        "gordon-iii3b-550-551-saloons"
+      ],
+      "certainty": "proposal"
     }
   ]
 }
