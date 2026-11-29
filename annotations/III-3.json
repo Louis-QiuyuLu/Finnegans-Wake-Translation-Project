@@ -28327,6 +28327,190 @@
         "jjda-iii3b-compare-532"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-549-01-n131",
+      "lemma": "My seven wynds I trailed to maze her",
+      "kind": "wordplay",
+      "text": "苏格兰语 wynd 是窄巷，也见 wind 拼法。译作风巷，让下文阵风有来处。to maze 可兼使入迷宫与使惊讶，正文留迷与惊。",
+      "source_ids": [
+        "dsl-wynd-552",
+        "gordon-iii3b-552-wynds",
+        "jjda-iii3b-compare-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-549-01-n132",
+      "lemma": "ever a wynd had saving closes",
+      "kind": "wordplay",
+      "text": "苏格兰语 close 可指通道或院落，词典引文也记深巷通往围院。saving 在前段救灵之后再现，暂译救身，不指定宗教义或建筑。",
+      "source_ids": [
+        "dsl-wynd-552",
+        "dsl-close-552",
+        "gordon-iii3b-552-wynds"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-549-01-n133",
+      "lemma": "closes flagged with the gust, hoops for her, hatsoff for him and ruffles through Neeblow's garding",
+      "kind": "allusion",
+      "text": "阵风串起旗、裙箍、帽与褶边，也像揖礼欢呼。Gordon 从园名听尼伯龙人与守宝，《尼伯龙人之歌》有阿尔贝里希守宝一节，园名仍按底本拟音。",
+      "source_ids": [
+        "gutenberg-nibelungenlied-552",
+        "gordon-iii3b-552-wynds",
+        "jjda-iii3b-compare-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-549-01-n134",
+      "lemma": "Blabus was razing his wall and eltering the suzannes of his nighboors",
+      "kind": "allusion",
+      "text": "《但以理书》第十三章写两长老在园中偷窥并诬告苏珊娜。eltering 可能并牵 elder、alter 等词。译用「老扰」，保一人对多位苏珊娜，巴拉布斯身份未定。",
+      "source_ids": [
+        "usccb-daniel13-552",
+        "gordon-iii3b-552-wynds",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-549-01-n135",
+      "lemma": "thirdly, for ewigs, I did reform and restore",
+      "kind": "wordplay",
+      "text": "序次推进第三项。ewigs 近德语 ewig，译叠永久久。reform 与 restore 并举，中文留整修与复原。",
+      "source_ids": [
+        "gordon-iii3b-552-wynds",
+        "jjda-iii3b-compare-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-549-01-n136",
+      "lemma": "my smuggy piggiesknees, my sweet coolocked, my auburn coyquailing one",
+      "kind": "wordplay",
+      "text": "三次呼唤把小猪膝、凉卷发与赤褐鹌鹑相叠。coyquailing 也有含羞或畏缩的动作。赤褐发可作人物线索，正文保连呼。",
+      "source_ids": [
+        "gordon-iii3b-552-wynds",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-549-01-n137",
+      "lemma": "her paddypalace on the crossknoll with massgo bell, sixton clashcloshant",
+      "kind": "wordplay",
+      "text": "弥撒钟叫人赴礼。sixton 兼六吨与司钟教役 sexton，clashcloshant 把撞击和钟鸣揉响。正文留帕迪一名，宫殿与十字丘未定址。",
+      "source_ids": [
+        "gordon-iii3b-552-wynds",
+        "jjda-iii3b-compare-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-549-01-n138",
+      "lemma": "duominous and muezzatinties to commind the fitful",
+      "kind": "wordplay",
+      "text": "Gordon 自 duominous 听主名 Dominus，并读出圆顶；muezzatinties 接近宣礼员 muezzin 与铜版美柔汀 mezzotint。馆方资料可核呼祷与版画分别何指。fitful 近 faithful，却另有断续不稳之义。",
+      "source_ids": [
+        "met-call-prayer-552",
+        "met-mezzotint-334",
+        "gordon-iii3b-552-wynds",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-549-01-n139",
+      "lemma": "doom adimdim adoom adimadim",
+      "kind": "sound",
+      "text": "明暗释义不定，四拍明见。用「咚，阿叮叮，阿咚，阿叮阿叮」保交替钟响。",
+      "source_ids": [
+        "gordon-iii3b-552-wynds",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-549-01-n140",
+      "lemma": "the oragel of the lauds to tellforth's glory",
+      "kind": "wordplay",
+      "text": "oragel 近 organ、oracle，译合风琴与神谕。lauds 首先承晨赞，又可依 Gordon 听英国教会人名 Laud。tellforth 带宣讲口气。",
+      "source_ids": [
+        "gordon-iii3b-552-wynds",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-549-01-n141",
+      "lemma": "a shallow laver to slub out her hellfire and posied windows for her oriel house",
+      "kind": "wordplay",
+      "text": "laver 取洗盆，容礼仪与身体清洗两读。oriel 可指楼上凸窗，posied 留花簇。Gordon 对读 Hellfire Club，正文保地狱火。",
+      "source_ids": [
+        "he-oriel-552",
+        "gordon-iii3b-552-wynds",
+        "jjda-iii3b-compare-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-549-01-n142",
+      "lemma": "gospelly pewmillieu, christous pewmillieu",
+      "kind": "sound",
+      "text": "pew 指会众长椅，可从两处同尾听座间口号，避免把长椅改成讲坛。「基督」呼语是否兼问候，暂留注。",
+      "source_ids": [
+        "gordon-iii3b-552-wynds",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-549-01-n143",
+      "lemma": "zackbutts babazounded, ollguns tararulled",
+      "kind": "wordplay",
+      "text": "zackbutts 可接古长号 sackbut，也近旧铳 hackbut，后句又入枪炮。中文合「长号铳」，两段叭叭、哒啦啦并响。2010 本两处分配 ze，译从底本。",
+      "source_ids": [
+        "gordon-iii3b-552-wynds",
+        "jjda-iii3b-compare-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-549-01-n144",
+      "lemma": "she sass her nach, chillybombom and forty bonnets, upon the altarstane",
+      "kind": "wordplay",
+      "text": "sass her nach 可听坐下，也近 Scots 中的 Sassenach。chillybombom 既冷又响。altarstane 可牵斯昆石的加冕用途，史料可核该石，未能断定小说所指。四十顶软帽照录。",
+      "source_ids": [
+        "hes-scone-stone-552",
+        "gordon-iii3b-552-wynds",
+        "jjda-iii3b-1939-532"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii3-549-01-n145",
+      "lemma": "May all have mossyhonours!",
+      "kind": "wordplay",
+      "text": "moss 与 honours 同留在祝声。Gordon 另听 Allah 与 mercy on her 的祝告，也说教堂留存到生苔。译用「沾苔恩」，注存语音线索。",
+      "source_ids": [
+        "gordon-iii3b-552-wynds",
+        "jjda-iii3b-compare-532"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii3-549-01-n146",
+      "lemma": "—Hoke!",
+      "kind": "structure",
+      "text": "底本四次同呼，每声自成一段。中文各立一行，发声者不补明。",
+      "source_ids": [
+        "jjda-iii3b-1939-532",
+        "jjda-iii3b-compare-532"
+      ],
+      "certainty": "proposal"
     }
   ]
 }
