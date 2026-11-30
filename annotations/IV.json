@@ -1480,9 +1480,11 @@
       "lemma": "snakked mid a fish",
       "kind": "wordplay",
       "certainty": "proposal",
-      "text": "snakked 可拟挪威语交谈与英语 snack。原文只说 a fish，不直接命名鲑鱼；芬恩与智慧鲑鱼的联系留作待核典故，不据此把鱼种写入正文。",
+      "text": "Bokmålsordboka 的 snakke 为谈话，例句实见过去式 snakket；英语另听 snack 进食声。译用「嚼谈」合说话与入口。此处只说一条鱼，鱼种仍待辨。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "bokmalsordboka-snakke-597",
+        "gordon-iv-opening-593"
       ]
     },
     {
@@ -1729,6 +1731,155 @@
       "source_ids": [
         "gordon-iv-opening-593",
         "oshima-iv-summary-596",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n25",
+      "lemma": "Lok! A shaft of shivery in the act, anilancinant. Cold's sleuth!",
+      "kind": "sound",
+      "text": "Gordon 转述 lok 看、anila 风的梵语读法。正文从颤光、风刺和寒声入句，尾声可听冷来追索。词形的神名回声仍待查。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n26",
+      "lemma": "Vayuns! Where did thots come from?",
+      "kind": "wordplay",
+      "text": "Gordon 转引 McHugh 的 vayuna 读法，关乎动荡。thots 拼写短促，可听 thoughts。译保瓦云斯呼声，未添神格。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n27",
+      "lemma": "It is infinitesimally fevers,\nresty fever, risy fever, a coranto of aria, sleeper awakening",
+      "kind": "allusion",
+      "text": "热由极微到歇时、起时，舞步与咏叹同来。Gordon 把醒来的睡者与威尔斯 The Sleeper Awakes 并读。威尔斯新版序实见改题，小说此处仍可只读醒转动作。2010 本在 sleeper 前加 a，与 awakening 合写。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "hgwells-sleeper-awakes-597",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n28",
+      "lemma": "in\nthe smalls of one's back presentiment, gip, and again, geip",
+      "kind": "sound",
+      "text": "预感落在腰背低处。Gordon 兼听窗外鸟叫，gip 与 geip 只挪一点音。译用「啾」与「唧」，未指定鸟种。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n29",
+      "lemma": "a\nflash from a future of maybe mahamayability through the windr\nof a wondr in a wildr is a weltr as a wirbl of a warbl is a world.",
+      "kind": "wordplay",
+      "text": "未来一闪，多个 w 音把窗、奇、荒、旋、啭、世界卷到一起。Szczepanik 于印刷页 308 核此词与 māyā 幻象的关系。大岛概译也听到旋鸟啼声。中文用短拍补声，保翻转与两个世界回环。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "oshima-iv-summary-596",
+        "szczepanik-indian-thought-596",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n30",
+      "lemma": "Tom.",
+      "kind": "structure",
+      "text": "底本只一词，独占一段。与前页 Tep、Top 及后文 Tim 同属短促 T 音链。译沿汤姆音，身份未定。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n31",
+      "lemma": "It is perfect degrees excelsius. A jaladaew still stilleth.",
+      "kind": "wordplay",
+      "text": "温标 Celsius 碰上颂词的高声，故拟「摄高」。Gordon 在露声之外又听 jackdaw，still 与 stilleth 互复。大岛概译从温度转至未飞的鸟。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593",
+        "oshima-iv-summary-596"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n32",
+      "lemma": "Cloud\nlay but mackrel are.",
+      "kind": "allusion",
+      "text": "大岛用鲭云，Gordon 读 mackerel sky。美国国家气象局训练页把俗名连到鱼鳞般云纹，两种云层皆可能。正文保云卧与鱼鳞，旧译实鱼跳跃无据。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "oshima-iv-summary-596",
+        "nws-mackerel-sky-597",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n33",
+      "lemma": "Anemone activescent, the torporature is returning\nto mornal.",
+      "kind": "wordplay",
+      "text": "花开、转活与气温回升挤在一句，Anemone 另可听海葵。2010 本在 activescent 后另断句。torporature 叠昏沉与温度，mornal 拉近清晨与平常，故拟「困温」「晨常」。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n34",
+      "lemma": "Humid nature is feeling itself freely at ease\nwith the all fresco. The vervain is to herald as the grass administers.",
+      "kind": "wordplay",
+      "text": "all fresco 借露天语声，旧译把户外径写成壁画。马鞭草报信、青草司仪相对，译保主动动作。",
+      "source_ids": [
+        "jjda-iv1-compare-593",
+        "oshima-iv-summary-596"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n35",
+      "lemma": "They say, they say in effect, they really say.",
+      "kind": "sound",
+      "text": "三遍说话逐次加重，译照存递进。",
+      "source_ids": [
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n36",
+      "lemma": "You have eaden\nfruit. Say whuit.",
+      "kind": "allusion",
+      "text": "Gordon 在吃果里听 Eden；《创世记》3.1–7 可核蛇、吃果与眼开。正文保伊甸并让果问抢接。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "usccb-genesis-3-eden-597",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n37",
+      "lemma": "Telle whish.",
+      "kind": "sound",
+      "text": "表层追问是哪条鱼，Gordon 听 television，联系全书广播转见。2010 本改 Tell，口音仍在末词。译择问鱼，电视声留注。",
+      "source_ids": [
+        "gordon-iv-opening-593",
         "jjda-iv1-compare-593"
       ],
       "certainty": "proposal"
