@@ -1492,9 +1492,11 @@
       "lemma": "Nuctumbulumbumus wanderwards",
       "kind": "wordplay",
       "certainty": "proposal",
-      "text": "融夜行游荡（noctambulous）与含混咕哝（bumble），写夜游者在黑夜残影中摸索醒转。",
+      "text": "夜行拟声连串含混，Gordon 又听游云与精神漂流。正文用「夜游梦雾」接前句漂流，再入 Nil 的尼罗、虚无两路。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
       ]
     },
     {
@@ -1879,6 +1881,137 @@
       "kind": "sound",
       "text": "表层追问是哪条鱼，Gordon 听 television，联系全书广播转见。2010 本改 Tell，口音仍在末词。译择问鱼，电视声留注。",
       "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n38",
+      "lemma": "Every those personal place objects if nonthings where soevers",
+      "kind": "syntax",
+      "text": "Gordon 从人、地方、物件听名词的常见释法，无物却跟在 if 后。2010 本改 is，并合写末两词。底本句法仍悬，译保「倘」。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n39",
+      "lemma": "they just done been doing being in a dromo of todos withouten\na bound to be your trowers. Forswundled.",
+      "kind": "wordplay",
+      "text": "完成、持续和存在叠着走。Sandulescu 把 dromo、todos 连到梦与今日，把 trowers 连到裤子。Gordon 另听信者与梦消失，故试作「信裤」「骗滑没了」。2010 本另断句，加入藏苹果于裤内的一截，底本照存。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593",
+        "sandulescu-total-lexicon-597"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n40",
+      "lemma": "You hald him\nby the tap of the tang. Not a salutary sellable sound is since.",
+      "kind": "wordplay",
+      "text": "舌尖拈住梦残，也可能是钳夹。Gordon 在 sellable 听 syllable。译让声节既响又可售，并保后句全否定。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593",
+        "sandulescu-total-lexicon-597"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n41",
+      "lemma": "Insteed\nfor asteer, adrift with adraft.",
+      "kind": "sound",
+      "text": "instead 里灌入马声，steer 兼掌舵，漂流与穿堂风又互换一音。译保马、舵与风的错置。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n42",
+      "lemma": "the Nil. Victorias neanzas. Alberths neantas.",
+      "kind": "culture",
+      "text": "尼罗与虚无同响。1865 年外交档案并列两湖旧称 Victoria Nyanza、Albert Nyanza，尼罗流域机构另列今名及水道。正文让两处错音涅安萨、涅安塔相照。后者也可能近法语 néant。",
+      "source_ids": [
+        "frus-1865-nyanza-598",
+        "nile-basin-nav-598",
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n43",
+      "lemma": "It was a long,\nvery long, a dark, very dark, an allburt unend, scarce endurable,\nand we could add mostly quite various and somenwhat stumbletumbling\nnight.",
+      "kind": "sound",
+      "text": "长、暗、近无尽逐次拖远。Gordon 将 allburt 同听成 all but 与 Albert，somenwhat 还近困睡声。中文照叠长暗，补回困跌节奏及湖名回声。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "oshima-iv-summary-596",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n44",
+      "lemma": "Endee he sendee. Diu! The has goning at gone,\nthe is coming to come.",
+      "kind": "wordplay",
+      "text": "旧日退去、来日到来，各在同词内叠动。Gordon 记录 Endee 的昨日／今日解，也把 Diu 和下文 Adya 连到告别。字形尚可谐 dew、day，正文暂留短呼音。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "sandulescu-total-lexicon-597",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n45",
+      "lemma": "Greets to ghastern, hie to morgning. Dormidy,\ndestady. Doom is the faste. Well down, good other!",
+      "kind": "wordplay",
+      "text": "昨、鬼相叠，晨又像明日。Gordon 听睡、今天及斋期结束，Sandulescu 另在 faste 听宴。Well down、good other 近恭贺语，2010 本改 dawn。译将睡醒、斋终和命定相挨。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "sandulescu-total-lexicon-597",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n46",
+      "lemma": "Now\nday, slow day, from delicate to divine, divases.",
+      "kind": "sound",
+      "text": "day 两呼，d 音由轻弱向神明推进。Szczepanik 在页 308 将 divases 候读 divasa（日）和 deva（神）。中文叠日并保神声。",
+      "source_ids": [
+        "szczepanik-indian-thought-596",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n47",
+      "lemma": "Padma, brighter\nand sweetster, this flower that bells, it is our hour or risings.",
+      "kind": "wordplay",
+      "text": "Padma 的莲义见 Szczepanik。Sandulescu 又从两比较词听兄与姊，花声转铃。底本 or 兼并列与误写；2010 本改 of。正文保时辰、起身及底本的「或」。",
+      "source_ids": [
+        "szczepanik-indian-thought-596",
+        "sandulescu-total-lexicon-597",
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n48",
+      "lemma": "Tickle, tickle. Lotus spray. Till herenext. Adya.",
+      "kind": "wordplay",
+      "text": "挠痒可与铃声交听，Gordon 还从莲花洒露听祈祷。Szczepanik 将 Adya 连到梵语现在／今日，也听意、法语告别。译留喷露、下回与今声。",
+      "source_ids": [
+        "szczepanik-indian-thought-596",
         "gordon-iv-opening-593",
         "jjda-iv1-compare-593"
       ],
