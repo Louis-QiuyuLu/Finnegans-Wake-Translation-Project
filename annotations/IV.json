@@ -3331,6 +3331,124 @@
       "source_ids": [
         "joyce-fp"
       ]
+    },
+    {
+      "id": "fw-iv-602-01-n07",
+      "lemma": "One seekings.",
+      "kind": "wordplay",
+      "text": "One 单起，seekings 带复数及进行声。福岡把这句并读寻人、谜题和求道，还提出无线电问答。「寻一个，寻寻」让单数与叠寻并行，暂不交代谁在找。",
+      "source_ids": [
+        "fukuoka-fw601-602",
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-602-01-n08",
+      "lemma": "Not the lithe slender, not the broad roundish\nnear the lithe slender, not the fairsized fullfeatured to the leeward\nof the broad roundish",
+      "kind": "syntax",
+      "text": "三次 not 筛三个身形。第二位靠第一位，第三位在第二位下风，两条定位不能合并。福岡与 Gordon 均读航行方位；译保两组成对回声。",
+      "source_ids": [
+        "fukuoka-fw601-602",
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-602-01-n09",
+      "lemma": "indeed and inneed, the curling, perfect-\nportioned, flowerfleckled, shapely highhued, delicate features\nswaying to the windward of the fairsized fullfeatured.",
+      "kind": "allusion",
+      "text": "Gordon 与福岡都拿格拉妮询迪尔穆德的外貌对读。科克大学文本项目所附英译确写雀斑、卷发及红颊。中文保 indeed／inneed、卷曲与雀斑花样，末一位仍在第三位的上风处。",
+      "source_ids": [
+        "ucc-diarmuid-appearance-602",
+        "fukuoka-fw601-602",
+        "gordon-iv-opening-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-602-01-n10",
+      "lemma": "Was that in the air about when something is to be said for it",
+      "kind": "syntax",
+      "text": "问句尚未落定便滑向下一个或问。底本 air about 分写，JJDA 另列 2010 airabouts。译留风里和说话时机，不把传闻写成既成物议。",
+      "source_ids": [
+        "fukuoka-fw601-602",
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-602-01-n11",
+      "lemma": "someone imparticular who will somewherise for the whole\nanyhow?",
+      "kind": "wordplay",
+      "text": "imparticular 可以听 in particular，也保不特定的表面声；somewherise 把 someplace 式地点和 summarize 的归总音挤在一起。Gordon 读作请一人概括前面整件事。正文保处所、起身、总括及未决口气。",
+      "source_ids": [
+        "fukuoka-fw601-602",
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-602-01-n12",
+      "lemma": "What does Coemghen? Tell his hidings clearly! A woodtoogooder.",
+      "kind": "allusion",
+      "text": "O Hehir 以 Coemghen 为 Kevin 的古爱尔兰语形。Faded Page 保此拼，JJDA 列 2010 Coemhghen。问做何事，下一句才问藏处。woodtoogooder 兼林中与好得过头，正文均留。",
+      "source_ids": [
+        "ohehir-coemghen-602",
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-602-01-n13",
+      "lemma": "Is his moraltack still his best of weapons? How about a\nlittle more goaling goold?",
+      "kind": "wordplay",
+      "text": "moraltack 使道德与进攻同场；goaling／goold 连进球、目标及金子。「进球进金」保重音与两种操持。",
+      "source_ids": [
+        "jjda-iv1-compare-593",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-602-01-n14",
+      "lemma": "Rowlin's run he gadder no must.",
+      "kind": "wordplay",
+      "text": "滚行收不来霉苔，改写滚石不生苔。Faded Page 作 run，JJDA 比较页作 tun；后者又近桶。正文随 run 保跑动，音近及异文另记。",
+      "source_ids": [
+        "jjda-iv1-compare-593",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-602-01-n15",
+      "lemma": "It is\nthe voice of Roga. His face is the face of a son. Be thine the silent\nhall, O Jarama! A virgin, the one, shall mourn thee.",
+      "kind": "allusion",
+      "text": "沉默在堂，人声、儿子的面貌及唯一哀女仍相继出现。O’Rourke 与 Shaw 从 Jarama 并读不生不死的称呼，此处仍按拟名，不坐实为任一人物。",
+      "source_ids": [
+        "orourke-shaw-yoga-wake-596",
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-602-01-n16",
+      "lemma": "Roga's stream\nis science. But Croona is in adestance.",
+      "kind": "wordplay",
+      "text": "Faded Page 读 science，JJDA 比较页作 solence。Gordon 据后者读寂静，再从 Croona 听低唱，从 adestance 听距离与趋近召唤。中文照前者留科学，用「远应」留另一边声音。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iv-607-01": [
