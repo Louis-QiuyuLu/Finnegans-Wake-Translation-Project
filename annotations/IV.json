@@ -4,10 +4,12 @@
       "id": "fw-iv-593-01-n01",
       "lemma": "Sandhyas! Sandhyas! Sandhyas!",
       "kind": "culture",
-      "certainty": "uncertain",
-      "text": "原稿拟将Sandhyas连读为saṃdhyā，取晨昏交替及祈愿之意。本轮只核三次呼号与后续拂晓词群；确切梵语词形及仪轨尚未查证，不据此断言梦境已终结。",
+      "certainty": "supported",
+      "text": "Monier-Williams 词典收 saṃdhyā，兼昼夜交接、晨昏微光与祈祷仪式。晨、午、暮三时皆可行礼，本句独段三呼，译取拟音，暂不限定三声各指哪一时。",
       "source_ids": [
-        "joyce-fp"
+        "mw-samdhya-593",
+        "jjda-iv-guide-593",
+        "jjda-iv1-compare-593"
       ]
     },
     {
@@ -15,9 +17,11 @@
       "lemma": "Calling all downs. Calling all downs to dayne. Array! Surrection!",
       "kind": "wordplay",
       "certainty": "proposal",
-      "text": "本项目在downs、dayne、Surrection之间听群丘、羽绒、落下、Dane/dawn及起身、复起等回声。正文取唤醒群丘一路，其他声音仍有损失，不独指现实地名。",
+      "text": "downs 可指丘地，也带向下、羽绒声。Gordon 将句式对读当时的警匪广播；节目档案可核年代，化用仍属推测。Array 可听号令和一线光，Surrection 则悬在起事与复起之间。",
       "source_ids": [
-        "joyce-fp"
+        "ucsb-calling-all-cars-593",
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
       ]
     },
     {
@@ -25,9 +29,10 @@
       "lemma": "Eireweeker to the wohld bludyn world",
       "kind": "wordplay",
       "certainty": "proposal",
-      "text": "耳语客（Earwicker）谐音‘爱尔兰苏醒者’（Eire-waker），面向整座血红初升的血气世界（whole bloody world）宣告苏醒。",
+      "text": "Éire、Earwicker 与 wake 在名中并响。Gordon 又听德语 Wecker（闹钟）。译「爱尔醒客」，让一句既像来电自报，也像呼人起身。后一词组揉 whole bloody world 与古怪的世代音。",
       "source_ids": [
-        "joyce-fp"
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
       ]
     },
     {
@@ -35,9 +40,10 @@
       "lemma": "Pu Nuseht",
       "kind": "allusion",
       "certainty": "proposal",
-      "text": "Pu Nuseht、Nuahs、Mehs 倒读，可分别听出 the sun up、Shaun、Shem。本项目将其视作日出与人物名号的倒写游戏；这里不把 Pu Nuseht 当作已核实的古埃及神名。Defmut 的神名或 deaf-mute 联想尚待外证。",
+      "text": "Nuahs、Mehs 将 Shaun、Shem 倒写；Pu Nuseht 倒读合成 the sun up，tohp 也带倒写 top(h) 的声音。译作恩肖、姆谢、升阳太，保次序翻转。Nuahs 另似 Noah，正文主取倒写肖恩。",
       "source_ids": [
-        "joyce-fp"
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
       ]
     },
     {
@@ -45,9 +51,10 @@
       "lemma": "Vah! Suvarn Sur!",
       "kind": "culture",
       "certainty": "uncertain",
-      "text": "本项目暂取金阳、欢呼等读路，与下文天空、火与日出的词群连读。Suvarn Sur、Vah 的确切语种、词形与语法尚未核准，不将拟读写成规范梵语释义。",
+      "text": "Gordon 以 sovereign sir 对读本句，后文直转天穹、火炭与日出。暂译「金阳尊」，一声哇、一声称尊。短语确切语种与词形仍待核。",
       "source_ids": [
-        "joyce-fp"
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
       ]
     },
     {
@@ -69,6 +76,1380 @@
       "source_ids": [
         "joyce-fp"
       ]
+    },
+    {
+      "id": "fw-iv-593-01-n08",
+      "lemma": "O rally, O rally, O\nrally! Phlenxty, O rally!",
+      "kind": "sound",
+      "text": "前三呼带集结和口头传声，第四声变调。Gordon 在第四声听出爱尔兰曲名及奥赖利姓氏，因此保前三声催聚，末声转似曲名。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n09",
+      "lemma": "To what lifelike thyne of the bird can\nbe. Seek you somany matters.",
+      "kind": "sound",
+      "text": "鸟声短句保持悬宕，下一句另催寻事。thyne 暂作曲调，尚可从词形听生命及物类的双关。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iv-593-01-n10",
+      "lemma": "Haze sea east to Osseania. Here!\nHere!",
+      "kind": "wordplay",
+      "text": "雾海朝东。Osseania 保大洋洲拟形，也可听奥西安。Gordon 的引词首字与底本不同，中文留底本雾声；两声 Here 又可听 Hear。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n11",
+      "lemma": "Tass, Patt, Staff, Woff, Havv, Bluvv and Rutter",
+      "kind": "allusion",
+      "text": "Gordon 转述 Epstein，把六个拟名与塔斯、波兰通讯社、斯泰法尼、沃尔夫、哈瓦斯及路透相联。Bluvv 暂无对应，正文按底本逐一唱名。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iv-593-01-n12",
+      "lemma": "The smog\nis lofting. And already the olduman's olduman has godden up on\nothertimes to litanate the bonnamours.",
+      "kind": "wordplay",
+      "text": "雾起接早起，连祷另带重复呼唤。olduman’s olduman 可指年长者的老仆或上一辈，译留两重老汉。Gordon 读为佣人重燃炉火，正文保起身和念祷，暂不添炉火。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n13",
+      "lemma": "Sonne feine, somme\nfeehn avaunt!",
+      "kind": "wordplay",
+      "text": "太阳、焚风及向前相连，Gordon 另外听见 Sinn Féin Amháin 的政治口号。2010 版改 feehn 为 foehn，正文先留天气声，口号存注。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n14",
+      "lemma": "Guld modning, have yous viewsed Piers' aube?",
+      "kind": "allusion",
+      "text": "Wellcome 藏 Pears 肥皂广告，先道早安，再问用过没有。此处把用与看、肥皂与曙光合写，取「晨皂」。Langland《农夫皮尔斯》序篇另有山丘晨景可对读，暂无直接用典证据。",
+      "source_ids": [
+        "wellcome-pears-593",
+        "utoronto-piers-prologue-593",
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n15",
+      "lemma": "Thane yaars agon we have used yoors up since when we have\nfused now orther.",
+      "kind": "wordplay",
+      "text": "年岁同所有格 yor 声挤在一起；从 used 到 fused 添一开头音，带入熔合和新秩序。Gordon 也听旧王名，所指存疑。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n16",
+      "lemma": "Calling all daynes. Calling all daynes to dawn.",
+      "kind": "sound",
+      "text": "回扣首段两次呼叫，换倒 dayne、dawn 的位置。daynes 又听得丹人；正文用丘、昼、晓回接，丹人留注。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n17",
+      "lemma": "The old breeding bradsted culminwillth of natures to Foyn MacHooligan.",
+      "kind": "wordplay",
+      "text": "繁育、顶峰与意志相缠。Gordon 从末尾人名听粗莽的 hooligan，也同芬恩传说对读。译留福因与麦字头，以胡闹接尾。2010 版改 bradsted 的拼法。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n18",
+      "lemma": "The leader, the leader! Securest jubilends albas Temoram.",
+      "kind": "allusion",
+      "text": "两声领头夹在早报与号令间。albas 有白光与晨歌层，Temoram 可接《泰莫拉》。爱丁堡大学藏信可核书名，尚不能指定所引歌句。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "edinburgh-temora-letter-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n19",
+      "lemma": "Clogan slogan. Quake up, dim dusky, wook doom for\nhusky!",
+      "kind": "sound",
+      "text": "Gordon 从 Clogan 听小钟，slogan 接口号。唤醒、颤动与宿命在后半撞声，正文留祈使，并保昏暗和壮汉对响。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n20",
+      "lemma": "Billey Feghin be baallad out of his humuluation",
+      "kind": "wordplay",
+      "text": "人名不径改为蒂姆·芬尼根，译保比利·费根。baallad 牵歌谣、跳跃；humuluation 作屈辱声，译留从屈辱跳出再入歌。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv-guide-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n21",
+      "lemma": "Confindention to churchen.",
+      "kind": "sound",
+      "text": "紧跟复起口号，转成向教堂通报的短句。confindention 兼机密及宣布口吻，译用悄悄通报。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n22",
+      "lemma": "pewtewr publikumst of pratician pratyusers genghis\nis ghoon for you.",
+      "kind": "allusion",
+      "text": "白镴、会众席与公众几词挤作广播受众，praty 可听土豆。末句让成吉思压进 Guinness 广告口号，酒厂档案可核1929年宣传。拟声也可听朝受众而去，译并保好处与冲来。",
+      "source_ids": [
+        "guinness-ad-history-593",
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n23",
+      "lemma": "A hand from the cloud emerges, holding a chart expanded.",
+      "kind": "allusion",
+      "text": "云手展图独占一段。Gordon 转述 Epstein 对读都柏林史作者 Chart 和《启示录》6.14 的天卷。经文卷起、这里展开。作者姓名由书目核准为 D. A. Chart。是否也暗指家徽，仍待核原始纹章资料。",
+      "source_ids": [
+        "da-chart-story-dublin-593",
+        "usccb-revelation-6-539",
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n24",
+      "lemma": "The eversower of the seeds of light to the cowld owld sowls",
+      "kind": "sound",
+      "text": "永播光种与冷老魂隔空对响。cowld、owld、sowls 拉长尾音，译连读「冷老的魂」。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n25",
+      "lemma": "in the domnatory of Defmut",
+      "kind": "wordplay",
+      "text": "domnatory 兼寝室与受罚意味，译作寝墓。Defmut 可听聋哑，也近湿润女神 Tefnut。馆方资料证实神格，不能确定此处拟名身份。",
+      "source_ids": [
+        "met-tefnut-593",
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iv-593-01-n26",
+      "lemma": "lord of risings in the yonderworld\nof Ntamplin, tohp triumphant, speaketh.",
+      "kind": "wordplay",
+      "text": "异界、升起与登顶连成宣布。Ntamplin 可循 Gordon 提示听作都柏林，正文保陌生拟音。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n27",
+      "lemma": "Scatter brand to the reneweller of the sky,\nthou who agnitest!",
+      "kind": "wordplay",
+      "text": "brand 可指炭火，点火人接更换天幕。句法从命令跳到呼语，译不把两层缩成一个动作。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n28",
+      "lemma": "Dah! Arcthuris comeing!",
+      "kind": "allusion",
+      "text": "拟名揉合亚瑟与大角星。NASA 确认 Arcturus 为牧夫座亮星，Gordon 另将它与都柏林清晨对读。具体日期与时刻待考。2010 版分写 Arcthur is coming。",
+      "source_ids": [
+        "nasa-arcturus-594",
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n29",
+      "lemma": "Be! Verb umprincipiant\nthrough the trancitive spaces!",
+      "kind": "allusion",
+      "text": "Be 单独命令，Verb 把言与动词并听。《约翰福音》首章可核太初之道及光暗。trancitive 又可揉梦态与过渡，译用梦转移，不把 umprincipiant 顺成单一的原初。",
+      "source_ids": [
+        "usccb-john-1-word-487",
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n30",
+      "lemma": "Kilt by kelt shell kithagain\nwith kinagain.",
+      "kind": "sound",
+      "text": "Kilt 与 kelt 连声，shell 近 shall，kith 与 kin 两组回归。正文按相杀与复亲读，未明确指派哪一支凯尔特人。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n31",
+      "lemma": "We elect for thee, Tirtangel. Svadesia salve!",
+      "kind": "allusion",
+      "text": "Gordon 将 Tirtangel 与亚瑟传说中的 Tintagel 连读。英国遗产机构列中世纪记载可供对照。随后呼语可听本国与致敬，译保拟名及祝语。",
+      "source_ids": [
+        "eh-tintagel-594",
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n32",
+      "lemma": "We\nDurbalanars, theeadjure.",
+      "kind": "sound",
+      "text": "人群拟名与都柏林近响，叫住对方的动词又有祈求意味；译保都布兰和恳请。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n33",
+      "lemma": "A way, the Margan, from our astamite,",
+      "kind": "wordplay",
+      "text": "Margan 近晨间问候声，也似称名。astamite 依 Gordon 所提示的 estaminet（小酒馆）暂译小酒栈。句面去向尚未显定。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iv-593-01-n34",
+      "lemma": "through dimdom done till light kindling light has led we hopas",
+      "kind": "sound",
+      "text": "阴暗境界落到光点光，句末近瑞典语 hoppas。末词既可直接作盼望，也像句子尚未接牢，译将「咱盼着」挂在后面。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n35",
+      "lemma": "but hunt me the journeyon, iteritinerant, the kal his course,",
+      "kind": "wordplay",
+      "text": "两次行旅词接续，拉丁 iter 的词形渗入反复。kal 暂取音，不把它改成确定时历或人物。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iv-593-01-n36",
+      "lemma": "amid the semitary of Somnionia. Even unto Heliotropolis, the\ncastellated, the enchanting.",
+      "kind": "wordplay",
+      "text": "梦乡词贴近睡眠，semitary 把标记与墓园压成一声。Heliotropolis 既近太阳城，也留都市和城堡；正文保符墓与太阳城。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n37",
+      "lemma": "Now if soomone fetched a twoel\nand soomonelses warmet watter",
+      "kind": "sound",
+      "text": "一人拿巾，另一个拿温水。人称与日用品故意绊舌，译留两个行动者，叠温温回响。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n38",
+      "lemma": "Morkret Miry or Smud, Brunt and Rubbinsen, make sunlike\nsylp om this warful dune's battam.",
+      "kind": "wordplay",
+      "text": "Gordon 把人名清单和说一声就做完的俗语对读。名前可能另有圣名与污垢声，正文保拟音。Sunlight 确为 Lever 肥皂，译「太阳皂」接 593.09 晨皂。",
+      "source_ids": [
+        "unilever-sunlight-517",
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n39",
+      "lemma": "Yet clarify begins at. Whither\nthe spot for? Whence the hour by?",
+      "kind": "syntax",
+      "text": "clarify 既可指澄清，也可指清洁。句到 at 顿住，继问地点和时辰。译留中断，不替原文补地点或钟表。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n40",
+      "lemma": "See but! Lever hulme! Take\nin.",
+      "kind": "wordplay",
+      "text": "看与领会夹住人名。Bolton 馆方确认 William Lever 获封 Leverhulme，亦建太阳港；厂史可核太阳皂。底本分写两音，译以中点保分开，也让人名接前面的太阳皂。",
+      "source_ids": [
+        "bolton-leverhulme-594",
+        "unilever-sunlight-517",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n41",
+      "lemma": "Respassers should be pursaccoutred.",
+      "kind": "wordplay",
+      "text": "Gordon 以瑞典语 respass 作路引或护照，旧词表实收此形。英文另近 trespassers，后词兼 purse 和 accoutred。正文取持路引与配钱囊，亦留过客。",
+      "source_ids": [
+        "saol-respass-594",
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n42",
+      "lemma": "Qui stabat Meins quantum\nqui stabat Peins.",
+      "kind": "syntax",
+      "text": "两次 qui stabat 都留站立，quantum 暂作等同。Meins、Peins 用音译；2010 本改两词的中部字母，不能据异文直接改定语义。",
+      "source_ids": [
+        "jjda-iv1-compare-593",
+        "gordon-iv-opening-593"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iv-593-01-n43",
+      "lemma": "As of yours. We annew.",
+      "kind": "sound",
+      "text": "短句从你的或你那边转到重新。译先留对话口气，再接集体新生，不补定说话角色。",
+      "source_ids": [
+        "jjda-iv1-compare-593",
+        "gordon-iv-opening-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n44",
+      "lemma": "Our shades of\nminglings mengle them and help help horizons.",
+      "kind": "wordplay",
+      "text": "shades 同时可指阴影和亡魂，后文节火偏向破晓。译用影子保可见与无形两面，help 的重复不省。",
+      "source_ids": [
+        "jjda-iv1-compare-593",
+        "gordon-iv-opening-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n45",
+      "lemma": "A flasch and,\nrasch, it shall come to pasch, as hearth by hearth leaps live.",
+      "kind": "allusion",
+      "text": "闪、速、节三次押响，炉火一处接一处。复活节宣报以一火分光，亦追述逾越节。译「复活逾节」兼两义，压短两下光声。",
+      "source_ids": [
+        "usccb-exsultet",
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n46",
+      "lemma": "the tanderest stock with the rosinost top Ahlen Hill's, clubpubber,\nin general stores and.",
+      "kind": "wordplay",
+      "text": "stock 可听树干、货品与股票。rosinost 牵松脂，clubpubber 合会馆与酒馆。Ahlen Hill 暂保拟名；底本在 and 后截住，译保「还有」突停。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iv-593-01-n47",
+      "lemma": "Atriathroughwards, Lugh the\nBrathwacker will be the listened after",
+      "kind": "allusion",
+      "text": "先穿庭，再听卢格。爱尔兰叙事《莫伊图拉之战》可核 Lug/Lugh 名，Brathwacker 听审判及鞭击；译作审日鞭手，具体出处未定。",
+      "source_ids": [
+        "celt-lug-594",
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n48",
+      "lemma": "larruping sparks out\nof his teiney ones.",
+      "kind": "wordplay",
+      "text": "抽击下迸火星。爱尔兰语 tine 意为火，teiney 也近 tiny。译用小火童留幼小与火声，角色身份未定。",
+      "source_ids": [
+        "odon-tine-594",
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n49",
+      "lemma": "The spearspid of dawnfire totouches ain the\ntablestoane ath the centre of the great circle of the macroliths of\nHelusbelus",
+      "kind": "wordplay",
+      "text": "晨光成矛，spearspid 又可听蜘蛛。totouches 重触，中心是桌形石。Gordon 提出雅典娜矛尖反光可对读，地名仍随拟音。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iv-593-01-n50",
+      "lemma": "in the boshiman brush on this our peneplain by Fangaluvu\nBight whence the horned cairns erge, stanserstanded,",
+      "kind": "structure",
+      "text": "灌丛、近夷平面、弯湾与石堆逐一展开。horned 留角，站立留叠音；Fangaluvu 未定址，保拟名。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iv-593-01-n51",
+      "lemma": "to floran frohn, idols of isthmians. Overwhere.",
+      "kind": "sound",
+      "text": "朝向花发与欢欣，立石又像地峡居民的偶像。句末改 everywhere 形，译把短句单独落下。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n52",
+      "lemma": "Gaunt grey\nghostly gossips growing grubber in the glow.",
+      "kind": "sound",
+      "text": "一串 g 音挤在破晓，灰、鬼、低语和暗影成组。Gordon 对读又亮又暗的相反作用；译保「瘦灰鬼婆咕哝」与亮后更黯。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n53",
+      "lemma": "Past now pulls.",
+      "kind": "syntax",
+      "text": "往昔与现在撞在同一短句；pulls 不带宾语，译暂不替它补拉扯对象。",
+      "source_ids": [
+        "jjda-iv1-compare-593",
+        "gordon-iv-opening-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n54",
+      "lemma": "Cur one beast, even Dane the Great, may treadspath with\nsniffer he snout impursuant to byelegs.",
+      "kind": "wordplay",
+      "text": "Dane the Great 既像尊号，也倒置大丹犬名称。Gordon 从末词听规章、后腿与追迹。译用大丹王、循章和后腿保并读。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n55",
+      "lemma": "Edar's chuckal humuristic.",
+      "kind": "allusion",
+      "text": "Edar 可接霍斯爱尔兰语名 Binn Éadair，地名档案可核。译在正文仍作埃达尔，chuckal 写笑，humuristic 保怪声。",
+      "source_ids": [
+        "logainm-howth-535",
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n56",
+      "lemma": "But why pit the cur afore the noxe?",
+      "kind": "wordplay",
+      "text": "可能把车放牛前的俗语推成狗在牛前，语内也有夜声潜伏。正文让问句落在狗与牛，保反常次序。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n57",
+      "lemma": "Let shrill their duan\nGallus, han, and she, hou the Sassqueehenna, makes ducksruns\nat crooked.",
+      "kind": "wordplay",
+      "text": "duan 可读歌。Gallus 与鸡声相连，Sassqueehenna 同时近 Susquehanna 河名与 hen。所指不必离开鸡鸭队列，译留拟声、河声与歪跑。",
+      "source_ids": [
+        "teanglann-song-594",
+        "srbc-susquehanna-594",
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n58",
+      "lemma": "Once for the chantermale, twoce for the pother\nand once twoce threece for the waither.",
+      "kind": "allusion",
+      "text": "计数从一、二再连数到三，先为歌唱的雄者。Gordon 提到公鸡 Chanticleer；乔叟文本可核其善鸣与名字。译不径换成故事原名。",
+      "source_ids": [
+        "harvard-chanticleer-594",
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n59",
+      "lemma": "an inedible yellowmeat\nturns out the invasable blackth.",
+      "kind": "wordplay",
+      "text": "Gordon 从 yellowmeat 读蛋黄及朝阳，inedible 又近 indelible。invasable 同时带侵入与不可见的听法，译把黄食与乌黑并列。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n60",
+      "lemma": "Alliman, saelior, a turnkeyed trot to Seapoint, pierrotettes, means\nNoel's Bar and Julepunsch",
+      "kind": "wordplay",
+      "text": "Gordon 在俗语、小跑、旋转间听成套舞步，并牵 II.3 挪威水手。都柏林湾沿岸确有 Seapoint。酒名并留尤尔与潘趣酒声，酒吧地址仍未确定。",
+      "source_ids": [
+        "dlr-seapoint-594",
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n61",
+      "lemma": "by Joge, if you've tippertaps in your\nhead or starting kursses, tailour, you're silenced at Henge Ceolleges,",
+      "kind": "wordplay",
+      "text": "嘴里的誓声、舞步与裁缝口令杂响。Henge 可接巨石阵与课场，史料仅核巨石阵与日出相关。2010 本另加沉默权用语；正文守底本噤声。",
+      "source_ids": [
+        "eh-stonehenge-solstice-594",
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n62",
+      "lemma": "Exmooth, Ostbys for ost, boys, each and one?",
+      "kind": "sound",
+      "text": "换页不断句。Exmooth 的嘴声与地名相叠，Ostbys 又把东与 boys 挨紧。Gordon 在句内另听自家独立口号，正文先留呼点。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iv-593-01-n63",
+      "lemma": "Death banes\nand the quick quoke. But life wends and the dombs spake!",
+      "kind": "sound",
+      "text": "死亡与活人对举，颤抖接后句生命继续。dombs 暂听哑者，也可能带坟墓声；译保开口与前文噤声回照。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n64",
+      "lemma": "Whake?",
+      "kind": "sound",
+      "text": "wake 与问声相接，承上哑者发声，正文读作问醒。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n65",
+      "lemma": "Hill of Hafid, knock and knock, nachasach, gives relief\nto the langscape",
+      "kind": "wordplay",
+      "text": "Gordon 从叩声听丘陵，也把 relief 读成地图起伏，把 langscape 听成语言地景。他另猜哈菲德丘牵及霍斯，地名档案只核霍斯旧名。末个叩声后的拟词仍留音。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593",
+        "logainm-howth-535"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n66",
+      "lemma": "strauches his lamusong untoupon gazelle\nchannel",
+      "kind": "wordplay",
+      "text": "长伸的动词配加长车声。2010 本 untoupon 改 upon。Gordon 随 McHugh 提到新爱尔兰，正文音译 Gazelle，海峡所指待查。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iv-593-01-n67",
+      "lemma": "the bride of the Bryne, shin high shake, is dotter\nthan evar for a damse wed her farther.",
+      "kind": "wordplay",
+      "text": "Bryne 可听人名 Brian 与盐水 brine；dotter 又近 daughter 和更痴的语势，farther 兼远近义及父音。Gordon 听出父女婚舞；正文借旋舞承接抖声，并让远嫁与父音同在。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n68",
+      "lemma": "Lambel on the up!",
+      "kind": "sound",
+      "text": "先保短促呼声与上行口令。Lambel 可听羔羊声，指涉待查。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iv-593-01-n69",
+      "lemma": "We\nmay plesently heal Geoglyphy's twentynine ways to say goodbett\nan wassing seoosoon liv.",
+      "kind": "wordplay",
+      "text": "地理与地上划纹叠合，heal 可听 hear。Gordon 以二十九联想 II.2 学童及地理课，又提示 liv 可兼带生存、莉芙与罗马数字 LIV。2010 本作 seeoosoon；正文取洗声、道别声和人名。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n70",
+      "lemma": "With the forty wonks winking\nplease me your much as to. With her tup.",
+      "kind": "wordplay",
+      "text": "forty winks 是打盹，插词 wonks 后仍有眨眼。Gordon 将 tup 并听成公羊和 tub，故正文叠作羊浴盆。央求句保留错位语气。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n71",
+      "lemma": "It's a long long ray to\nNewirgland's premier.",
+      "kind": "allusion",
+      "text": "开头听见歌曲 It’s a Long, Long Way to Tipperary，国会图书馆目录存 1912 年乐谱。ray 换掉 way，故兼取光与路。2010 本另作 Newirelands。",
+      "source_ids": [
+        "loc-long-way-tipperary-595",
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n72",
+      "lemma": "For korps, for streamfish, for confects,\nfor bullyoungs, for smearsassage, for patates, for steaked pig",
+      "kind": "wordplay",
+      "text": "清单先聚鱼、糖、汤、薯、肉等。korps 在 2010 本作 korfs，可能更近香肠音，正文暂保底本遗体声；涂抹叠入香肠。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n73",
+      "lemma": "for limericks, for waterfowls, for wagsfools, for louts, for\ncold airs, for late trams, for curries, for curlews, for leekses",
+      "kind": "allusion",
+      "text": "Gordon 提示清单藏爱尔兰郡名。limericks 直接带 Limerick，leekses 可听 Leix，车与 Leitrim 等声音仅供对读。正文保诗体、禽鸟、车和食物，不把整串换成地名。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n74",
+      "lemma": "for clear goldways, for lungfortes, for\nmoonyhaunts, for fairmoneys, for coffins, for tantrums, for\narmaurs, for waglugs, for rogues comings, for sly goings",
+      "kind": "allusion",
+      "text": "词串可听 Clare、Galway、Longford、Fermanagh、Antrim、Armagh 等郡名。正文留金路、肺力、钱、甲胄及来去表层，译音未逐一复现。2010 本 armaurs、rogues 分别作 armoires、rogues’。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n75",
+      "lemma": "for larksmathes, for homdsmeethes, for quailsmeathes, kilalooly.",
+      "kind": "sound",
+      "text": "前三词近叠尾，meathes 可兼听 Meath，晨声、相会和肉声互串。末尾先保呼声。2010 本作 kilaloolyoo，地名关系待查。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n76",
+      "lemma": "Tep! Come lead, crom lech! Top.",
+      "kind": "sound",
+      "text": "两记短促 T 音夹一声召唤，译以「踏」「托普」保鼓点。crom lech 可听 cromlech。Gordon 另听克伦威尔，援 500.06 作旁证。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n77",
+      "lemma": "Wisely for us Old Bruton has\nwithdrawn his theory.",
+      "kind": "allusion",
+      "text": "Gordon 提出不列颠、布鲁图斯和探险家伯顿等读法。原句写老布鲁顿撤说；历史上伯顿是否撤回尼罗河源头之说，Gordon 未查到记录，正文保拟名。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iv-593-01-n78",
+      "lemma": "You are alpsulumply wroght! Amsulummmm.",
+      "kind": "sound",
+      "text": "前半近「完全错了」，wroght 又挨 wrought。后半近 absolutely 却拖成含混鼻音，读者可听应声，也可听半醒咕哝。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n79",
+      "lemma": "But this is perporteroguing youpoorapps? Namantanai.\nSure it's not revieng your? Amslu! Good all so.",
+      "kind": "wordplay",
+      "text": "Gordon 听惊扰、兴许、未扰与梦声，把咕哝当作问答。2010 本首个长词改 perforeteaguing。译保句间跳接；几声应答未坐实宗教称名。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n80",
+      "lemma": "apad vellumtomes muniment, Arans Duhkha",
+      "kind": "allusion",
+      "text": "Gordon 并读立在碑上、羊皮卷和档案，又转述「铁公爵」谐音。凤凰公园确有威灵顿方尖碑。Duhkha 还近苦谛用语，《转法轮经》供比照；正文保双关姓名。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593",
+        "opw-wellington-testimonial-595",
+        "sc-bodhi-sn56-11-595"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n81",
+      "lemma": "among hoseshoes, cheriotiers and etceterogenious bargainboutbarrows",
+      "kind": "wordplay",
+      "text": "旧物排开，袜鞋蹭马掌，战车随车夫。barrows 可听小推车和坟丘，2010 本把后一缀词拆作 bargain boatbarrows，船声更明。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n82",
+      "lemma": "ofver and umnder, since, evenif or although, in double\npreposition as in triple conjunction",
+      "kind": "syntax",
+      "text": "方位音抖动，介词连词在句中排队，让语法术语现场演示。译保三组连语与双、三计数。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n83",
+      "lemma": "the mudden research in\nthe topaia that was Mankaylands",
+      "kind": "wordplay",
+      "text": "mudden 兼听泥与 midden（旧弃堆）。Gordon 从 Mankaylands 听 ape 的地层，译取猿人地；底本地名仍留档。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n84",
+      "lemma": "picalava present in the maramara melma",
+      "kind": "wordplay",
+      "text": "Treccani 收 melma 的淤泥及海洋地质沉积义。Gordon 在前词听鱼与熔岩，在 maramara 听海声。句法系从所见鱼熔岩推论，译保证据方向。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593",
+        "treccani-melma-595"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n85",
+      "lemma": "that while a successive\ngeneration has been in the deep deep deeps of Deepereras. Buried\nhearts. Rest here.",
+      "kind": "syntax",
+      "text": "底本的 while 从句拖到句点，期待的主句悬空。2010 本句点移到 been 后。Deepereras 兼更深年代，Gordon 又听蒂珀雷里，接上文长长的光路。正文守底本悬断。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n86",
+      "lemma": "Conk a dock he'll doo. Svap.",
+      "kind": "sound",
+      "text": "咯啼近鸡鸣；Gordon 还并听大鼻和公爵，联系威灵顿。正文取鸡声、公爵和睡声，保独段。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n87",
+      "lemma": "So let him slap, the sap! Till they take down his shatter from\nhis shap. He canease. Fill stap.",
+      "kind": "wordplay",
+      "text": "slap、sap、shap、stap 各差一点音。Gordon 读睡、懒汉、店铺和窗板。末语还近 full stop，译成停顿。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n88",
+      "lemma": "Thus faraclacks the friarbird. Listening, Syd!",
+      "kind": "sound",
+      "text": "Gordon 并听鸟咯咯、火啪响和 firebird；friar 仍作修士，保叫声分叉。锡德暂作呼名。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n89",
+      "lemma": "The child, a natural child, thenown by the mnames of, (aya!\naya!)",
+      "kind": "syntax",
+      "text": "natural child 可指非婚所生，仍有自然或野生的表层。mnames 堆音，呼声打断报姓名。2010 本删 of 后逗号，译按底本空悬。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n90",
+      "lemma": "wouldbewas kidnapped at an age of recent probably,\npossibly remoter",
+      "kind": "syntax",
+      "text": "would-be 与 was 熔在一词，可能和已然互挤。后接年龄与远近时间。译保「想来曾」「多半」「也兴许」三层迟疑。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n91",
+      "lemma": "he conjured himself from seight by slide\nat hand",
+      "kind": "wordplay",
+      "text": "失踪也可能由孩子自己变戏法。Gordon 听 sleight of hand，slide 添滑脱动作。at hand 续在第 596 页首，句与段都不断。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n92",
+      "lemma": "thetheatron is a lemoronage; at milchgoat\nfairmesse",
+      "kind": "wordplay",
+      "text": "Gordon 把 lemoronage 并听柠檬与橙，联想到《青年艺术家的画像》的柠檬饮。戏台与羊市同列，fairmesse 还可听集市礼拜。2010 本把 thetheatron 拆作 the theatron。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n93",
+      "lemma": "in full dogdhis; sod on a fall; pat",
+      "kind": "wordplay",
+      "text": "Gordon 转引 O Hehir，指 dogdhis 可能有爱尔兰神 Dághdha。词形另可听 dog days，正文暂取神名，盛暑双关留注。草皮、跌跤、拍响紧挨。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n94",
+      "lemma": "the hundering\nblundering dunderfunder of plundersundered manhood",
+      "kind": "sound",
+      "text": "词尾连续轰响，hundering 与 dunder 近雷，blundering 带跌撞，末词合劫掠与裂开。Gordon 联系维柯雷声。译以轰窿、闯撞、擂雷补声。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n95",
+      "lemma": "he returns; renascenent; fincarnate; still foretold around the hearthside;\nat matin a fact",
+      "kind": "allusion",
+      "text": "返、重生、化身三拍。fincarnate 让 Finn 进入 incarnate，译作「芬身」。炉边传语到了晨祷成真，身份仍可变换。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n96",
+      "lemma": "hailed chimers' ersekind; foe purmanant,\nfum in his mow",
+      "kind": "wordplay",
+      "text": "Gordon 从 ersekind 听爱尔兰种，又猜 Childers 姓影，正文取钟与族声。底本 foe purmanant 保有敌声。2010 本并作 foespurnant，故不改正文。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iv-593-01-n97",
+      "lemma": "awike in wave risurging into chrest; victis poenis\nhesternis; fostfath of solas",
+      "kind": "wordplay",
+      "text": "醒来、波峰、再涌与复生相迭。Gordon 从 chrest 听 crest 与 Christ。拉丁语三词构成绝对夺格，大意为昨日惩罚既克。solas 此处取慰藉声。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n98",
+      "lemma": "fram choicest of wiles with warmen\nand sogns til Banba, burial aranging",
+      "kind": "allusion",
+      "text": "Gordon 在 warmen 与 sogns 并听女人、儿子、歌，可能凑成酒、女人与歌。fram 暂读向前。CELT 古爱尔兰文本以 Banba 称爱尔兰疆土，正文保名，不坐实葬礼对象。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593",
+        "celt-lebor-na-cert-banba-596"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n99",
+      "lemma": "under articles thirtynine of\nthe reconstitution; by the lord's order of the canon consecrandable",
+      "kind": "allusion",
+      "text": "Gordon 提示英国国教《三十九条》。该文第 39 条谈基督徒宣誓，第 36 条谈祝圣圣职。小说把两种仪式语言并列；lord 未写明是主教。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593",
+        "coe-articles-religion-596"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n100",
+      "lemma": "earthlost that we thought him; pesternost, the noneknown\nworrier",
+      "kind": "wordplay",
+      "text": "earthlost 把土埋和失踪叠起，pesternost 可听 Pater noster 并带纠缠音。worrier 近 warrior 又真有忧心。正文保忧士与无人识得。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n101",
+      "lemma": "from Tumbarumba mountain; in persence of whole\nlandslots; forebe all the rassias; sire of leery subs of dub",
+      "kind": "allusion",
+      "text": "新南威尔士州确有 Tumbarumba 镇，档案只证镇名。Gordon 在 forebe all the rassias 听全俄君父。dub 可牵 Dublin，正文以都城承拟名，rassias 则留国名口音。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593",
+        "nsw-tumbarumba-596"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n102",
+      "lemma": "the Diggins,\nWoodenhenge, as to hang out at",
+      "kind": "allusion",
+      "text": "Gordon 听挖掘遗迹与英国郊居地址。英格兰确有 Woodhenge，小说多出一节 Wooden。2010 本改 The Diggings；正文保土丘、木阵及落脚口气。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593",
+        "eh-woodhenge-596"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n103",
+      "lemma": "with spawnish oel full his\nangalach",
+      "kind": "allusion",
+      "text": "科克大学古爱尔兰文选第 2 节写莫里亚思赠芬恩酒角 Anghalach，芬恩再赠卡瓦。Gordon 在 spawnish oel 并听西班牙麦酒与鲑鱼产卵。正文同留酒角与鱼；具体酒种仍可两读。",
+      "source_ids": [
+        "ucc-acallamh-anghalach-596",
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n104",
+      "lemma": "the sousenugh",
+      "kind": "wordplay",
+      "text": "Gordon 听 soused 与 enough，把泡浸和醉足叠读。译保酒渍与醺意。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n105",
+      "lemma": "gnomeosulphidosalamermauderman",
+      "kind": "wordplay",
+      "text": "长词先漏出地精、硫磺和蝾螈形。Gordon 另听所罗门、鲑鱼；2010 形更近 merman。译接鱼与海客，底本尾音仍待析。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n106",
+      "lemma": "the\nbig brucer, fert in fort; Gunnar, of The Gunnings, Gund",
+      "kind": "sound",
+      "text": "Gordon 听大打手与力居首位。Gunnar、Gunnings、Gund 三叠共首，译统一起音，保末名骤断。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n107",
+      "lemma": "one\nof the two or three forefivest fellows a bloke could in holiday\ncrowd encounter",
+      "kind": "syntax",
+      "text": "两三个、四五个都在，语序像在人群里随口数排头。Gordon 另听四省与传说的第五省，正文仍保名次的含混。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n108",
+      "lemma": "benedicted be the barrel; kilderkins, lids off",
+      "kind": "wordplay",
+      "text": "祝祷句向着酒桶。kilderkin 可指半桶量或小桶；Gordon 又听孩童脱帽，并以 471 页的浮桶与掉帽类比。「小桶摘帽」保两层。",
+      "source_ids": [
+        "mw-kilderkin-596",
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n109",
+      "lemma": "a\nroache, an oxmaster, a sort of heaps",
+      "kind": "wordplay",
+      "text": "Gordon 将首词听作地毯，并从 oxmaster 听 Axminster。厂史可核工艺及名称，无法坐实此处指实物。译把牛声留进拟名，再散作成堆什物。",
+      "source_ids": [
+        "axminster-carpet-history-596",
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n110",
+      "lemma": "a pamphilius, a vintivat\nniviceny",
+      "kind": "sound",
+      "text": "几个物件都占同样的列举位置。vintivat 可听酒、缸与祝酒呼声，2010 本把它和下一词连写。pamphilius 与 niviceny 暂保音，书册是试读。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iv-593-01-n111",
+      "lemma": "a hygiennic contrivance socalled from the editor",
+      "kind": "wordplay",
+      "text": "Gordon 读作编辑以婉辞称某种洁具。正文保「所谓卫生装置」，器物所指未定。2010 本拼作 hygienic 和 so-called。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n112",
+      "lemma": "the\nthick of your thigh; you knox; quite; talking to the vicar's joy\nand ruth",
+      "kind": "allusion",
+      "text": "2010 本 knox 作 know，正文在大腿、插话与牧师之间留顿挫。Gordon 对照乔伊斯诗《Ecce Puer》开头的欢喜与悲痛，诗意只作互文，不替小说定代词。",
+      "source_ids": [
+        "aap-joyce-ecce-puer-596",
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n113",
+      "lemma": "the gren, woid and glue been broking by the maybole\ngards; he",
+      "kind": "sound",
+      "text": "颜色词近 green、white、blue，却一一走音。五月柱兼有 maypole 形。译选青、皙、蓝留三拍，再让孤立的「他」顿住。",
+      "source_ids": [
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n114",
+      "lemma": "when no crane in Elga is heard; upout to speak this\nlay",
+      "kind": "syntax",
+      "text": "先听不见鹤，后有人起身发声。Gordon 读末字为歌，亦听 speak his say。Elga 此处保名，地点不定。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n115",
+      "lemma": "without links, without impediments, with gygantogyres,\nwith freeflawforms",
+      "kind": "sound",
+      "text": "连说两次 without、两次 with，无链与有镣也可同听。gygantogyres 中巨人与转动较明，镣义随 Gordon。后词又似巨人喊声，译用「飞弗发伏」并补形骸义。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n116",
+      "lemma": "parasama to himself; atman as evars",
+      "kind": "wordplay",
+      "text": "O’Rourke 与 Shaw 从前词读与己相似；Szczepanik 在 596.24 辨 ātman 所指的个体自我，与 brahman 所指的普遍层面相对。译保自行比照、真我与一如往昔。",
+      "source_ids": [
+        "orourke-shaw-yoga-wake-596",
+        "szczepanik-indian-thought-596",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n117",
+      "lemma": "whom\notherwise becauses; no puler as of old but as of young a palatin",
+      "kind": "syntax",
+      "text": "关系代词与因词碰接，译用短暂悬挂的「他呀」。Gordon 读啼哭幼孩与成年骑士，并留年老、年轻的倒置。2010 本作 paladin；底本 palatin 亦留宫廷声。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n118",
+      "lemma": "whitelock not lacked nor temperasoleon; though he appears a\nfunny colour; stoatters some",
+      "kind": "wordplay",
+      "text": "白发与性情一并列出，末词可能叠 temper、拿破仑等声音。结巴是 stoatters 的试读。旧译「纵使」改回先陈异色、再续动作。",
+      "source_ids": [
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n119",
+      "lemma": "a quite a big bug after the\ndahlias; place inspectorum sarchent",
+      "kind": "wordplay",
+      "text": "冠词重叠起句，bug 带虫，也可听显要人物。Gordon 把追花读为追求女士。后半像巡检警衔，语序压作堆叠称号。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n120",
+      "lemma": "the hullow chyst excavement",
+      "kind": "wordplay",
+      "text": "hullow 与 chyst 可听凹胸，excavement 兼挖掘与洞穴。Gordon 对读胸廓凹陷及穴居，不把人物写成主动掏空胸腹。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n121",
+      "lemma": "astronomically fabulafigured; as Jambudvispa Vipra\nforesaw of him",
+      "kind": "allusion",
+      "text": "绘形合天象与寓言。O’Rourke 与 Shaw 将拟名拆作 Jambudvīpa 与 vipra，后词取智者。巴利《增支部》注释载 Jambudīpa 地名；正文略改音形留底本多出的 s 声。",
+      "source_ids": [
+        "orourke-shaw-yoga-wake-596",
+        "epitaka-jambudipa-catutthavagga-596",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n122",
+      "lemma": "the last half versicle repurchasing his pawned\nword",
+      "kind": "wordplay",
+      "text": "小说把话语押出再买回，诗句和票据叠用。末词也可读信用或诺言，正文留「话」。2010 本把 half-versicle 连写。",
+      "source_ids": [
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n123",
+      "lemma": "sorensplit and paddypatched",
+      "kind": "sound",
+      "text": "两组姓名与动作各押首音。Gordon 从缝补的人名听圣帕特里克，也猜前半指魔鬼。正文保拟名与裂、补两拍。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n124",
+      "lemma": "and pfor to pfinish our pfun\nof a pfan coalding the keddle mickwhite",
+      "kind": "allusion",
+      "text": "四个 pf 噗声，煤火里藏烫壶，锅说壶黑的俗语又倒成白。Gordon 对读《尤利西斯》「卡吕普索」布卢姆烫茶壶、把锅搁上活煤，也从下文 swift 联想《一只桶的故事》。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593",
+        "ulysses-calypso-scald-teapot-596",
+        "swift-tale-of-a-tub-596"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n125",
+      "lemma": "sure, straight, slim,\nsturdy, serene, synthetical, swift.",
+      "kind": "sound",
+      "text": "七项同头，一气收束。中文逐项保轮廓与声列，swift 仍表迅疾，注另留作家姓声。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593",
+        "swift-tale-of-a-tub-596"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n126",
+      "lemma": "By the antar of Yasas! Ruse made him worthily achieve inherited\nwish.",
+      "kind": "allusion",
+      "text": "祭坛誓声先起，机谋竟与当得并排。Gordon 将雅各以计取得长子祝福及在伯特利筑坛并读；两事分别见《创世记》27、35。大岛由纪夫直接取耶稣之声，中文留雅萨斯拟名。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593",
+        "oshima-iv-summary-596",
+        "usccb-genesis-27-342",
+        "usccb-genesis-35-596"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-593-01-n127",
+      "lemma": "The drops upon that mantle rained never around\nFingal.",
+      "kind": "syntax",
+      "text": "否定落在雨滴落下之处。Fingal 仍可听人名或地名。大岛此处读作芬恩；正文保芬戈尔，留地点语势。",
+      "source_ids": [
+        "jjda-iv1-compare-593",
+        "oshima-iv-summary-596"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iv-593-01-n128",
+      "lemma": "Goute! Loughlin's Salts, Will, make a newman if anyworn.",
+      "kind": "wordplay",
+      "text": "Gordon 听见广告式许诺，产品实体待查。底本两个逗号夹 Will，可当呼名。2010 本在 Salts 后改句点，并删 Will 后逗号，转作将来式起句。大岛另读作斯堪的纳维亚智慧。通行排本将 anyworn 末部续印在 597.01，Faded Page 本页已收全词。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593",
+        "oshima-iv-summary-596",
+        "st-andrews-wake-newslitter-lamfadar-597"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iv-597-01": [
@@ -87,9 +1468,11 @@
       "lemma": "systomy dystomy",
       "kind": "sound",
       "certainty": "proposal",
-      "text": "本项目拟将此音串与 systole、diastole（收缩、舒张）连读，兼听 systomy/dystomy 的相对节奏；不把改词当作规范医学术语，也不限定为心房。",
+      "text": "拟将两词和 systole、diastole（收缩、舒张）连读。词尾同响，正文用「缩托米，张托米」让两拍相对。Gordon 另从上下文听潮汐往复，未据此限定器官或水域。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
       ]
     },
     {
@@ -97,9 +1480,11 @@
       "lemma": "snakked mid a fish",
       "kind": "wordplay",
       "certainty": "proposal",
-      "text": "snakked 可拟挪威语交谈与英语 snack。原文只说 a fish，不直接命名鲑鱼；芬恩与智慧鲑鱼的联系留作待核典故，不据此把鱼种写入正文。",
+      "text": "Bokmålsordboka 的 snakke 为谈话，例句实见过去式 snakket；英语另听 snack 进食声。译用「嚼谈」合说话与入口。此处只说一条鱼，鱼种仍待辨。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "bokmalsordboka-snakke-597",
+        "gordon-iv-opening-593"
       ]
     },
     {
@@ -107,9 +1492,11 @@
       "lemma": "Nuctumbulumbumus wanderwards",
       "kind": "wordplay",
       "certainty": "proposal",
-      "text": "融夜行游荡（noctambulous）与含混咕哝（bumble），写夜游者在黑夜残影中摸索醒转。",
+      "text": "夜行拟声连串含混，Gordon 又听游云与精神漂流。正文用「夜游梦雾」接前句漂流，再入 Nil 的尼罗、虚无两路。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
       ]
     },
     {
@@ -131,6 +1518,865 @@
       "source_ids": [
         "joyce-fp"
       ]
+    },
+    {
+      "id": "fw-iv-597-01-n07",
+      "lemma": "Soe? La! Lamfadar's arm it has cocoincidences.",
+      "kind": "allusion",
+      "text": "Halper 从手臂与 Lamfadar 听长臂卢格，Rose 另将此句接草稿资料与布赖恩·博鲁。大岛以羔羊父亲读之。Sandulescu 从 cocoincidences 并听可可，中文先留重复的巧合与拟名。",
+      "source_ids": [
+        "st-andrews-wake-newslitter-lamfadar-597",
+        "sandulescu-total-lexicon-597",
+        "oshima-iv-summary-596",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n08",
+      "lemma": "You mean\nto see we have been hadding a sound night's sleep? You may so.",
+      "kind": "wordplay",
+      "text": "see 音近预期的 say，hadding 把过去式再加延续。酣睡的 sound 另带声音。应声省去所应对象，中文保半句问答。",
+      "source_ids": [
+        "sandulescu-total-lexicon-597",
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n09",
+      "lemma": "It is just, it is just about to, it is just about to rolywholyover.",
+      "kind": "sound",
+      "text": "前两次预备都落空，第三次才翻身。Gordon 兼听蛙求婚童谣；Caldecott 版实见 rowley-powley 副歌。「滚喽」补声，主语仍不定。",
+      "source_ids": [
+        "caldecott-frog-rowley-597",
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n10",
+      "lemma": "Svapnasvap.",
+      "kind": "wordplay",
+      "text": "Szczepanik 将词拆到梵语 svapna 的睡梦声，并与 595.30 的 Svap 并读。中文让梦与眠叠起回声。",
+      "source_ids": [
+        "szczepanik-indian-thought-596",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n11",
+      "lemma": "Of all the stranger things that ever not even in the\nhundrund and badst pageans of unthowsent and wonst nice or\nin eddas and oddes bokes of tomb, dyke and hollow to be have\nhappened!",
+      "kind": "wordplay",
+      "text": "不曾发生的句势层层绕入书名影子。《千夜一夜》与百数同现，badst 可听最糟与最佳，pageans 兼页、异教与场面。Gordon 另联想《十日谈》。正文仍留埃达、怪书和三种凹处。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "sandulescu-total-lexicon-597",
+        "oshima-iv-summary-596",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n12",
+      "lemma": "The untireties of livesliving being the one substrance\nof a streamsbecoming.",
+      "kind": "wordplay",
+      "text": "活过与活着互叠，substrance 似 substance 又有垫底之感，存在与流变分居两端。大岛取日常生活化成梦的材料，与 Gordon 的过去垫成将来可对读。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "oshima-iv-summary-596",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n13",
+      "lemma": "Totalled in toldteld and teldtold in tittletell\ntattle.",
+      "kind": "sound",
+      "text": "total 与 told、teld 来回挪音，既像计算又像叙说。2010 本并写末两词。译借「说了算、算了说」保倒序，末归碎话。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n14",
+      "lemma": "graced be Gad and all giddy gadgets,\nin whose words were the beginnings",
+      "kind": "allusion",
+      "text": "《创世记》30.11 把迦得的名字连到好运。《约翰福音》1.1 的单数道与开端，到此变成一串话与多个始点。译保迦得，并让后半像颂辞转入机件。",
+      "source_ids": [
+        "usccb-genesis-30-gad-597",
+        "usccb-john-1-word-487",
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n15",
+      "lemma": "there are two signs to turn\nto, the yest and the ist, the wright side and the wronged side,\nfeeling aslip and wauking up, so an, so farth.",
+      "kind": "wordplay",
+      "text": "大岛读西东，也见睡醒。yest 和 ist 另可听昨日与当下。wright、wronged 近对错，也连手艺与受屈；aslip 在睡与滑间走音。中文保两组方位及滑醒动作。",
+      "source_ids": [
+        "oshima-iv-summary-596",
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n16",
+      "lemma": "On the sourdsite\nwe have the Moskiosk Djinpalast with its twin adjacencies,\nthe bathouse and the bazaar, allahallahallah, and on the sponthesite",
+      "kind": "wordplay",
+      "text": "Gordon 将两侧读成剑与纺锤，牵父系和母系，大岛的概译则分南北。正文保一刀一纺。宫名并听清真寺、亭、精灵和杜松子酒馆，金声兼顾 gin 与 djinn。呼声照数三次。2010 本另写 Djinnpalast、bathhouse、spontlesite。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593",
+        "oshima-iv-summary-596"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n17",
+      "lemma": "the alcovan and the rosegarden, boony noughty, all puraputhry.",
+      "kind": "wordplay",
+      "text": "凹室与玫瑰园，语声从俏皮转纯诗。Gordon 又转述梵语房屋与女儿的拆词。该转引本轮未逐词回查，正文先留童语与诗声。2010 本把 Alcovan 首字母大写。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593",
+        "oshima-iv-summary-596"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iv-597-01-n18",
+      "lemma": "One's apurr apuss a story about brid and breakfedes\nand parricombating and coushcouch",
+      "kind": "allusion",
+      "text": "JJDA 转录 VI.C.12 242(h)，明确回链 597.16，笔记并列新娘说故事与猫。正文保呼噜与猫叫，brid 又牵鸟，breakfedes 兼早饭与背信。末词叠鸽咕声与卧榻，2010 本作 coushcoush。",
+      "source_ids": [
+        "jjda-vic12-brides-cats-597",
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n19",
+      "lemma": "but others is of tholes\nand oubworn buyings, dolings and chafferings in heat, contest\nand enmity.",
+      "kind": "syntax",
+      "text": "单复数错接，两套故事换面。Gordon 取忍耐、市场奔走，大岛亦读采购、分配、交易。2010 本 oubworn 作 outworn。译保词义磨损感、派发和讨价，不添烈日和施舍对象。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "oshima-iv-summary-596",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n20",
+      "lemma": "Every talk has his stay, vidnis Shavarsanjivana",
+      "kind": "allusion",
+      "text": "stay 可作撑持，大岛取梦的日常支点。Szczepanik 把此名拆读成梵语尸与复生，又列另一种拆法；她也转述咒语解释。译保拟名，复生义留注。",
+      "source_ids": [
+        "szczepanik-indian-thought-596",
+        "oshima-iv-summary-596",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n21",
+      "lemma": "all-a-dreams perhapsing under lucksloop at last are through.",
+      "kind": "wordplay",
+      "text": "Gordon 联想到利菲河旁的 Leixlip，地名档案核双语名称，未据此断定地点。perhapsing 把也许变成进行动作，Gordon 以《尤利西斯》「普罗透斯」中斯蒂芬回忆梦境时的 almosting 并读，译作「或许着」。",
+      "source_ids": [
+        "logainm-leixlip-540",
+        "ulysses-proteus-almosting-597",
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n22",
+      "lemma": "It is a sot of a swigswag",
+      "kind": "sound",
+      "text": "sot 让 sort 像酒徒，swigswag 摇摆，也带啜饮。与下句缩、张衔接。大岛另听手旗信号，正文先保醉声。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "oshima-iv-summary-596",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n23",
+      "lemma": "which everabody\nyou ever anywhere at all doze. Why? Such me.",
+      "kind": "wordplay",
+      "text": "Gordon 在 doze 里听 knows。末尾自己、谁知与谁睡互错，you 又在中间起句。译保一打盹便知，末答转回「我」。大岛以不知收束，另成一读。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "oshima-iv-summary-596",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n24",
+      "lemma": "And howpsadrowsay.",
+      "kind": "sound",
+      "text": "旧译只读困意歇止。Gordon 顺上文读仍困。末词亦听 how sad to say 的叹声，拟译同存瞌睡、说来难过两路，照底本独段。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "oshima-iv-summary-596",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n25",
+      "lemma": "Lok! A shaft of shivery in the act, anilancinant. Cold's sleuth!",
+      "kind": "sound",
+      "text": "Gordon 转述 lok 看、anila 风的梵语读法。正文从颤光、风刺和寒声入句，尾声可听冷来追索。词形的神名回声仍待查。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n26",
+      "lemma": "Vayuns! Where did thots come from?",
+      "kind": "wordplay",
+      "text": "Gordon 转引 McHugh 的 vayuna 读法，关乎动荡。thots 拼写短促，可听 thoughts。译保瓦云斯呼声，未添神格。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n27",
+      "lemma": "It is infinitesimally fevers,\nresty fever, risy fever, a coranto of aria, sleeper awakening",
+      "kind": "allusion",
+      "text": "热由极微到歇时、起时，舞步与咏叹同来。Gordon 把醒来的睡者与威尔斯 The Sleeper Awakes 并读。威尔斯新版序实见改题，小说此处仍可只读醒转动作。2010 本在 sleeper 前加 a，与 awakening 合写。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "hgwells-sleeper-awakes-597",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n28",
+      "lemma": "in\nthe smalls of one's back presentiment, gip, and again, geip",
+      "kind": "sound",
+      "text": "预感落在腰背低处。Gordon 兼听窗外鸟叫，gip 与 geip 只挪一点音。译用「啾」与「唧」，未指定鸟种。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n29",
+      "lemma": "a\nflash from a future of maybe mahamayability through the windr\nof a wondr in a wildr is a weltr as a wirbl of a warbl is a world.",
+      "kind": "wordplay",
+      "text": "未来一闪，多个 w 音把窗、奇、荒、旋、啭、世界卷到一起。Szczepanik 于印刷页 308 核此词与 māyā 幻象的关系。大岛概译也听到旋鸟啼声。中文用短拍补声，保翻转与两个世界回环。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "oshima-iv-summary-596",
+        "szczepanik-indian-thought-596",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n30",
+      "lemma": "Tom.",
+      "kind": "structure",
+      "text": "底本只一词，独占一段。与前页 Tep、Top 及后文 Tim 同属短促 T 音链。译沿汤姆音，身份未定。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n31",
+      "lemma": "It is perfect degrees excelsius. A jaladaew still stilleth.",
+      "kind": "wordplay",
+      "text": "温标 Celsius 碰上颂词的高声，故拟「摄高」。Gordon 在露声之外又听 jackdaw，still 与 stilleth 互复。大岛概译从温度转至未飞的鸟。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593",
+        "oshima-iv-summary-596"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n32",
+      "lemma": "Cloud\nlay but mackrel are.",
+      "kind": "allusion",
+      "text": "大岛用鲭云，Gordon 读 mackerel sky。美国国家气象局训练页把俗名连到鱼鳞般云纹，两种云层皆可能。正文保云卧与鱼鳞，旧译实鱼跳跃无据。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "oshima-iv-summary-596",
+        "nws-mackerel-sky-597",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n33",
+      "lemma": "Anemone activescent, the torporature is returning\nto mornal.",
+      "kind": "wordplay",
+      "text": "花开、转活与气温回升挤在一句，Anemone 另可听海葵。2010 本在 activescent 后另断句。torporature 叠昏沉与温度，mornal 拉近清晨与平常，故拟「困温」「晨常」。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n34",
+      "lemma": "Humid nature is feeling itself freely at ease\nwith the all fresco. The vervain is to herald as the grass administers.",
+      "kind": "wordplay",
+      "text": "all fresco 借露天语声，旧译把户外径写成壁画。马鞭草报信、青草司仪相对，译保主动动作。",
+      "source_ids": [
+        "jjda-iv1-compare-593",
+        "oshima-iv-summary-596"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n35",
+      "lemma": "They say, they say in effect, they really say.",
+      "kind": "sound",
+      "text": "三遍说话逐次加重，译照存递进。",
+      "source_ids": [
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n36",
+      "lemma": "You have eaden\nfruit. Say whuit.",
+      "kind": "allusion",
+      "text": "Gordon 在吃果里听 Eden；《创世记》3.1–7 可核蛇、吃果与眼开。正文保伊甸并让果问抢接。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "usccb-genesis-3-eden-597",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n37",
+      "lemma": "Telle whish.",
+      "kind": "sound",
+      "text": "表层追问是哪条鱼，Gordon 听 television，联系全书广播转见。2010 本改 Tell，口音仍在末词。译择问鱼，电视声留注。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n38",
+      "lemma": "Every those personal place objects if nonthings where soevers",
+      "kind": "syntax",
+      "text": "Gordon 从人、地方、物件听名词的常见释法，无物却跟在 if 后。2010 本改 is，并合写末两词。底本句法仍悬，译保「倘」。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n39",
+      "lemma": "they just done been doing being in a dromo of todos withouten\na bound to be your trowers. Forswundled.",
+      "kind": "wordplay",
+      "text": "完成、持续和存在叠着走。Sandulescu 把 dromo、todos 连到梦与今日，把 trowers 连到裤子。Gordon 另听信者与梦消失，故试作「信裤」「骗滑没了」。2010 本另断句，加入藏苹果于裤内的一截，底本照存。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593",
+        "sandulescu-total-lexicon-597"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n40",
+      "lemma": "You hald him\nby the tap of the tang. Not a salutary sellable sound is since.",
+      "kind": "wordplay",
+      "text": "舌尖拈住梦残，也可能是钳夹。Gordon 在 sellable 听 syllable。译让声节既响又可售，并保后句全否定。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593",
+        "sandulescu-total-lexicon-597"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n41",
+      "lemma": "Insteed\nfor asteer, adrift with adraft.",
+      "kind": "sound",
+      "text": "instead 里灌入马声，steer 兼掌舵，漂流与穿堂风又互换一音。译保马、舵与风的错置。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n42",
+      "lemma": "the Nil. Victorias neanzas. Alberths neantas.",
+      "kind": "culture",
+      "text": "尼罗与虚无同响。1865 年外交档案并列两湖旧称 Victoria Nyanza、Albert Nyanza，尼罗流域机构另列今名及水道。正文让两处错音涅安萨、涅安塔相照。后者也可能近法语 néant。",
+      "source_ids": [
+        "frus-1865-nyanza-598",
+        "nile-basin-nav-598",
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n43",
+      "lemma": "It was a long,\nvery long, a dark, very dark, an allburt unend, scarce endurable,\nand we could add mostly quite various and somenwhat stumbletumbling\nnight.",
+      "kind": "sound",
+      "text": "长、暗、近无尽逐次拖远。Gordon 将 allburt 同听成 all but 与 Albert，somenwhat 还近困睡声。中文照叠长暗，补回困跌节奏及湖名回声。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "oshima-iv-summary-596",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n44",
+      "lemma": "Endee he sendee. Diu! The has goning at gone,\nthe is coming to come.",
+      "kind": "wordplay",
+      "text": "旧日退去、来日到来，各在同词内叠动。Gordon 记录 Endee 的昨日／今日解，也把 Diu 和下文 Adya 连到告别。字形尚可谐 dew、day，正文暂留短呼音。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "sandulescu-total-lexicon-597",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n45",
+      "lemma": "Greets to ghastern, hie to morgning. Dormidy,\ndestady. Doom is the faste. Well down, good other!",
+      "kind": "wordplay",
+      "text": "昨、鬼相叠，晨又像明日。Gordon 听睡、今天及斋期结束，Sandulescu 另在 faste 听宴。Well down、good other 近恭贺语，2010 本改 dawn。译将睡醒、斋终和命定相挨。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "sandulescu-total-lexicon-597",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n46",
+      "lemma": "Now\nday, slow day, from delicate to divine, divases.",
+      "kind": "sound",
+      "text": "day 两呼，d 音由轻弱向神明推进。Szczepanik 在页 308 将 divases 候读 divasa（日）和 deva（神）。中文叠日并保神声。",
+      "source_ids": [
+        "szczepanik-indian-thought-596",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n47",
+      "lemma": "Padma, brighter\nand sweetster, this flower that bells, it is our hour or risings.",
+      "kind": "wordplay",
+      "text": "Padma 的莲义见 Szczepanik。Sandulescu 又从两比较词听兄与姊，花声转铃。底本 or 兼并列与误写；2010 本改 of。正文保时辰、起身及底本的「或」。",
+      "source_ids": [
+        "szczepanik-indian-thought-596",
+        "sandulescu-total-lexicon-597",
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n48",
+      "lemma": "Tickle, tickle. Lotus spray. Till herenext. Adya.",
+      "kind": "wordplay",
+      "text": "挠痒可与铃声交听，Gordon 还从莲花洒露听祈祷。Szczepanik 将 Adya 连到梵语现在／今日，也听意、法语告别。译留喷露、下回与今声。",
+      "source_ids": [
+        "szczepanik-indian-thought-596",
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n49",
+      "lemma": "Take thanks, thankstum, thamas.",
+      "kind": "wordplay",
+      "text": "祈请后的致谢三叠。Gordon 在 thankstum、thamas 听汤姆与托马斯，又转述梵语 tamas 暗昧义。《薄伽梵歌》14.8 可核 tamas 与昏昧、睡眠相连，未据此断定直接引经。2010 本写 Thamas。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "iitk-gita-14-8-598",
+        "oshima-iv-summary-596",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n50",
+      "lemma": "In that earopean end meets\nInd.",
+      "kind": "wordplay",
+      "text": "欧洲尽端与印度相逢，ear 又把耳朵转向上一句的声响。大岛概译也取两端会合。正文拟「耳罗巴」，Ind 留「印地」，尚可兼听 end 的回音。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "oshima-iv-summary-596",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n51",
+      "lemma": "There is something supernoctural about whatever you called\nhim it.",
+      "kind": "wordplay",
+      "text": "supernatural 里混入夜词，him、it 相撞，所指摇摆。2010 本作 supernoctual。译保「他它」和「越夜」。",
+      "source_ids": [
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n52",
+      "lemma": "Panpan and vinvin are not alonety vanvan and pinpin in\nyour Tamal without tares but simplysoley they are they.",
+      "kind": "wordplay",
+      "text": "Gordon 在四组叠声听面包、酒和换语言时的换位，又以 without tears 的教材口气读 Tamal。tares 实可指麦间杂草，《马太福音》13.24–30 供比读。中文兼留无莠无泪、换音和物仍是物。未查实同名旧教材。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "usccb-matthew-13-542",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n53",
+      "lemma": "Thisutter\nfollowis that odder fellow. Himkim kimkim.",
+      "kind": "sound",
+      "text": "utter 近说话，followis 与 fellow 互拉，后者又更怪。2010 本拆为 This utter follow is，并把末串改成 kimhim。中文借「伙儿」连锁，金音先保，未定其人名。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n54",
+      "lemma": "Old yeasterloaves\nmay be a stale as a stub and the pitcher go to aftoms on the\nwall.",
+      "kind": "allusion",
+      "text": "前词挤进昨日与酵母，Gordon 对照《尤利西斯》「卡吕普索」布卢姆想到莫莉爱隔夜面包。pitcher 可听壶与画，后者可朝墙，aftoms 又似 atoms。中文保壶碎，画面一读留注，原文情态仍作「或许」。",
+      "source_ids": [
+        "ulysses-calypso-yeasterloaves-598",
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n55",
+      "lemma": "Mildew, murk, leak and yarn now want the bad that they\nlied on.",
+      "kind": "wordplay",
+      "text": "四个损坏迹象忽成能讨床的人。Gordon 听见四福音书名变形及床柱祷词。bad 近 bed，lied 兼说谎和躺卧，译以坏床相连。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n56",
+      "lemma": "your last words todate in camparative accoustomology",
+      "kind": "wordplay",
+      "text": "Gordon 在比较声学中听 campanology（鸣钟术）。底本仍作 your，2010 本改 the four，可牵四件末事。译沿你的话和钟声，不把版差四数写入。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "oshima-iv-summary-596",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n57",
+      "lemma": "are going to tell stretch of a fancy through strength towards\njoyance, adyatants, where he gets up.",
+      "kind": "allusion",
+      "text": "Szczepanik 从 adyatants 听今日及末端，2010 本写 adyatanta。Gordon 把朝欢喜发力的语序与当时德国 Strength Through Joy 计划并读，纪念馆资料只证计划，广播说话者未定。正文留伸展及起身。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "szczepanik-indian-thought-596",
+        "ushmm-strength-through-joy-598",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n58",
+      "lemma": "Allay for allay, a\nthreat for a throat.",
+      "kind": "sound",
+      "text": "两次 for 带还报节奏，Gordon 转引以眼还眼，《出埃及记》21.23–25 有此成句。末半改口为吓声、喉头。译以息、吓、嗓保两套声音。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "usccb-exodus-21-retaliation-598",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n59",
+      "lemma": "Tim!",
+      "kind": "structure",
+      "text": "承 Tom、Tep、Top 的促响。Gordon 听作唤醒钟响，也可当呼人；仍独段。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n60",
+      "lemma": "To them in Ysat Loka. Hearing. The urb it orbs.",
+      "kind": "wordplay",
+      "text": "Szczepanik 将 loka 读作世界。Gordon 另听爱尔兰地点、城圈及钟响。Ysat 所指仍待辨，译保拟名。Hearing 启动下文由进行、完成到祈使的听声串。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "szczepanik-indian-thought-596",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n61",
+      "lemma": "Then's now\nwith now's then in tense continuant. Heard.",
+      "kind": "syntax",
+      "text": "两个时间副词互占位置，continuant 还可牵连续发音。Gordon 提及乔伊斯笔记追溯至毛特纳。毛特纳原章可核绝对与相对时态的区分，笔记对应手稿本轮未核。译用正听、已听接榫。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "mauthner-regeln-tenses-598",
+        "oshima-iv-summary-596",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n62",
+      "lemma": "Who having has\nhe shall have had. Hear!",
+      "kind": "syntax",
+      "text": "进行、现在到将来完成连续叠置。前后主语仍可牵连。译照存「正有、有了、将已经有过」，末写祈使。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n63",
+      "lemma": "Upon the thuds trokes truck, chim,",
+      "kind": "allusion",
+      "text": "三记重声转出尾铃。Gordon 听第三下敲击，并对读《都柏林人》〈姊妹〉开篇第三次中风。1917 年版第 1 页可核短篇用字，不据此认定小说此处有人中风。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "joyce-sisters-1917-stroke-598",
+        "oshima-iv-summary-596",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n64",
+      "lemma": "it will be exactlyso fewer hours by so many minutes of the\nope of the diurn of the sennight of the maaned of the yere",
+      "kind": "syntax",
+      "text": "拟报时宣称精确，却只给那么些钟点与分。Gordon 从日的开启听破晓，又在 sennight 听入场号角；maaned 与年同接，月／人名声可并读。正文保日、周、月、年逐层嵌套。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n65",
+      "lemma": "the age of the madamanvantora of Grossguy and Littleylady,\nour hugibus hugibum and our weewee mother, actaman housetruewith",
+      "kind": "allusion",
+      "text": "Szczepanik 在拟词听 manvantara。《毗湿奴往世书》第三卷开篇以一任摩奴列一段时期，与四世一轮有别，故不写固定年数。大、小、巨大、微小轮叠，中文让家中人物挨着创世纪年。",
+      "source_ids": [
+        "szczepanik-indian-thought-596",
+        "anu-visnu-purana-3-1-598",
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n66",
+      "lemma": "and their childer and their napirs and their napirs'\nchilders napirs and their chattels and their servance and their\ncognance and their ilks and their orts and their everythings that\nis be will was theirs.",
+      "kind": "syntax",
+      "text": "孩子到邻人，再到邻家孩子的邻人，原文反复 their。后从家当、服役者至亲识、同类、余屑。跨页不止句，译末用现在、常态、将来、过去保四拍。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n67",
+      "lemma": "Much obliged. Time-o'-Thay! But wherth, O clerk?",
+      "kind": "wordplay",
+      "text": "致谢独段。Gordon 听几点、茶时及蒂莫西，Sandulescu 的词表也记茶。wherth 留方位错音并引下段 Whithr。底本在致谢后先收句点，2010 本改逗号。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "sandulescu-total-lexicon-597",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n68",
+      "lemma": "Whithr a clonk? Vartman! See you not soo the pfath they\npfunded",
+      "kind": "sound",
+      "text": "从上段问哪里过渡到钟、咣响。Vartman 仍作呼名。Gordon 并听 path、founded 和 funded，脚下路是人畜渐踩成的，也承继先人铺设。译保踏路、奠基之义。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n69",
+      "lemma": "oura vatars that arred in Himmal, harruad bathar namas",
+      "kind": "wordplay",
+      "text": "Gordon 把祖父与天父读在一起，又听犯错。vatars 可听 fathers 和 avatars，Himmal 又牵天与山。音串可对读《马太福音》6.9 的称父和圣名格式，正文仅保拟音及父祖化身。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "bible-matthew-6-usccb",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n70",
+      "lemma": "the gow, the stiar, the tigara, the liofant, when even thurst\nwas athar vetals",
+      "kind": "sound",
+      "text": "四兽前两项近 cow、steer，后两项近虎与象，也各添尾声。thurst 保渴，vetals 近 victuals，水食挤到一起。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n71",
+      "lemma": "mid trefoils slipped the sable rampant, hoof,\nhoof, hoof, hoof, padapodopudupedding on fattafottafutt.",
+      "kind": "sound",
+      "text": "Gordon 听纹章黑色与后足竖立，具体兽种未定。底本四次 hoof；2010 本四次作 hoofs。中文照数复敲，再让两串脚音连着滚。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n72",
+      "lemma": "Ere\nwe are! Signifying, if tungs may tolkan",
+      "kind": "wordplay",
+      "text": "Gordon 从 Ere 并听早先与在这儿，译让「早」和「这儿」同句。tungs、tolkan 保舌头与说话在场。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n73",
+      "lemma": "primeval conditions\nhaving gradually receded but nevertheless the emplacement\nof solid and fluid having to a great extent persisted",
+      "kind": "syntax",
+      "text": "两项原因并列，太初情况后退而固、液的格局大体留存。Gordon 从固、液读作测绘地形。译保并列而后承 making 结果。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n74",
+      "lemma": "intermittences of sullemn fulminance, sollemn nuptialism, sallemn\nsepulture and providential divining",
+      "kind": "allusion",
+      "text": "同一庄严词逐次变形。维柯《新科学》原文并论宗教、庄严婚配、葬礼；此处另添雷与占兆。Gordon 从 divining 又听探水，正文保卜问，未添探水器具。",
+      "source_ids": [
+        "vico-scienza-nuova-three-rites-599",
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n75",
+      "lemma": "possible and even\ninevitable, after his a time has a tense haves and havenots hesitency",
+      "kind": "wordplay",
+      "text": "从可能滑到必然，中间挤进时、时态、有、无和踌躇。Gordon 另把贫富与全书有／无的分类并读。译保有产无产，同时重复有声。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n76",
+      "lemma": "a socially organic\nentity of a millenary military maritory monetary morphological\ncircumformation",
+      "kind": "sound",
+      "text": "五个 m 词推成一圈，maritory 可并听婚配与海上活动。circumformation 把成形绕回，译以「婚航」留两字，并让整组围合成机体。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n77",
+      "lemma": "equonomic\necolube equalobe equilab equilibbrium.",
+      "kind": "sound",
+      "text": "五个词卸下再套回均衡的字头，水与生态也可在错词内浮现。Gordon 把重复连到 HCE 的结巴和地貌比例。中文留五拍逐词走音。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n78",
+      "lemma": "Gam on, Gearge! Nomo-\nmorphemy for me! Lessnatbe angardsmanlake! You jast gat a\ntache of army on the stumuk.",
+      "kind": "wordplay",
+      "text": "套话急转成粗声喝止。Gordon 听不再要梦神之事；奥维德《变形记》11.633 起写摩耳甫斯善模拟人形。译留梦形和卫兵，末句兵气落在肚中，仍有军腹错声。",
+      "source_ids": [
+        "ovid-metamorphoses-morpheus-599",
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n79",
+      "lemma": "To the Angar at Anker. Aecquotincts.\nSeeworthy. Lots thankyouful, polite pointsins! There's\na tavarn in the tarn.",
+      "kind": "allusion",
+      "text": "从安加尔与锚声滑向堪航、相识、客套和刺声。Gordon 联想酒馆名称及 There Is a Tavern in the Town，1891 年谱目可核歌名；实际酒馆待查。镇歌换成潭，正文保水。",
+      "source_ids": [
+        "jhu-tavern-in-the-town-599",
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iv-602-01": [
@@ -522,7 +2768,7 @@
       "page_col_line": "628.15",
       "kind": "structure",
       "certainty": "supported",
-      "text": "原著末尾留在 the，没有句号。此处也不补句号；读罢可跳回 003.01。页行定位只覆盖末尾片段，不代表本段独白完整译出。",
+      "text": "这条页行坐标只标收束的短句。此前独白已收入 625.01–628.14 段。本页止于 the，既无句号，也未交代后接名词。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -533,7 +2779,7 @@
       "page_col_line": "628.15",
       "kind": "wordplay",
       "certainty": "proposal",
-      "text": "拆开的词群可听成 away、alone、along。试译保留短促分节，以“一路／独行／长长沿着”承接离去、孤独与延续，英语 a 音反复仍有损失。",
+      "text": "拆开的词群可连听 away、alone、along。译以「一路、独行、长长」留方向、独身及延宕，用「一脉」把末尾引向首句河水。英语 a 音反复留在原文。",
       "source_ids": [
         "joyce-fp"
       ]
@@ -555,10 +2801,11 @@
       "page_col_line": "628.16",
       "kind": "structure",
       "certainty": "proposal",
-      "text": "将“长长沿着”与首句“河水流”接读，可听见水势续行。中文接缝尚显生硬，留作两处联动修订；不得单独把末尾补成完整句。",
+      "text": "末尾「长长一脉」与 003.01「河水流」连读，末字没有句号。以「一脉」接水流名词，换取跨页句法，沿行义交给开头的「流」。",
       "source_ids": [
         "joyce-fp",
-        "jjda-i1"
+        "jjda-i1",
+        "jjda-i1-compare-003"
       ]
     },
     {
