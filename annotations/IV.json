@@ -2513,6 +2513,132 @@
         "jjda-iv1-compare-593"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n92",
+      "lemma": "Polycarp pool, the pool of Innalavia",
+      "kind": "wordplay",
+      "text": "Gordon 转述多鲤池读法，又联想到士每拿主教波利卡普。正文保姓名并添一「鲤」，让水中有鱼。Innalavia 留拟名，与后续水名并读，洗礼指涉待证。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n93",
+      "lemma": "Saras the saft as, of\nmeadewy marge",
+      "kind": "sound",
+      "text": "saft 与 soft 近声；meadewy 可并听草甸与露，marge 留岸沿。Gordon 从 Saras 听水，Sandulescu 列 saros，名义未定，正文照音。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "sandulescu-total-lexicon-597"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n94",
+      "lemma": "atween Deltas Piscium and Sagittariastrion",
+      "kind": "wordplay",
+      "text": "Gordon 从前项听双鱼座 δ 星，后项听射手座与星字尾，未锁定后一颗星。中文保德尔塔及射手星辰；河口三角洲也可从 Deltas 听见。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n95",
+      "lemma": "whereinn once we lave 'tis alve and vale",
+      "kind": "wordplay",
+      "text": "lave 既洗也近 leave。Gordon 从 lave 听洗浴告别旧生。译用「问安，便告辞」摹一迎一送。Sandulescu 还从 whereinn 听 Erin。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "sandulescu-total-lexicon-597",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n96",
+      "lemma": "minnyhahing here from\nhiarwather",
+      "kind": "allusion",
+      "text": "此名化成动词，接一串高水、近水声。朗费罗诗称米妮哈哈为 Laughing Water，又写米妮哈哈瀑布。正文用名加「笑」字，保留诗中联想；不是达科他语词源释义。",
+      "source_ids": [
+        "longfellow-minnehaha-600",
+        "gordon-iv-opening-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n97",
+      "lemma": "a poddlebridges in a passabed",
+      "kind": "wordplay",
+      "text": "都柏林市规划记波德尔河伏流并入利菲河。词表又从 poddle 听 piddle、puddle，从 passabed 听 pissabed。译以河名接尿床；Gordon 另提蒲公英俗称，未定眼前真有花。",
+      "source_ids": [
+        "dublin-liberties-plan-poddle",
+        "gordon-iv-opening-593",
+        "sandulescu-total-lexicon-597"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n98",
+      "lemma": "the river of lives, the\nregenerations of the incarnations of the emanations of the apparentations\nof Funn and Nin in Cleethabala",
+      "kind": "structure",
+      "text": "四个长名词逐层相套。中文从内向外列显灵、流衍、投身、再生，用「一层层」标嵌套。Gordon 把 Funn、Nin 与父母名字并读；本句保人名变体。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "sandulescu-total-lexicon-597",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n99",
+      "lemma": "the kongdomain of\nthe Alieni, an accorsaired race, infester of Libnud Ocean, Moylamore",
+      "kind": "wordplay",
+      "text": "王国词带着 domain，accorsaired 又揉进 accursed、corsair。词表从 Libnud 听 Dublin，Gordon 另听黑池，且以大海释 Moylamore。正文保海名和咒语海盗声，不把海写成海峡。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "sandulescu-total-lexicon-597"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n100",
+      "lemma": "Where Allbroggt Neandser tracking Viggynette\nNeeinsee gladsighted her Linfian Fall",
+      "kind": "allusion",
+      "text": "Gordon 并读阿尔伯特、维多利亚及两座尼安萨湖。1865 年外交函确实并列两湖旧称。I.8 又借放发写河流，fall 可听瀑落、发垂或女方倾心。译以「她利菲安一落」留人物与水，不替文本指认某座瀑。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "frus-1865-nyanza-598",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n101",
+      "lemma": "a teamdiggingharrow\nturned the first sod.",
+      "kind": "wordplay",
+      "text": "队伍与耙合成一串，首次翻草土。Gordon 读作首耕，也听求偶接初耕的戏拟。正文保队和耙，不添材质。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n102",
+      "lemma": "Sluce! Caughterect! Goodspeed the blow!",
+      "kind": "sound",
+      "text": "三声先开闸，再落瀑，再祝一击。Sandulescu 同时听 cataract、godspeed、plough，Gordon 还从中间一词听 caught erect。中文用「瀑立」兼取水势与立姿，末句让击与犁同在。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "sandulescu-total-lexicon-597",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iv-602-01": [
