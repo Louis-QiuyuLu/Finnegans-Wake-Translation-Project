@@ -1468,9 +1468,11 @@
       "lemma": "systomy dystomy",
       "kind": "sound",
       "certainty": "proposal",
-      "text": "本项目拟将此音串与 systole、diastole（收缩、舒张）连读，兼听 systomy/dystomy 的相对节奏；不把改词当作规范医学术语，也不限定为心房。",
+      "text": "拟将两词和 systole、diastole（收缩、舒张）连读。词尾同响，正文用「缩托米，张托米」让两拍相对。Gordon 另从上下文听潮汐往复，未据此限定器官或水域。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
       ]
     },
     {
@@ -1618,6 +1620,115 @@
       "source_ids": [
         "oshima-iv-summary-596",
         "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n16",
+      "lemma": "On the sourdsite\nwe have the Moskiosk Djinpalast with its twin adjacencies,\nthe bathouse and the bazaar, allahallahallah, and on the sponthesite",
+      "kind": "wordplay",
+      "text": "Gordon 将两侧读成剑与纺锤，牵父系和母系，大岛的概译则分南北。正文保一刀一纺。宫名并听清真寺、亭、精灵和杜松子酒馆，金声兼顾 gin 与 djinn。呼声照数三次。2010 本另写 Djinnpalast、bathhouse、spontlesite。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593",
+        "oshima-iv-summary-596"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n17",
+      "lemma": "the alcovan and the rosegarden, boony noughty, all puraputhry.",
+      "kind": "wordplay",
+      "text": "凹室与玫瑰园，语声从俏皮转纯诗。Gordon 又转述梵语房屋与女儿的拆词。该转引本轮未逐词回查，正文先留童语与诗声。2010 本把 Alcovan 首字母大写。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593",
+        "oshima-iv-summary-596"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iv-597-01-n18",
+      "lemma": "One's apurr apuss a story about brid and breakfedes\nand parricombating and coushcouch",
+      "kind": "allusion",
+      "text": "JJDA 转录 VI.C.12 242(h)，明确回链 597.16，笔记并列新娘说故事与猫。正文保呼噜与猫叫，brid 又牵鸟，breakfedes 兼早饭与背信。末词叠鸽咕声与卧榻，2010 本作 coushcoush。",
+      "source_ids": [
+        "jjda-vic12-brides-cats-597",
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n19",
+      "lemma": "but others is of tholes\nand oubworn buyings, dolings and chafferings in heat, contest\nand enmity.",
+      "kind": "syntax",
+      "text": "单复数错接，两套故事换面。Gordon 取忍耐、市场奔走，大岛亦读采购、分配、交易。2010 本 oubworn 作 outworn。译保词义磨损感、派发和讨价，不添烈日和施舍对象。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "oshima-iv-summary-596",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n20",
+      "lemma": "Every talk has his stay, vidnis Shavarsanjivana",
+      "kind": "allusion",
+      "text": "stay 可作撑持，大岛取梦的日常支点。Szczepanik 把此名拆读成梵语尸与复生，又列另一种拆法；她也转述咒语解释。译保拟名，复生义留注。",
+      "source_ids": [
+        "szczepanik-indian-thought-596",
+        "oshima-iv-summary-596",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n21",
+      "lemma": "all-a-dreams perhapsing under lucksloop at last are through.",
+      "kind": "wordplay",
+      "text": "Gordon 联想到利菲河旁的 Leixlip，地名档案核双语名称，未据此断定地点。perhapsing 把也许变成进行动作，Gordon 以《尤利西斯》「普罗透斯」中斯蒂芬回忆梦境时的 almosting 并读，译作「或许着」。",
+      "source_ids": [
+        "logainm-leixlip-540",
+        "ulysses-proteus-almosting-597",
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n22",
+      "lemma": "It is a sot of a swigswag",
+      "kind": "sound",
+      "text": "sot 让 sort 像酒徒，swigswag 摇摆，也带啜饮。与下句缩、张衔接。大岛另听手旗信号，正文先保醉声。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "oshima-iv-summary-596",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n23",
+      "lemma": "which everabody\nyou ever anywhere at all doze. Why? Such me.",
+      "kind": "wordplay",
+      "text": "Gordon 在 doze 里听 knows。末尾自己、谁知与谁睡互错，you 又在中间起句。译保一打盹便知，末答转回「我」。大岛以不知收束，另成一读。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "oshima-iv-summary-596",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n24",
+      "lemma": "And howpsadrowsay.",
+      "kind": "sound",
+      "text": "旧译只读困意歇止。Gordon 顺上文读仍困。末词亦听 how sad to say 的叹声，拟译同存瞌睡、说来难过两路，照底本独段。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "oshima-iv-summary-596",
         "jjda-iv1-compare-593"
       ],
       "certainty": "proposal"
