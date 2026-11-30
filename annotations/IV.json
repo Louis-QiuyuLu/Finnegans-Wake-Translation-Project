@@ -2639,6 +2639,136 @@
         "jjda-iv1-compare-593"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n103",
+      "lemma": "(Incidentally 'tis believed that his harpened before Gage's Fane",
+      "kind": "wordplay",
+      "text": "括语含传闻口气。Sandulescu 从 harpened 听 happen，Gordon 又听 harpoon；before 兼可能指庙前或此前，Gordon 的乔治王朝读法存疑，正文留拟名。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "sandulescu-total-lexicon-597",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n104",
+      "lemma": "over this booty spotch, though some hours to\nthe wester",
+      "kind": "wordplay",
+      "text": "spotch 可听 spot、splotch，Sandulescu 从双词并听 beauty spot。booty 又牵掠物，Gordon 并读身体与婚夜。保「掠艳地」及「几个钟头」，地点与时距继续错叠。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "sandulescu-total-lexicon-597",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n105",
+      "lemma": "ex-Colonel House's preterpost heiress",
+      "kind": "allusion",
+      "text": "耶鲁馆藏指南记爱德华·曼德尔·豪斯曾任威尔逊顾问，以 Colonel House 称之。Gordon 仅列为拟名线索，小说中的继承人未核有历史原型。preterpost 的先后成分进入正文。",
+      "source_ids": [
+        "yale-house-papers-600",
+        "gordon-iv-opening-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n106",
+      "lemma": "unto the outstretcheds of Dweyr O'Michael's loinsprung",
+      "kind": "allusion",
+      "text": "Gordon 从倒装姓名听迈克尔·奥德怀尔。英国下院记录称后者为前旁遮普副总督。底本 Dweyr 照音；2010 本作 Dweyer。outstretcheds 补为接物的臂，loinsprung 保胯间出身声，归属仍有歧义。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593",
+        "hansard-odwyer-1919-600"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n107",
+      "lemma": "the blunterbusted pikehead which his had hewn in hers",
+      "kind": "wordplay",
+      "text": "枪尖钝崩，又与 blunderbuss 错声相接。his、hers 都留下空位。正文用「他那边／她那边」留两处空位，围绕同一枪尖写凿出与归还。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "sandulescu-total-lexicon-597",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n108",
+      "lemma": "prolonged\nlaughter words).",
+      "kind": "structure",
+      "text": "原处把笑语收在括内，Gordon 听速记体场记，2010 本另断并连写 laughterwords。中文留「笑语久久」在括内，接上返还句。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n109",
+      "lemma": "There an alomdree begins to green,\nsoreen seen for loveseat",
+      "kind": "wordplay",
+      "text": "Sandulescu 听杏树，Gordon 听榆树及德鲁伊。中文暂合两树。底本 soreen 未换作 2010 本 screen；「遮遮现现」并留屏遮及 seen／scene 的可见景。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "sandulescu-total-lexicon-597",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n110",
+      "lemma": "as we know that should she, for by\nessentience his law, so it make all.",
+      "kind": "syntax",
+      "text": "知、应、法和造就相接，she、his、it 跳换。essentience 兼听本质与知觉，Sandulescu 还列 ascension。译不为三代词添姓名。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "sandulescu-total-lexicon-597",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n111",
+      "lemma": "It is scainted to Vitalba.",
+      "kind": "wordplay",
+      "text": "邱园名录确认 Clematis vitalba 属铁线莲。Gordon 从 scainted 并听香气和圣化。正文取「薰圣」，保 Vitalba 拟名；枝叶究属上文哪株植物仍待定。",
+      "source_ids": [
+        "kew-clematis-vitalba-600",
+        "gordon-iv-opening-593",
+        "sandulescu-total-lexicon-597"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n112",
+      "lemma": "her little white bloomkins, twittersky trimmed, are hobdoblins'\nhankypanks.",
+      "kind": "wordplay",
+      "text": "小花转成小精怪花招，twittersky 把啁啾镶进天色。Gordon 从 hanky 另听调情手帕，正文以「耍花帕」合戏耍与手帕。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "sandulescu-total-lexicon-597",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n113",
+      "lemma": "Saxenslyke our anscessers thought so darely on\nnow they're going soever to Anglesen, free of juties, dyrt chapes.",
+      "kind": "wordplay",
+      "text": "Gordon 并听 ancestors、dearly、daring 及离乡渡海；2010 本把 Anglesen 调成 Anglesea。juties 在职责与关税间来回，dyrt 又把廉价压回泥土。正文留拟地名及两种 duty。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "sandulescu-total-lexicon-597",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iv-602-01": [
