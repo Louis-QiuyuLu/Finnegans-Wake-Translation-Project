@@ -455,7 +455,7 @@ def build_epub(data, out):
     source_notice = (f'英文底本已录入 {original_stats["chapters"]} 章、{original_stats["pages"]} 个正文页。' if original_stats['chapters'] else '尚未录入的正文仅列待译目录。')
     notice = ('<h1>' + escape(config["title"]) + f'</h1><p>James Joyce · 中文译注工程</p><p>当前收录 {stats["segments"]} 段译稿，{stats["reviewed"]} 段已审校。{source_notice}</p>'
               + '<p>页行采用通行坐标；电子见证本、出处与存疑解读见各段注释和资料页。</p><p>中文试译及原创注释：CC BY-NC-SA 4.0。此许可不涵盖 Joyce 原著及第三方资料。来源站标示原著在加拿大属公有领域，其他地区请按当地规则使用。</p>'
-              + '<p>本项目以 AI 辅助起草；没有人工审校记录的段落均保留“试译”状态。</p>')
+              + '<p>本项目以 AI 辅助起草。段落按章稿标为「试译」「修订待审」或「已审校」，「已审校」须有人工审校者署名。</p>')
     items["title.xhtml"] = xhtml(config["title"], notice)
     items["nav.xhtml"] = xhtml("目录", '<nav epub:type="toc" id="toc"><h1>目录</h1><ol><li><a href="title.xhtml">书名与许可</a></li>' + ''.join(nav) + '<li><a href="glossary.xhtml">译名</a></li><li><a href="sources.xhtml">资料</a></li></ol></nav>')
     manifest = '<item id="css" href="style.css" media-type="text/css"/>'

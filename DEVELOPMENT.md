@@ -11,7 +11,7 @@ make build
 make serve
 ```
 
-没有 `make` 时，使用 README 中对应命令。`make serve` 仅在本机 `127.0.0.1:8000` 提供预览。
+`make test` 运行 Python 测试、阅读器测试和音频控件测试，与 GitHub Actions 使用同一组测试。没有 `make` 时，使用 README 中对应命令。`make serve` 仅在本机 `127.0.0.1:8000` 提供预览。
 
 ## 构建
 
