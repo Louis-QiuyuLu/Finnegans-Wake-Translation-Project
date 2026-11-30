@@ -2016,6 +2016,135 @@
         "jjda-iv1-compare-593"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n49",
+      "lemma": "Take thanks, thankstum, thamas.",
+      "kind": "wordplay",
+      "text": "祈请后的致谢三叠。Gordon 在 thankstum、thamas 听汤姆与托马斯，又转述梵语 tamas 暗昧义。《薄伽梵歌》14.8 可核 tamas 与昏昧、睡眠相连，未据此断定直接引经。2010 本写 Thamas。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "iitk-gita-14-8-598",
+        "oshima-iv-summary-596",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n50",
+      "lemma": "In that earopean end meets\nInd.",
+      "kind": "wordplay",
+      "text": "欧洲尽端与印度相逢，ear 又把耳朵转向上一句的声响。大岛概译也取两端会合。正文拟「耳罗巴」，Ind 留「印地」，尚可兼听 end 的回音。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "oshima-iv-summary-596",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n51",
+      "lemma": "There is something supernoctural about whatever you called\nhim it.",
+      "kind": "wordplay",
+      "text": "supernatural 里混入夜词，him、it 相撞，所指摇摆。2010 本作 supernoctual。译保「他它」和「越夜」。",
+      "source_ids": [
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n52",
+      "lemma": "Panpan and vinvin are not alonety vanvan and pinpin in\nyour Tamal without tares but simplysoley they are they.",
+      "kind": "wordplay",
+      "text": "Gordon 在四组叠声听面包、酒和换语言时的换位，又以 without tears 的教材口气读 Tamal。tares 实可指麦间杂草，《马太福音》13.24–30 供比读。中文兼留无莠无泪、换音和物仍是物。未查实同名旧教材。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "usccb-matthew-13-542",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n53",
+      "lemma": "Thisutter\nfollowis that odder fellow. Himkim kimkim.",
+      "kind": "sound",
+      "text": "utter 近说话，followis 与 fellow 互拉，后者又更怪。2010 本拆为 This utter follow is，并把末串改成 kimhim。中文借「伙儿」连锁，金音先保，未定其人名。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n54",
+      "lemma": "Old yeasterloaves\nmay be a stale as a stub and the pitcher go to aftoms on the\nwall.",
+      "kind": "allusion",
+      "text": "前词挤进昨日与酵母，Gordon 对照《尤利西斯》「卡吕普索」布卢姆想到莫莉爱隔夜面包。pitcher 可听壶与画，后者可朝墙，aftoms 又似 atoms。中文保壶碎，画面一读留注，原文情态仍作「或许」。",
+      "source_ids": [
+        "ulysses-calypso-yeasterloaves-598",
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n55",
+      "lemma": "Mildew, murk, leak and yarn now want the bad that they\nlied on.",
+      "kind": "wordplay",
+      "text": "四个损坏迹象忽成能讨床的人。Gordon 听见四福音书名变形及床柱祷词。bad 近 bed，lied 兼说谎和躺卧，译以坏床相连。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n56",
+      "lemma": "your last words todate in camparative accoustomology",
+      "kind": "wordplay",
+      "text": "Gordon 在比较声学中听 campanology（鸣钟术）。底本仍作 your，2010 本改 the four，可牵四件末事。译沿你的话和钟声，不把版差四数写入。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "oshima-iv-summary-596",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n57",
+      "lemma": "are going to tell stretch of a fancy through strength towards\njoyance, adyatants, where he gets up.",
+      "kind": "allusion",
+      "text": "Szczepanik 从 adyatants 听今日及末端，2010 本写 adyatanta。Gordon 把朝欢喜发力的语序与当时德国 Strength Through Joy 计划并读，纪念馆资料只证计划，广播说话者未定。正文留伸展及起身。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "szczepanik-indian-thought-596",
+        "ushmm-strength-through-joy-598",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n58",
+      "lemma": "Allay for allay, a\nthreat for a throat.",
+      "kind": "sound",
+      "text": "两次 for 带还报节奏，Gordon 转引以眼还眼，《出埃及记》21.23–25 有此成句。末半改口为吓声、喉头。译以息、吓、嗓保两套声音。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "usccb-exodus-21-retaliation-598",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n59",
+      "lemma": "Tim!",
+      "kind": "structure",
+      "text": "承 Tom、Tep、Top 的促响。Gordon 听作唤醒钟响，也可当呼人；仍独段。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iv-602-01": [
