@@ -3097,6 +3097,178 @@
         "jjda-iv1-compare-593"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n141",
+      "lemma": "S. Wilhelmina's, S. Gardenia's, S. Phibia's, S. Veslandrua's,",
+      "kind": "structure",
+      "text": "底本名单明列 26 个 S.。福岡眞知子分开实列与早稿、隐名补计，不能直接当作前段二十九。她把前四名并读威廉街、加德纳街、菲布斯伯勒和韦斯特兰街；教区名录可核末处圣安德烈堂。译保名单原序和拟女名。",
+      "source_ids": [
+        "fukuoka-fw601-602",
+        "jjda-iv1-compare-593",
+        "dublin-archdiocese-church-names-601"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n142",
+      "lemma": "S. Clarinda's, S. Immecula's, S. Dolores Delphin's, S. Perlanthroa's,",
+      "kind": "allusion",
+      "text": "福岡把第三名并读 Dolphin’s Barn 的 Our Lady of Dolours，教区表可核堂名。Immecula 又近 immaculate，Perlanthroa 仍是错音名。译保德尔芬与诸名音节，堂址旁列。",
+      "source_ids": [
+        "fukuoka-fw601-602",
+        "jjda-iv1-compare-593",
+        "dublin-archdiocese-church-names-601"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n143",
+      "lemma": "S. Errands Gay's, S. Eddaminiva's, S. Rhodamena's, S.\nRuadagara's, S. Drimicumtra's, S. Una Vestity's, S. Mintargisia's,",
+      "kind": "wordplay",
+      "text": "福岡从 Eddaminiva 辨亚当与夏娃的错声，方济各会资料可核都柏林同俗称教堂。Una Vestity 叠衣装音，Gordon 所拟意大利语联系留作解释。译保一整串名字，跨行的 Ruadagara 仍算一名。",
+      "source_ids": [
+        "fukuoka-fw601-602",
+        "gordon-iv-opening-593",
+        "ofm-adam-eve-003",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n144",
+      "lemma": "S. Misha-La-Valse's, S. Churstry's, S. Clouonaskieym's, S. Bellavistura's,",
+      "kind": "sound",
+      "text": "福岡列华尔兹、Church Street、Clonskeagh、Fairview 等候选。Misha-La-Valse 的堂址有异说，中文保米莎、圆舞及美景。JJDA 2010 栏在 Churstry 后有三名插文标记，章稿照底本逐名录入。",
+      "source_ids": [
+        "fukuoka-fw601-602",
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n145",
+      "lemma": "S. Santamonta's, S. Ringsingsund's, S. Heddadin\nDrade's, S. Glacianivia's, S. Waidafrira's, S. Thomassabbess's",
+      "kind": "wordplay",
+      "text": "Heddadin Drade 跨行仍是一名。Gordon 从 Ringsingsund 听敲铃、歌唱、声响，从 Thomassabbess 听托马斯转女院长；译补铃唱声，保冰雪名与女院长声。",
+      "source_ids": [
+        "fukuoka-fw601-602",
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n146",
+      "lemma": "and (trema! unloud!! pepet!!!) S. Loellisotoelles!",
+      "kind": "allusion",
+      "text": "三声按一、二、三叹号递进。福岡听颤动、压声和插话；pepet 另有斯威夫特线索，本轮未定。她把末名对读圣劳伦斯·奥图尔堂，爱尔兰建筑名录可核都柏林塞维利广场此堂。Gordon 提 elles 女性复声，译保洛埃利索托埃勒斯。",
+      "source_ids": [
+        "fukuoka-fw601-602",
+        "gordon-iv-opening-593",
+        "niah-laurence-otoole-seville-601",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n147",
+      "lemma": "Prayfulness! Prayfulness!",
+      "kind": "sound",
+      "text": "底本两次呼告同段独立。福岡和 Gordon 均听代祷套语，福岡另从 pray 旁听 play。用「为咱祈乐」兼代祷与游乐，原词饱满后缀留注。",
+      "source_ids": [
+        "fukuoka-fw601-602",
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n148",
+      "lemma": "Euh! Thaet is seu whaet shaell one naeme it!",
+      "kind": "wordplay",
+      "text": "迟疑声与命名发问独段。福岡把开声 Euh 与法国地名 Eu 并读，关联可查层级仍止于其释注。译用「呃」保迟疑与问名，照留叹号。",
+      "source_ids": [
+        "fukuoka-fw601-602",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n149",
+      "lemma": "The meidinogues have tingued togethering.",
+      "kind": "sound",
+      "text": "姑娘、年轻之义随后撞上 ting 钟声及 tongue 舌音。福岡列爱尔兰语 óg；JJDA 2010 作 tongued。译「响舌碰铃」留动作和合声。",
+      "source_ids": [
+        "fukuoka-fw601-602",
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n150",
+      "lemma": "Ascend out of\nyour bed, cavern of a trunk, and shrine! Kathlins is kitchin.",
+      "kind": "allusion",
+      "text": "Gordon 听起床口令和 rise and shine。福岡把洞穴、卧床与凯丝琳厨房并读格伦达洛的两处称名；威克洛遗产资料说明圣凯文堂因钟塔像烟囱得 Kitchen 俗称。凯丝琳的所有格照留。",
+      "source_ids": [
+        "fukuoka-fw601-602",
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593",
+        "wicklow-kevin-kitchen-601"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n151",
+      "lemma": "Soros cast, ma brone! You must exterra acquarate to interirigate\nall the arkypelicans.",
+      "kind": "wordplay",
+      "text": "福岡把 ma brone 读作爱尔兰语 mo bhrón「我的悲痛」，Soros 兼听 sorrows 与 sisters。出土、出水、交灌连续，arkypelicans 让群岛混入鹈鹕，中文留两物，不改成巡视群岛。",
+      "source_ids": [
+        "fukuoka-fw601-602",
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n152",
+      "lemma": "The austrologer Wallaby by Tolan, who\nfarshook our showrs from Newer Aland",
+      "kind": "allusion",
+      "text": "austro 把南方与占星揉在一处，Wallaby 又可听小袋鼠及 Whalley 姓声。《爱尔兰传记词典》确认约翰·惠利在都柏林编历、占星，未证拟名等同本人。Gordon 从 Newer Aland 并听新爱尔兰岛，正文也留 New 的变调。",
+      "source_ids": [
+        "fukuoka-fw601-602",
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593",
+        "dib-whalley-601",
+        "nga-bismarck-new-ireland-601"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n153",
+      "lemma": "has signed the you and\nthe now our mandate.",
+      "kind": "syntax",
+      "text": "the you、the now 把你和当下挤入签令句。译明签令，保你、此刻、咱的令连续。",
+      "source_ids": [
+        "fukuoka-fw601-602",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n154",
+      "lemma": "Milenesia waits. Be smark.",
+      "kind": "wordplay",
+      "text": "末两短句等候后转催促。Gordon 把 smark 并听 smart 和 Bismarck，把 Newer Aland 和新爱尔兰岛并读；航路指南确认该岛属俾斯麦群岛。正文用「机灵些，俾斯麦」叠声音，地名不定译为美拉尼西亚。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "fukuoka-fw601-602",
+        "jjda-iv1-compare-593",
+        "nga-bismarck-new-ireland-601"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iv-602-01": [
