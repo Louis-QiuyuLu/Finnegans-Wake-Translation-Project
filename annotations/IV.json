@@ -2145,6 +2145,102 @@
         "jjda-iv1-compare-593"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n60",
+      "lemma": "To them in Ysat Loka. Hearing. The urb it orbs.",
+      "kind": "wordplay",
+      "text": "Szczepanik 将 loka 读作世界。Gordon 另听爱尔兰地点、城圈及钟响。Ysat 所指仍待辨，译保拟名。Hearing 启动下文由进行、完成到祈使的听声串。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "szczepanik-indian-thought-596",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n61",
+      "lemma": "Then's now\nwith now's then in tense continuant. Heard.",
+      "kind": "syntax",
+      "text": "两个时间副词互占位置，continuant 还可牵连续发音。Gordon 提及乔伊斯笔记追溯至毛特纳。毛特纳原章可核绝对与相对时态的区分，笔记对应手稿本轮未核。译用正听、已听接榫。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "mauthner-regeln-tenses-598",
+        "oshima-iv-summary-596",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n62",
+      "lemma": "Who having has\nhe shall have had. Hear!",
+      "kind": "syntax",
+      "text": "进行、现在到将来完成连续叠置。前后主语仍可牵连。译照存「正有、有了、将已经有过」，末写祈使。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n63",
+      "lemma": "Upon the thuds trokes truck, chim,",
+      "kind": "allusion",
+      "text": "三记重声转出尾铃。Gordon 听第三下敲击，并对读《都柏林人》〈姊妹〉开篇第三次中风。1917 年版第 1 页可核短篇用字，不据此认定小说此处有人中风。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "joyce-sisters-1917-stroke-598",
+        "oshima-iv-summary-596",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n64",
+      "lemma": "it will be exactlyso fewer hours by so many minutes of the\nope of the diurn of the sennight of the maaned of the yere",
+      "kind": "syntax",
+      "text": "拟报时宣称精确，却只给那么些钟点与分。Gordon 从日的开启听破晓，又在 sennight 听入场号角；maaned 与年同接，月／人名声可并读。正文保日、周、月、年逐层嵌套。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n65",
+      "lemma": "the age of the madamanvantora of Grossguy and Littleylady,\nour hugibus hugibum and our weewee mother, actaman housetruewith",
+      "kind": "allusion",
+      "text": "Szczepanik 在拟词听 manvantara。《毗湿奴往世书》第三卷开篇以一任摩奴列一段时期，与四世一轮有别，故不写固定年数。大、小、巨大、微小轮叠，中文让家中人物挨着创世纪年。",
+      "source_ids": [
+        "szczepanik-indian-thought-596",
+        "anu-visnu-purana-3-1-598",
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n66",
+      "lemma": "and their childer and their napirs and their napirs'\nchilders napirs and their chattels and their servance and their\ncognance and their ilks and their orts and their everythings that\nis be will was theirs.",
+      "kind": "syntax",
+      "text": "孩子到邻人，再到邻家孩子的邻人，原文反复 their。后从家当、服役者至亲识、同类、余屑。跨页不止句，译末用现在、常态、将来、过去保四拍。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-597-01-n67",
+      "lemma": "Much obliged. Time-o'-Thay! But wherth, O clerk?",
+      "kind": "wordplay",
+      "text": "致谢独段。Gordon 听几点、茶时及蒂莫西，Sandulescu 的词表也记茶。wherth 留方位错音并引下段 Whithr。底本在致谢后先收句点，2010 本改逗号。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "sandulescu-total-lexicon-597",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iv-602-01": [
