@@ -4705,6 +4705,224 @@
         "joyce-fp"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-602-01-n124",
+      "lemma": "Bisships, bevel to rock's rite! Sarver buoy, extinguish! Nuotabene.",
+      "kind": "allusion",
+      "text": "Bisships 夹 bishops 与 ships，Gordon 连读比绍普岩灯塔，Trinity House 可核其名。bevel、rite 同时牵偏转、右方、礼仪，Sarver buoy 又像熄烛的侍童 server boy。译用「主教船」「右礼」「侍童浮标」，末尾拟写 nota bene。",
+      "source_ids": [
+        "trinity-house-bishop-rock-606",
+        "gordon-iv-opening-593",
+        "jjda-iv2-isotext-605"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-602-01-n125",
+      "lemma": "The rare view from the three Benns under the bald heaven",
+      "kind": "culture",
+      "text": "Fingal 资料可核霍斯山头有 Ben of Howth。Barlow 将三本读成卧倒的 HCE 地景，Gordon 还旁联苏格兰山名。Mink 索引留问号，中文称「三本峰」，不逐一指定。",
+      "source_ids": [
+        "fingal-ben-howth-walks-606",
+        "barlow-hume-sweet-hume-606",
+        "gordon-iv-opening-593",
+        "sandulescu-mink-britsol-606"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-602-01-n126",
+      "lemma": "askan your blixom on dimmen and blastun,\nsomething to right hume about.",
+      "kind": "allusion",
+      "text": "Gordon 在 blixom 并听求福与闪电，后面接昏暗和吹击。right hume 近 write home，Barlow 又从 hume 读出哲人休姆潜入葬埋与写信场景；中文并作「写信回休姆家」。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "barlow-hume-sweet-hume-606",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-602-01-n127",
+      "lemma": "They were erected in a purvious\ncentury, as a hen fine coops",
+      "kind": "wordplay",
+      "text": "代词回接山峰或岩标，也可能更泛指地景。purvious 把 previous 与 pervious 挤在一处，译「上个透风世纪」。hen 与 coops 续母鸡和窝之声，Barlow 又连到掘信母鸡。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "barlow-hume-sweet-hume-606",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-602-01-n128",
+      "lemma": "have trudged the trolly ways and elventurns of that old cobbold\ncity",
+      "kind": "culture",
+      "text": "布里斯托尔档案列当地马拉与电动有轨车。elventurns 可听 eleven，也有小鳗鱼般曲折，cobbold 近 cobbled 并含 old；译保电车道、十一曲与卵石城。",
+      "source_ids": [
+        "bristol-archives-tramways-606",
+        "gordon-iv-opening-593",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-602-01-n129",
+      "lemma": "sortofficially scribble a mental Peny-Knox-Gore.",
+      "kind": "allusion",
+      "text": "sortofficially 既像 sort of officially，也像 superficially。Gordon 与 JJDA 提 Pery-Knox-Gore 家名；爱尔兰建筑名录核诺克斯·戈尔纪念物。底本 Peny 保 n，中文保拟名，不换成街名或径订真名。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv2-isotext-605",
+        "niah-knox-gore-monument-606"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-602-01-n130",
+      "lemma": "Whether they were franklings by name also has not been fully\nprobed.",
+      "kind": "allusion",
+      "text": "franklings 可听 Franklin、邮件免资手续 franking，也近 franklins 自由民。美国邮政档案可核富兰克林于 1775 年受任。正文照姓氏问句处理，人数和人物未定。",
+      "source_ids": [
+        "usps-franklin-postmaster-606",
+        "gordon-iv-opening-593",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-602-01-n131",
+      "lemma": "Their design is a whosold word and the charming details\nof light in dark are freshed from the feminiairity which\nbreathes content.",
+      "kind": "wordplay",
+      "text": "whosold 可将 household 听成问谁卖了，feminiairity 拟合女性与熟悉。Gordon 并读 familiarity breeds contempt；原文换成呼吸与安心。中文以「家家旧话」「熟妇气」保交叠。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv2-isotext-605",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-602-01-n132",
+      "lemma": "O ferax cupla! Ah, fairypair!",
+      "kind": "allusion",
+      "text": "斜体拟语近《逾越颂》O felix culpa，英译 O happy fault。ferax 有多产声，cupla 又近爱尔兰语 cúpla，两者以「多产的福罪双双」并存。Gordon 的孪生神话旁读未入正文。",
+      "source_ids": [
+        "usccb-exsultet",
+        "teanglann-cupla-twin-606",
+        "gordon-iv-opening-593",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-602-01-n133",
+      "lemma": "The first exploder\nto make his ablations in these parks was indeed that lucky mortal\nwhich the monster trial showed on its first day out.",
+      "kind": "wordplay",
+      "text": "exploder 将探索与爆响叠成动作。ablations 是切除，近 ablutions 洗净，中文以「剜洗礼」并存。trial 按大审读，又可能指一次巨型试演，未坐实案由。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv2-isotext-605",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-602-01-n134",
+      "lemma": "arky paper anticidingly inked with penmark, push, per sample\nprof, kuvertly falted",
+      "kind": "wordplay",
+      "text": "arky 近方舟与档案，anticidingly 可听抗酸和历时，Gordon 又联谢姆制墨。penmark 有笔迹及近国名之声，push 留在清单里。sample prof 兼样品与证明，kuvertly falted 递信封和折叠。中文保方舟纸和密封折痕。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv2-isotext-605",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-602-01-n135",
+      "lemma": "style, stink and stigmataphoron are\nof one sum in the same person?",
+      "kind": "wordplay",
+      "text": "三项押 st，末词近带瘢印者。Gordon 与 185 页制墨并读。原句列在方舟纸问句内，中文保文风、臭气、瘢印同聚一身。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "barlow-hume-sweet-hume-606",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-602-01-n136",
+      "lemma": "He comes out of the soil very\nwell after all just where old Toffler is to come shuffling alongsoons\nPanniquanne starts showing of her peequuliar talonts.",
+      "kind": "structure",
+      "text": "well 既可说顺利，也连先前地里的井。Toffler 可听老纨绔、蹒跚老人，soons 把拖脚和「一等……便」连起。Gordon 从 Panniquanne 听掘信母鸡及恶作剧女王，talonts 并 talons 与 talents，译「怪才爪」。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv2-isotext-605",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-602-01-n137",
+      "lemma": "Awaywrong wandler surking to a rightrare rute for his plain\nutterrock sukes, appelled to by her fancy claddaghs.",
+      "kind": "wordplay",
+      "text": "开头叠走错、远走与德语游荡者口形。后接正而罕的路，硬石般的直话，又听 her fancy 的招引。馆藏克拉达戒指双手捧冠心，译「克拉达扣心」让物件与招引相搭。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv2-isotext-605",
+        "galway-claddagh-464"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-602-01-n138",
+      "lemma": "You plied\nthat pokar, gamesy, swell as aye did, while there were flickars\nto the flores.",
+      "kind": "wordplay",
+      "text": "pokar 近通火钎 poker 和波尔卡舞，gamesy 可听好斗好玩及詹米。swell 兼神气与鼓胀，flickars／flores 可见火光与花。正文以「钎尔卡」保器具和舞声，aye 与 I 并读。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv2-isotext-605",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-602-01-n139",
+      "lemma": "He may be humpy, nay, he may be dumpy but there\nis always something racey about, say, a sailor on a horse.",
+      "kind": "allusion",
+      "text": "humpy／dumpy 兼体态、沮丧和 Humpty Dumpty 的声音。racey 留驰马与俏皮，水手骑马本就离开所长，中文取「赛劲」。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv2-isotext-605",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-602-01-n140",
+      "lemma": "As soon\nas we sale him geen we gates a sprise!",
+      "kind": "sound",
+      "text": "底本 sale 既像看见／航行换声，也可听买卖；gates 近 gets 又有路声。JJDA 文本层另以 gee 隔开。译让「见」和「扬航」齐出，保突然惊叫。",
+      "source_ids": [
+        "jjda-iv2-isotext-605",
+        "gordon-iv-opening-593",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-602-01-n141",
+      "lemma": "He brings up tofatufa and",
+      "kind": "structure",
+      "text": "此处换印页也换稿段，一个句子仍接 607.01。Gordon 把 tofatufa 与开篇 tauftauf 连读，可能带洗礼声；中文保拟音并以「接着」悬至下段。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv2-isotext-605",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iv-607-01": [
@@ -4767,6 +4985,54 @@
       "source_ids": [
         "joyce-fp"
       ]
+    },
+    {
+      "id": "fw-iv-607-01-n07",
+      "lemma": "that is how we get to Missas in Massas.",
+      "kind": "wordplay",
+      "text": "承 606.36 的 and。Gordon 将书信读作 Massachusetts 来信，词面又容弥撒。译作「玛萨里头的弥萨」两声并存，未定地点实指。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv2-isotext-605",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-607-01-n08",
+      "lemma": "The old Marino tale.",
+      "kind": "culture",
+      "text": "Marino 保地名和海声。爱尔兰遗产机构可核都柏林马里诺地名，旧故事未能定题，正文无须另添事件。",
+      "source_ids": [
+        "opw-marino-607",
+        "jjda-iv2-isotext-605",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-607-01-n09",
+      "lemma": "We\nveriters verity notefew demmed lustres priorly magistrite maximollient\nin ludubility learned.",
+      "kind": "wordplay",
+      "text": "写手和实情同响，notefew 在底本保 few，JJDA 文本层有 notafew。Gordon 又让 lustres 连到暗光和字母；末串裁判、柔化与游戏学错搭。中文保数量张力及判官／游戏，语法仍留错接。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv2-isotext-605",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-607-01-n10",
+      "lemma": "Facst. Teak off that wise head!",
+      "kind": "sound",
+      "text": "Facst 可听 fact 和 first。Gordon 把 Teak off 拆作 take off，又听摘帽、劝别逞聪明。中文保「摘下那颗聪明头」，不替换头为帽。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv2-isotext-605",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iv-612-01": [
