@@ -4230,6 +4230,193 @@
         "jjda-iv1-compare-593"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-602-01-n84",
+      "lemma": "Aspect, Shamus Rogua or!\nTaceate and!",
+      "kind": "wordplay",
+      "text": "Rogua 续 604.02 的 Roga，与拉丁 roga「问」及 taceate「静默」相搭，后两句又各悬 or／and。Gordon 联读 Mauthner 论未说完的威吓句。原论用德语例句，中文保「不然／接着」，未补威胁或确定说话人。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "mauthner-oder-604",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-602-01-n85",
+      "lemma": "Hagiographice canat Ecclesia.",
+      "kind": "syntax",
+      "text": "原页斜体。拉丁 canat 作祈使口吻，Ecclesia 指教会，Hagiographice 牵圣徒传。用「且让」保让教会唱的命令声。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-602-01-n86",
+      "lemma": "Which aubrey our\nfirst shall show. Inattendance who is who is will play that's what's\nthat to what's that, what.",
+      "kind": "wordplay",
+      "text": "aubrey 可听法语 aube 的曙色，也保似人名之形。Gordon 把 who is who 并读人物名录的常见书题。连叠的 who、what、that 还留出演角色的问答声，中文不指定所谓万事本原。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-602-01-n87",
+      "lemma": "Oyes! Oyeses! Oyesesyeses!",
+      "kind": "sound",
+      "text": "法庭传令的 oyez 即请听。Bouvier 1856 年法学辞典明录 O yes 读音。 乔伊斯将后两声加缀；译把「宣」逐次多叠一拍。",
+      "source_ids": [
+        "bouvier-oyez-604",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-602-01-n88",
+      "lemma": "The primace of the Gaulls, pro-\ntonotorious, I yam as I yam,",
+      "kind": "allusion",
+      "text": "里昂教区材料确证大主教称 Primat des Gaules。文中 primace 与末字双写另留拟音。I yam as I yam 扭写《出埃及记》3:14 的自称，把 yam「薯芋」挤进来。中文用「我即我芋」保经句框架和食物声。",
+      "source_ids": [
+        "lyon-primat-des-gaules-604",
+        "kjv-exodus-3-14-yam-604",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-602-01-n89",
+      "lemma": "mitrogenerand in the free state on\nthe air,",
+      "kind": "wordplay",
+      "text": "in the free state on the air 可同时听自由邦上电台、氮以游离态存在于空气。Gordon 转述 JJDA 对 Roscoe 化学启蒙书的溯源，又联广播的播种义。译以「自由态」「氮生繁播」带出两层；未直接核 Roscoe 原书。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "rte-2rn-eucharistic-congress-604",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-602-01-n90",
+      "lemma": "is now aboil to blow a Gael warning.",
+      "kind": "allusion",
+      "text": "Gael 与海上 gale warning 同声。气象局沿革记 1921 年恢复面向西部进路的无线电天气播报，1924 年形成航海预报。RTÉ 档案核 2RN 在 1932 年转播大会，另核庇护十一世从罗马播音。此处将气象与教会播音并读，播音人未定。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "met-office-western-approaches-604",
+        "rte-2rn-eucharistic-congress-604",
+        "rte-pius-xi-broadcast-604"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-602-01-n91",
+      "lemma": "Inoperation Eyrlands\nEyot, Meganesia, Habitant and the onebut thousand insels,",
+      "kind": "culture",
+      "text": "Eyot 是小岛，Eyrlands Eyot 可听霍斯外海的 Ireland’s Eye。Gordon 将 Meganesia、Habitant 与千岛联到远洋岛群及加拿大，均作旁读。译保梅加尼西亚、哈比唐拟名，以「差一才满千」接 onebut。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "npws-irelands-eye-466",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-602-01-n92",
+      "lemma": "Western and Osthern Approaches.",
+      "kind": "sound",
+      "text": "Western Approaches 见海上天气播报沿革。Osthern 可听东面及德语 Ost；译用「东风进路」保方向与气象声。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "met-office-western-approaches-604",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-602-01-n93",
+      "lemma": "Of Kevin, of increate God the servant, of the Lord Creator a\nfilial fearer,",
+      "kind": "syntax",
+      "text": "开头 Of Kevin 悬为题旨，随后两个 of 倒置身份。中文分别交代凯文事神如仆、敬主如子。爱尔兰遗产部门记格兰达洛早期修院与圣凯文传统。",
+      "source_ids": [
+        "heritage-ireland-kevin-388",
+        "jjda-iv2-isotext-605",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-602-01-n94",
+      "lemma": "given to the growing grass, took to the tall timber,\nslippery dick the springy heeler,",
+      "kind": "wordplay",
+      "text": "MacArthur 与 Lernout 以 1938 校样对读 Downing 第 47、49 页：spring-heel 指刚入战斗单位便找路脱身者，take to the tall timber 指逃走；第 56 页 grass 又可指头发，研究在此标问号。正文留草、林与拔脚溜走。",
+      "source_ids": [
+        "macarthur-lernout-digger-dialects-604",
+        "jjda-iv2-isotext-605"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-602-01-n95",
+      "lemma": "as we have seen, so we\nhave heard, what we have received, that we have transmitted,\nthus we shall hope, this we shall pray",
+      "kind": "structure",
+      "text": "三拍从见闻到领传，再转盼祷；人称留在集体语势。JJDA 将这几句列为同次增写，汉语以同构短句保传诵。",
+      "source_ids": [
+        "jjda-iv2-isotext-605",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-602-01-n96",
+      "lemma": "in the search for\nlove of knowledge through the comprehension of the unity in\naltruism through stupefaction, it may again how it may again,",
+      "kind": "syntax",
+      "text": "两个 through 套连，惊愕催出领悟，领悟又接求知之爱。底本两处 may 都无 be，JJDA Isotext 所见 be 另记。中文保它或再来复说与悬置。",
+      "source_ids": [
+        "jjda-iv2-isotext-605",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-602-01-n97",
+      "lemma": "shearing aside the four wethers and passing over the dainty daily\ndairy and dropping by the way the lapful of live coals",
+      "kind": "wordplay",
+      "text": "wether 是羯羊，又带风候声；shearing 搭羊毛，aside 则让出通路。Gordon 又从 dainty daily dairy 听城市称呼的乡野改声。中文保四羊、三叠声和一兜炭火；dropping by 还可听作顺道造访。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv2-isotext-605",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-602-01-n98",
+      "lemma": "smoothing out Nelly Nettle and her lad of mettle, full of stings,\nfond of stones, friend of gnewgnawns bones",
+      "kind": "wordplay",
+      "text": "内莉、荨麻与硬气相押，stings 从草刺牵到性情；Gordon 另有山羊旁读。JJDA 草稿层早有死者之骨，后换入近「新啃」的词形。译不定谁带刺或啃骨。归档见证在 stings 后换页，句法接续。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv2-isotext-605",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-602-01-n99",
+      "lemma": "leaving all the\nmessy messy to look after our douche douche, the miracles,\ndeath and life are these.",
+      "kind": "structure",
+      "text": "两组重词对置，先离开杂乱，转管冲洗。结末列神迹、死亡与生命，将凯文颂传送到下一节。中文分别叠「脏脏乱乱」「冲冲洗洗」，保死在生前。",
+      "source_ids": [
+        "jjda-iv2-isotext-605",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iv-607-01": [
