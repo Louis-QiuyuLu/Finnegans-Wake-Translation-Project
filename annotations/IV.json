@@ -4089,6 +4089,147 @@
         "joyce-fp"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-602-01-n72",
+      "lemma": "vinebranch of Heremonheber on Bregia's plane where Teffia lies",
+      "kind": "allusion",
+      "text": "Heremonheber 把埃雷蒙与海伯接作一名。O’Hart 书分列兄弟两支，又将布雷吉亚与特菲亚列入古米斯两区。此处把两区写在一道，没有重画传统地界的必要。vinebranch 同时牵出藤枝和谱系枝派。",
+      "source_ids": [
+        "ohart-line-of-heber-604",
+        "ohart-meath-604",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-602-01-n73",
+      "lemma": "is leaved invert and fructed proper",
+      "kind": "wordplay",
+      "text": "叶倒着长，果端正结；两端故意相反。proper 又像纹章说明着天然色。这层作旁读，未给花果补颜色。",
+      "source_ids": [
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-602-01-n74",
+      "lemma": "the cublic hatches endnot\nopen yet for hourly rincers' mess",
+      "kind": "allusion",
+      "text": "Gordon 将酒馆开门与弥撒并读。《尤利西斯》第五章布卢姆看司铎涮圣杯，又想到酒馆与戒酒饮料。译用「公酒堂」「舱窗」「涮杯弥撒餐」保多重场景；endnot open yet 仍是未开。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "joyce-ulysses-lotus-chalice-604",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-602-01-n75",
+      "lemma": "Read Higgins, Cairns and Egen.",
+      "kind": "allusion",
+      "text": "正文沿 Egen，JJDA 2010 栏作 Egan。Cairns 可联经济学家 John Elliot Cairnes，他确在《政治经济学的性质和逻辑方法》讨论马尔萨斯人口论。其余姓名、书目未定。",
+      "source_ids": [
+        "cairnes-economic-method-604",
+        "jjda-iv1-compare-593",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-602-01-n76",
+      "lemma": "Malthus is yet lukked in close. Withun.",
+      "kind": "wordplay",
+      "text": "Gordon 听 malthus 为 malt house 旧形，又从具名人口学家联想到节育。译用「麦芽屋马尔萨斯」保两重称名。Withun 单列一声，译作「里头」。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "cairnes-economic-method-604",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-602-01-n77",
+      "lemma": "How swathed thereanswer\nalcove makes theirinn! Besoakers loiter on.",
+      "kind": "wordplay",
+      "text": "thereanswer、theirinn 都牵响 therein，后者还藏 inn。壁龛可作内室一角，也可作酒馆坐处。Besoakers 有浸泡和贪杯两层，正文取守候的酒客。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-602-01-n78",
+      "lemma": "primilibatory\nsolicates of limon sodias will be absorbable.",
+      "kind": "wordplay",
+      "text": "primilibatory 让第一杯酒、奠酒互响。Gordon 读柠檬汽水为酒馆开门前的替代饮品。solicates 又近慰藉与恳求，JJDA 2010 栏另作 silicates，添硅酸盐声。译保苏打宽心、可喝下。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-602-01-n79",
+      "lemma": "the engine of the load with haled morries full of\ncrates, you mattinmummur, for dombell dumbs?",
+      "kind": "allusion",
+      "text": "engine of the load 可听晨祷的 angel of the Lord。haled morries 近拖载的 lorries，车厢或载货车皆通。《都柏林人·一桩痛心事》另写杜菲隔河看一列货车，未指定这里同一路线。译保货机、晨祷与哑钟齐响。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "joyce-dubliners-painful-case-train-604",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-602-01-n80",
+      "lemma": "The greek Sideral Reulthway, as it havvents, will soon\nbe starting a smooth with its first single hastencraft.",
+      "kind": "allusion",
+      "text": "Gordon 并听 Great Southern Railway 与恒星相关的 sidereal。1925 年合并条例明载同名铁路公司及后续更名，又不能据此坐实正文车次。as it havvents 连碰巧与天穹，译保「天上凑巧」。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "eisb-sro-1925-great-southern-604",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-602-01-n81",
+      "lemma": "Danny buzzers\ninstead of the vialact coloured milk train on the fartykket\nplan run with its endless gallaxion of rotatorattlers",
+      "kind": "sound",
+      "text": "丹尼的声源未定。vialact 把奶与路叠为银河，fartykket 可听票价与车票；gallaxion 和 rotatorattlers 让星河与轮响重叠。JJDA 2010 栏更动丹尼大小写和句接，正文沿底本。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-602-01-n82",
+      "lemma": "the smooltroon\nour elderens rememberem as the scream of the service,\nStrubry Bess.",
+      "kind": "wordplay",
+      "text": "Gordon 从 smooltroon 听瑞典语野草莓，瑞典学院词典可核该词义。他把贝丝旁读作旧奶车的马。底本 scream 保尖叫，JJDA 2010 栏 cream 给奶油；正文用「尖奶嚷」让两者同声。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "saob-smultron-604",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-602-01-n83",
+      "lemma": "the waggonwobblers are still yet everdue to\nprecipitate after night's combustion.",
+      "kind": "wordplay",
+      "text": "车阵未到，everdue 同响应到与逾期。Gordon 读作 overdue，Nényei 又联大车星与银河。中文保车身颠簸及夜火，以「冲下来」译 precipitate，沉淀、骤降和星象仍可旁读。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "nenyei-stellar-railway-604",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iv-607-01": [
