@@ -3730,6 +3730,110 @@
         "postal-museum-penny-603"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-602-01-n41",
+      "lemma": "Tay, tibby, tanny,\ntummy, tasty, tosty, tay.",
+      "kind": "sound",
+      "text": "七个 t 起音，首尾仍是茶声。tummy 带吃食肚腹，tasty、tosty 又连滋味与烤香。译按七拍保首尾与中间错音；Gordon 另听来客讯号，暂不坐实。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-602-01-n42",
+      "lemma": "Batch is for Baker who baxters our\nbread.",
+      "kind": "wordplay",
+      "text": "三个 b 词串住一炉、烘师及其动作。苏格兰语词典所收 baxter 可指烘师，小说把名词用作动词。中文以两次「烘师」和一个「烘」补重拍。",
+      "source_ids": [
+        "dsl-baxter-603",
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-602-01-n43",
+      "lemma": "O, what an ovenly odour! Butter butter! Bring us this\ndays our maily bag!",
+      "kind": "allusion",
+      "text": "烤炉香兼近天香，黄油连喊两次。从炉饭转邮袋时，主祷文《马太福音》6.11 的今日及日用饮食仍听得见。译保呼喊和一请，将日用宾语换作邮袋。",
+      "source_ids": [
+        "bible-matthew-6-usccb",
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-602-01-n44",
+      "lemma": "But receive me, my frensheets, from the\nemerald dark winterlong!",
+      "kind": "wordplay",
+      "text": "说话对象从赐物者转朋床单，frensheets 可听朋友与床单，Gordon 还听 fresh sheets。中文让「我」从整冬翡翠暗里归来，未把我改成复数。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-602-01-n45",
+      "lemma": "For diss is the doss for Eilder Downes\nand dass is it duss, as singen sengers",
+      "kind": "sound",
+      "text": "diss、doss、dass、duss 走四声，Eilder Downes 似人名又近 eiderdown。中文取「这这／那那」配铺歇，羽绒与拟名一并留住。歌手还回唱句。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-602-01-n46",
+      "lemma": "hardworking\nstraightwalking stoutstamping securelysealing officials who trow\nto form our G.M.P.'s pass muster generally",
+      "kind": "culture",
+      "text": "四个动作从勤作、直走切到戳印与封缄，也接列队查验的口气。Gordon 从 G.M.P. 并听总邮局、都柏林都市警察，两种机构名可分别从邮政与警察资料核。中文照拟缩写，不替文本确定官署。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "an-post-gpo-history-603",
+        "garda-official-history"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-602-01-n47",
+      "lemma": "shay for shee and\nsloo for slee",
+      "kind": "sound",
+      "text": "原文用两组 for 对照异读，Sandulescu 从 slee 听 sleep，Gordon 提醒上文的茶也有改声。正文显出两个替读，音节以近声字摹。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593",
+        "sandulescu-total-lexicon-597"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-602-01-n48",
+      "lemma": "when butting their headd to the pillow for a nightshared\nnakeshift",
+      "kind": "wordplay",
+      "text": "butting 是拿头往前抵，nakeshift 合赤身与衫衣，Gordon 亦转述睡衣如何牵帕内尔旧闻。中文保抵枕、共夜与裸夜衫，人物仍不定。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-602-01-n49",
+      "lemma": "with the alter girl they tuck in for sweepsake.",
+      "kind": "wordplay",
+      "text": "alter 与 altar 让姑娘兼属其他与礼坛；tuck in 是替她掖被，sweepsake 又牵扫地和抽彩。Gordon 并读凯特、教堂婚礼及帕内尔与凯瑟琳·奥谢，传记只核历史关系。译用「另坛」「扫扫彩」补声。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593",
+        "dib-parnell-oshea-603"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iv-607-01": [
