@@ -5709,6 +5709,296 @@
         "joyce-fp"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-607-01-n66",
+      "lemma": "allso agreenable in our sinegear clutchless",
+      "kind": "wordplay",
+      "text": "allso 并 also、all so。sine 是拉丁语「无」，gear 和 clutch 让巡游先成了一场无档无离合的滑行。agreenable 近 agreeable，也露出 green。中文保滚动语势，绿色留待注中。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-607-01-n67",
+      "lemma": "no placelike no timelike absolent",
+      "kind": "syntax",
+      "text": "处所与时刻一并抹去，placelike／timelike 仍保「像」。absolent 近 absolute、absent；「绝无乡」取绝对和不在的交叠。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-607-01-n68",
+      "lemma": "pettyvaughan populose\nwith the magnumoore genstries",
+      "kind": "wordplay",
+      "text": "petty 对 magnum，小民对显贵。Gordon 将 Vaughan 的白义与 Moore 的深色联读，未据此认定人物。译用「白旺／大摩」，也留姓氏模样。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-607-01-n69",
+      "lemma": "lloydhaired mersscenary\nblookers with boydskinned pigttetails",
+      "kind": "wordplay",
+      "text": "lloydhaired 近灰发，mersscenary 融海上与佣兵。Gordon 在 blookers 旁参看 bloke 及 Blücher 靴，从鞋落到发辫。底本 pigttetails 与 JJDA 2010 栏 pigthetailors 不同。译取灰发、海、佣与辫尾，boyd 暂保姓音。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv3-compare-608",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-607-01-n70",
+      "lemma": "goochlipped gwendolenes\nwith duffyeyed dolores",
+      "kind": "allusion",
+      "text": "两组人名各带身体特征。Gordon 读出 Gwendolen 名中白义、Duffy 近盖尔语黑义，又因下文王尔德回声，联想到《不可儿戏》的格温德琳。dolores 也见悲苦义。正文保姓名与唇眼，身份存疑。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "wilde-earnest-534"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-607-01-n71",
+      "lemma": "unprobables in their\npoor suit of the improssable",
+      "kind": "allusion",
+      "text": "王尔德《无足轻重的女人》第一幕讥笑乡绅猎狐，说不出口的人追吃不得的猎物。乔伊斯改成追求无望而难打动之人；suit 兼衣服与求爱，improssable 拢 impossible、impress。译保寒酸衣服和追逐。",
+      "source_ids": [
+        "wilde-no-importance-609",
+        "gordon-iv-opening-593",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-607-01-n72",
+      "lemma": "With Mata and after please with\nMatamaru and after please stop with Matamaruluka and after stop\ndo please with Matamarulukajoni.",
+      "kind": "structure",
+      "text": "Mata、Maru、Luka、Joni 一次添一音组，末两拍又添 stop。正文保顺序、两声请停及尾声复请；各音组具体来源暂存疑。",
+      "source_ids": [
+        "jjda-iv3-compare-608",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-607-01-n73",
+      "lemma": "And anotherum. Ah ess, dapple ass!",
+      "kind": "sound",
+      "text": "anotherum 带不定的又一个，Ah ess 近 ah yes，也拼出 ass 边音。斑纹、驴与短叹互压，「耶嘶」留下应声和驴声。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-607-01-n74",
+      "lemma": "Grogram Grays",
+      "kind": "wordplay",
+      "text": "grogram 指粗织物，Grays 又可称灰毛牲畜。紧跟 dapple ass，Gordon 读作灰驴及其乡野衣色，中文把粗呢和灰驴合起来。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-607-01-n75",
+      "lemma": "Weisingchetaoli, he will levellaut\nministel Trampleasure be.",
+      "kind": "wordplay",
+      "text": "Weisingchetaoli 暂音写。levellaut 兼平声与响声，ministel 邻 ministre、minstrel，Trampleasure 邻践踏与快意。JJDA 2010 栏作 levellant。译保声乐与践踏，未定此人所守教义。",
+      "source_ids": [
+        "jjda-iv3-compare-608",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-607-01-n76",
+      "lemma": "Sheflower Rosina, younger Sheflower\nfruit Amaryllis, youngest flowerfruityfrond Sallysill or Sillysall.",
+      "kind": "wordplay",
+      "text": "花、果、枝逐级增叠，Sallysill／Sillysall 两名只换少许音。Gordon 联想《塞维利亚理发师》阳台上的罗西娜及书里的楼上姑娘。正文留下花果枝三叠和两种叫法。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv3-compare-608",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-607-01-n77",
+      "lemma": "attraverse of its milletestudinous windows, ricocoursing themselves,\nas staneglass on stonegloss",
+      "kind": "wordplay",
+      "text": "窗上叠龟甲 (testudo)，反光折返。ricocoursing 近 ricochet，也可听 ricorso「回返」，staneglass／stonegloss 错换窗玻璃和亮石音；2010 栏作 windoors。译保穿窗、回自身与龟纹。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv3-compare-608",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-607-01-n78",
+      "lemma": "inplayn unglish Wynn's\nHotel.",
+      "kind": "allusion",
+      "text": "plain English 内夹 ugly，译「粗白鹰语」。爱尔兰建筑档案可核都柏林温恩旅馆，Gordon 又指向《尤利西斯》〈伊萨卡〉。下列地址为文本拟名，旅馆名录不能证实这些地址。",
+      "source_ids": [
+        "niah-wynns-hotel-609",
+        "gordon-iv-opening-593",
+        "jjda-iv3-compare-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-607-01-n79",
+      "lemma": "Brancherds at: Bullbeck, Oldboof, Sassondale, Jorsey\nUppygard, Mundelonde, Abbeytotte, Bracqueytuitte with Hockeyvilla,\nFockeyvilla, Hillewille and Wallhall.",
+      "kind": "structure",
+      "text": "Brancherds 掺 branch 树枝和分店。Gordon 随 McHugh 比对普鲁斯特地名，如 Oldboof 对 Elbeuf。归档本 Jorsey 换行直连 Uppygard，正文按十一项排；JJDA 2010 栏在 Jorsey 后加逗号，拆作十二项。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv3-compare-608",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-607-01-n80",
+      "lemma": "Hoojahoo managers\nthe thingaviking. Obning shotly.",
+      "kind": "wordplay",
+      "text": "Downing 词表 hoojah 是没记住姓名时叫的「某某」。本句 Hoojahoo 与 thingaviking 两头都拿虚名临时代填；后一项夹 Viking。「开萌」留 Obning 错音和开门预告。",
+      "source_ids": [
+        "macarthur-lernout-digger-dialects-604",
+        "gordon-iv-opening-593",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-607-01-n81",
+      "lemma": "the messanger of\nthe risen sun, (see other oriel)",
+      "kind": "wordplay",
+      "text": "oriel 为凸窗，回指前文穿窗折返。Gordon 在 messanger 听法语 sang，继而由 sun 联想到 Son；中文先保太阳派使，再把宗教回声留给注释。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv3-compare-608",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-607-01-n82",
+      "lemma": "The while we, we are waiting, we are\nwaiting for. Hymn.",
+      "kind": "structure",
+      "text": "等候重复，for 后以句号停住。Hymn 接唱，也近 him，为没说完的句子添候选宾语。正文句止在「要」，随后另起一句颂歌。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv3-compare-608",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-607-01-n83",
+      "lemma": "Quodestnunc fumusiste volhvuns ex Domoyno?",
+      "kind": "wordplay",
+      "text": "近拉丁问句，Quodestnunc 和 fumusiste 粘字，Domoyno 合听 domo「从家屋」和主之称。保烟卷、主屋及当下时间。说话人穆塔、朱瓦又照见 I.1 的穆特、朱特。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv3-compare-608",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-607-01-n84",
+      "lemma": "Old Head of Kettle puffing off the top of the mornin.",
+      "kind": "wordplay",
+      "text": "壶冒蒸汽冲顶盖，早安口套 top of the morning 跟着变实物。「老壶头」同时像个地点名；译保喷开晨顶的动作。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-607-01-n85",
+      "lemma": "before the high host.",
+      "kind": "allusion",
+      "text": "高处圣餐饼前抽烟。Gordon 兼举《都柏林人》〈姊妹〉中 High Toast 鼻烟牌名；host／toast 近音联系存疑，正文只译仪式与烟。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv3-compare-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-607-01-n86",
+      "lemma": "Dies is Dorminus master and commandant illy tonobrass.",
+      "kind": "wordplay",
+      "text": "dies 为日，Dorminus 连 dominus 主与睡声。tonobrass 近响雷、铜管；「多眠主」与下文「衰暗的星」照应，保原文答非所问的接声。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv3-compare-608",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-607-01-n87",
+      "lemma": "Diminussed aster! An I could peecieve amonkst the\ngatherings who ever they wolk in process?",
+      "kind": "wordplay",
+      "text": "Diminussed aster 听成暗星，也歪接上句 Dorminus master。gatherings 可读聚人、聚云，wolk 串起 walk 与醒来。Gordon 提木星说，正文仍只说星。底本 peecieve，2010 栏 peercieve。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv3-compare-608",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-607-01-n88",
+      "lemma": "Khubadah! It is the Chrystanthemlander with his\nporters of bonzos, pompommy plonkyplonk, the ghariwallahs,",
+      "kind": "allusion",
+      "text": "澳军战地词表 Khubadah 是提醒让路，ghariwallah 是赶骡车者；研究转录两处晚期校样。Chrystanthemlander 合菊花、基督与来地，bonzos 是和尚，pompom 又像团菊，也领出下一串落脚音。正文保脚夫抬僧、赶车及叠响。",
+      "source_ids": [
+        "macarthur-lernout-digger-dialects-604",
+        "gordon-iv-opening-593",
+        "jjda-iv3-compare-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-607-01-n89",
+      "lemma": "moveyovering the cabrattlefield of slaine.",
+      "kind": "wordplay",
+      "text": "maneuvering 的近音动作跨过 cab／cattle／battle 叠场。Gordon 又与乔伊斯诗〈Tilly〉的 Cabra 牛群相对读。正文不定一个确切战地，留车、牛、杀场三重。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv3-compare-608",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-607-01-n90",
+      "lemma": "Pongo da Banza! An I would uscertain in druidful\nscatterings one piece tall chap he stand one piece same place?",
+      "kind": "sound",
+      "text": "Gordon 把前一声读成对 porters of bonzos 的听岔；druidful 又近 dreadful。one piece 在人和地方前都作量词，中文同样重出一件，保提问的拟口音及未断身份。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv3-compare-608",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iv-612-01": [
