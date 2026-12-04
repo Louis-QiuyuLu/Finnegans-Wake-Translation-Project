@@ -3449,6 +3449,158 @@
         "joyce-fp"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-602-01-n17",
+      "lemma": "The ass of the O'Dwyer\nof Greyglens is abrowtobayse afeald in his terroirs",
+      "kind": "wordplay",
+      "text": "Gordon 从 abrowtobayse 听即将驴叫，afeald 又给自己领地里的田。译保驴声和地土，撤去无据的觅食动作。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-602-01-n18",
+      "lemma": "of the Potterton's\nforecoroners, the reeks around the burleyhearthed.",
+      "kind": "wordplay",
+      "text": "Gordon 从 Potterton 连到 Potter’s Field，从 forecoroners 听四名或前任验尸官，从 reeks 听山峰。纽约市公园资料可核 potter’s field 作贫民公墓通称；此处并无坐实的纽约地点。正文让山峰带烟。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593",
+        "nycparks-potters-field-602"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-602-01-n19",
+      "lemma": "visited by an indepondant reporter, \"Mike\" Portlund, to burrow",
+      "kind": "wordplay",
+      "text": "记者名 Mike 又是话筒；indepondant 在 independent 中拖进池沼，burrow 同时打土洞，又近驴名 burro。中文用「独沱」「借驴掘问」保泥水和挖问。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-602-01-n20",
+      "lemma": "burning the latterman's Resterant so is called the gortan in questure",
+      "kind": "wordplay",
+      "text": "底本有 burning 和 latterman，译保余烬、后一位及餐歇。Gordon 借 Resterant 联想到安息与留局待领信件，均为旁读。爱尔兰词典 gort 有田义，戈尔坦所指仍存疑。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593",
+        "teanglann-gort-602"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-602-01-n21",
+      "lemma": "he mikes the fallowing for the Durban Gazette, firstcoming\nissue. From a collispendent. Any were. Deemsday.",
+      "kind": "sound",
+      "text": "名字 Mike 转作播音动作，fallowing 又让报道岔进休耕。底本说创刊号，未落实为历史报刊。collispendent、Deemsday 让通讯与撞击、审判与末日相接，中文逐短句保留。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-602-01-n22",
+      "lemma": "Bosse of Upper\nand Lower Byggotstrade",
+      "kind": "wordplay",
+      "text": "都柏林档案可核 Baggot Street。Byggotstrade 又可听 bigot、trade；正文保上下街与首领语气，偏执和行当声留注。",
+      "source_ids": [
+        "dublin-archives-baggot-490",
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-602-01-n23",
+      "lemma": "The\nGames funeral at Valleytemple. Saturnights pomps",
+      "kind": "wordplay",
+      "text": "Games funeral 把通常所说的葬礼竞赛倒装。Gordon 把它接下一串拟新闻片标题。Saturnights 可同时听周六夜、萨图尔努斯，译保「丧赛」「土曜夜」。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-602-01-n24",
+      "lemma": "exhabiting\nthat corricatore of a harss, revealled by Oscur Camerad.",
+      "kind": "wordplay",
+      "text": "caricature 藏在 corricatore，harss 近 horse、arse。Oscur Camerad 反转 camera obscura，又拖出摄像伙伴声。史密森藏品可核暗箱名称，不能据此确定小说实际用具。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593",
+        "smithsonian-camera-obscura-602"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-602-01-n25",
+      "lemma": "The last\nof Dutch Schulds, perhumps.",
+      "kind": "allusion",
+      "text": "Gordon 联想到 1935 年的 Dutch Schultz 及临终话。国会图书馆藏照片记录他当年在纽瓦克中枪后住院。原句省略 last 之后的名词，中文保「末了」及 Schulds／Schultz 异形背后的德语债责音线索，不补遗言。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593",
+        "loc-dutch-schultz-602"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-602-01-n26",
+      "lemma": "Pipe in Dream Cluse. Uncovers Pub\nHistory. The Outrage, at Length.",
+      "kind": "structure",
+      "text": "三则拟报题由梦围转酒馆旧史，再拉到暴行详报。Gordon 并读公园旧案，正文保烟斗、酒馆和报题陡转。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-602-01-n27",
+      "lemma": "Affected Mob Follows in Religious\nSullivence.",
+      "kind": "wordplay",
+      "text": "Gordon 从 Sullivence 并听 Sullivan 与 surveillance。「苏利文式监望」把姓声及监看写进同一报题。Affected 留受感及做作两可，未替群人坐实悲伤。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-602-01-n28",
+      "lemma": "Rinvention of vestiges by which they drugged\nthe buddhy.",
+      "kind": "wordplay",
+      "text": "Szczepanik 从 buddhy 听梵语 buddhi，即辨知或智性；Gordon 听 dragged the body。正文「智身拖药」留身、知、拖与下药叠声，重寻的是旧迹，未断言死者已复活。",
+      "source_ids": [
+        "szczepanik-indian-thought-596",
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-602-01-n29",
+      "lemma": "Moviefigure on in scenic section. By Patathicus.",
+      "kind": "allusion",
+      "text": "Gordon 把此句接新闻片，再接下文雾景，Patathicus 可听 Pathé。百代机构档案说明其先有 Animated Gazette，小说是否点名仍待定。2010 栏异拼 Patethicus，正文照底本拟署。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593",
+        "british-pathe-gazette-602"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iv-607-01": [
