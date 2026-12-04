@@ -5033,6 +5033,225 @@
         "joyce-fp"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-607-01-n11",
+      "lemma": "Great sinner, good sonner, is in effect the motto of the MacCowell\nfamily.",
+      "kind": "allusion",
+      "text": "sinner 与 sonner 押近音。Gordon 并读《路加福音》浪子回家称自己不配为儿，父亲仍接纳他。Sandulescu 另从 sonner 听丹麦语复数「儿子」。译用「大罪郎，好儿郎」保持短促，不把拟家训当成家谱史料。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "kjv-luke-prodigal-son-607",
+        "sandulescu-scandinavian-607"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-607-01-n12",
+      "lemma": "The gloved fist (skrimmhandsker) was intraduced\ninto their socerdatal tree",
+      "kind": "wordplay",
+      "text": "Sandulescu 释括语为击剑手套，另听法语 escrime。intraduced 同时引入与诋毁，socerdatal 拟写 sacerdotal。后文出现雅各，山羊皮蒙手的经文可作旁读，正文仅保带手套的拳头。",
+      "source_ids": [
+        "sandulescu-scandinavian-607",
+        "kjv-genesis-goatskins-607",
+        "jjda-iv2-isotext-605"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-607-01-n13",
+      "lemma": "before the fourth of the twelfth",
+      "kind": "structure",
+      "text": "句面仅列四与十二，既可像日期，也可像次序。Gordon 将四与后句四钟及四福音联读，十二则呼应使徒。正文保「第十二之第四」。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv2-isotext-605",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-607-01-n14",
+      "lemma": "all four horolodgeries still gonging restage",
+      "kind": "wordplay",
+      "text": "horolodgeries 中钟表和房客同响，后接敲锣与重演。译保四数，写「四个钟房客」，连时间器具、寓居者与打击声。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv2-isotext-605",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-607-01-n15",
+      "lemma": "Jakob van der Bethel, smolking behing his pipe, with Essav of\nMessagepostumia, lentling out his borrowed chafingdish",
+      "kind": "allusion",
+      "text": "《创世记》25:34 写以扫用长子名分换扁豆羹，28:19 写雅各给伯特利命名。Gordon 又从 Messagepostumia 听美索不达米亚和死后口信，lentling 将借贷与扁豆绞在一处。译保锅与两人，谁借谁在原文仍悬。",
+      "source_ids": [
+        "usccb-genesis-25-jacob-414",
+        "kjv-genesis-bethel-607",
+        "gordon-iv-opening-593",
+        "jjda-iv2-isotext-605"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-607-01-n16",
+      "lemma": "cymbaloosing the apostles at every hours of changeover.",
+      "kind": "allusion",
+      "text": "付诸钹声、使徒与换时动作，和 605 页日课照应。Gordon 另联使徒杯与《哥林多前书》13:1 的响钹。正文用「敲钹唤使徒」，杯义留注。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "usccb-corinthians-cymbal-607",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-607-01-n17",
+      "lemma": "The\nfirst and last rittlerattle of the anniverse",
+      "kind": "sound",
+      "text": "rittlerattle 把谜语声与哗啦声贴合，后面果接谜问。anniverse 合年度、周年与宇宙。用「年年宇宙」和「咯啷咯啷」留周转与敲响。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv2-isotext-605",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-607-01-n18",
+      "lemma": "when is a nam nought a\nnam whenas it is a. Watch!",
+      "kind": "wordplay",
+      "text": "nam 听英语 name，又可和爱尔兰语 am「时间」、anam「灵魂」并读。词典区分 anam 与 am，不能把两者都译作「名」。译留问句残口，用「看表」兼顾计时与叫人留神。",
+      "source_ids": [
+        "teanglann-anam-am-607",
+        "teanglann-time-607",
+        "gordon-iv-opening-593",
+        "jjda-iv2-isotext-605"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-607-01-n19",
+      "lemma": "Heroes' Highway where our fleshers\nleave their bonings",
+      "kind": "wordplay",
+      "text": "大道冠英雄名，fleshers 与 bonings 将剔肉、留骨叠在一路。可连英雄死后归处，下一句转退隐的幽影。译保肉骨两端，不单把 bonings 当骸骨名词。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv2-isotext-605",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-607-01-n20",
+      "lemma": "every bob and joan to fill the bumper fair.",
+      "kind": "allusion",
+      "text": "Gordon 从 bob and joan 听平常老两口，又提达比和琼。Moffat 所编乐谱列 Thomas Moore 的同题祝酒歌。bumper 既是斟满的一杯，也可形容盛会，中文兼「满盏集」与斟酒。",
+      "source_ids": [
+        "moffat-moore-bumper-fair-607",
+        "gordon-iv-opening-593",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-607-01-n21",
+      "lemma": "old Champelysied to seek the shades of his\nretirement",
+      "kind": "allusion",
+      "text": "Champelysied 听似 Champs-Élysées，又把章中老者和附近 Chapelizod 牵在一处。巴黎市资料核街名源于英雄亡灵休憩的净土。正文保拟名与幽影，不限定巴黎大道。",
+      "source_ids": [
+        "paris-champs-elysees-name-607",
+        "gordon-iv-opening-593",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-607-01-n22",
+      "lemma": "young Chappielassies to tear a round and tease\ntheir partners lovesoftfun at Finnegan's Wake.",
+      "kind": "allusion",
+      "text": "lassies 和 Chapelizod 声叠合，tear a round 既在场上急奔，又是一圈舞。Gordon 并听乡间舞会，《Phil the Fluter’s Ball》唱词确有转圈舞步。书中此处 Finnegan’s 单数属格照原。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "french-fluter-444",
+        "jjda-iv2-isotext-605"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-607-01-n23",
+      "lemma": "And it's high tigh tigh. Titley hi ti ti.",
+      "kind": "sound",
+      "text": "两组节拍由 tigh 滑至 ti。Gordon 并听 high time、书名 title 和茶牌；Sandulescu 歌谣索引列 Tighe 起句为音乐线索。正文依声保节拍，不直接套写歌词。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "sandulescu-musical-allusions-tighe-607",
+        "jjda-iv2-isotext-605"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-607-01-n24",
+      "lemma": "That my dig pressed in\nyour dag si.",
+      "kind": "sound",
+      "text": "dig、dag 轮替，pressed in 表挤进；音节也可带昼与身的暗响。原文未说「暗夜」，正文留迪格、达格，保动作。",
+      "source_ids": [
+        "jjda-iv2-isotext-605",
+        "sandulescu-scandinavian-607",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-607-01-n25",
+      "lemma": "Gnug of old Gnig. Ni, gnid mig brawly!",
+      "kind": "wordplay",
+      "text": "丹麦语 gnide 是揉擦，gnid mig 带「搓我」，瑞典语 gnugga 亦是用力擦。brawly 近苏格兰语 braw 的称许声，中文用「使劲」，保格尼格与咕搓两拍。",
+      "source_ids": [
+        "den-danske-ordbog-gnide-607",
+        "saob-gnugga-607",
+        "sandulescu-scandinavian-607",
+        "jjda-iv2-isotext-605"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-607-01-n26",
+      "lemma": "I bag your\nburden. Mees is thees knees. Thi is Mi.",
+      "kind": "wordplay",
+      "text": "I beg your pardon 换成 bag／burden，成为担待也成装袋。Mees、thees、knees 连响，Thi 与 Mi 又互换。中文保袋、担、膝与提咪对位。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv2-isotext-605",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-607-01-n27",
+      "lemma": "We have caught oneselves,\nSveasmeas, in somes incontigruity coumplegs of heoponhurrish\nmarrage",
+      "kind": "wordplay",
+      "text": "Sveasmeas 在 Mink 索引指向瑞典，译留复声。coumplegs 拉 couples 与 legs 入同一句，marrage 斜出 marriage 的声形，译「不合拍的合腿天堂忙婚」。",
+      "source_ids": [
+        "sandulescu-mink-sveasmeas-607",
+        "jjda-iv2-isotext-605",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-607-01-n28",
+      "lemma": "from whose I most sublumbunate. A polog, my\nengl! Excutes. Om still so sovvy. Whyle om till ti ti.",
+      "kind": "sound",
+      "text": "sublumbunate 近滑入沉睡，polog、Excutes 互对致歉与宽免。Sandulescu 从 engl、sovvy 读天使和睡意。正文保困歉双声、最后踢踢，随后 Ha! 另起独句。",
+      "source_ids": [
+        "sandulescu-scandinavian-607",
+        "jjda-iv2-isotext-605",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iv-612-01": [
