@@ -5252,6 +5252,254 @@
         "joyce-fp"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-607-01-n29",
+      "lemma": "Dayagreening gains in schlimninging.",
+      "kind": "wordplay",
+      "text": "Sandulescu 分别核瑞典语黎明、德语 schlimm「坏、恶」，原串又近 greening、gleaming。译保天绿亮与阴坏渐明。JJDA 第三稿另见 Daysgreening、schimninging。",
+      "source_ids": [
+        "sandulescu-scandinavian-607",
+        "sandulescu-german-607-608",
+        "saob-gryning-607",
+        "jjda-iv3-draft3-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-607-01-n30",
+      "lemma": "A summerwint springfalls,\nabated.",
+      "kind": "sound",
+      "text": "summerwint 叠夏、冬与德语 Wind，springfalls 又把春、秋和降落叠起。中文把季节字面落到夏冬风、春坠雨，仍突然以「歇了」断下。",
+      "source_ids": [
+        "sandulescu-german-607-608",
+        "gordon-iv-opening-593",
+        "jjda-iv3-isotext-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-607-01-n31",
+      "lemma": "Hail, regn of durknass, snowly receassing, thund\nlightening thund",
+      "kind": "wordplay",
+      "text": "Hail 是欢呼亦冰雹，regn 是北欧语雨，又响 reign。darkness 与德语淋透声相叠。snowly receassing 让雪退也让统治退，lightening 同闪电与变轻。译保「暗湿的雨王朝」和重复的雷声。",
+      "source_ids": [
+        "sandulescu-scandinavian-607",
+        "sandulescu-german-607-608",
+        "gordon-iv-opening-593",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-607-01-n32",
+      "lemma": "into the dimbelowstard departamenty whitherout,\nsoon hist, soon mist, to the hothehill from the hollow",
+      "kind": "wordplay",
+      "text": "去向从昏下星部转往空谷和山丘。hist 在丹麦语有「那边」义，mist 又是雾与错过。Hothehill 近 Howth，县方地景资料可核山头。译不倒置 from the hollow 的方向。",
+      "source_ids": [
+        "sandulescu-scandinavian-607",
+        "fingal-ben-howth-walks-606",
+        "gordon-iv-opening-593",
+        "jjda-iv3-isotext-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-607-01-n33",
+      "lemma": "Solsking the Frist",
+      "kind": "wordplay",
+      "text": "词头把日光与 king 拼合，Frist 有 first 倒字、德语期限及 frißt 吞噬旁声。此处保「弗里斯特」来留错形，「太阳光王」显日出与登场。",
+      "source_ids": [
+        "sandulescu-scandinavian-607",
+        "sandulescu-german-607-608",
+        "gordon-iv-opening-593",
+        "jjda-iv3-isotext-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-607-01-n34",
+      "lemma": "(attempted by the admirable Captive Bunting\nand Loftonant-Cornel Blaire)",
+      "kind": "wordplay",
+      "text": "attempted 近 attended，也像演员试扮。Captive 带俘囚，Bunting 像旗饰，Cornel 可听军衔与小号，Blaire 连 blare。译「试作随从」及拟衔名，未指定真实军官。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv3-isotext-608",
+        "jjda-iv3-draft3-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-607-01-n35",
+      "lemma": "processingly show up above\nTumplen Bar",
+      "kind": "culture",
+      "text": "processing 有巡游，也有形成过程。都柏林地名表核 Temple Bar；Gordon 另读伦敦关门或都柏林港沙洲。正文守「坦普伦巴尔」拟形，不把上方写成穿街。",
+      "source_ids": [
+        "logainm-temple-bar-607",
+        "gordon-iv-opening-593",
+        "jjda-iv3-isotext-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-607-01-n36",
+      "lemma": "he was much jubilated by Boergemester\n\"Dyk\" ffogg of Isoles, now Eisold, looking most plussed",
+      "kind": "allusion",
+      "text": "Boergemester 像市长，jubilated 并迎候与大庆。Gordon 联王室入城，爱尔兰电影档案所录维多利亚来访在 1900 年，不沿随文注的周年年份。本底仍写 he，人物未定，Isoles／Eisold 兼岛、冰和伊索尔德声。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "ifi-victoria-dublin-607",
+        "sandulescu-german-607-608",
+        "jjda-iv3-isotext-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-607-01-n37",
+      "lemma": "(exhib 39) a clout capped sunbubble anaccanponied from\nhis bequined torse. Up.",
+      "kind": "allusion",
+      "text": "编号照录，未认作现存插图。clout 为布片，又听《暴风雨》4.1 云盖高塔。Gordon 并读马驹相伴与脱离、躯干与马身，bequined 又像缀亮片。保最后独句「上」，仍留同段。",
+      "source_ids": [
+        "folger-tempest-cloud-towers-607",
+        "gordon-iv-opening-593",
+        "jjda-iv3-isotext-608",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-607-01-n38",
+      "lemma": "Blanchardstown mewspeppers pleads coppyl.",
+      "kind": "wordplay",
+      "text": "地名表核布兰查兹敦。报界用语 please copy 可听「请照登」，mews 又是马厩，而 coppyl 像爱尔兰语 capall「马」。译以「马厩报」「照登，给匹马」保报讯与马场。",
+      "source_ids": [
+        "logainm-blanchardstown-607",
+        "teanglann-capall-607",
+        "gordon-iv-opening-593",
+        "jjda-iv3-draft3-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-607-01-n39",
+      "lemma": "Gracest goodness,\nheave mensy upponnus! Grand old Manbutton, give your\nbowlers a rest!",
+      "kind": "wordplay",
+      "text": "grace 与 mercy 近求怜悯，Gordon 又从 Grace 读板球手 W. G. Grace，比赛档案可核其投球。bowlers 兼圆帽和投手。手稿层的 Manbatton 另记，译守底本拟名及双关。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "cricketarchive-wg-grace-607",
+        "jjda-iv3-draft3-608",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-607-01-n40",
+      "lemma": "a mere mienerism of this vague of visibilities, mark you",
+      "kind": "wordplay",
+      "text": "mienerism 同姿态与 mannerism，vague 及 visibilities 让模糊和能见并列。句首「听好」保插语，后文接假学术声。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv3-isotext-608",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-607-01-n41",
+      "lemma": "moisturologist of the Brehons Assorceration for\nthe advauncement of scayence",
+      "kind": "allusion",
+      "text": "Brehon 是旧爱尔兰法律裁判者，CELT 文献仅为历史名物旁证。机构名似英国科学促进会，又嵌 sorcerer 和 séance。译保巫会、科学降灵、湿象学三声。",
+      "source_ids": [
+        "bsa-advancement-of-science-608",
+        "ucc-brehons-judges-608",
+        "gordon-iv-opening-593",
+        "jjda-iv3-isotext-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-607-01-n42",
+      "lemma": "mentioning of\nit under the breath, as in pure (what bunkum!) essenesse",
+      "kind": "wordplay",
+      "text": "低声提起，从纯粹本质滑向 nonsense。Gordon 另听经院 esse 和 Essenes，不确定感叹针对科学话还是降灵。译保括语短断与本质音。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv3-isotext-608",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-607-01-n43",
+      "lemma": "disselving forenenst you just the draeper, the two\ndrawpers assisters and the three droopers assessors confraternitisers.",
+      "kind": "wordplay",
+      "text": "三组由一到二到三，draper、drawers、droopers 和 assisters、assessors 层层换一拍。Gordon 并听消融与散雾显形，正文保布商、抽裤助姐、垂头评员，不指认实际丑闻。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv3-draft3-608",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-607-01-n44",
+      "lemma": "Uncle Arth, your two cozes from\nNiece and (kunject a bit now!)",
+      "kind": "wordplay",
+      "text": "Arth 接 44.13 的叫名，cozes 兼表亲、哄骗，Niece 同尼斯与侄女。kunject 声近 conjecture。正文保「阿思叔」「尼斯来的两位侄表亲」，人物关系仍暧昧。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv3-isotext-608",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-607-01-n45",
+      "lemma": "Billyhealy, Ballyhooly\nand Bullyhowley",
+      "kind": "culture",
+      "text": "三名只换几个元音和尾声。爱尔兰地名表核科克郡 Ballyhooly；Gordon 另听夸噱的 ballyhoo，末名有嚎声。译保三个拟名，不将三人全作地图地名。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "logainm-ballyhooly-608",
+        "jjda-iv3-draft3-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-607-01-n46",
+      "lemma": "surprised in an indecorous position by\nthe Sigurd Sigerson Sphygmomanometer Society for bledprusshers.",
+      "kind": "allusion",
+      "text": "乔治·西格森确是医生；Sigerson 亦见作福尔摩斯化名，属于另一可查旁读。原句专把尴尬姿势接到量血压、推床似的职业称谓。译保报刊含蓄与拟社名，不断定此处就是某位医生。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "dib-george-sigerson-608",
+        "umn-holmes-sigerson-608",
+        "jjda-iv3-isotext-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-607-01-n47",
+      "lemma": "Knightsmore. Haventyne?",
+      "kind": "sound",
+      "text": "Knightsmore 可听 night 和 knight，译用「夜骑」让两声相并。Haventyne 回响 I.2 和 I.3 的公园问时。两个小句在归档版同段。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv3-isotext-608",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-607-01-n48",
+      "lemma": "This Mister Ireland? And a live?\nAy, ay. Aye, aye, baas.",
+      "kind": "structure",
+      "text": "归档版问、答各自另段。alive 故意拆开，答声两组重复，baas 近称老板的口气。中文也留问二声、答四拍。",
+      "source_ids": [
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iv-612-01": [
