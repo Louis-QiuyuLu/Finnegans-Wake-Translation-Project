@@ -3834,6 +3834,124 @@
         "dib-parnell-oshea-603"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-602-01-n50",
+      "lemma": "Dutiful wealker for his hydes of march.",
+      "kind": "allusion",
+      "text": "wealker 可同时听 walker 与 weak。Gordon 转述 hydes／Ides，又读为行军。Folger 本《裘力斯·凯撒》1.2 确有对三月十五的警告。中文取「皮日」留 hides 音义，具体小说日期未定。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "folger-caesar-ides-603",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-602-01-n51",
+      "lemma": "Haves you the time.\nHans ahike? Heard you the crime, senny boy?",
+      "kind": "sound",
+      "text": "time、crime 相押，Hans ahike 拆成汉斯和步行，senny 又像亲昵称呼。Gordon 将问时句与 I.2 35.18–20 公园盘问并读。保第一问后的底本句号；JJDA 2010 栏改逗号。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-602-01-n52",
+      "lemma": "giddy on letties on the dewry of the duary, be pursueded,",
+      "kind": "wordplay",
+      "text": "giddy 留晕眩，letties、dewry、duary 近信、露、日记。pursueded 将追逐与劝说挤到同一动词，语法悬空。中文照意象排列，保动作发起者未明。",
+      "source_ids": [
+        "jjda-iv1-compare-593",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-602-01-n53",
+      "lemma": "whethered with entrenous, midgreys, dagos, teatimes, shadows,\nnocturnes or samoans",
+      "kind": "wordplay",
+      "text": "whethered 带择问，也带经风雨。清单并列法语私语、色阶、称呼、时段和曲调，不能只归为人或事。dagos 带辱称，译保别扭口气；Sandulescu 还从 samoans 听 A.M.，记备读。",
+      "source_ids": [
+        "sandulescu-total-lexicon-597",
+        "jjda-iv1-compare-593",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-602-01-n54",
+      "lemma": "if wellstocked fillerouters plushfeverfraus\nwith dopy chonks, and this, that and the other pigskin or muffle\nkinkles",
+      "kind": "wordplay",
+      "text": "肥厚填塞、绒、热与人挤在一串。Sandulescu 的德语词表核 Frau，Gordon 从 chonks 听面颊，从 kinkles 听脸上疙瘩。正文保填料、胖腮、猪皮及蒙皱的表面，不定谁穿谁。2010 栏的 wellstacked、pigskins、kinckles 另记。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593",
+        "sandulescu-german-frau-603"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-602-01-n55",
+      "lemma": "taking a pipe course or doing an anguish, seen to his\nfleece in after his foull",
+      "kind": "wordplay",
+      "text": "pipe 可是烟具，course 又是路程；anguish 明提苦楚。fleece 兼羊毛和文凭的旁读，foull 在跌倒、污浊间变声。译保羊毛与跌污，Gordon 的私密身体读法仍作旁证线索。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "sandulescu-total-lexicon-597",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-602-01-n56",
+      "lemma": "when Dr Chart of Greet Chorsles street\nhe changed his backbone at a citting.",
+      "kind": "syntax",
+      "text": "Greet Chorsles 可听都柏林 Charles Street Great，建筑名录只证街名。句中医生与 he 贴接，译留「赶上……大夫……他」，不用治愈、矫正一词定案。2010 栏作 Chortles。",
+      "source_ids": [
+        "niah-charles-street-great-603",
+        "jjda-iv1-compare-593",
+        "sandulescu-total-lexicon-597"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-602-01-n57",
+      "lemma": "He had not the declaination,\nas what with the foos as whet with the fays",
+      "kind": "wordplay",
+      "text": "底本 declaination 连 inclination／declination 与宣说声，2010 栏作 declaimation。Sandulescu 从 foos 听脚、fays 听信。中文以「倾斜辞」留摇摆，脚与信不补专指。",
+      "source_ids": [
+        "sandulescu-total-lexicon-597",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-602-01-n58",
+      "lemma": "hanging a goobes on the precedings, wherethen the lag allows, it\nmights be anything after darks.",
+      "kind": "syntax",
+      "text": "前事、程序与法律套话叠起，mights 保可能口气。Gordon 把 goobes 连到黑里亲吻的旁读，此处缺独立出处，正文照声取「古布斯」。JJDA 2010 栏 goobee、allaws 分别记异。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "sandulescu-total-lexicon-597",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-602-01-n59",
+      "lemma": "Which the deers alones they sees\nand the darkies they is snuffing of the wind up. Debbling.",
+      "kind": "wordplay",
+      "text": "Gordon 并听 deer 与 the dear knows，前半仍让鹿得见夜景；后半 snuffing 连嗅闻及 wind up 的紧张。darkies 原词兼暗色与贬称，本批用「暗里黑仔」保叙述口气。Sandulescu 从 Debbling 听 Dublin，另留水声。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "sandulescu-total-lexicon-597",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iv-607-01": [
