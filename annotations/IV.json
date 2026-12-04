@@ -3297,9 +3297,11 @@
       "lemma": "lust in Wooming",
       "kind": "allusion",
       "certainty": "uncertain",
-      "text": "Wooming可听wooing，也可能牵入其他名号；本轮未核外语词源。旧注Kathleen并不出现于本段，亦无证据支持在此叙述圣者推女子入潭，故撤该故事。",
+      "text": "穆尔《我在求爱中虚耗的时光》题及首行可与 toyms、Wooming 对读，Gordon 还从 lust 听失去与情欲。正文保虚耗与求爱。Wooming 是否另指某个地方或名号，仍存疑。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "moore-time-wooing-603",
+        "gordon-iv-opening-593"
       ]
     },
     {
@@ -3599,6 +3601,133 @@
         "gordon-iv-opening-593",
         "jjda-iv1-compare-593",
         "british-pathe-gazette-602"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-602-01-n30",
+      "lemma": "And\nthere, from out of the scuity, misty Londan, along the canavan\nroute, that is with the years gone",
+      "kind": "allusion",
+      "text": "拟署之后靠 And 接雾景，仍属同段。Gordon 从 misty Londan 听麦克弗森《卡特洛达》里的 misty Loda；文本确有云雾中的亡灵居处。canavan 可听 caravan，车行与逝年连缀。译保「伦丹」错音和道路。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593",
+        "macpherson-cathloda-329"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-602-01-n31",
+      "lemma": "mild beam of the wave his\npolar bearing, steerner among stars, trust touthena and you\ntread true turf",
+      "kind": "allusion",
+      "text": "《特莫拉》第七卷写托恩瑟娜从风浪中为拉尔松照航，卷末注释作浪上之火。Gordon 据此释拟名。JJDA 列 2010 本 Tonthena；正文照 touthena 变音。polar bearing 是航向，尚不足以把这颗星定作北极星。",
+      "source_ids": [
+        "galway-temora-vii-602",
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-602-01-n32",
+      "lemma": "comes the sorter, Mr Hurr Hansen, talking alltheways\nin himself",
+      "kind": "wordplay",
+      "text": "来者是分信员，直到路线和星向铺过才出场。Gordon 以本书 412.26 的 sorter 对读邮局职务；底本保 Hurr。中文拉迟主语，接一路自语，也留后起邮差声。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-602-01-n33",
+      "lemma": "a merryfoule\nof maidens happynghome from the dance",
+      "kind": "sound",
+      "text": "Gordon 从 hop、home、happy 听舞步及回家欢跳。中文让跳舞和跳回家连声，merryfoule 的 crowd、fowl 叠影只留注。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-602-01-n34",
+      "lemma": "his knyckle allaready\nin his knackskey fob",
+      "kind": "wordplay",
+      "text": "Gordon 从 knyckle 并听 knuckle 与 nickel，舞资是他的推读。史密森资料实证 fob 可系怀表上弦钥匙。正文保指节与表钥匙，五分钱备义仍在注。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593",
+        "smithsonian-watch-fob-602"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-602-01-n35",
+      "lemma": "a passable compatriate proparly of the\nGrimstad galleon, old pairs frieze",
+      "kind": "culture",
+      "text": "格里姆斯塔德海事馆资料可核当地造船传统，未见与此拟称吻合的具体船只。Gordon 把粗呢装与 404.17 同读，2010 本 old 作 ald。译保同乡、旧粗呢和帆船。",
+      "source_ids": [
+        "grimstad-bergshav-602",
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-602-01-n36",
+      "lemma": "feed up to the noxer with\ntheir geese and peeas and oats upon a trencher and the toyms",
+      "kind": "allusion",
+      "text": "木盘鹅、豆、燕麦一齐压到饱，and 再把饱厌牵到跨页的虚耗年岁。Gordon 把豆上木盘与穆尔诗歌的配曲联读。译保食物原列，曲名关系据 Gordon。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "moore-time-wooing-603",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-602-01-n37",
+      "lemma": "with that smeoil like a grace of backoning\nover his egglips of the sunsoonshine.",
+      "kind": "wordplay",
+      "text": "smeoil 合 smile、oil，backoning 近 beckoning，grace 又擦过 grease。Gordon 从 egglips 与晨阳并听煎蛋、日蚀。中文把油笑、招手、蛋唇和初阳留在一句，日蚀仅存注。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-602-01-n38",
+      "lemma": "Here's heering you in\na guessmasque, latterman! And such an improofment!",
+      "kind": "wordplay",
+      "text": "heering 从听声认人滑到 herring，guessmasque 可兼听 gas mask；2010 本把 heering 改成 heeing。译取听声、猜面具及改善反语，鲱鱼和防毒面具声留注。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-602-01-n39",
+      "lemma": "As royt\nas the mail and as fat as a fuddle! Schoen! Shoan! Shoon the\nPuzt!",
+      "kind": "sound",
+      "text": "比喻先邮、后醉，再三呼变形。Gordon 从三声听肖恩、邮差及爱尔兰行歌的步点，另有 putz 旁义。译保两次呼名、第三次合鞋与邮声。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-602-01-n40",
+      "lemma": "A penny for your thought abouts!",
+      "kind": "allusion",
+      "text": "俗语用便士买人所思，旁听邮差线索中的一便士邮资。邮政博物馆核 1840 年统一一便士邮资。JJDA 2010 本连写 thoughtabouts，译从底本散开口语。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv1-compare-593",
+        "postal-museum-penny-603"
       ],
       "certainty": "proposal"
     }
