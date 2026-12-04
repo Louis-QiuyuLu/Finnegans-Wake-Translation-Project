@@ -4417,6 +4417,294 @@
         "joyce-fp"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-602-01-n100",
+      "lemma": "Yad. Procreated on the ultimate ysland of Yreland in the encyclical\nyrish archipelago",
+      "kind": "wordplay",
+      "text": "Yad 是 Day 倒写，译也倒写「日子」。procreated 引出先造与后造，Gordon 并听《尼西亚信经》区别「受生」与「受造」；encyclical 兼环绕与教会通谕，ysland／Yreland 再把地名弄偏。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "vatican-nicene-creed-605",
+        "jjda-iv2-isotext-605"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-602-01-n101",
+      "lemma": "come their feast of precreated holy\nwhiteclad angels, whomamong the christener of his",
+      "kind": "syntax",
+      "text": "come 进到宴期，接天使与施洗者。christener of his 保属向，译作天使中给凯文施洗者。Gordon 另提圣婴节，列旁读。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv2-isotext-605",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-602-01-n102",
+      "lemma": "having been graunted the praviloge of a priest's\npostcreated portable altare cum balneo",
+      "kind": "wordplay",
+      "text": "altare cum balneo 即祭坛连浴盆，原底本斜体。praviloge 像 privilege，带特许与法例两声，译作「特律」；postcreated 回答天使的 precreated。",
+      "source_ids": [
+        "jjda-iv2-isotext-605",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-602-01-n103",
+      "lemma": "when espousing the one\ntrue cross, invented and exalted, in celibate matrimony",
+      "kind": "allusion",
+      "text": "结婚动作搭上独身。invented 在寻得真十字架的语境可听寻获，exalted 同时是高举与教会庆典。保禄六世 1971 年讲辞分述两节。 本句不用「发明」压倒寻获义。",
+      "source_ids": [
+        "vatican-finding-exaltation-cross-605",
+        "jjda-iv2-isotext-605"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-602-01-n104",
+      "lemma": "at matin\nchime arose and westfrom went and came in alb of cloth of gold",
+      "kind": "wordplay",
+      "text": "matin 是礼拜时辰，起身接钟响，westfrom 的 from 仍在。alb 为长白祭衣，织金又偏离白色。美国主教团礼仪手册核衣名，Gordon 指出金衣与白衣相叠。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "usccb-alb-605",
+        "osb-rule-16-605"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-602-01-n105",
+      "lemma": "midmost Glendalough-le-vert by archangelical guidance\nwhere amiddle of meeting waters of river Yssia and Essia\nriver",
+      "kind": "culture",
+      "text": "格兰达洛有双湖，爱尔兰公共工程处教材列 Glenealo 与 Glendasan 两河。JJDA 早稿另列 Slaney、Liffey；两组都不直接替换本文拟河名。le-vert 保绿意，archangelical 译出天使长。",
+      "source_ids": [
+        "opw-glendalough-rivers-605",
+        "heritage-ireland-glendalough",
+        "jjda-iv2-isotext-605"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-602-01-n106",
+      "lemma": "on this one of eithers lone navigable lake piously Kevin,\nlawding the triune trishagion",
+      "kind": "allusion",
+      "text": "eithers 预设两个，lone 又把其一孤立。东正教祷本的三圣祷有三个「圣」称，邻接三一颂礼；原文自加 triune，译并留两个「三」。lawding 近赞颂，兼可听劳德经声，未硬订时刻。",
+      "source_ids": [
+        "oca-trisagion-prayer",
+        "osb-rule-16-605",
+        "gordon-iv-opening-593",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-602-01-n107",
+      "lemma": "amidships of his conducible altar\nsuper bath, rafted centripetally, diaconal servent of orders hibernian",
+      "kind": "structure",
+      "text": "船腰、筏渡、方向套在祭坛浴盆上。super 可读为在盆之上，conducible 有可移用义。凯文此时称执事仆人；后文浴盆还要降一阶成副执事。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv2-isotext-605",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-602-01-n108",
+      "lemma": "supreem epicentric\nlake Ysle, whereof its lake is the ventrifugal principality",
+      "kind": "wordplay",
+      "text": "岛在湖心枢位，湖反是它的公国。ventrifugal 变写 centrifugal，使离心又似离腹；译保反转和腹字。JJDA 层次另出现 Inis Kevin，归档底本未收。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv2-isotext-605",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-602-01-n109",
+      "lemma": "whereon by prime, powerful in knowledge, Kevin came to where\nits centre is",
+      "kind": "culture",
+      "text": "此处 prime 顺晨祷后而来，对应初时经，约在清晨六点。Gordon 并列全段礼拜时序；正文保祷时，不将它写成现代钟表一点钟。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "osb-rule-16-605",
+        "ce-prime-terce-sext-605"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-602-01-n110",
+      "lemma": "of Yshgafiena\nand Yshgafiuna, an enysled lakelet yslanding a lacustrine yslet",
+      "kind": "wordplay",
+      "text": "双水名拟写另存。Sandulescu 重排 Mink 地名索引，录近 fionn uisge 的线索；Gordon 转述又有酒水释读。都不足以定实地。后半连三次岛形，译用「岛抱」「岛住」「湖中小岛」。",
+      "source_ids": [
+        "sandulescu-mink-yshgafiena-605",
+        "gordon-iv-opening-593",
+        "jjda-iv2-isotext-605"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-602-01-n111",
+      "lemma": "with beached raft subdiaconal bath propter altar,\nwith oil extremely anointed, accompanied by prayer",
+      "kind": "syntax",
+      "text": "筏搁岸，浴盆以副执事名分靠着祭坛。extremely anointed 让涂油响起临终敷油礼，但句中可受油者不只凯文。中文不添领受人，保「涂到极处」。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv2-isotext-605",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-602-01-n112",
+      "lemma": "bided till the third morn hour but to build a rubric penitential\nhoneybeehivehut",
+      "kind": "wordplay",
+      "text": "晨第三时与三时经相叠，约在九点。rubric 既可指红字礼规，Gordon 又听红砖声。爱尔兰遗产部门记录斯凯利格蜂巢形石室，供物形旁证，小说未指其建筑材质。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "ce-prime-terce-sext-605",
+        "opw-skellig-beehive-huts-605"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-602-01-n113",
+      "lemma": "in whose enclosure to live in fortitude, acolyte\nof cardinal virtues",
+      "kind": "wordplay",
+      "text": "fortitude 是刚毅，列于枢德。acolyte 贴两端，可听服侍这些德目如同辅祭。原句未逐一列四德，中文留「枢德」。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv2-isotext-605",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-602-01-n114",
+      "lemma": "the arenary floor, most holy Kevin\nexcavated as deep as to the depth of a seventh part of one full\nfathom",
+      "kind": "allusion",
+      "text": "沙地挖一寻的七分之一，full 与深度反复相随。Gordon 并听《暴风雨》1.2 阿里尔唱父沉五寻；海歌的寻数不同，正文守七分之一。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "folger-tempest-dance-337",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-602-01-n115",
+      "lemma": "seven several times he, eastward genuflecting, in entire ubidience\nat sextnoon collected gregorian water sevenfold",
+      "kind": "allusion",
+      "text": "东向屈膝、七次汲取与三处七数相扣。sext 为正午经。1907 年《Consecranda》记奉献教堂时祝圣水、盐、灰、酒，合称 Gregorian water。ubidience 兼可听顺服与在场，译「守地听命」。",
+      "source_ids": [
+        "osb-rule-16-605",
+        "ce-prime-terce-sext-605",
+        "consecranda-gregorian-water-605",
+        "jjda-iv2-isotext-605"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-602-01-n116",
+      "lemma": "ambrosian\neucharistic joy of heart as many times receded, carrying\nthat privileged altar unacumque bath",
+      "kind": "wordplay",
+      "text": "ambrosian 可听甘美，也带安布罗修斯礼名。receded 接先前同数，祭坛仍带浴盆；unacumque 将 una cum 一同的拉丁搭配拉长。译保甘美、圣餐与回返，礼名留注。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv2-isotext-605",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-602-01-n117",
+      "lemma": "a lector of water levels, most venerable\nKevin, then effused thereby letting there be water where was theretofore\ndry land, by him so concreated",
+      "kind": "allusion",
+      "text": "lector 是读经职名，这里读水位。语序仿创世命令，却使原来干处有水，与《创世记》1:9 水聚而露出旱地逆向。concreated 并听共同创造与 consecrated 奉献祝圣，译叠成「一同造圣」。",
+      "source_ids": [
+        "bible-genesis-1-usccb",
+        "gordon-iv-opening-593",
+        "jjda-iv2-isotext-605"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-602-01-n118",
+      "lemma": "confirmed a strong\nand perfect christian, blessed Kevin, exorcised his holy sister\nwater, perpetually chaste, so that, well understanding, she should\nfill to midheight his tubbathaltar",
+      "kind": "wordplay",
+      "text": "confirmed 在圣事语境兼指坚振。水是「姊妹」，跨页仍承 exorcised；well 既指领会得好，也可听水井。midheight 为半高，tubbathaltar 连桶、盆、祭坛。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv2-isotext-605",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-602-01-n119",
+      "lemma": "Kevin, ninthly enthroned, in the concentric centre of the translated\nwater, whereamid, when violet vesper vailed",
+      "kind": "structure",
+      "text": "ninthly 可听第九时经。紫色晚祷接黄昏，Gordon 并读乔伊斯《Bahnhofstrasse》的紫色信号。translated 在水是实际移转，也可听宗教转移，与同心圆回环。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "ce-prime-terce-sext-605",
+        "uzh-joyce-bahnhofstrasse-606"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-602-01-n120",
+      "lemma": "Hydrophilos, having girded his sable cappa magna as high as to\nhis cherubical loins, at solemn compline sat in his sate of wisdom",
+      "kind": "wordplay",
+      "text": "水之友束高黑大斗篷，腰胯带革鲁宾尊形。compline 为寝祷。sate of wisdom 扭写 seat of wisdom，可听智慧座名号；上下身仍在浴盆戏景中。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "osb-rule-16-605",
+        "jjda-iv2-isotext-605"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-602-01-n121",
+      "lemma": "that handbathtub, whereverafter, recreated doctor insularis\nof the universal church, keeper of the door of meditation",
+      "kind": "wordplay",
+      "text": "浴盆再次悬出，doctor insularis 是岛屿博士，和「普世」形成尺度落差。recreated 接前文生造、先造、后造，另可听恢复。正文保悬置，不把盆当作博士。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv2-isotext-605",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-602-01-n122",
+      "lemma": "memory\nextempore proposing and intellect formally considering, recluse,\nhe meditated continuously with seraphic ardour the primal sacrament",
+      "kind": "syntax",
+      "text": "记忆即席提出，理智依式审度，两者分任动作。recluse 回照凯文；色拉芬热意来自 seraphic，中文保从革鲁宾到色拉芬的不同名目。",
+      "source_ids": [
+        "jjda-iv2-isotext-605",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-602-01-n123",
+      "lemma": "of baptism or the regeneration of all man by affusion of\nwater. Yee.",
+      "kind": "wordplay",
+      "text": "affusion 指倾水施洗。教理 1239 确认注水为洗礼形式。Yee 独立成末声，Gordon 提入冷水一读，同时另记校订的 Yed。正文留「咿」，不配咏叹套话。",
+      "source_ids": [
+        "vatican-catechism-baptism-affusion-606",
+        "gordon-iv-opening-593",
+        "jjda-iv2-isotext-605",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iv-607-01": [
