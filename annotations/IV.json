@@ -7850,9 +7850,12 @@
       "lemma": "iverol and everthelest your / umbr",
       "kind": "wordplay",
       "certainty": "proposal",
-      "text": "前段以your悬住，下段才接umbr，衣物递送尚未完。正文保外套与伞的接缝；overall、ever与其他变形的多层声音仍未尽译。",
+      "text": "归档在 your／umbr 之间翻页，递衣在下一页补到伞。iverol 像 overall，everthelest 把仍然、最后与并非次要叠起来。译作罩衣，悬到下一段才交伞。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
       ]
     },
     {
@@ -8925,6 +8928,224 @@
         "gordon-iv-opening-593",
         "jjda-iv4-compare-615",
         "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-616-01-n96",
+      "lemma": "Soft morning, city!",
+      "kind": "sound",
+      "text": "soft 可写柔和潮润的晨色；morning 又与 mourning 同音。译文先听清晨，哀声在注中。621.08 和 628.08 还会回到 soft morning。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-616-01-n97",
+      "lemma": "Lsp! I am leafy speafing. Lpf!",
+      "kind": "sound",
+      "text": "两次闭口爆擦声夹住 leafy／speafing，声形把叶响塞进 speaking。译「叶菲」让利菲河名与叶同声。2010 栏将 leafy 首字母大写，Lpf 改作 Lfp；本稿保底本异写。",
+      "source_ids": [
+        "jjda-iv5-compare-619",
+        "jjda-iv5-draft5-619",
+        "gordon-iv-opening-593",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-616-01-n98",
+      "lemma": "Folty and\nfolty all the nights have falled on to long my hair.",
+      "kind": "allusion",
+      "text": "首两词近 forty；后用 falled 答 folty。可同《创世记》7.12 四十昼夜之雨对读。此处只说夜夜落来、头发变长，正文不把两数相加。2010 栏异作 being falling。",
+      "source_ids": [
+        "usccb-genesis-7-619",
+        "jjda-iv5-compare-619",
+        "gordon-iv-opening-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-616-01-n99",
+      "lemma": "Not a sound,\nfalling. Lispn! No wind no word.",
+      "kind": "sound",
+      "text": "保无声里的落势及插入的 Lispn，近 listen 又有咝声。归档的 no wind no word 中间无逗号，译「无风无语」留短连拍。",
+      "source_ids": [
+        "jjda-iv5-compare-619",
+        "gordon-iv-opening-593",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-616-01-n100",
+      "lemma": "Only a leaf, just a leaf and\nthen leaves.",
+      "kind": "wordplay",
+      "text": "从一片叶到复数，也可听 leaves 作离去。正文「叶叶离去」兼两路；Gordon 再读成书叶，回照篇末叶子四散处。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-616-01-n101",
+      "lemma": "The woods are fond always. As were we their babes\nin. And robins in crews so.",
+      "kind": "syntax",
+      "text": "we 原形把说者与同伴纳入林中小孩；2010 栏作 wee。后一短句保鸟成群，未写跟谁走。",
+      "source_ids": [
+        "jjda-iv5-compare-619",
+        "jjda-iv5-draft5-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-616-01-n102",
+      "lemma": "It is for me goolden wending.",
+      "kind": "wordplay",
+      "text": "wending 指行去，又近 wedding；goolden 兼金光和金婚近响。Gordon 听成利菲河迎光东流。正文只写轮到我走，未定去向。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-616-01-n103",
+      "lemma": "Unless? Away! Rise up, man of the hooths",
+      "kind": "wordplay",
+      "text": "Unless 单独悬问，Away 转催行；hooths 近 Howth 也近 house。译兼山名和当家人，动词仍是催起。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "logainm-howth-535"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-616-01-n104",
+      "lemma": "Or is it only so mesleems? On your pondered palm.\nReclined from cape to pede.",
+      "kind": "structure",
+      "text": "mesleems 拟我觉得，未明说做梦。连续两个断句，从手掌到头脚；cape／pede 把常见成语 cap-à-pie 写歪，又让 cape 可带衣帽、岬线。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-616-01-n105",
+      "lemma": "With pipe on bowl. Terce for a\nfiddler, sixt for makmerriers, none for a Cole.",
+      "kind": "allusion",
+      "text": "〈老科尔王〉同列烟管、碗和三个琴手。Terce、Sext、None 是第三、第六、第九时经，sixt 歪写，none 又是无。正文用三时、六时与无时并排，不换成现代钟点。",
+      "source_ids": [
+        "grover-king-cole-619",
+        "osb-rule-16-605",
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-616-01-n106",
+      "lemma": "Rise up now and\naruse! Norvena's over.",
+      "kind": "wordplay",
+      "text": "aruse 近 arouse，先起身再唤醒。Norvena 可听 novena「九日敬礼」，多一 r。宗座礼仪指南列各式九日敬礼，此处无从判属哪一种。",
+      "source_ids": [
+        "vatican-novena-directory-619",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-616-01-n107",
+      "lemma": "I am leafy, your goolden, so you called\nme, may me life, yea your goolden",
+      "kind": "allusion",
+      "text": "叶菲再报自己名字，由你昔日相称带出两次金姑娘。may 和 goolden 可并同《尤利西斯》〈喀耳刻〉母亲自报名 May Goulding 对听。译以梅呀保音，未将两人合一。",
+      "source_ids": [
+        "ulysses-gutenberg-4300",
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-616-01-n108",
+      "lemma": "silve me solve, exsogerraider!",
+      "kind": "wordplay",
+      "text": "silve／solve 并响银、解救，也能从前词 goolden 听货币。exsogerraider 可听旧兵、劫袭、夸口，正文「夸口的老劫将」。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-616-01-n109",
+      "lemma": "You did so drool. I was so sharm.",
+      "kind": "wordplay",
+      "text": "drool 近 droll，一面逗，一面淌口水；sharm 像 shame、shy、charm 相挨。译以怯俏相叠。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-616-01-n110",
+      "lemma": "Stout Stokes would take you offly. So has he as bored me\nto slump.",
+      "kind": "allusion",
+      "text": "Gordon 转述 Stokes 可指凯尔特语学者 Whitley Stokes。现有学术书目可核其姓名与编译，未能认定此句另有所指。take off 可作模仿，offly 另近 awfully，slump 兼瘫垂和困沉。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "stokes-tripartite-486"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-616-01-n111",
+      "lemma": "Taks to you, toddy, tan ye!",
+      "kind": "sound",
+      "text": "Taks、tan ye 都能听出 thanks，toddy 仍似昵称与酒名。在 2010 栏感叹号与归档位置用法有异，正文随归档。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-616-01-n112",
+      "lemma": "Yawhawaw. Helpunto min, helpas vin.",
+      "kind": "sound",
+      "text": "先拖一声呵欠，再有两句 help 的近音。min 与 vin 并响；酒义或可闻，正文先留拟音，两短语确解待核。",
+      "source_ids": [
+        "jjda-iv5-compare-619",
+        "jjda-iv5-draft5-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iv-616-01-n113",
+      "lemma": "Here is your shirt, the day\none, come back. The stock, your collar. Also your double brogues.\nA comforter as well.",
+      "kind": "culture",
+      "text": "日穿衬衫回来了，或接 614.14–15 归还洗衣。Gordon 释 stock 与 collar 可分开浆洗，也说 brogue 可作爱尔兰口音；此处衣物清单优先保鞋，同时 double 作一双。comforter 兼围巾与安慰物。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "joyce-fp"
       ],
       "certainty": "proposal"
     }
