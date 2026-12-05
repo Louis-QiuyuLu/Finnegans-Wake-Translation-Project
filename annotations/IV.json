@@ -9180,9 +9180,12 @@
       "lemma": "them four old windbags",
       "kind": "allusion",
       "certainty": "proposal",
-      "text": "四位老风袋在此可与四老相叠读；叙述者说不带灯，免得他们吹。这是她的决定，不是四老从此不能审判的既成结局。",
+      "text": "四个吹气的老风袋，可与书中四老同听。Gustsofairy 可闻 gust、fairy、Éire，故有仙乡和爱尔兰风声。句子接不带小郎灯笼这一决定。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-mink-618"
       ]
     },
     {
@@ -9663,6 +9666,226 @@
         "sandulescu-total-lexicon-608"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-620-01-n44",
+      "lemma": "Let besoms be bosuns.",
+      "kind": "sound",
+      "text": "besom 是枝扫帚，bosun 是水手长，承前文船上讲故事和家中差役。译「扫缆长」让「扫」「缆」带入家务与船工，尚听得见惯说 let…be。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-620-01-n45",
+      "lemma": "It's Phoenix, dear. And the\nflame is, hear!",
+      "kind": "wordplay",
+      "text": "凤凰可照都柏林公园与不死鸟。爱尔兰地名库列 Fionnuisce，并区分词音可通与泉址未决。hear 可听成 here，译「火苗就在，听」保两路。",
+      "source_ids": [
+        "logainm-phoenix-fionnuisce-621",
+        "opw-phoenix-park",
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-620-01-n46",
+      "lemma": "Let's our joornee saintomichael make it.",
+      "kind": "allusion",
+      "text": "joornee 同 journey，也近法语 journée 一日。Gordon 提米迦勒节；《启示录》12.7–9 可核米迦勒胜龙。译保这程与这一天，未定小说日期。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "usccb-revelation-12-621"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-620-01-n47",
+      "lemma": "the\nlausafire has lost and the book of the depth is. Closed.",
+      "kind": "allusion",
+      "text": "lausafire 近 Lucifer，又明露 fire，且 has lost 是败了。深渊关合可同《启示录》20.1–3 对照，该章 20.12 另有卷册展开。乔伊斯的书闭合，译留 is 后停顿。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "usccb-revelation-12-621",
+        "usccb-revelation-20-621"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-620-01-n48",
+      "lemma": "Step out of your shell! Hold up you free fing!",
+      "kind": "wordplay",
+      "text": "壳先承出门，free fing 可听闲着的 finger，也近 three fingers。2010 栏改出壳处标点，并把 fing 改 fings。正文依底本用单指，三指声影留注。",
+      "source_ids": [
+        "jjda-iv5-compare-619",
+        "gordon-iv-opening-593",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-620-01-n49",
+      "lemma": "We've light\nenough. I won't take our laddy's lampern.",
+      "kind": "wordplay",
+      "text": "light 首先是出行已有的光；laddy 是小郎，也近 lady。lampern 兼 lamp／lantern 与七鳃鳗的词形。译优先照能吹灭的灯。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-620-01-n50",
+      "lemma": "Nor you your rucksunck.\nTo bring all the dannymans out after you on the hike.",
+      "kind": "wordplay",
+      "text": "rucksunck 像 rucksack 而有 sunk 下沉声。dannymans 可拟同路人群或 Danes 一类名字。正文保不带背囊和招追随的顺序，跟行者身份待核。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iv-620-01-n51",
+      "lemma": "Send\nArctur guiddus!",
+      "kind": "allusion",
+      "text": "Arctur 可由 Arthur 转入 Arcturus 大角星，guiddus 呼出 guide us。地名索引并列亚瑟、吉尼斯等识读。NASA 可核星名，不能据小说一句算观测时刻。",
+      "source_ids": [
+        "sandulescu-mink-618",
+        "nasa-arcturus-594",
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-620-01-n52",
+      "lemma": "Isma! Sft!",
+      "kind": "sound",
+      "text": "仍有短促呼号与轻吹。Gordon 把 Isma 同伊斯兰纯洁观相联，此读未核原语用例。Sft 可读 soft 或轻吹，译「嘘柔」。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iv-620-01-n53",
+      "lemma": "the softest morning that ever I\ncan ever remember me.",
+      "kind": "structure",
+      "text": "重复 ever 与最后记得自己，回照 619.20 开语。soft 可指温润而含水气。译「怎么想也想不起」留比较和回想。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-620-01-n54",
+      "lemma": "she won't rain showerly, our Ilma. Yet.\nUntil it's the time. And me and you have made our.",
+      "kind": "wordplay",
+      "text": "showerly 合 shower 与 surely，叫作伊尔玛的她暂不下雨。Yet 自顿，随后两个时间／条件片句；our 处无下文，照留悬句。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-620-01-n55",
+      "lemma": "The sons of\nbursters won in the games.",
+      "kind": "wordplay",
+      "text": "bursters 留爆裂、猛冲等响，也可能是家名之变。句中只有胜赛，无实证说父辈破产。译「爆家儿」，赛事未定。",
+      "source_ids": [
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608",
+        "joyce-fp"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iv-620-01-n56",
+      "lemma": "me owld Finvara for my\nshawlders.",
+      "kind": "allusion",
+      "text": "Hyde 编录帕迪·奥凯利故事，Finvara 是康诺特仙群之王，且在赛球处随众出现；只作本页名字邻近赛场的比读。shawlders 把披肩 shawl 与双肩 shoulders 压合，译保老芬瓦拉披上肩。",
+      "source_ids": [
+        "hyde-beside-the-fire-finvara-621",
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-620-01-n57",
+      "lemma": "The trout will be so fine at brookfisht.",
+      "kind": "wordplay",
+      "text": "溪、鱼、钓事合成 brookfisht。此处未报出具体营地或时辰。译留溪钓和拟尝鲜鳟。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-620-01-n58",
+      "lemma": "of roly polony from Blugpuddels after. To bring out the tang of\nthe tay.",
+      "kind": "wordplay",
+      "text": "polony 是肉肠，roly 叠滚卷与 roly-poly；Blugpuddels 像店地名，也近 blood pudding。tang／tay 宣出冲口茶香，不能把两种肠视作同一物。",
+      "source_ids": [
+        "webster-polony-621",
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-620-01-n59",
+      "lemma": "Is't you fain for a roost brood? Oaxmealturn, all out of\nthe woolpalls!",
+      "kind": "wordplay",
+      "text": "roost／roast 与 brood／bread 互牵，既像烤雏，也像烤食。Oaxmealturn 保燕麦与翻卷；woolpalls 像羊毛罩、毯或枕，正文保兜里出窝的怪话。",
+      "source_ids": [
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608",
+        "gordon-iv-opening-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-620-01-n60",
+      "lemma": "the chippy young cuppinjars cluttering\nround us, clottering for their creams.",
+      "kind": "sound",
+      "text": "杯罐拟幼小的孩子，chippy 可指缺口。cluttering／clottering 连器皿响与 clotted cream 的稠声，译保咔啦和争奶油。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-620-01-n61",
+      "lemma": "Crying, me, grownup\nsister! Are me not truly? Lst!",
+      "kind": "syntax",
+      "text": "me 和 grownup sister 可互作称说，也可一声要我、一声认长姊。Gordon 保两读。中文不锁定发话人，末音 Lst 续听声。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "uncertain"
     }
   ],
   "fw-iv-625-01": [
