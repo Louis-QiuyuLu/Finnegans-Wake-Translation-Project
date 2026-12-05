@@ -6567,9 +6567,11 @@
       "lemma": "letter from litter",
       "kind": "wordplay",
       "certainty": "proposal",
-      "text": "letter与litter只差一字母，正文保留“从废物到信”的叠读。这里允许文献从残余中重组的解释，不把它断成全书唯一辩证法。",
+      "text": "letter 与 litter 仅换一个字母。在由活字到音句的连串中，「废字堆到信字」保废料和书信再聚。Gordon 对读此句及随后信件开头。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "gordon-iv-opening-593",
+        "jjda-iv4-compare-615"
       ]
     },
     {
@@ -6577,9 +6579,11 @@
       "lemma": "type by tope",
       "kind": "syntax",
       "certainty": "uncertain",
-      "text": "type与tope相邻，正文保留按字重排的节奏。tope究竟叠进佛塔、地名或别义，尚无外证；不把不同语言词源串作定论。",
+      "text": "归档与 JJDA 对照均见 type by tope，Gordon 指可与 20.12–13 对读。type 可指活字或类型，tope 所含的不同近音存疑。译「字模到字丘」保字粒移动、声近与地形余意。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "gordon-iv-opening-593",
+        "jjda-iv4-compare-615"
       ]
     },
     {
@@ -7337,6 +7341,236 @@
         "jjda-iv3-compare-608",
         "nli-davis-nation-once-again-614",
         "ulysses-gutenberg-4300"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-612-01-n69",
+      "lemma": "What has gone? How it ends?",
+      "kind": "structure",
+      "text": "过去已走和现在如何收尾一先一后，后问又略去助动。归档两问同立一段；译保「过去」「它」「收场」。下段的 it 仍未取名。",
+      "source_ids": [
+        "jjda-iv4-compare-615",
+        "gordon-iv-opening-593",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-612-01-n70",
+      "lemma": "Begin to forget it. It will remember itself from every sides, with\nall gestures, in each our word.",
+      "kind": "syntax",
+      "text": "命令人先忘，后一主语变成事物本身，remember itself 保反身。Gordon 以醒时四面细节唤返夜梦释此。译保身势和每一字，不把记忆改作人物主动追忆。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv4-compare-615"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-612-01-n71",
+      "lemma": "Today's truth, tomorrow's trend.\nForget, remember!",
+      "kind": "structure",
+      "text": "今天真、明天风相并，下一句两冲突命令放在独段。保持往日记忆既忘又记，且下方仍有单声 Forget，不合并两个段。",
+      "source_ids": [
+        "jjda-iv4-compare-615",
+        "gordon-iv-opening-593",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-612-01-n72",
+      "lemma": "Have we cherished expectations? Are we for liberty of perusiveness?\nWhyafter what forewhere?",
+      "kind": "wordplay",
+      "text": "cherish 可抱住、爱护，perusiveness 从细读写成伸展的抽象名。why／after、fore／where 让因由、目的与方向牵连。2010 栏 forewheres 多一 s，中文保串问。",
+      "source_ids": [
+        "jjda-iv4-compare-615",
+        "gordon-iv-opening-593",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-612-01-n73",
+      "lemma": "A plainplanned liffeyism\nassemblements Eblania's conglomerate horde. By dim delty Deva.",
+      "kind": "wordplay",
+      "text": "Mink 索引并列利菲、都柏林古名回声与 Deva，还在 dim delty Deva 听城名套语。正文保河名主义、聚集、旧城声和三角昏黯，不给 Deva 强添独立水系。",
+      "source_ids": [
+        "mink-sandulescu-deva-614",
+        "jjda-iv4-compare-615",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-612-01-n74",
+      "lemma": "Our wholemole millwheeling vicociclometer, a tetradomational\ngazebocroticon",
+      "kind": "allusion",
+      "text": "维柯《新科学》第五卷论人事复返；博洛尼亚展把这架磨轮读作磨动历史和文句的机器。tetradomational 加四域／四家，gazebo 又可与《尤利西斯》〈瑙西卡〉ghesabo 同听。译保轮转、计量与亭状装置，未定唯一图式。",
+      "source_ids": [
+        "vico-scienza-nuova-ricorso-614",
+        "unibo-vico-ciclicita-614",
+        "gordon-iv-opening-593",
+        "ulysses-gutenberg-4300"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-612-01-n75",
+      "lemma": "the \"Mamma Lujah\" known to every\nschoolboy scandaller, be he Matty, Marky, Lukey or John-a-Donk",
+      "kind": "allusion",
+      "text": "由玛玛语近哈利路亚，又将四个小名连到四福音作者及全书反复出现的 Mamalujo。scandaller 仍是惹事学童，Donk 带驴。译保昵称、次序和四称。",
+      "source_ids": [
+        "usccb-four-gospels-intro",
+        "jjda-iv4-compare-615",
+        "gordon-iv-opening-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-612-01-n76",
+      "lemma": "autokinatonetically preprovided with a clappercoupling\nsmeltingworks exprogressive process,",
+      "kind": "wordplay",
+      "text": "自主运动像自动机，clapper 既有咔啪声也像拍板，coupling 强调联接。exprogressive 让前进又退离，熔炼像选择剔离。保预装与退进，不把套语顺成平稳线性进步。",
+      "source_ids": [
+        "jjda-iv4-compare-615",
+        "unibo-vico-ciclicita-614",
+        "gordon-iv-opening-593",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-612-01-n77",
+      "lemma": "for the farmer, his son and\ntheir homely codes, known as eggburst, eggblend, eggburial and\nhatch-as-hatch can",
+      "kind": "wordplay",
+      "text": "机器术语在另一个括号降成农家暗语。按破、混、埋、孵四步；hatch-as-hatch can 借 catch-as-catch-can 框架。末卵回照本序，不填实际孵化过程。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv4-compare-615",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-612-01-n78",
+      "lemma": "receives through a portal vein the dialytically\nseparated elements of precedent decomposition for the verypetpurpose\nof subsequent recombination",
+      "kind": "syntax",
+      "text": "门静脉引来内脏透析声，同时继续机器分后重组。两个时间词一前一后；receives 主语仍为磨轮长名，译不使农夫开始主动取料。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv4-compare-615",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-612-01-n79",
+      "lemma": "the heroticisms,\ncatastrophes and eccentricities transmitted by the ancient legacy\nof the past",
+      "kind": "wordplay",
+      "text": "heroticisms 可听英雄行为、情色、异端，另两名一灾一偏离。eccentric 又有离轴义衔接轮机。正文保古早遗绪递送的三串错义与跨页余脉。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv4-compare-615",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-612-01-n80",
+      "lemma": "word at ward, with\nsendence of sundance,",
+      "kind": "sound",
+      "text": "word／ward 近押又有守护义，sendence 同送递、sentence，sundance 兼日舞。中文用守词、带日舞寄句；不把每一语段改成一次真实日出。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv4-compare-615",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-612-01-n81",
+      "lemma": "the days of Plooney and Columcellas\nwhen Giacinta, Pervenche and Margaret",
+      "kind": "allusion",
+      "text": "与 II.2 第 281 页成对：法文段见 Pline、Columelle 和风信子、蔓长春、雏菊。此处把作家名口语错拼，三花化作人名；旧稿科伦巴修士漏农书作者科卢梅拉这一层。译保拟名，注中明记对照。",
+      "source_ids": [
+        "revue-quinet-281",
+        "hart-structure-motif-quinet-281",
+        "jjda-iv4-compare-615",
+        "gordon-iv-opening-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-612-01-n82",
+      "lemma": "the\nall-too-ghoulish and illyrical and innumantic in our mutter nation,",
+      "kind": "wordplay",
+      "text": "ghoul／Gaul、illyrical／Illyria、innumantic／Numantia 一串将第 281 页三地揉进阴森、失律、不计数，mutter 邻母亲、母语及咕哝。正文以地名裂音对回三花，并保拗口语流。",
+      "source_ids": [
+        "revue-quinet-281",
+        "mink-sandulescu-deva-614",
+        "gordon-iv-opening-593",
+        "jjda-iv4-compare-615"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-612-01-n83",
+      "lemma": "anastomosically assimilated and preteridentified paraidiotically,",
+      "kind": "wordplay",
+      "text": "anastomosis 是相接贯通，assimilated 再同化；preteridentified 有早已／越出认定，paraidiotically 同听反常、痴拙与 Gordon 所拟周期形。译循接续动作，词内剩义仍存疑。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv4-compare-615",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-612-01-n84",
+      "lemma": "the sameold gamebold adomic structure of our\nFinnius the old One, as highly charged with electrons as hophazards\ncan effective it",
+      "kind": "wordplay",
+      "text": "adomic 同听 Adamic 与 atomic，电子点明原子一层；gamebold 与 sameold 互押，hophazards 使蹦跳与碰运相牵。译保老芬拟名、旧戏和电荷，不借量子论补作者立场。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv4-compare-615",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-612-01-n85",
+      "lemma": "Cockalooralooraloomenos,\nwhen cup, platter and pot come piping hot",
+      "kind": "sound",
+      "text": "长呼名可听晨鸡、滚唱和末尾卢墨声，未定身份。随后杯、盘、锅连拍，piping hot 既滚热又有吹奏声。保长音和三件器皿。",
+      "source_ids": [
+        "jjda-iv4-compare-615",
+        "gordon-iv-opening-593",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-612-01-n86",
+      "lemma": "herself pits hen to paper and there's scribings scrawled on eggs.",
+      "kind": "wordplay",
+      "text": "套语 put pen to paper 给 pits 和 hen 错开，既下笔又凿纸。eggs 是蛋，回照括语四蛋，不是卵石。正文并下笔、啄坑、蛋上乱字，接下一段信件。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv4-compare-615",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-612-01-n87",
+      "lemma": "Of cause, so! And in effect, as?",
+      "kind": "wordplay",
+      "text": "of course 滑成 of cause，又与 in effect 对成因果；后头 as 还问如什么。两半一肯定一悬问，仍独立成段。",
+      "source_ids": [
+        "jjda-iv4-compare-615",
+        "sandulescu-total-lexicon-608"
       ],
       "certainty": "proposal"
     }
