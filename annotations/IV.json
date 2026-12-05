@@ -10524,6 +10524,228 @@
         "joyce-fp"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-620-01-n114",
+      "lemma": "Clap this wis on your poll\nand stick this in your ear, wiggly!",
+      "kind": "wordplay",
+      "text": "wis 可听智慧，也像刚要扣上的东西；poll 指头顶，也回声投票。本句先拍头，再塞耳。Gordon 对读前句 capapole，中文不把所塞之物添成传话。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-620-01-n115",
+      "lemma": "Beauties don't answer and the\nrich never pays.",
+      "kind": "structure",
+      "text": "美女不答与富人不付两半并列。pays 的俗语形随前后口吻，译保持答话和付账都落空。",
+      "source_ids": [
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-620-01-n116",
+      "lemma": "If you were the enlarged they'd hue in cry you,",
+      "kind": "wordplay",
+      "text": "enlarged 可指放大，也可指释放出拘押，正承前段 bail 的戏仿；hue and cry 变 hue in cry，声中露颜色。译「放大的放行人」和「号色」，条件仍在若字义内。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-620-01-n117",
+      "lemma": "Heathtown, Harbourstown, Snowtown, Four Knocks, Flemingtown,\nBodingtown",
+      "kind": "culture",
+      "text": "米斯郡地名库可核 Heathtown、Flemingtown、Bodingtown 及 Fourknocks，1812 年地图另有 The Four Knocks。Mink 以 Snowtown 比 Snowton Castle，郡域文献亦记 Snowtown castle 为旧名。译名照小说次序，不补导航路线。",
+      "source_ids": [
+        "sandulescu-mink-618",
+        "logainm-duleek-townlands-622",
+        "logainm-four-knocks-622",
+        "naul-cultural-heritage-622",
+        "jjda-iv5-compare-619"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-620-01-n118",
+      "lemma": "the Ford of Fyne on Delvin.",
+      "kind": "culture",
+      "text": "地名库在梅斯郡 Flemingtown 下登记 Ford of Fine，爱尔兰语 Áth na hÉirice，亦及 Naul。小说作 Fyne，译保法因声形，Delvin 仍附河名。",
+      "source_ids": [
+        "logainm-ford-of-fine-622",
+        "naul-cultural-heritage-622",
+        "sandulescu-mink-618",
+        "jjda-iv5-compare-619"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-620-01-n119",
+      "lemma": "How they\nhoused to house you after the Platonic garlens!",
+      "kind": "wordplay",
+      "text": "housed to house 反复用屋，又可能听见 hounds 或逐屋追缉。garlens 近 gardens、garlands。Mink 以 Platonic 及 garlens 比都柏林植物园；馆方资料可核园名与格拉斯内文。译「柏拉植物园」，兼其两层。",
+      "source_ids": [
+        "sandulescu-mink-618",
+        "opw-botanic-glasnevin-622",
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-620-01-n120",
+      "lemma": "loosed in her reflexes, she seem she seen Ericoricori coricome",
+      "kind": "sound",
+      "text": "seem、she、seen 绕舌，reflexes 同映象及反应。Ericoricori 后又 coricome，译保复响兼来；她只像看见，身份不定。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iv-620-01-n121",
+      "lemma": "huntsome with his three poach dogs aleashing him.",
+      "kind": "wordplay",
+      "text": "huntsome 近 handsome，poach dogs 有偷猎声。aleashing him 反由三条狗牵住猎者。正文照代词还原方向，猎态与好看留注。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-620-01-n122",
+      "lemma": "But you came\nsafe through. Enough of that horner corner! And old mutthergoosip!",
+      "kind": "allusion",
+      "text": "先存对方平安穿过，再转两声止语。horner corner 可听童谣杰克·霍纳坐角落，mutthergoosip 合鹅妈妈、母亲喃嗫和流言。译保角落的霍纳和嘀咕。",
+      "source_ids": [
+        "greenaway-jack-horner-465",
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-620-01-n123",
+      "lemma": "We might call on the Old Lord, what do you say? There's\nsomething tells me.",
+      "kind": "syntax",
+      "text": "might 是一试，what do you say 询同伴。后句的 something 仍无名，只写有东西在告诉我。",
+      "source_ids": [
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-620-01-n124",
+      "lemma": "He is a fine sport. Like the score and a moighty\nwent before him.",
+      "kind": "wordplay",
+      "text": "fine sport 可称好玩伴。score 为二十，moighty 又近 moiety 与 mighty，Sandulescu 在此联想到三十。译二十又半，保在他前头这一比较结构。",
+      "source_ids": [
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608",
+        "gordon-iv-opening-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-620-01-n125",
+      "lemma": "And a proper old promnentory. His door\nalways open. For a newera's day.",
+      "kind": "wordplay",
+      "text": "promnentory 叠 prominent、promontory，老人物也像海岬，继之门常开。newera’s 兼新纪元一日、New Year’s Day，三拍保旧与新。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-620-01-n126",
+      "lemma": "You\ninvoiced him last Eatster so he ought to give us hockockles and\neverything.",
+      "kind": "wordplay",
+      "text": "invoiced 可带账单，不只送信；Eatster 把吃塞进 Easter。hock 与 cockles 并入怪词，英国词条核莱茵酒通称。ought to 尚是期望，正文取酒与蛤蚶，未实认席面。",
+      "source_ids": [
+        "defra-hock-623",
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-620-01-n127",
+      "lemma": "Remember to take off your white hat, ech? When\nwe come in the presence.",
+      "kind": "structure",
+      "text": "脱白帽在进见时，问声 ech 夹在两句当中。the presence 只留在权贵眼前的礼仪，译「进见」。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-620-01-n128",
+      "lemma": "hoothoothoo, ithmuthisthy!",
+      "kind": "sound",
+      "text": "连呼与含糊问候。Gordon 读为紧张或急切时的颠声。正文拟两组声音，确切词义仍待核。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iv-620-01-n129",
+      "lemma": "His is house of laws. And I'll drop my graciast kertssey too.",
+      "kind": "wordplay",
+      "text": "house 可是府邸，也像立法的议院。kertssey 改写 curtsey，graciast 近最得体的 graceful，drop 有屈身落势。译用法堂与俯屈。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-620-01-n130",
+      "lemma": "If\nthe Ming Tung no go bo to me homage me hamage kow bow\ntow to the Mong Tang.",
+      "kind": "sound",
+      "text": "两称明东、蒙唐原只作拟音。先问对方肯否致敬，再由我去叩，homage／hamage 与 kow bow tow 三拍串鞠躬、叩头。Gordon 从音乐厅戏仿解口气。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-620-01-n131",
+      "lemma": "Ceremonialness to stand lowest place\nbe!",
+      "kind": "syntax",
+      "text": "假礼文就着上一句拉长，要求站最低处。保 be 独占句尾的催令感，后句 Saying 仍是接下来才张口。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iv-625-01": [
