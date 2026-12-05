@@ -7824,9 +7824,12 @@
       "lemma": "Swees Aubumn",
       "kind": "allusion",
       "certainty": "uncertain",
-      "text": "原稿将此声形连到Sweet Auburn及哥德史密斯《荒村》。本轮未核诗页，故只保可能回声，不借此叙述晨光村庄为已证实背景。",
+      "text": "哥德史密斯〈荒村〉首句唤 Sweet Auburn。此处把 Auburn 揉进秋季 autumn，又承上句铜红发色。Gordon 从时装笔调读垂直刘海；正文用「甜奥秋」含诗名近声与秋季，注中补发色。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "goldsmith-deserted-village",
+        "gordon-iv-opening-593",
+        "jjda-iv4-compare-615"
       ]
     },
     {
@@ -7834,9 +7837,12 @@
       "lemma": "felicious coolpose",
       "kind": "wordplay",
       "certainty": "proposal",
-      "text": "本项目拟听felicitous/felix、cool pose及其他潜在音层。正文暂取美妙清凉之姿；不据此断言夫妻已经圆满和解。",
+      "text": "felicious 可兼听 felicitous、delicious，coolpose 留凉意与姿态。正文试作「凉俏福姿」，另拟秋发经人品评的娇俏口气。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "gordon-iv-opening-593",
+        "jjda-iv4-compare-615",
+        "sandulescu-total-lexicon-608"
       ]
     },
     {
@@ -8288,6 +8294,255 @@
       "lemma": "With\nearnestly conceived hopes. So help us to witness to this day to\nhand in sleep. From of Mayasdaysed most duteoused.",
       "kind": "wordplay",
       "text": "诚盼里有 conceive 胎义，尾句像作证、祷词与交件。Mayasdaysed 近五月、Maya、日、眩梦，Gordon 转引 Misra 的另一说。译保睡眠、署款礼语，未把 Mayasdaysed 定成五月某天。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv4-compare-615",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-616-01-n44",
+      "lemma": "lettering you erronymously anent other clerical\nfands allieged herewith",
+      "kind": "wordplay",
+      "text": "写字又写信。erronymously 把匿名套上错名，clerical 兼教务与文书，fands 可听出 funds。allieged 近 allegedly，也留效忠音影。",
+      "source_ids": [
+        "joyce-fp",
+        "jjda-iv4-compare-615",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-616-01-n45",
+      "lemma": "I wisht I wast be that dumb tyke and he'd\nwish it was me yonther heel.",
+      "kind": "allusion",
+      "text": "Gordon 转述 McHugh 所识歌句，把「远处山头」听进 yonther heel。词面仍露 heel「脚后跟」。译保两人各许一愿，也保矮小哑狗崽。歌本待查。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv4-compare-615",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-616-01-n46",
+      "lemma": "Our shape as a juvenile being much admired from\nthe first with native copper locks.",
+      "kind": "syntax",
+      "text": "从青春讴歌跳进幼时画像，native 接天生发色，也可唤天然铜，locks 指一缕缕头发。译去额外添上的卷曲。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv4-compare-615",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-616-01-n47",
+      "lemma": "Married\nWoman's Improperty Act",
+      "kind": "allusion",
+      "text": "法名近 1882 年《已婚妇女财产法》，第 1 条承认妻名下单独财产。乔伊斯将复数 Women 换作单数 Woman，又把 improper 塞入 property。「失财产」传错名，失当一层见本注。",
+      "source_ids": [
+        "uk-married-womens-property-act-1882",
+        "gordon-iv-opening-593",
+        "jjda-iv4-compare-615"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-616-01-n48",
+      "lemma": "a correspondent paints out",
+      "kind": "wordplay",
+      "text": "points out 改成 paints out。像记者指点，也像给人施涂。正文「涂点」留笔墨和错声。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv4-compare-615",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-616-01-n49",
+      "lemma": "hanging down straith fitting to her\ninnocenth eyes",
+      "kind": "wordplay",
+      "text": "straith 近 straight，「垂下去」接前文发式；innocenth 在 innocent 后拖一声 th。她的眼仍保为第三人称。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv4-compare-615",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-616-01-n50",
+      "lemma": "handle virgils like Armsworks, Limited",
+      "kind": "wordplay",
+      "text": "virgils 显维吉尔，也近 virgins、vigils；Armsworks 像兵工坊，arms 还可听手臂。译保诗人近音和公司全衔。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv4-compare-615",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-616-01-n51",
+      "lemma": "handsel for\ngertles",
+      "kind": "wordplay",
+      "text": "handsel 指初次赠礼、取吉之物；gertles 可把 girls、gentles 与 Gerty 一类名字同听。正文留「娇人儿」，不定谁收礼。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv4-compare-615",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-616-01-n52",
+      "lemma": "Never mind Micklemans! Chat us instead!",
+      "kind": "structure",
+      "text": "归档底本作 Micklemans。JJDA 2010 栏改 Micklemash。两句催人改同咱说话，正文保催促及底本拟音。",
+      "source_ids": [
+        "jjda-iv4-compare-615",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-616-01-n53",
+      "lemma": "The cad\nwith the pope's wife, Lily Kinsella, who became the wife of\nMr Sneakers for her good name in the hands of the kissing\nsolicitor, will now engage in attentions.",
+      "kind": "syntax",
+      "text": "主句从 The cad 到 will now engage，莉莉在夹入的从句里嫁人。太太的同位称呼仍跟教皇；kissing solicitor 把代办婚事与亲嘴挤在一起。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv4-compare-615",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-616-01-n54",
+      "lemma": "Just a prinche for tonight!",
+      "kind": "sound",
+      "text": "prinche 形近 pinch、prince，也牵前面的亲嘴。正文把掐与亲合写。所求动作或称呼仍悬。",
+      "source_ids": [
+        "jjda-iv4-compare-615",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iv-616-01-n55",
+      "lemma": "Pale bellies our mild cure, back and streaky ninepace.",
+      "kind": "wordplay",
+      "text": "肉铺广告口气。bellies、back、streaky 可分听肚肉、背肉与肥瘦相间的培根；cure 兼腌制与医治。2010 栏作 ninepence，归档是 ninepace。正文「九便步」保钱与脚步近声。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv4-compare-615",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-616-01-n56",
+      "lemma": "The thicks off Bully's Acre was got up by Sully. The Boot lane\nbrigade.",
+      "kind": "culture",
+      "text": "爱尔兰现代艺术博物馆记 Bully’s Acre 是都柏林基尔梅纳姆旧墓地；两名 Bully／Sully 应声。靴巷大队续旧地串名，此处人事仍读作信中传言。",
+      "source_ids": [
+        "imma-bullys-acre",
+        "gordon-iv-opening-593",
+        "jjda-iv4-compare-615"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-616-01-n57",
+      "lemma": "licenced victualler's bottle. Shame! Thrice shame!",
+      "kind": "wordplay",
+      "text": "持牌酒商的瓶盛着所谓药，信里骂过一遍，又喝三遍可耻。瓶中何物仍悬。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv4-compare-615",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-616-01-n58",
+      "lemma": "the waxy is at the present in the Sweeps hospital",
+      "kind": "allusion",
+      "text": "Gordon 释 waxy 为鞋匠俗称，可同后文萨利的制靴手艺对读；转述 Sweeps 或借 Swift 所创医院、扫街人、赛马奖券三层。正文留「扫扫医院」，医院实指待核。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv4-compare-615",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-616-01-n59",
+      "lemma": "look through your leatherbox",
+      "kind": "wordplay",
+      "text": "leatherbox 可听皮革与 letterbox 信槽。Gordon 取从投信口窥屋，正文以「皮信口」同留两词。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv4-compare-615",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-616-01-n60",
+      "lemma": "with P.C.Q. about 4.32 or at 8 and 22.5",
+      "kind": "structure",
+      "text": "照归档保大写点号、三个数与次序；缩写所指及数值单位待核。",
+      "source_ids": [
+        "jjda-iv4-compare-615",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iv-616-01-n61",
+      "lemma": "quart of scissions masters and clerk and the bevyhum of Marie\nReparatrices",
+      "kind": "allusion",
+      "text": "quart of scissions 把季度法庭 quarter sessions 改成量口与切分；随主事、书记站着一群玛丽补赎会修女。爱尔兰国家图书馆所藏会册有都柏林地址。此处出庭的情节仍悬。",
+      "source_ids": [
+        "nli-marie-reparatrice",
+        "gordon-iv-opening-593",
+        "jjda-iv4-compare-615"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-616-01-n62",
+      "lemma": "a good allround sympowdhericks purge, full view",
+      "kind": "wordplay",
+      "text": "sympowdhericks 把 sympathetic 拌入 powders，向全景看又像顿服泻粉。译取交感、粉剂与泻三层。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv4-compare-615",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-616-01-n63",
+      "lemma": "under the grand piano Lily on the sofa (and\na lady!) pulling a low and then he'd begin to jump a little bit",
+      "kind": "structure",
+      "text": "琴下与沙发并置；先是莉莉 pulling a low，再是他小跳。Gordon 谅读成拉长一张脸的一部分，正文保「拉个低低的」，所拉何物仍悬。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv4-compare-615",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iv-616-01-n64",
+      "lemma": "when love walks in besides the solicitous\nbussness by kissing and looking into a mirror.",
+      "kind": "wordplay",
+      "text": "让爱自己走进来，接前面的 solicitor。buss 可指亲吻，也嵌进 business。原句留亲吻、照镜两事，正文以殷勤勾当承律师与求爱。",
       "source_ids": [
         "gordon-iv-opening-593",
         "jjda-iv4-compare-615",
