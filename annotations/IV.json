@@ -9193,9 +9193,12 @@
       "lemma": "falskin begins. Smoos as",
       "kind": "wordplay",
       "certainty": "proposal",
-      "text": "刚说脱去手套、手热且有毛，随后写falskin与如婴儿般光滑。此词可叠听false skin与foreskin，正文留假皮、包皮两层；撤“前额发线”，原文并未将触摸部位限定为额头。",
+      "text": "前句 glave 可听手套和利刃，紧接毛热的手。falskin 叠英语 false skin、foreskin，开头又合丹麦语 falsk「假」。译「假包皮」，保触处游移。下句像婴儿（infant），也近 infamous。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "ordnet-ddo-falsk-621"
       ]
     },
     {
@@ -9886,6 +9889,224 @@
         "sandulescu-total-lexicon-608"
       ],
       "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iv-620-01-n62",
+      "lemma": "Only but, theres a but, you must\nbuy me a fine new girdle too, nolly.",
+      "kind": "structure",
+      "text": "but 说完再说，像临出门又添一件事。中段有 must，购置束腰不是泛说礼物。nolly 留作亲昵暗称。JJDA 2010 栏给 theres 添撇号。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-620-01-n63",
+      "lemma": "When next you go to Market\nNorwall.",
+      "kind": "allusion",
+      "text": "归档是 Norwall，2010 栏 Norkwall。Market Norwall 可拆听 Mark et Norwall，从康沃尔的马克王传说对读；此处也像一次赶集路线。正文断保拟地名和 wall。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "bayreuth-marke-tristan-621"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-620-01-n64",
+      "lemma": "since the one from Isaacsen's\nslooped its line.",
+      "kind": "wordplay",
+      "text": "Isaacsen’s 句面是来处，又可能从名字里听到 Isaac 的子嗣。slooped 把单桅帆船塞进松脱，line 两用作束衣线和船缆。译将脱线写出缆声。",
+      "source_ids": [
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-620-01-n65",
+      "lemma": "Mrknrk? Fy arthou! Come!",
+      "kind": "sound",
+      "text": "前呼像马克式辅音再响；丹麦语 fy 可作嫌恶呵斥。arthou 可听 art thou，也像亚瑟拟音。正文暂取呼人语气，来字仍是感叹。",
+      "source_ids": [
+        "ordnet-ddo-fy-621",
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-620-01-n66",
+      "lemma": "great\nbearspaw, padder avilky, fol a miny tiny.",
+      "kind": "wordplay",
+      "text": "大熊掌后马上是 miny tiny 的小一份。Gordon 疑末数词在说归我这小手。padder avilky 未核成整句北欧语，暂保拟音。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iv-620-01-n67",
+      "lemma": "Dola. Mineninecyhandsy,\nin the languo of flows.",
+      "kind": "sound",
+      "text": "Mineninecyhandsy 可裂听 mine、nine、hand，和刚才小手相接。flows 近 flowers，流水又可作花语。归档 handsy 后逗号使两事连下，正文保两路近声。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-620-01-n68",
+      "lemma": "That's Jorgen Jargonsen.",
+      "kind": "allusion",
+      "text": "Jargonsen 含 jargon 与北欧式姓尾。澳大利亚传记词典录丹麦出身的 Jorgen Jorgenson，供近名对读；2010 栏在 Jorgen 前添 my，底本无。译「俚语根森」，保姓氏变形。",
+      "source_ids": [
+        "adb-jorgen-jorgenson-621",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-620-01-n69",
+      "lemma": "But you\nunderstood, nodst? I always know by your brights and shades.",
+      "kind": "syntax",
+      "text": "nodst 像点头，又挤问句语尾，后半才说从光暗辨会意。正文用问号询答，取面上明暗为暂解。",
+      "source_ids": [
+        "jjda-iv5-compare-619",
+        "gordon-iv-opening-593",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-620-01-n70",
+      "lemma": "Reach down. A lil mo. So. Draw back your glave.",
+      "kind": "wordplay",
+      "text": "向下伸，少量再调，一声到位。glave 近 glove，也可听古兵器 glaive。译「剑手套」，保持手套向后褪的方向。2010 栏 Draw 改 Drow。",
+      "source_ids": [
+        "jjda-iv5-compare-619",
+        "gordon-iv-opening-593",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-620-01-n71",
+      "lemma": "Hot and hairy,\nhugon, is your hand!",
+      "kind": "sound",
+      "text": "连响三个 h，把热、毛、大往掌上堆。hugon 是突入的近声，如 huge，也像呼人。正文大中留叫声。",
+      "source_ids": [
+        "jjda-iv5-compare-619",
+        "gordon-iv-opening-593",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-620-01-n72",
+      "lemma": "Smoos as\nan infams. One time you told you'd been burnt in ice.",
+      "kind": "allusion",
+      "text": "smoos 拟滑，infams 带婴孩与臭名；冰里烫伤让冷、热同在。Gordon 对读〈佩涅洛佩〉中烧伤脱皮后细嫩的手指，正文保你曾自述，未定伤因。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "ulysses-gutenberg-4300"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-620-01-n73",
+      "lemma": "it was chemicalled after you taking a lifeness.",
+      "kind": "wordplay",
+      "text": "lifeness 把 life 插入 likeness，taking 可指取像也可渗入夺命。Gordon 拟摄影事故。正文保取生像与化药受事 it，未认定另一种事故的细节。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-620-01-n74",
+      "lemma": "hold your hodd as if.",
+      "kind": "wordplay",
+      "text": "hodd 同搬砖泥的 hod，又挨 head 头音。下句提 scaffold，故灰斗能回带菲尼根。as if 原本悬住，译「仿佛」便歇。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-620-01-n75",
+      "lemma": "you missed the\nscaffold. Of fell design.",
+      "kind": "wordplay",
+      "text": "scaffold 既是脚手架也是刑台；missed 可踩空，也可避过。fell 兼凶险与跌落。正文只留架子与凶局，无法从独白判定哪事已经发生。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-620-01-n76",
+      "lemma": "I'll close me eyes. So not to see. Or see only",
+      "kind": "structure",
+      "text": "三个短步，先闭眼，再拒看，再只愿看。后面男孩是一重假设或回想，不要接成同一事故的写实见证。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-620-01-n77",
+      "lemma": "a youth in his florizel, a boy in innocence, peeling a twig, a child be-\nside a weenywhite steed.",
+      "kind": "allusion",
+      "text": "florizel 可作花茂年时，又近《冬天的故事》王子 Florizell。保少年、男孩、孩子三次称呼，各自连花时、削枝、白马。角色只作互文比读。",
+      "source_ids": [
+        "folger-florizell-621",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608",
+        "gordon-iv-opening-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-620-01-n78",
+      "lemma": "All men has done something. Be the time they've come to\nthe weight of old fletch.",
+      "kind": "wordplay",
+      "text": "Be the time 近 By the time。fletch 可听老肉 flesh，也可闻翎羽或老箭尾。译老肉之重，先留与白马边孩童的对照。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-620-01-n79",
+      "lemma": "We'll lave it. So.",
+      "kind": "wordplay",
+      "text": "lave 在 leave 的声旁，又可洗濯。正文暂取撂下，留 So 单独一歇，再重新邀散步。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iv-625-01": [
