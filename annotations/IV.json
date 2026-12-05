@@ -6531,9 +6531,11 @@
       "lemma": "four three two agreement",
       "kind": "allusion",
       "certainty": "proposal",
-      "text": "原文保留four、three、two的逆序。本轮补回译文漏掉的four。旧词目Rory! Rory! Eureka!不在本段，所附人名史实与破晓语源均撤。",
+      "text": "四、三、二依次递减，保前轮补回的 four。Gordon 转引 Boyle，以四项关系、三个位格、两种发出来读；可与《神学大全》第一部第 30 题第 2 条互核。正文保原来数序，未补未写出的一。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "gordon-iv-opening-593",
+        "aquinas-summa-trinity-612"
       ]
     },
     {
@@ -6679,6 +6681,176 @@
         "gordon-iv-opening-593",
         "leviticus-sukkot-612",
         "jjda-iv3-compare-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-612-01-n15",
+      "lemma": "Punc. Bigseer, refrects the petty padre, whackling it out",
+      "kind": "wordplay",
+      "text": "Punc 对上段 Tunc 呼应，又近句点与辱声。Bigseer 兼大人／先见者，refrects 合反射、折射、反驳，译「折驳」。Downing 词表 whackle out 给深想之义，保小司铎反复掂量。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv3-compare-608",
+        "downing-digger-dialects-612",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-612-01-n16",
+      "lemma": "a\ntumble to take, tripeness to call thing and to call if say is good\nwhile",
+      "kind": "syntax",
+      "text": "听得出跌踬、熟透／三重与重复 call，整句管界未明。译「冒个颠踬，三熟才叫物，才叫道「好」的时候」，保跌、熟、数声与二次称叫。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv3-compare-608",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-612-01-n17",
+      "lemma": "you pore shiroskuro blackinwhitepaddynger",
+      "kind": "wordplay",
+      "text": "shiroskuro 近明暗法 chiaroscuro，又可拆日语 shiro／kuro；《大辞泉》白黒条核两色连读。中文先挤进的「希罗」保混入音，再显黑白。Paddy 带爱尔兰称呼与帕特里克，骂人、自嘲或仿对手仍存疑。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv3-compare-608",
+        "daijisen-shirokuro-612",
+        "ito-orientalism-kaken-611"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-612-01-n18",
+      "lemma": "aposterioprismically apatstrophied and paralogically periparolysed",
+      "kind": "wordplay",
+      "text": "a posteriori 加 prism 和 apostles，第二串近 apostrophe 与萎缩，后串把旁逻辑、周游、话语与麻痹挤在一起。中文保棱镜、使徒、歪叫、萎与话瘫，语义仍拗口。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv3-compare-608",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-612-01-n19",
+      "lemma": "celestial from principalest of Iro's Irismans ruinboon pot\nbefore",
+      "kind": "wordplay",
+      "text": "Iro／Iris 叠爱尔兰人与彩虹，ruinboon 把毁灭和恩赐挤在一起。Gordon 联想到洪水后天空赠虹，译留毁福壶、往前时点与坠天动作，不把混名写成一位神。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv3-compare-608",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-612-01-n20",
+      "lemma": "monkblinkers timeblinged completamentarily\nmurkblankered in their neutrolysis",
+      "kind": "wordplay",
+      "text": "蒙眼、昏暗、互补又全蒙声糅合，neutrolysis 近中性消解。原段括语夹进论战，保时、众僧遮目和中立悬置。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv3-compare-608",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-612-01-n21",
+      "lemma": "between the possible\nviriditude of the sager and the probable eruberuption of the\nsaint)",
+      "kind": "structure",
+      "text": "智者偏可能的绿，圣者偏多半会爆出的红；原文不把两档可能性抹平。保两人物身份称号与红绿先后，括语止此。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv3-compare-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-612-01-n22",
+      "lemma": "My tappropinquish to Me wipenmeselps gnosegates a\nhandcaughtscheaf of synthetic shammyrag to hims hers",
+      "kind": "wordplay",
+      "text": "亲近、自擦、认知和手抓一束物同挤，鼻声还可接 gnose。shammyrag 有仿鹿皮布、冒牌与 shamrock 近声。译不端定递物人，保绒布／三叶与故意不齐的人称。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv3-compare-608",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-612-01-n23",
+      "lemma": "Balenoarch (he kneeleths), to Great Balenoarch (he kneeleths\ndown) to Greatest Great Balenoarch (he kneeleths down quitesomely),",
+      "kind": "structure",
+      "text": "三次呼名逐级增尊，三次括语也由跪、跪下加至实实地跪下。Balenoarch 还可能带 Noah／ark／arch 与虹弧声，Gordon 又读反虹；译取近音及弧，未定是何物。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv3-compare-608",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-612-01-n24",
+      "lemma": "the sound sense sympol in a weedwayedwold of the\nfirethere the sun in his halo cast. Onmen.",
+      "kind": "wordplay",
+      "text": "声音、感义和符号并排，草路野远接前句三叶拟声和日光晕。Onmen 拟 Amen，保变音收祷。火、日与光晕依旧连缀，未把它改为明确的光学定义。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv3-compare-608",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-612-01-n25",
+      "lemma": "That was thing, bygotter, the thing, bogcotton, the very thing,\nbegad!",
+      "kind": "sound",
+      "text": "三次 thing 渐进，三声副唱 bygotter、bogcotton、begad 押错音。Gordon 从前声联信经受生语，bogcotton 有沼泽棉实物。译让肯定、神誓和沼泽物互撞。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv3-compare-608",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-612-01-n26",
+      "lemma": "shouting down the shatton on the lamp of Jeeshees.",
+      "kind": "allusion",
+      "text": "Downing 战地俚语 shaiton 是恶魔，lamp belong Jesus 指月亮。MacArthur 与 Lernout 核两处都入晚期校样。译保召撒旦与耶稣灯，月亮义留注。",
+      "source_ids": [
+        "macarthur-lernout-digger-dialects-604",
+        "gordon-iv-opening-593",
+        "jjda-iv3-compare-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-612-01-n27",
+      "lemma": "Sweating\non to stonker and throw his seven.",
+      "kind": "allusion",
+      "text": "Downing 词表 stonker 可指打死或彻底击倒，throw a seven 是死的俚话，澳大利亚国立大学词汇表亦记。正文保出汗、完蛋与掷七点，兼留上文七色余音。",
+      "source_ids": [
+        "downing-digger-dialects-612",
+        "anu-glossary-throw-seven-612",
+        "macarthur-lernout-digger-dialects-604",
+        "gordon-iv-opening-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-612-01-n28",
+      "lemma": "As he shuck his thumping\nfore features apt the hoyhop of His Ards.\nThud.",
+      "kind": "sound",
+      "text": "shuck 可听 shook 或抖脱，thumping、hoyhop 接身体、权称和蹦声。紧跟独段 Thud，译「咚」留低声落点，不把拟声补成明确死亡动作。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv3-compare-608",
+        "sandulescu-total-lexicon-608"
       ],
       "certainty": "proposal"
     }
