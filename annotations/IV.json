@@ -10971,6 +10971,231 @@
         "sandulescu-total-lexicon-608"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-620-01-n150",
+      "lemma": "And watch would the letter you're\nwanting be coming may be. And cast ashore.",
+      "kind": "syntax",
+      "text": "watch 后先问信会不会来，may be 又撤一拍，搁浅单成一句。写「看看」「也许」，保留未决。",
+      "source_ids": [
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-620-01-n151",
+      "lemma": "be mains of me draims.",
+      "kind": "sound",
+      "text": "be mains 与 by means 近声，me draims 如 my dreams 换音。保凭梦祈求，用梦重叠补偿声韵。",
+      "source_ids": [
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-620-01-n152",
+      "lemma": "Scratching it and patching at with a\nprompt from a primer.",
+      "kind": "wordplay",
+      "text": "scratch 与 patch 两拍是刮写、拼补，primer 是启蒙课本，也回响前文写字与造信。译「刮刮补补」，留课本提示。",
+      "source_ids": [
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-620-01-n153",
+      "lemma": "what scrips of nutsnolleges I pecked\nup me meself.",
+      "kind": "wordplay",
+      "text": "scrips 近纸片、碎稿，nutsnolleges 叠坚果与知识，peck 是啄，对照上文捡拾和第一卷母鸡发信。JJDA 2010 栏 me 作 be，中文保自个儿。",
+      "source_ids": [
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-620-01-n154",
+      "lemma": "Every letter is a hard but yours sure is the hardest\ncrux ever.",
+      "kind": "wordplay",
+      "text": "letter 可指信也可指字母，a hard 留着未说足，crux 才补出难题。后一句像口授拼写，保双义。",
+      "source_ids": [
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-620-01-n155",
+      "lemma": "Hack an axe, hook an oxe, hath an an, heth hith ences.",
+      "kind": "sound",
+      "text": "四截渐变，斧和牛之后，声音逼近字母或词首的拼读。Sandulescu 收作字形线索；JJDA 2010 栏 hath an 后作 ans。后截不强定成古文字谱系。",
+      "source_ids": [
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iv-620-01-n156",
+      "lemma": "done, dealt and delivered, tattat, you're on the map.",
+      "kind": "sound",
+      "text": "三连 d 音后接笃笃两击。on the map 可指有了名声，正文保地图形象，不把名声扩成史册。",
+      "source_ids": [
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-620-01-n157",
+      "lemma": "Rased on traumscrapt from Maston, Boss.",
+      "kind": "wordplay",
+      "text": "JJDA 2010 栏作 Based，归档 Rased 兼拭除；traum 是德语梦，后截又像写抄、残片。Gordon 读 Maston, Boss 为 Boston, Mass. 扭音，也牵这部书的侨信。正文存声音，另用揩抄保异读。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608",
+        "sandulescu-mink-618"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-620-01-n158",
+      "lemma": "After rounding his\nworld of ancient days.",
+      "kind": "allusion",
+      "text": "Gordon 以绕世界和 days 对读凡尔纳《八十天环游地球》。ancient days 同时提示远年；正文保古日子，不添八十之数。",
+      "source_ids": [
+        "verne-eighty-days-624",
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-620-01-n159",
+      "lemma": "Carried in a caddy or screwed and corked.",
+      "kind": "structure",
+      "text": "两种容具由 or 隔开，一边带着罐走，一边拧口塞紧，下一拍才有瓶声。Gordon 转述 McHugh 认作茶罐，沿书中信纸茶渍读。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-620-01-n160",
+      "lemma": "On his mugisstosst surface. With a bob, bob, bottledby. Blob.",
+      "kind": "sound",
+      "text": "mugisstosst 可近 Majesty，字内又露抛掷，后头的 bob 两次浮摆才入瓶声与啵声。保 his，表面所指留开。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-620-01-n161",
+      "lemma": "When the waves give up yours the soil may for me.",
+      "kind": "allusion",
+      "text": "《启示录》20.13 有海交出其中的死者，Gordon 由此对读海和土交换藏物。yours 和 for me 只标两方，不替原文指定遗骸、信件或情人。",
+      "source_ids": [
+        "usccb-revelation-20-621",
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-620-01-n162",
+      "lemma": "Sometime\nthen, somewhere there, I wrote me hopes and buried the page",
+      "kind": "structure",
+      "text": "某个时间、某处地点两拍，再是写下、埋页。承上岸和掘出双线；本书 I.5 亦讲土堆发现手稿。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-620-01-n163",
+      "lemma": "when I heard Thy voice, ruddery dunner, so loud that none but,",
+      "kind": "sound",
+      "text": "ruddery 有舵声，dunner 嘭如雷；Gordon 又对读书中罗德里克·奥康纳的雷声。none but 悬空，译用断声，不代填在场者。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-620-01-n164",
+      "lemma": "till a kissmiss coming. So content me now. Lss.",
+      "kind": "sound",
+      "text": "kissmiss 同闻吻与 Christmas，JJDA 2010 栏换 kissmess。Lss 可按 Sandulescu 读为 listen 的残音，也像嘘声。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-620-01-n165",
+      "lemma": "Unbuild and be buildn our bankaloan cottage there and we'll\ncohabit respectable.",
+      "kind": "wordplay",
+      "text": "bankaloan 将 bank loan 和 bungalow 叠起，前有拆盖，后有体面同居。银行借款、河岸与平房合入正文；JJDA 2010 栏 Unbuild 作 Unbild。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-620-01-n166",
+      "lemma": "The Gowans, ser, for Medem, me.",
+      "kind": "culture",
+      "text": "Gordon 读 Gowans 为新居招牌，苏格兰语 gowans 可指白花或雏菊，Burns 歌词有此词。Sandulescu 另听 gown，正文取花名，保先生、太太、自称三声。",
+      "source_ids": [
+        "glasgow-burns-auld-lang-syne",
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-620-01-n167",
+      "lemma": "With\nacute bubel runtoer for to pippup and gopeep where the sterres\nbe.",
+      "kind": "allusion",
+      "text": "bubel runtoer 近 Babel tower，又闻 bubble 和奔跑；《创世记》11 写塔欲通天。中文用「跑塔」「噗噗」「瞧瞧」留爬高和窥星。",
+      "source_ids": [
+        "kjv-genesis-babel-11",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-620-01-n168",
+      "lemma": "Just to see would we hear how Jove and the peers talk. Amid\nthe soleness.",
+      "kind": "syntax",
+      "text": "see 引 hear，转眼为耳；Jove 和 peers 并列，soleness 再把耳语收进独处。下句忽而扬声催人上顶。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iv-625-01": [
