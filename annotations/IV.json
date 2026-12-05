@@ -6543,9 +6543,10 @@
       "lemma": "Good safe firelamp!",
       "kind": "wordplay",
       "certainty": "proposal",
-      "text": "向阳者以此欢呼火灯，紧接Goldselforelump等变形音串。太阳、灯与歌呼可互相叠听，不能据此指认都柏林某处现实安全灯。",
+      "text": "Gordon 于 Good safe firelamp 听见 God save Ireland 及另一反英口号。heliots 可并听太阳和受役者 helots。正文让火灯、护佑和向日隶人同声，地点仍悬。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "gordon-iv-opening-593"
       ]
     },
     {
@@ -6851,6 +6852,246 @@
         "gordon-iv-opening-593",
         "jjda-iv3-compare-608",
         "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-612-01-n29",
+      "lemma": "Goldselforelump!\nHalled they. Awed.",
+      "kind": "sound",
+      "text": "Gold、lump 让火光凝成金亮大块，Halled 错接 hailed；三短拍由高声转肃然。2010 栏 Halled 异写 alled，译沿归档将呼声再起。",
+      "source_ids": [
+        "jjda-iv3-compare-608",
+        "gordon-iv-opening-593",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-612-01-n30",
+      "lemma": "the skyfold high, trampatrampatramp.\nAdie.",
+      "kind": "allusion",
+      "text": "天空叠褶，三次踏声可对 George F. Root 行军歌副歌起拍。Gordon 又在 Adie 并听 adieu 和 die，译作「阿迭，去死别」，保辞别和赴死重声。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "loc-root-tramp-340",
+        "jjda-iv3-compare-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-612-01-n31",
+      "lemma": "Per ye comdoom doominoom noonstroom.\nYeasome priestomes. Fullyhum toowhoom.",
+      "kind": "sound",
+      "text": "可听拟拉丁祷文、主之称与 doom 的凶兆，午与流的边音重叠。第二句还叠司铎／基督名声；末句哼声收成「向谁」。具体拉丁原句未定。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv3-compare-608",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-612-01-n32",
+      "lemma": "Taawhaar?",
+      "kind": "wordplay",
+      "text": "前句问向谁，独段续问往哪。Gordon 在同一声听贝克莱 tar-water，原著《Siris》题页可核主题。正文以焦油边音保双问，未把它写成一处地名。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "berkeley-siris-613",
+        "jjda-iv3-compare-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-612-01-n33",
+      "lemma": "Sants and sogs, cabs and cobs, kings and karls, tentes and\ntaunts.",
+      "kind": "sound",
+      "text": "四对类名，成对换一两音。Gordon 以 soggart 近圣职、cob 为壮矮马、karl 为粗乡人，tentes 则可带法语 tenter 的诱义。译保圣职、车马、王民与帐棚挑衅。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv3-compare-608",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-612-01-n34",
+      "lemma": "'Tis gone infarover. So fore now, dayleash. Pour deday.",
+      "kind": "allusion",
+      "text": "爱尔兰传统音乐档案登记 Thomas Moore 歌《Tis Gone and For Ever》，用 Savournah Deelish 曲调。原文首句压 far 与 forever，dayleash 可回敲曲名，deday 也听今日和赴死。底本保合写 infarover，与 2010 栏拆写有别。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "itma-moore-tis-gone-613",
+        "jjda-iv3-compare-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-612-01-n35",
+      "lemma": "To\ntrancefixureashone. Feist of Taborneccles, scenopegia, come!",
+      "kind": "allusion",
+      "text": "trancefixureashone 合出神、定住、显圣容与光；Taborneccles 将传统显圣处塔博和住棚节压成一名。《路加福音》9.28–36 有光变与搭三棚，《利未记》另记棚住七日。正文保相叠节名，也保 scenopegia 音。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "luke-transfiguration-613",
+        "leviticus-sukkot-612",
+        "jjda-iv3-compare-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-612-01-n36",
+      "lemma": "Shamwork, be in our scheining!",
+      "kind": "wordplay",
+      "text": "Shamwork 让仿造之工贴 shamrock；scheining 又有照耀和显现边音。Gordon 另猜谢姆入场，暂不硬指定人物。译以「三叶假工」保植物和做假，留下光显祈使。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv3-compare-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-612-01-n37",
+      "lemma": "every crisscouple be so\ncrosscomplimentary, little eggons, youlk and meelk, in a farbiger\npancosmos.",
+      "kind": "wordplay",
+      "text": "cross 带交叉和互补，complimentary 又是褒扬。eggon 近蛋也近 egg on，youlk／meelk 拼 you、me 与蛋黄、乳，farbiger 有德语色彩与英语更大边音。保两类食物、两人称和通宇展开。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv3-compare-608",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-612-01-n38",
+      "lemma": "With a hottyhammyum all round. Gudstruce!",
+      "kind": "sound",
+      "text": "前词有热、火腿、好吃的含食声，并向众席一圈；末词听神与止战。译保食声和一句祝愿，未将神佑补成具体停战事件。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv3-compare-608",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-612-01-n39",
+      "lemma": "Yet is no body present here which was not there before. Only\nis order othered.",
+      "kind": "allusion",
+      "text": "Roscoe《化学入门》第十九节印页 78 论反应前已有材料，仅排布改变。Gordon 据 JJDA 编辑追到其手记用处，本文换了 no body、here、there 与同声 order／othered。译保位置和次序，未把它扩写成宇宙复活预言。",
+      "source_ids": [
+        "roscoe-chemistry-primer-613",
+        "gordon-iv-opening-593",
+        "jjda-iv3-compare-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-612-01-n40",
+      "lemma": "Nought is nulled. Fuitfiat!",
+      "kind": "wordplay",
+      "text": "nought、nulled 同围零；fuit 是已曾有，fiat 是愿令成，前后相撞。Gordon 联读创世令光出现，中文保既往和祈使两拍。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv3-compare-608",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-612-01-n41",
+      "lemma": "the laud of laurens now orielising benedictively when\nsaint and sage have said their say.",
+      "kind": "wordplay",
+      "text": "laud、laurens 回声，可并听颂扬、劳伦斯和月桂，oriel 作动词，祝福透凸窗。Gordon 联想到曙光照亮教堂窗。正文保二人各说完才亮窗的接法，未指定某一真实玻璃画。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv3-compare-608",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-612-01-n42",
+      "lemma": "A spathe of calyptrous glume involucrumines the perinanthean\nAmenta:",
+      "kind": "allusion",
+      "text": "spathe「佛焰苞」、calyptra「帽状罩」、glume「颖」、involucre「总苞」、perianth「花被」、amentum「葇荑花序」在此互套。Budge 转译《亡灵书》又有冥域 Amenta。中文让苞、裹照、阿门塔与冥葇荑同现。",
+      "source_ids": [
+        "lee-thornton-botany-613",
+        "budge-amenta-613",
+        "jjda-iv3-compare-608",
+        "gordon-iv-opening-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-612-01-n43",
+      "lemma": "fungoalgaceous muscafilicial graminopalmular planteon;\nof increasing, livivorous, feelful thinkamalinks;",
+      "kind": "wordplay",
+      "text": "菌藻、苔蕨、禾棕三对，planteon 叠植物与万神殿；后接增长、食活、感觉、思虑，thinkamalinks 把动物与链节拼接。保过渡的分号，使植物、动物仍属一串。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv3-compare-608",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-612-01-n44",
+      "lemma": "everywhencewithersoever among skullhullows and charnelcysts\nof a weedwastewoldwevild",
+      "kind": "sound",
+      "text": "由四向无限复合转到颅底空穴、藏骨囊与野地叠名，沿底本保 wither 声，不随 2010 栏改为 whither。译保无论何来何往及「荒野野世」，不补一个实指墓地。",
+      "source_ids": [
+        "jjda-iv3-compare-608",
+        "gordon-iv-opening-593",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-612-01-n45",
+      "lemma": "Ralph the Retriever\nranges to jawrode his knuts knuckles and her theas thighs;",
+      "kind": "allusion",
+      "text": "保寻回犬巡找、颚啃及 his／her 两处异指。Gordon 与《尤利西斯》〈普罗透斯〉挖掘嗅掘之犬互读；knuts、knuckles 相押，theas 可听茶与大腿。译保骨节与茶声，不让两副肢体合为一人。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "ulysses-gutenberg-4300",
+        "jjda-iv3-compare-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-612-01-n46",
+      "lemma": "onegugulp\ndown of the nauseous forere brarkfarsts oboboomaround",
+      "kind": "sound",
+      "text": "错拼的早餐声，夹一口咕咽、狗吠与周遭爆音。译用「早吠餐」「啵啵嘭」接恶心、犬声和吞咽。底本 onegugulp 连缀，2010 栏拆开。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv3-compare-608",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-612-01-n47",
+      "lemma": "as paint and spickspan as a rainbow; wreathe the bowl\nto rid the bowel;",
+      "kind": "wordplay",
+      "text": "paint 和 spickspan 接亮洁彩虹。bowl 近 bowel，wreathe 有绕圈，与吃净、排肠连起来；正文让舔碗绕圈，次句清肠。JJDA 对照另有 right 一字，本译沿归档。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv3-compare-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-612-01-n48",
+      "lemma": "no runcure, no rank heat, sir; amess in amullium;\nchlorid cup.",
+      "kind": "wordplay",
+      "text": "末声在疗效广告、节热与酒杯中打转。Gordon 听 one in a million 与 claret cup，chlorid 又是氯化物；Roscoe 上文原例也提氯化物，可作互读，未能定直接关联。译「氯红一杯」牵起下段杯声。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv3-compare-608",
+        "roscoe-chemistry-primer-613"
       ],
       "certainty": "proposal"
     }
