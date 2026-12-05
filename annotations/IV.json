@@ -10317,6 +10317,213 @@
         "sandulescu-total-lexicon-608"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-620-01-n97",
+      "lemma": "It seems\nso long since, ages since.",
+      "kind": "structure",
+      "text": "两次 since 拉长时间，原句悬空，下一句才猜像远走很久。译保「隔了好久，隔了几世」。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-620-01-n98",
+      "lemma": "Afartodays, afeartonights, and me as with you in thadark.",
+      "kind": "sound",
+      "text": "afar 压进今天，afear 压进今夜，后面只说仿佛同在暗里。译前一远、后一怕，thadark 接口音及黏读。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-620-01-n99",
+      "lemma": "You\nwill tell me some time if I can believe its all.",
+      "kind": "syntax",
+      "text": "其后连问去哪儿与记不记得；这里先把能不能全信，留给对方哪天来答。its all 略有岔句，中文用「这一切」。",
+      "source_ids": [
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608",
+        "gordon-iv-opening-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-620-01-n100",
+      "lemma": "I ran berrying after\nhucks and haws.",
+      "kind": "culture",
+      "text": "Gordon 以 hucks 为 huckleberries；邱园资料可核 haw 是山楂果通名。译黑果、山楂果相对，小说未定植物种。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "kew-mpns-haw-622",
+        "jjda-iv5-compare-619"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-620-01-n101",
+      "lemma": "drawing out great aims to hazel me\nfrom the hummock with your sling.",
+      "kind": "wordplay",
+      "text": "hazel 从榛子动用，aims 近 arms，前面采果，后面从小丘上瞄。译「榛我」留名词作动词，未把投索改作别种物件。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-620-01-n102",
+      "lemma": "Our cries. I could lead you\nthere and I still by you in bed.",
+      "kind": "wordplay",
+      "text": "归档 Our 保第一人称复数。 JJDA 2010 栏把 Our 改 Oar，喊声和桨身贴近。下一句的能带去和仍躺在侧同时在场，未定是否真已起行。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-620-01-n103",
+      "lemma": "Les go dutc to Danegreven,\nnos?",
+      "kind": "allusion",
+      "text": "Les go 像 let’s go，也能听法语 les；dutc 近 Dutch，nos 近「咱」。Gordon 从 Danegreven 听 Duncriffan；爱尔兰灯塔署证其与 Little Baily 同址。Dane 与 grave 另露表面声，故译「丹麦坟岬」，不把墓地坐实。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "irish-lights-baily-317"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-620-01-n104",
+      "lemma": "Not a soul but ourselves. Time? We have loads on our\nhangs.",
+      "kind": "wordplay",
+      "text": "一魂都无到只剩咱，紧接 Time 问句。hangs 歪 hands，Gordon 听出 time hangs heavy on one’s hands。译「手头挂满」保时间多与悬重。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-620-01-n105",
+      "lemma": "Till Gilligan and Halligan call again to hooligan.",
+      "kind": "sound",
+      "text": "两姓与 call again 轮声，hooligan 从名词动用，又近 hooley 欢闹聚会。译给出再招呼与「胡里根一场」，没坐实是叫门还是叫人。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-620-01-n106",
+      "lemma": "And\nthe rest of the guns. Sullygan eight, from left to right.",
+      "kind": "wordplay",
+      "text": "guns 接人名、枪和叫声；Sullygan 可闻 Sully、Sullivan 与前词 hooligan。保八和从左到右，未给八添声或门的单位。2010 栏把 guns 后句号换成逗号。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-620-01-n107",
+      "lemma": "Olobobo,\nye foxy theagues!",
+      "kind": "sound",
+      "text": "一声奥洛波波接群呼。theagues 可闻 Teague／Tadhg，Gordon 一面听乡下爱尔兰人，一面听狐地里的狡人。译「狐狸蒂格」，所骂谁待核。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iv-620-01-n108",
+      "lemma": "The moskors thought to ball you out.",
+      "kind": "wordplay",
+      "text": "moskors 可听莫斯科。ball out 叠 bail out 保释、球弹推出，也可听 bawl out 呵骂。正文「弹保」留两路，事件仍只在 thought 下。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-620-01-n109",
+      "lemma": "the Wald Unicorns Master, Bugley Captain, from the Naul, drawls\nup by the door",
+      "kind": "allusion",
+      "text": "德语 Wald 为林，也与 wild 近。Mink 以名串比 Ward Union Staghounds，猎队自述及芬戈尔郡文书证队名、纳尔地名。drawls 留到门前的拖腔。Bugley 兼巴克利拟名及 bugle 号声。",
+      "source_ids": [
+        "sandulescu-wald-622",
+        "sandulescu-mink-618",
+        "ward-union-history-622",
+        "fingal-naul-plan-622",
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-620-01-n110",
+      "lemma": "the Honourable Whilp and the Reverend\nPoynter and the two Lady Pagets of Tallyhaugh, Ballyhuntus,",
+      "kind": "wordplay",
+      "text": "保尊贵称谓、牧师敬称与两位夫人。Whilp 近 whip 或 whelp，Poynter 近 pointer 猎犬，Tallyhaugh 仿猎呼 tally-ho。Mink 对后两名是否实地保留疑问。",
+      "source_ids": [
+        "sandulescu-mink-618",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-620-01-n111",
+      "lemma": "riddletight raiding hats for to lift a hereshealth to their\nrobost, the Stag, evers the Carlton hart.",
+      "kind": "wordplay",
+      "text": "raiding 同 riding 夹猎骑与突袭；hereshealth 把举杯祝健康收一词。robost 兼 robust 与 host，hart 又近 heart。译保帽紧、举杯、鹿与鹿心，Carlton 仍拟名。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-620-01-n112",
+      "lemma": "you needn't host\nout with your duck and your duty, capapole",
+      "kind": "wordplay",
+      "text": "duck 首可低头，duty 可尽敬礼，二者连出门作东。capapole 牵 cap-à-pie，又可听帽上高杆；Gordon 转引 I.2 31.02–03 高杆花盆，可作前后对读。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-620-01-n113",
+      "lemma": "while they reach\nhim the glass he never starts to finish.",
+      "kind": "syntax",
+      "text": "原句从 you 转向递酒的 they 与饮酒的 him。never starts to finish 既拖开开喝与喝完，也可像猎画定住动作。Gordon 连 II.3 334.24–35 的酒馆历画。正文留动作未完。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iv-625-01": [
