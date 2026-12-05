@@ -10107,6 +10107,216 @@
         "sandulescu-total-lexicon-608"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-620-01-n80",
+      "lemma": "before in the timpul they ring the earthly bells.",
+      "kind": "wordplay",
+      "text": "timpul 可听时间 time 和教堂 temple，还近爱尔兰语 teampall「教堂」。译「堂辰」并存时与地，催在钟响前走。",
+      "source_ids": [
+        "teanglann-teampall-622",
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-620-01-n81",
+      "lemma": "In the church\nby the hearseyard.",
+      "kind": "structure",
+      "text": "置地句另起，hearseyard 把 churchyard 的坟地挪成殡车院。正文不加已经发生的葬礼。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-620-01-n82",
+      "lemma": "Pax Goodmens will.",
+      "kind": "allusion",
+      "text": "对照《路加福音》2.14 武加大译本的天使颂。Pax 留拉丁音，Goodmens will 兼善人、善心与愿祝，译以愿和安相接。",
+      "source_ids": [
+        "vulgate-luke-2-14-621",
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-620-01-n83",
+      "lemma": "Or the birds start their\ntreestirm shindy.",
+      "kind": "wordplay",
+      "text": "Or 延前面两种出行时限，shindy 是喧闹。treestirm 把树和 stir、storm 一起搅响，正文保树梢闹场。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-620-01-n84",
+      "lemma": "Look, there are yours off, high on high! And\ncooshes, sweet good luck they're cawing you, Coole!",
+      "kind": "allusion",
+      "text": "cooshes 既近鸽咕，也近 Scots cooshie；cawing 听鸦嘎又近 calling。Coole 呼人也近叶芝诗题中的库尔，诗末问鸟飞走的以后。这里只存飞与叫的比读，物种未定。",
+      "source_ids": [
+        "dsl-cooshie-doo-622",
+        "yeats-wild-swans-coole-622",
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-620-01-n85",
+      "lemma": "they're as white as the riven snae. For us.",
+      "kind": "wordplay",
+      "text": "riven snae 歪写 driven snow，也可听被撕开与 river 水声。两人的 For us 另落一拍。译风雪中留扯裂，「给咱俩」沿前人称。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-620-01-n86",
+      "lemma": "Next peaters poll you\nwill be elicted",
+      "kind": "wordplay",
+      "text": "peaters poll 并听彼得、泥炭和票选，2010 栏在 peaters 后添所有格撇号。elicted 让 elected、elicited 与古罗马 lictor 近声。正文取「彼炭票选」「选召」，不锁定哪一场投票。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-620-01-n87",
+      "lemma": "or I'm not your elicitous bribe.",
+      "kind": "wordplay",
+      "text": "bribe 离 bride 只差一音，elicitous 也连前句票选、招引。译「勾选的新贿娘」，兼婚姻与贿选。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-620-01-n88",
+      "lemma": "The Kinsella\nwoman's man will never reduce me.",
+      "kind": "allusion",
+      "text": "前文 618.04–06 写莉莉·金塞拉和斯尼克斯婚事，人物此处只以「那女人的汉子」称呼。reduce 先留贬压之义，未证同一男子或新的关系。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-620-01-n89",
+      "lemma": "A MacGarath O'Cullagh\nO'Muirk MacFewney sookadoodling and sweepacheeping round",
+      "kind": "sound",
+      "text": "合写四撮姓氏近声，后接吸、扫与拟禽声，听得见逢迎杂役。Gordon 试和麦格拉思对读，正文保合名和环绕，未把四姓拆成四人。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-620-01-n90",
+      "lemma": "the lodge of Fjorn na Galla of the Trumpets!",
+      "kind": "allusion",
+      "text": "lodge 先译小屋，Trumpets 则化入名号。Rose 将 Fjorn na Galla 同 Curtis 的爱尔兰史材料对读，Mink 地名索引也记此处。正文保菲奥恩纳加拉暗称，未定真实对应者。",
+      "source_ids": [
+        "rose-fjorn-622",
+        "sandulescu-mink-618",
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-620-01-n91",
+      "lemma": "potting the\npo to shambe on the dresser or tamming Uncle Tim's Caubeen",
+      "kind": "wordplay",
+      "text": "po to shambe 擦近法语 pot de chambre，又挂 shame。tamming 像压戴 tam 帽，Caubeen 对照爱尔兰语 cáibín。译并留摆壶丢丑与压帽。",
+      "source_ids": [
+        "teanglann-caibin-622",
+        "joyce-fp",
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-620-01-n92",
+      "lemma": "on to the brows of a Viker Eagle.",
+      "kind": "wordplay",
+      "text": "Viker 可听 Viking 又近 Viceroy，Eagle 有鹰与徽号的可能。正文保拟名维凯与鹰眉，未落实为某座建筑或雕像。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iv-620-01-n93",
+      "lemma": "huddy\nfoddy! You'll crush me antilopes I saved so long for. They're\nPenisole's.",
+      "kind": "wordplay",
+      "text": "huddy foddy 以近声骂或昵称。antilopes 接鞋，也带羚羊的轻捷，没写材质；Penisole 像售鞋家名，sole 露鞋底声，兼可回听 003.06 的 penisolate。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-620-01-n94",
+      "lemma": "the two goodiest shoeshoes. It is hardly a Knut's\nmile or seven, possumbotts.",
+      "kind": "wordplay",
+      "text": "shoeshoes 反复可闻 Goody Two-Shoes。Knut 可对读克努特王名，也像硬果或节数的 knot，仍是一英里或七英里，不能换作确定路程。possumbotts 先保负鼠及小屁股的爱称语气。",
+      "source_ids": [
+        "smb-cnut-coin-622",
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-620-01-n95",
+      "lemma": "for the health of a\nmorning. With Buahbuah. A gentle motion all around.",
+      "kind": "structure",
+      "text": "把好身体与清早攒成一句，布阿布阿独拍。语气像有同伴，也可仅当拟声。正文暂作同走，对象待核。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iv-620-01-n96",
+      "lemma": "As\nleisure paces. And the helpyourselftoastrool cure's easy.",
+      "kind": "wordplay",
+      "text": "paced leisure 让人一步步放慢，help yourself 像请自便，astrool 听 a stroll 又近 stool。译「散个溜凳步」留走和坐的拉扯，未定另有星名。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iv-625-01": [
