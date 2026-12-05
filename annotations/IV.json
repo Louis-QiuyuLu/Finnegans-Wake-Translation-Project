@@ -9458,6 +9458,211 @@
         "sandulescu-total-lexicon-608"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-620-01-n27",
+      "lemma": "One chap googling the holyboy's thingabib and this lad wetting\nhis widdle.",
+      "kind": "wordplay",
+      "text": "googling 先听瞪眼、伸眼。thingabib 是叫不出名的小物，也带 bib 的围嘴声。widdle 可听尿与孩子叫法。正文保两个孩子的动作和待定物件。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-620-01-n28",
+      "lemma": "pleased as Punch, recitating war exploits",
+      "kind": "allusion",
+      "text": "pleased as Punch 是乐得意的惯用比较，Punch 又是〈潘趣与朱迪〉木偶。recitating 有 recite 及朗声复述的套叠。译回家常口气下的夸耀。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "judd-punch-and-judy"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-620-01-n29",
+      "lemma": "and pearse orations to them jackeen gapers.",
+      "kind": "allusion",
+      "text": "Pearse 可闻帕特里克·皮尔斯，又近 pierce；jackeen 是对都柏林人的戏称或贬称，gapers 张口听。爱尔兰国家图书馆藏皮尔斯在罗萨墓前的演说记录，供比读，小说此处无引语可指实。",
+      "source_ids": [
+        "nli-pearse-rossa-620",
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-620-01-n30",
+      "lemma": "But that night after,\nall you were wanton! Bidding me do this and that and the other.",
+      "kind": "structure",
+      "text": "从孩子听英雄演说转到那晚两人独处。wanton 写恣意，后面三个指词反复指使，具体动作仍空着。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "jjda-iv5-draft4-620"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-620-01-n31",
+      "lemma": "blowing off to me, hugly Judsys, what wouldn't you give\nto have a girl!",
+      "kind": "wordplay",
+      "text": "hugly 合 huge、ugly，又会让人听到 hug；Judsys 近 Judas 或 Judy，和前面 Punch 有应声。保问句内的愿求与归档感叹号，身份待查。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "jjda-iv5-draft4-620",
+        "judd-punch-and-judy"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iv-620-01-n32",
+      "lemma": "Your wish was mewill.",
+      "kind": "syntax",
+      "text": "把你的 wish 和我的 will 说成一愿，mewill 压紧口气。早稿中此句另添，在求女句后，正文不加因果说明。",
+      "source_ids": [
+        "jjda-iv5-compare-619",
+        "jjda-iv5-draft4-620",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-620-01-n33",
+      "lemma": "And, lo, out of a sky! The\nway I too.",
+      "kind": "structure",
+      "text": "保一声惊看与下句 “我也” 的悬回。Gordon 拟从 too 听 two i’s，连女儿 Issy 的写名，不补到底是谁自天而来。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-620-01-n34",
+      "lemma": "But her, you wait. Eager to choose is left to her shade.",
+      "kind": "syntax",
+      "text": "从第一人称回到她，开头倒装催等。Eager 的形容词位置故意不稳，shade 可解影子或身影。正文保挑选归于她影儿。",
+      "source_ids": [
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608",
+        "gordon-iv-opening-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-620-01-n35",
+      "lemma": "If she had only more matcher's wit.",
+      "kind": "wordplay",
+      "text": "matcher 可指作配的人，也有火柴 match 声。Gordon 并拟听 mother wit 的天然机智。正文「识配的心眼」先留配对。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-620-01-n36",
+      "lemma": "Findlings makes runaways,\nrunaways a stray.",
+      "kind": "structure",
+      "text": "findlings 近 foundlings，拾得的孩子。尾句原不复说动词。中文保出走人重出及走散结果，也留 find 与丢失相抵。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-620-01-n37",
+      "lemma": "She's as merry as the gricks still.",
+      "kind": "allusion",
+      "text": "gricks 夹 Greeks 与 grigs／crickets 的声形。Folger 莎剧第一幕第二场可核 merry Greek；正文用「希蟋人」尽量同留人称和蟋蟀。",
+      "source_ids": [
+        "folger-troilus-merry-greek-620",
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-620-01-n38",
+      "lemma": "'Twould be\nsore should ledden sorrow. I'll wait. And I'll wait. And then if\nall goes.",
+      "kind": "wordplay",
+      "text": "ledden 在归档存异形，2010 栏作 leaden，可听铅沉。sore 与 sorrow 呼应。两次等， 再出半截 if。all goes 可万物尽去，也可一切进行，正文暂取尽去。",
+      "source_ids": [
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608",
+        "gordon-iv-opening-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-620-01-n39",
+      "lemma": "What will be is. Is is. But let them.",
+      "kind": "wordplay",
+      "text": "will be 和 is 让将来与当前并立。Is is 重声又近 Issy、Isis。译「伊是，是」传声，接一句任其去。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-620-01-n40",
+      "lemma": "Slops hospodch and\nthe slusky slut too.",
+      "kind": "sound",
+      "text": "Slops、slusky、slut 谐响，兼脏水和邋遢人，hospodch 暂留名字般音形。Gordon 以男佣与凯特对照，正文不替两称定名。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-620-01-n41",
+      "lemma": "He's for thee what she's for me. Dogging you\nround cove and haven and teaching me the perts of speech.",
+      "kind": "syntax",
+      "text": "他与你、她与我并排。dogging 有狗跟人般尾随，perts 近 parts 又带俏皮，接语法诸部。译暂按两路分说，性别指代照底本，身份未定。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-620-01-n42",
+      "lemma": "If you\nspun your yarns to him on the swishbarque waves I was spelling\nmy yearns to her over cottage cake.",
+      "kind": "wordplay",
+      "text": "yarns 是纱与海上故事，yearns 变成渴想。归档 spelling，2010 栏 spilling，译「一字字拼」保教话和咒念，另以纺留线。海上帆船和家常饼对举，你说给他，我说给她。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-620-01-n43",
+      "lemma": "We'll not disturb their sleeping\nduties.",
+      "kind": "structure",
+      "text": "睡与当值同在，谁在睡仍由 their 悬着。duties 翻页后才落下，仍是同一自然段。译「值睡班」接住悖谐。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iv-625-01": [
