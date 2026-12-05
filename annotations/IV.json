@@ -7800,9 +7800,11 @@
       "lemma": "Stores Humphreys",
       "kind": "allusion",
       "certainty": "proposal",
-      "text": "原文以Mrs、Mr及Stores Humphreys作对话称谓。正文保汉弗莱斯夫妇；仓栈、货物及人名可叠读，不把它当现实敬称定说。",
+      "text": "Stores 保店号，也在夫妻称名上印一层生意腔。Gordon 将 domestic service questioned 连当时佣事议题，另说 expect trouble 可双听怀孕，情节未定。正文保问与答，以及庞达普斯这一不稳暗称。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "gordon-iv-opening-593",
+        "jjda-iv4-compare-615"
       ]
     },
     {
@@ -7810,9 +7812,11 @@
       "lemma": "Levia",
       "kind": "allusion",
       "certainty": "uncertain",
-      "text": "本段实际写Levia，旧词目Leviathan不在原文。也许可联到大兽名号，但尚无外证；正文保利维亚，不添海怪丈夫身份。",
+      "text": "Levia 接谐 Livia，又可听向 Leviathan 滑。这里确写 Levia。Gordon 比脸白义回照 185.10–13，正文稍调「莱维亚」，保拟音，未定大兽附会。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "gordon-iv-opening-593",
+        "jjda-iv4-compare-615"
       ]
     },
     {
@@ -8071,6 +8075,223 @@
         "gordon-iv-opening-593",
         "jjda-iv4-compare-615",
         "dib-laurence-otoole-616"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-616-01-n26",
+      "lemma": "Moral. Mrs\nStores Humphreys:",
+      "kind": "structure",
+      "text": "训诫标签突入信中。归档 Moral 紧跟上句祝祷，JJDA 2010 栏另段。中文保同段换声，分别标两人说话。",
+      "source_ids": [
+        "jjda-iv4-compare-615",
+        "sandulescu-total-lexicon-608",
+        "gordon-iv-opening-593"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-616-01-n27",
+      "lemma": "Just as\nthere is a good in even, Levia, my cheek is a compleet bleenk.",
+      "kind": "wordplay",
+      "text": "跨页的 just as 不增断句。even 带偶数，与下一串数相牵；compleet bleenk 可听脸色白与页面空白。旧「恶中见善」先定 even 为 evil，证据不足。",
+      "source_ids": [
+        "jjda-iv4-compare-615",
+        "gordon-iv-opening-593",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-616-01-n28",
+      "lemma": "Plumb. Meaning: one two four. Finckers. Up the hind hose of\nhizzars.",
+      "kind": "sound",
+      "text": "四次短句打断答话。一、二、四照录，不补三。Finckers 近 fingers，hizzars 近骠骑兵，hose 保腿上衣物；plumb 先留垂直的突兀。",
+      "source_ids": [
+        "jjda-iv4-compare-615",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-616-01-n29",
+      "lemma": "a hundred and eleven ploose\none thousand and one other blessings",
+      "kind": "wordplay",
+      "text": "保一百一十一与一千零一，ploose 错溜如 plus。Gordon 指相加为 1112，未定是否另暗合 1132。其他的祝福与再次道安不在正文合计。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv4-compare-615",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-616-01-n30",
+      "lemma": "concloose thoose\nepoostles to your great kindest, well, for all at trouble to took.",
+      "kind": "wordplay",
+      "text": "conclude、close 同挤结尾；epoostles 合邮递、使徒、书信。Gordon 联想《哥林多前书》13.13，从最大仁爱听 kindest；此处仍属可能回声。正文保劳心收信及假道别。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv4-compare-615",
+        "usccb-corinthians-13-617"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-616-01-n31",
+      "lemma": "at home in old Fintona, thank Danis, for ourselfsake,\nthat direst of housebonds, whool wheel be true unto lovesend\nso long as we has a pockle full of brass.",
+      "kind": "wordplay",
+      "text": "Fintona 仍拟地名，不据 Gordon 所引 Mink 便确定场所在都柏林。housebonds 合丈夫与家约，whool wheel 兼谁会与全轮，brass 是铜也可指钱。译保有钱才守约的限度，而 Danis 所指仍悬。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv4-compare-615",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-616-01-n32",
+      "lemma": "Impossible to remember\npersons in improbable to forget position places.",
+      "kind": "structure",
+      "text": "记人不能与忘地难成对，persons／position places 错绕。译保这两层逻辑，不写地点永恒不灭。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv4-compare-615",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-616-01-n33",
+      "lemma": "pellow his head off to conjure up a, well, particularly mean stinker\nlike funn make called Foon MacCrawl brothers, mystery man of\nthe pork martyrs?",
+      "kind": "allusion",
+      "text": "从枕头和令人掉头的发力转向召来臭人，Foon 同听 Finn 与 fool。Gordon 在 pork martyrs 听凤凰公园和「一号」泰南，传记核其相关身份有争议；正文只存猪园与谜人，未定此处名指谁。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv4-compare-615",
+        "dib-tynan-617"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-616-01-n34",
+      "lemma": "Tomothy and Lorcan, the\nbucket Toolers, both are Timsons now they've changed their\ncharacticuls during their blackout.",
+      "kind": "allusion",
+      "text": "汤莫西与洛尔坎可和《尤利西斯》〈喀耳刻〉中同场的 Timothy Harrington、Lorcan Sherlock 相参。bucket 另可照《荒凉山庄》巴克特探长。停灯时改 characticuls 兼改角色、换字，随后同成蒂姆儿。正文保桶、图勒与人名异写。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv4-compare-615",
+        "ulysses-gutenberg-4300",
+        "dickens-bleak-house-bucket-617"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-616-01-n35",
+      "lemma": "Conan Boyles will pudge the\ndaylives out through him, if they are correctly informed.",
+      "kind": "wordplay",
+      "text": "Conan Boyles 近 Conan Doyle 却另有 Boyles 词形。pudge／daylives 将打掉白日光的套语再写成掉性命。if 保消息条件，译留揍穿的讥夸。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv4-compare-615",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-616-01-n36",
+      "lemma": "Music, me\nouldstrow, please! We'll have a brand rehearsal. Fing!",
+      "kind": "sound",
+      "text": "像喊乐师 maestro，又像 old，brand 有新、牌号及 band 乐队近响。译「老指挥」「崭牌新排练」，Fing 单独一声留芬与响。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv4-compare-615",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-616-01-n37",
+      "lemma": "Fing him aging! Good licks! Well, this ought to weke\nhim to make up.",
+      "kind": "wordplay",
+      "text": "aging 近 again，也可听变老；licks 既音乐短句、舔，也有成功打击。weke 在 2010 栏作 wake，make up 可重整或化妆。译保重复芬叫、醒跳与妆扮。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv4-compare-615",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-616-01-n38",
+      "lemma": "all his fury gutmurdherers to redress\nhim. Gilly in the gap.",
+      "kind": "wordplay",
+      "text": "fury 既怒也近 fairy，gutmurdherers 音内叠凶与教母，Gordon 对读灰姑娘更衣。redress 兼重着衣与雪冤。Gilly 位置仍在缺口，不为他添生平。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv4-compare-615",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-616-01-n39",
+      "lemma": "uttering foon!\nHas now stuffed last podding. His fooneral will sneak pleace by\ncreeps o'clock toosday.",
+      "kind": "sound",
+      "text": "foon 又塞进葬礼错形，podding 接布丁。sneak place 把 take place 推成偷行；creeps o’clock 假装时点，toosday 可以听 Tuesday。正文保两次丰声与偷爬星期二。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv4-compare-615",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-616-01-n40",
+      "lemma": "Pens picture at Manchem House Horsegardens shown in Morning\npost as from Boston transcripped.",
+      "kind": "allusion",
+      "text": "文字描画见 Morning Post，Boston transcripped 既像抄报也近报名。两馆藏核报名，未找到这则跑马园新闻。归档 Manchem，与 2010 栏 Manshem 异，正文保拟名。",
+      "source_ids": [
+        "jjda-iv4-compare-615",
+        "sandulescu-total-lexicon-608",
+        "loc-morning-post-617",
+        "harvard-boston-transcript-617"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-616-01-n41",
+      "lemma": "Femelles will be preadaminant\nas from twentyeight to twelve. To hear that lovelade\nparson",
+      "kind": "wordplay",
+      "text": "preadaminant 让占上风与先亚当叠听。二十八到十二可像时点、数额等，原句未定。lovelade 可听姑娘，下一呼称仍牧师。译保数序和双重称谓。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv4-compare-615",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-616-01-n42",
+      "lemma": "Don't\nforget! The grand fooneral will now shortly occur. Remember.\nThe remains must be removed before eaght hours shorp.",
+      "kind": "structure",
+      "text": "保提醒、预告、再提醒、移灵的四拍。eaght、shorp 歪写，八时准点又有 before，正文留准点前。2010 栏添 kind of，归档无。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv4-compare-615",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-616-01-n43",
+      "lemma": "With\nearnestly conceived hopes. So help us to witness to this day to\nhand in sleep. From of Mayasdaysed most duteoused.",
+      "kind": "wordplay",
+      "text": "诚盼里有 conceive 胎义，尾句像作证、祷词与交件。Mayasdaysed 近五月、Maya、日、眩梦，Gordon 转引 Misra 的另一说。译保睡眠、署款礼语，未把 Mayasdaysed 定成五月某天。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv4-compare-615",
+        "sandulescu-total-lexicon-608"
       ],
       "certainty": "proposal"
     }
