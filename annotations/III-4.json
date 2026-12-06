@@ -3550,6 +3550,248 @@
         "joyce-fp"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n25",
+      "lemma": "How olave, that firile, was aplantad in her liveside.",
+      "kind": "wordplay",
+      "text": "olave 可牵橄榄、奥拉夫和爱尔兰学人称号 ollav。firile 并闻 fir 与 virile；liveside 牵身侧、生命与河岸近音。译保草木、人名和种在她一侧，不加橄榄枝渡岸。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n26",
+      "lemma": "How tannoboom held tonobloom. How rood in norlandes.",
+      "kind": "wordplay",
+      "text": "tannoboom 近德语 Tannenbaum，tonobloom 另放花声。两次 How 随树移到北土，rood 可指十架，又近 root。Gordon 对读耶西树与北方神树，作为两路联想放注。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n27",
+      "lemma": "The black and blue marks athwart the weald, which now barely is so stripped",
+      "kind": "syntax",
+      "text": "青紫横贯林莽，barely 与 stripped 把地面剥裸的画面叠到皮肤。原文未说是往昔残迹，译保眼前状态。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n28",
+      "lemma": "the presence of sylvious beltings.",
+      "kind": "wordplay",
+      "text": "sylvious 牵森林；beltings 兼林带、束带、抽打。Gordon 对读《青年艺术家的画像》第一章 belt 作打。2010 栏改 prepresence，照底本译。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n29",
+      "lemma": "Therewithal shady rides lend themselves out to rustic cavalries.",
+      "kind": "wordplay",
+      "text": "rides 是骑径，也带骑行动作；cavalries 近骑队并牵 Calvary，接前文十架。中文保林径和乡骑。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n30",
+      "lemma": "In yonder valley, too, stays mountain sprite.",
+      "kind": "syntax",
+      "text": "山精住在谷里，山谷两层保在同句。它也可随前文后身视角读成凹处的精怪，未指名。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n31",
+      "lemma": "Any pretty dears are to be caught inside but it is a bad pities of the plain.",
+      "kind": "allusion",
+      "text": "dears 兼可爱人和鹿，plain 既平野又和漂亮对举。Gordon 旁联 Cities of the Plain；《创世记》19.29 可对看平原城。译留「亲鹿」和「平野城」，不进一步坐实人物。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "usccb-genesis19-561",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n32",
+      "lemma": "A scarlet pimparnell now mules the mound",
+      "kind": "wordplay",
+      "text": "pimparnell 有 pimple、pimpernel、Parnell 声。Kew 可核 scarlet pimpernel 的植物名，不能替此处定物种。Gordon 又联园中纪念点和身上红疱，译保红疱与姓声。",
+      "source_ids": [
+        "kew-pimpernel-564",
+        "oireachtas-pigott-564",
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n33",
+      "lemma": "where anciently first murders were wanted to take root. By feud fionghalian.",
+      "kind": "allusion",
+      "text": "wanted 可听 wonted（惯常），first murders 亦可响起最初的兄弟杀害。凤凰公园 1882 年旧案确有其事，涉帕涅尔的来信后来证实为皮戈特伪造。fionghalian 可牵芬戈尔或芬恩旧仇，句中未给案情定因。",
+      "source_ids": [
+        "oireachtas-pigott-564",
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n34",
+      "lemma": "Talkingtree and sinningstone stay on either hand.",
+      "kind": "structure",
+      "text": "接 I.8 末两岸说话人、榆与石。Gordon 又联《约翰福音》8.7 无罪者先投石。此处拟名有罪与石，仍保一左一右而不点真名。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "usccb-john-8-546",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n35",
+      "lemma": "Hystorical leavesdroppings may also be garnered up",
+      "kind": "wordplay",
+      "text": "leavesdroppings 合落叶和 eavesdropping（偷听），garnered 仍是收采；hystorical 近 historical，又带异拼。译用史叶漏话同时保收叶和听话。",
+      "source_ids": [
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n36",
+      "lemma": "sir Shamus Swiftpatrick, Archfieldchaplain of Saint Lucan's.",
+      "kind": "allusion",
+      "text": "Swiftpatrick 牵斯威夫特及圣帕特里克；都柏林教堂记录证实斯威夫特任该堂座堂主任牧师。原文另写 Saint Lucan’s 与拟职衔，译「圣卢肯」并保田野声，不能据传记改成正名。",
+      "source_ids": [
+        "stpatricks-swift-564",
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n37",
+      "lemma": "all these interesting advenements with one snaked's eyes!",
+      "kind": "wordplay",
+      "text": "advenements 有 advent、adventure 与 événement 近声，译「来事件」。底本 snaked’s 叠蛇与裸；2010 栏换 anaked’s。one 指观看者，不能读作只用一只眼睛。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n38",
+      "lemma": "Is all? Yet not! Hear one's.",
+      "kind": "sound",
+      "text": "三拍问、截、再招听。Is all 可听伊索尔德，Gordon 联系 Chapelizod。末句保少说一项的催听。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n39",
+      "lemma": "At the bodom fundus of this royal park, which, with tvigate shyasian gardeenen, is open to the public till night at late",
+      "kind": "wordplay",
+      "text": "bodom 与 bottom 相近，fundus 又是底；两底叠写。tvigate 可见 two 与 gate，shyasian 有遮荫音；夜深句倒弄 late at night。公众开放保留为小说中的时刻。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "phoenix-chesterfield-553",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n40",
+      "lemma": "so well the sissastrides so will the pederestians",
+      "kind": "wordplay",
+      "text": "跨页排比，跨骑姊妹与步行客同来。后者混 pedestrian 和 pederast，带年龄及性暗示；译暂用「步童客」留错位，不替来客定性。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n41",
+      "lemma": "do not fail to point to yourself a depression called Holl Hollow.",
+      "kind": "culture",
+      "text": "depression 是地势凹处，也接阴郁。爱尔兰建筑档案可核凤凰公园 The Hollow 有露天乐亭，McHugh 图旁列 Half Mile Hollow；小说名另作 Holl Hollow，仍保叠音。",
+      "source_ids": [
+        "niah-hollow-565",
+        "mchugh-sigla-552",
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n42",
+      "lemma": "quite guttergloomering in our duol and gives wankyrious thoughts to the head",
+      "kind": "wordplay",
+      "text": "gutter 是沟，gloom 是暗，duol 牵双人和幽谷；wankyrious 有 wank 与 curious 的俗诨，Gordon 还听女武神声。正文只留阴沟与俗语，不把其意扩成既成动作。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n43",
+      "lemma": "the banders of the pentapolitan poleetsfurcers bassoons into it",
+      "kind": "wordplay",
+      "text": "五城巡捕乐手把 bassoons 当动词，吹进谷中。巴松是低音木管；官方档案能核乐亭，不能证这句乐队排班或曲目。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "niah-hollow-565",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n44",
+      "lemma": "on windy woodensdays their wellbooming wolvertones. Ulvos! Ulvos!",
+      "kind": "sound",
+      "text": "woodensdays 混周三、木与沃登；中文借「木周三」同留木与周三，不能当实际演出日来读。wolvertones 接狼声，挪威语 ulv 的狼义可查。双呼不是两句写实兽鸣，Gordon 还录女先知联想。",
+      "source_ids": [
+        "naob-ulv-565",
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iii4-568-01": [
