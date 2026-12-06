@@ -12463,6 +12463,175 @@
         "sandulescu-total-lexicon-608"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-625-01-n77",
+      "lemma": "One time you'd\nstand fornenst me, fairly laughing,",
+      "kind": "syntax",
+      "text": "One time 与下文 one time 构成两幕。苏格兰语词典把 fornenst 收于 fornent，方位可指当面或对过。动作先站、再笑。",
+      "source_ids": [
+        "dsl-fornenst-626",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-625-01-n78",
+      "lemma": "in your bark and tan billows of\nbranches for to fan me coolly.",
+      "kind": "wordplay",
+      "text": "bark 先树皮，tan 是棕褐，billows 把枝写作浪。Gordon 另听 black and tan，借后面黑影反照。原句目的是扇凉，没写挥手。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-625-01-n79",
+      "lemma": "I'd lie as quiet as a moss.",
+      "kind": "structure",
+      "text": "lie 与站立相对，quiet 让扇凉一幕收静。a moss 把苔写作可数一团，译「一簇苔」。",
+      "source_ids": [
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-625-01-n80",
+      "lemma": "one time you'd rush upon me, darkly roaring, like a great black\nshadow",
+      "kind": "structure",
+      "text": "第二幕以相同时间词开头，动作换扑冲与暗吼，并明用 like。Gordon 对读海响与树影。译保黑的复拍，不从比喻推实在来者。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-625-01-n81",
+      "lemma": "with a sheeny stare to perce me rawly.",
+      "kind": "wordplay",
+      "text": "sheeny 眼光发亮，Gordon 另提贬称歧读。perce 可同时近 pierce、perceive，rawly 带无遮与粗砺。译「一刺」「瞧个透生」，留看穿与刺穿。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-625-01-n82",
+      "lemma": "I'd frozen\nup and pray for thawe. Three times in all.",
+      "kind": "sound",
+      "text": "冻住才求化开，thawe 近 thaw，尾音拖住祈求。只明写两幕，随后说共三回；正文保计数，第三回细节悬着。",
+      "source_ids": [
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-625-01-n83",
+      "lemma": "I was the pet of everyone\nthen. A princeable girl.",
+      "kind": "wordplay",
+      "text": "pet 是受宠。princeable 像 principal girl 又可听 prince；Gordon 把它放进英语滑稽戏角色与王子童话之间。译留可以遇王子的姑娘。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-625-01-n84",
+      "lemma": "the pantymammy's Vulking\nCorsergoth. The invision of Indelond.",
+      "kind": "wordplay",
+      "text": "pantymammy 近 pantomime，又有裤与妈妈。Vulking 带 Viking、king；Corsergoth 同闻 Corsican、corsair、Goth。invision 叠 invasion 和 vision，Indelond 兼英格兰与爱尔兰。Gordon 的拿破仑联想属戏本对读，正文保多声。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-625-01-n85",
+      "lemma": "And, by Thorror, you\nlooked it! My lips went livid for from the joy of fear. Like almost\nnow.",
+      "kind": "sound",
+      "text": "Thorror 近 Thor、horror。livid 可形容青灰或铅色；joy of fear 让怕和喜相生。almost 放在末端，今昔只说相似。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-625-01-n86",
+      "lemma": "How? How you said how you'd give me the keys of me\nheart.",
+      "kind": "allusion",
+      "text": "三次 how 从问起，绕回曾说的话。小说钥匙属我心，递钥匙的是你。Gordon 引歌谣读法；《西部歌谣》Blue Muslin 的南德文郡异文有心钥与不离，供平行对读，未定为 Joyce 所用歌本。",
+      "source_ids": [
+        "songs-west-blue-muslin-626",
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-625-01-n87",
+      "lemma": "And we'd be married till delth to uspart. And though dev\ndo espart.",
+      "kind": "allusion",
+      "text": "《公祷书》婚誓以死亡使两人分开。小说先将誓词念歪，再由 And though 让步。dev 可听 devil，也可能应 Éamon de Valera 的简称；后一层出自 Gordon 对读，正文保「魔儿」。",
+      "source_ids": [
+        "bcp-1662-matrimony",
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-625-01-n88",
+      "lemma": "O mine! Only, no, now it's me who's got to give.",
+      "kind": "syntax",
+      "text": "O mine 是未补全的亲称，Only, no 当场反拨。过去是你给，如今该我给，give 的宾语在本句悬着。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-625-01-n89",
+      "lemma": "As\nduv herself div. Inn this linn.",
+      "kind": "wordplay",
+      "text": "duv 可闻鸽，div 可闻 dive，也可连听 give、divide。herself 自指回到鸽；linn 在 Ó Dónaill 词典有水潭义。正文取潜水和水潭，并复写 Inn 起声。",
+      "source_ids": [
+        "teanglann-linn-626",
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-625-01-n90",
+      "lemma": "And can it be it's nnow fforvell?",
+      "kind": "sound",
+      "text": "fforvell 近 farewell 与丹麦语 farvel，两头重辅音与 nnow 的磕绊并读。译「这这会儿告告别」，保疑问和连磕两拍。",
+      "source_ids": [
+        "ddo-farvel-626",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iv-628-15": [
