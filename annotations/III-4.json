@@ -7679,8 +7679,9 @@
       "id": "fw-iii4-576-01-n02",
       "lemma": "diamond wedding tour",
       "kind": "culture",
-      "text": "原文以钻石婚巡礼写两人归来。此处不独自证明两人已婚六十年，也不能将戏拟称谓当成年表。",
+      "text": "钻石婚常指结婚六十周年。Gordon 将归程与下文拨回钟针并读。正文译「钻石婚游」，婚龄仍属场中戏称，不据此排年表。",
       "source_ids": [
+        "gordon-iii4-555-opening",
         "joyce-fp"
       ],
       "certainty": "proposal"
@@ -7689,8 +7690,9 @@
       "id": "fw-iii4-576-01-n03",
       "lemma": "electrickery",
       "kind": "wordplay",
-      "text": "electrickery（电戏法／电幻术）：融合 electricity（电、电力）与 trickery（戏法、欺诈），戏拟现代旅店标榜的水电供暖与奢靡电气设施。",
+      "text": "electrickery 合 electric 与 trickery。和冷热水、侍应、休息厅、散步廊连读，像旅店广告；电灯新奇，也像舞台机关。",
       "source_ids": [
+        "gordon-iii4-555-opening",
         "joyce-fp"
       ],
       "certainty": "proposal"
@@ -8315,6 +8317,144 @@
       "lemma": "haporth of dripping. She's even brennt her hair.",
       "kind": "wordplay",
       "text": "haporth 是 halfpennyworth 的缩声，dripping 指肉烤出可食的滴油，半便士只够一点。Gordon 并列烫发、烧焦等读法；「烫焦」保热与焦，卷发和焦色仍有余地。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-576-01-n55",
+      "lemma": "Angell sitter or Amen Corner, Norwood's Southwalk or Euston Waste?",
+      "kind": "culture",
+      "text": "Mink 列 Angel、Amen Close、Norwood、Southwark、Euston，并指出后四个方向音。Gordon 另读 Amen Corner 为惯常应声称是者所在。译用北、南、东、西牵线，地址仍是错声。",
+      "source_ids": [
+        "mink-routes-579",
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-576-01-n56",
+      "lemma": "The solvent man in his upper gambeson withnot a breth against him and the wee wiping womanahoussy.",
+      "kind": "wordplay",
+      "text": "solvent 先说有偿债能力，gambeson 为夹棉上衣。Gordon 将 breth 作 breath，指无人出声非议。womanahoussy 叠一家主妇与轻薄称呼，wiping 接前文擦干太太，原句没有泪。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-576-01-n57",
+      "lemma": "giant's inchly elfkin's ell",
+      "kind": "wordplay",
+      "text": "巨人的寸和小精怪的肘尺相对，Gordon 又听给一寸却要一肘的成语。他报告另见 inch by，章稿保留底本 inchly，中文不把两边换算成固定倍数。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-576-01-n58",
+      "lemma": "vesting their characters vixendevolment, andens aller, athors err, our first day man and your dresser and mine",
+      "kind": "syntax",
+      "text": "vesting 同着装、赋予相邻，characters 可指性情或角色，dresser 接换装。中间两短语辨义未定。正文留错声和断续节拍，免坐实哪位作者出了错。",
+      "source_ids": [
+        "joyce-fp"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii4-576-01-n59",
+      "lemma": "Luxuumburgher evec cettehis Alzette",
+      "kind": "culture",
+      "text": "卢森堡市旅游资料可核阿尔泽特河，Mink 也据词形连读卢森堡与河名。evec 近法语 avec，cette 融进英语 his，译「他这位」，河兼着人称。",
+      "source_ids": [
+        "alzette-valley-579",
+        "mink-routes-579",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-576-01-n60",
+      "lemma": "konyglik shire with his queensh countess",
+      "kind": "wordplay",
+      "text": "Gordon 从德语 königlich 听出王家一侧，与 queensh 相对。Mink 给出今奥法利、莱伊什两地候选。shire 是郡，countess 是伯爵夫人。译留郡与人的错配。",
+      "source_ids": [
+        "mink-routes-579",
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-576-01-n61",
+      "lemma": "Stepney's shipchild with the waif of his bosun, Dunmow's flitcher with duck-on-the-rock",
+      "kind": "culture",
+      "text": "Mink 对出斯特普尼与邓莫。邓莫活动主办方说明，夫妇能证明一年零一天内从未恨不得解除婚姻，方能领一大片熏腌猪肉。Gordon 并读投石童戏和婚事触礁，译留「石上鸭」。",
+      "source_ids": [
+        "dunmow-flitch-579",
+        "mink-routes-579",
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-576-01-n62",
+      "lemma": "down the scales, the way they went up",
+      "kind": "wordplay",
+      "text": "scales 可听秤，Gordon 又借意大利语 scala 联想到梯级。译「秤梯」让上下对应，一头落另一头起。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-576-01-n63",
+      "lemma": "under talls and threading tormentors, shunning the startraps and slipping in sliders",
+      "kind": "culture",
+      "text": "Brett Page 说明 tormentors 是台口第一组活动侧景。星形活门由弹簧叶片闭合，演员可自台下穿出。sliders 仍译滑板，Gordon 另提调灯装置；talls 未坐实为立柱。",
+      "source_ids": [
+        "page-vaudeville-579",
+        "theatrecrafts-star-trap-579",
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-576-01-n64",
+      "lemma": "risking a runway, ruing reveals",
+      "kind": "sound",
+      "text": "四个 r 起头连拍。runway 取走道，reveals 可指揭开机关，ruing 明写后悔。译留冒险和悔意，旧稿「坍塌」于此无据。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-576-01-n65",
+      "lemma": "from Elder Arbor to La Puirée",
+      "kind": "wordplay",
+      "text": "Gordon 读作年长折回孩童，并称 JJDA 记 Elder Arbor 连 El Dorado。本轮只核 Gordon 转述。正文一端留树亭意象，一端保留拟地名。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-576-01-n66",
+      "lemma": "eskipping the clockback, crystal in carbon, sweetheartedly",
+      "kind": "structure",
+      "text": "钟针倒走，回接钻石婚。钻石是碳晶体，原句仍把晶体置于碳中。译不替它补一段生成经过，末尾留恋人语气。",
       "source_ids": [
         "gordon-iii4-555-opening",
         "joyce-fp"
