@@ -10821,6 +10821,203 @@
         "joyce-fp"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-586-01-n20",
+      "lemma": "All in fact is soon as all of old right as anywas ever in very old place.",
+      "kind": "syntax",
+      "text": "soon 让眼前很快回到照旧。old right 兼古规与旧权，可接下句禁火与巡界。Gordon 联想诺曼王权，正文仍不加朝代。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-586-01-n21",
+      "lemma": "hwen scalded of that couverfowl, to beat the bounds",
+      "kind": "wordplay",
+      "text": "couverfowl 叠法语 couvre-feu（宵禁，字面盖火）与 fowl（鸟）。beat the bounds 是巡查或标记教区界线的旧俗，英格兰档案有持杆敲界的照片。朗读仍听得到烫与鸟。",
+      "source_ids": [
+        "historic-england-bounds-586",
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-586-01-n22",
+      "lemma": "sammel up all wood's haypence and riviers argent",
+      "kind": "culture",
+      "text": "sammel 近德语 sammeln（收集）。haypence 写出半便士，也留下草与木。牛顿呈财政部报告记伍德获铸爱尔兰铜币许可。argent 兼银、钱和银色；Gordon 另识爱尔兰银河，地名尚未定指。",
+      "source_ids": [
+        "newton-wood-copper-586",
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-586-01-n23",
+      "lemma": "half back from three gangs multaplussed on a twentylot add allto a fiver with the deuce",
+      "kind": "wordplay",
+      "text": "底本和 JJDA 都作 gangs，Gordon 引作 grants。乘与加并在 multaplussed，二十、五、二像旧币换算，未足以认定单位或求出总数。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-586-01-n24",
+      "lemma": "roamer's numbers ell a fee and do little ones",
+      "kind": "wordplay",
+      "text": "游荡人 roamer 近 Roman。Gordon 转述 McHugh 读作 L、V、II，合 57，与 581.05 亨氏罐声可呼应；Gordon 还列别解。正文保算声，不写算得五十七。",
+      "source_ids": [
+        "heinz-history-label-581",
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-586-01-n25",
+      "lemma": "with the caboosh on him opheld for thrushes' mistiles",
+      "kind": "wordplay",
+      "text": "Gordon 听见 caubeen（旧帽）和 put the kibosh on（压下去）。thrushes 与 mistiles 也趋近 mistle thrush（槲鸫）。帽往上顶，鸫与槲寄生同留。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-586-01-n26",
+      "lemma": "singing oud his parasangs in cornish token",
+      "kind": "sound",
+      "text": "oud 可听 out、loud；parasangs 是古伊朗路程单位，也像 pair of songs。译留单位声与两支歌；Cornish 与 Gordon 引 McHugh 的瑞士曲调分属两层。",
+      "source_ids": [
+        "iranian-parasang-586",
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-586-01-n27",
+      "lemma": "mean fawthery eastend appullcelery, old laddy he high hole",
+      "kind": "sound",
+      "text": "Gordon 听出父亲吃苹果和芹菜的错声，续句像约德尔唱法。东头也从吞音里露出；不把 high hole 定为实体树洞。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-586-01-n28",
+      "lemma": "pollysigh patrolman Seekersenn, towney's tanquam, crumlin quiet down from his hoonger",
+      "kind": "wordplay",
+      "text": "Seekersenn 可听寻日和萨克森称名；pollysigh 带警察声。tan quam 两相类比，合写 tanquam 是拉丁语如同。Crumlin 可听地名及向下落势；谁饥饿，正文承前归巡人。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-586-01-n29",
+      "lemma": "mac siccar of inket goodsforetombed ereshiningem of light turkling eitheranny of thuncle's windopes",
+      "kind": "wordplay",
+      "text": "mac siccar 近 make sure，inket 带墨黑，goodsforetombed 把货物藏封与墓词相叠。ereshiningem 仍保在光照之前。Gordon 在 turkling 听见 darkling，叔伯之窗也像 dunkle 的暗声。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-586-01-n30",
+      "lemma": "his boots to pause in peace, the one beside the other one",
+      "kind": "wordplay",
+      "text": "双靴并排停步，pause 与 peace 有连声。Gordon 还以 Boots 对旧旅店擦靴差役；译取眼前停步，职名留注。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-586-01-n31",
+      "lemma": "the flow of wand was gypsing water",
+      "kind": "wordplay",
+      "text": "wand 兼探水杖，又近 wind。gypsing 留游走、探水、族称旧用几声。Gordon 以此杖接下一行榛木，译先保杖引出水。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-586-01-n32",
+      "lemma": "telling him now, telling him all, all about ham and livery, stay and toast ham in livery",
+      "kind": "sound",
+      "text": "三叠说话声保留。Gordon 听 livery 为 liver，stay 近爱尔兰茶音 tay。三现 livery 让肝、饭食、号衣互渗，译用「肝衣」反复。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-586-01-n33",
+      "lemma": "buttermore with murmurladen, to waker oats for him on livery.",
+      "kind": "wordplay",
+      "text": "more butter 与 murmuring、marmalade 由河声挤拢。waker oats 近 Quaker Oats，也有起床吃燕麦之声。商标史只核品牌，呼应仍属读法。",
+      "source_ids": [
+        "quaker-oats-history-587",
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-586-01-n34",
+      "lemma": "Faurore! Fearhoure! At last it past!",
+      "kind": "sound",
+      "text": "Gordon 引 McHugh 听法语 aurore（黎明）；Fearhoure 叠恐惧与钟点。三声各自急收，中文留报晓与惊惧。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-586-01-n35",
+      "lemma": "Loab at cod then herrin or wind thin mong them treen.",
+      "kind": "sound",
+      "text": "Gordon 转引 Bonheim，听德语赞美上主；cod、herrin 同时是鳕、鲱。风过树丛也可听鱼穿水路。译留颂赞口气、鱼名和林风。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
     }
   ]
 }
