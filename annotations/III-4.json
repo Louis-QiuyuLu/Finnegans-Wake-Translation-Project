@@ -9091,8 +9091,10 @@
       "id": "fw-iii4-581-01-n01",
       "lemma": "monomyth",
       "kind": "wordplay",
-      "text": "本项目先按mono与myth保留“单一神话”字面。是否还叠入偏执狂，以及后来如何进入坎贝尔理论，须另核外部文献。",
+      "text": "mono 和 myth 先成独一神话。Gordon 又读 carryfour、too、trivials、monomyth 为四、二、三、一的数序；Mink 给惠灵顿纪念碑联想。此处保数字与词形，后世理论另核。",
       "source_ids": [
+        "gordon-iii4-555-opening",
+        "mink-581-assembling",
         "joyce-fp"
       ],
       "certainty": "proposal"
@@ -9143,6 +9145,210 @@
       "kind": "wordplay",
       "text": "Totumvir（全人／全体丈夫）：拉丁语 totum（全体）与 vir（男子、夫君）复合，对举 esquimeena（爱斯基摩娇妇），指涵盖万民万有的全人类原初丈夫（HCE）。",
       "source_ids": [
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-581-01-n07",
+      "lemma": "the matter is a troublous and a peniloose",
+      "kind": "wordplay",
+      "text": "头一个近 trouble，后一词既近 perilous，又可拆身体词及 loose。译「麻烦」兼「软」，留括号打岔，缘由仍未定。",
+      "source_ids": [
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii4-581-01-n08",
+      "lemma": "mock indignation meeting, vehmen's vengeance vective volleying",
+      "kind": "culture",
+      "text": "mock 指装腔，也像模拟审判。费姆法庭可在西伐利亚地方史资料中核对。后四词密排 v 音，译取复仇、辱骂与齐放。",
+      "source_ids": [
+        "erle-vehmic-courts-581",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-581-01-n09",
+      "lemma": "inwader and uitlander",
+      "kind": "culture",
+      "text": "前词是 invader 的错声，亦似涉水进入。1896 年外交文书以 uitlander 指特兰斯瓦尔外来者。正文留侵入与外客两个罪名，特兰斯瓦尔属用语背景。",
+      "source_ids": [
+        "frus-uitlander-581",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-581-01-n10",
+      "lemma": "crashing libels in their sullivan's mounted beards about him, their right renownsable patriarch?",
+      "kind": "wordplay",
+      "text": "Gordon 连读酒客骂声与砸窗破响。renownsable 兼 renowned 与 renounce，译同说扬名、除名。仍连上正问，胡须属于说话一群。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-581-01-n11",
+      "lemma": "Heinz cans everywhere and the swanee her ainsell",
+      "kind": "allusion",
+      "text": "亨氏历史中心有罐装商品与 57 广告资料。Mink 对出斯旺尼河，ainsell 近 own self，译「她自个儿」。河与女人在同一个名字内。",
+      "source_ids": [
+        "heinz-history-label-581",
+        "mink-581-assembling",
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-581-01-n12",
+      "lemma": "Eyrewaker's family sock that they smuggled to life betune them, roaring (Big Reilly was the worst):",
+      "kind": "wordplay",
+      "text": "照 1939 文本和见证本的 to life，2010 版作 for life。保袜子和暗夹两义，Gordon 又列私房钱候选。betune 兼 between 与 tune，接下面的吼唱。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-581-01-n13",
+      "lemma": "free boose for the man from the nark, sure, he never was worth a cornerwall fark",
+      "kind": "sound",
+      "text": "boose、nark、fark 听酒与尾韵。Gordon 听 Noah 的 ark 及告密声，Mink 对出 Cornwall。译兼舟、告、假地名和轻蔑口气。",
+      "source_ids": [
+        "mink-581-assembling",
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-581-01-n14",
+      "lemma": "his banishee's bedpan she's a quareold bite of a tark",
+      "kind": "wordplay",
+      "text": "banishee 叠 banshee 与 banish，bedpan 是床上便盆也挤近 bedpal。Gordon 由 tark 听发狠咬人的土婆，Mink 列 Turkey。译留报丧声与扣帽骂语。",
+      "source_ids": [
+        "mink-581-assembling",
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-581-01-n15",
+      "lemma": "they wendelled their zingaway wivewards from his find me cool's moist opulent vinery",
+      "kind": "sound",
+      "text": "归妻处之中带波浪声，zingaway 可听一路有人唱。find me cool 近芬恩名号 Finn MacCool，仍留戏招牌。vinery 是夸口叫酒馆像葡萄庄园。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-581-01-n16",
+      "lemma": "highjacking through the nagginneck pass, as they hauled home with their hogsheads",
+      "kind": "wordplay",
+      "text": "Gordon 同听徒步和劫道。naggin 小酒瓶有窄颈，hogshead 大桶又能拆成猪头。Mink 对关口真实所指留问号。",
+      "source_ids": [
+        "mink-581-assembling",
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-581-01-n17",
+      "lemma": "axpoxtelating, and claiming cowled consollation, sursumcordial, from the bluefunkfires of the dipper and the martian's frost?",
+      "kind": "allusion",
+      "text": "axpoxtelating 近抗辩声，Gordon 另听 apostles。cowl 与 cold 相邻。弥撒用 sursum corda 邀人举心，cordial 又能指甜酒。北斗既像天上七星，也像舀水长杓。",
+      "source_ids": [
+        "vatican-sursum-corda-453",
+        "mink-581-assembling",
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-581-01-n18",
+      "lemma": "our noesmall termtraders, to abhors offrom him, the yet unregendered thunderslog",
+      "kind": "wordplay",
+      "text": "noesmall 保「不算小」。termtraders 可读按期交易，挨着 abhors 的憎厌腔。unregendered 摇在再生与重新分性之间，thunderslog 保雷与迟钝错声。",
+      "source_ids": [
+        "jjda-iii4-555-compare",
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-581-01-n19",
+      "lemma": "whose sbrogue cunneth none lordmade undersiding, how betwixt wifely rule and mens conscia recti",
+      "kind": "allusion",
+      "text": "Gordon 将 sbrogue 对浓土话。维吉尔《埃涅阿斯纪》1.604 有 mens sibi conscia recti，指自知行得正的心。《守灵夜》少 sibi，仍照章稿留良心义，与妻家规矩夹缝相对。",
+      "source_ids": [
+        "harvard-aeneid-604-581",
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-581-01-n20",
+      "lemma": "then hemale man all unbracing to omniwomen, but now shedropping his hitches like any maidavale oppersite orseriders in an idinhole?",
+      "kind": "wordplay",
+      "text": "then／now 换拍，hemale／shedropping 又换性别声音。Mink 给出伦敦 Maida Vale，拆读又像 maiden。旧译置换「对面」主客，现留姑娘比喻与对面马客。",
+      "source_ids": [
+        "mink-581-assembling",
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-581-01-n21",
+      "lemma": "Ah, dearo! Dearo, dear! And her illian! And his willyum!",
+      "kind": "sound",
+      "text": "三次喊亲，随后用 her／his 对喊。Mink 仅给 Troy 候选；译作伊利安、威利姆，城市、诗篇与名字不坐实。",
+      "source_ids": [
+        "mink-581-assembling",
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii4-581-01-n22",
+      "lemma": "matinmarked for lookin on. At the carryfour with awlus plawshus, their happyass cloudious! And then and too the trivials! And their bivouac!",
+      "kind": "structure",
+      "text": "matin 牵清晨，carryfour 近法语 carrefour（十字路口）又含 four，Gordon 继续听 too、tri- 与下句 mono-。happyass 还带随四老来的驴，译留驴及算数起伏。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-581-01-n23",
+      "lemma": "Ah ho! Say no more about it! I'm sorry! I saw. I'm sorry! I'm sorry to say I saw!",
+      "kind": "sound",
+      "text": "开头短叹后立刻禁说，三次道歉裹两次看见。正文保三、二顺序，译「我得说我看见了」收在目击。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
         "joyce-fp"
       ],
       "certainty": "proposal"
