@@ -11889,6 +11889,237 @@
         "sandulescu-mink-618"
       ],
       "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iv-625-01-n30",
+      "lemma": "Mch?",
+      "kind": "sound",
+      "text": "起一个短鼻问。Gordon 拟为男声，后文女子答 muchrooms。译以「嗯菇」让问声微带下句，身份仍由上下文判。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-625-01-n31",
+      "lemma": "Why, them's the muchrooms, come up\nduring the night.",
+      "kind": "allusion",
+      "text": "mushrooms 长在夜间，也叠 much room，接新屋。《尤利西斯》〈莱斯特律戈涅斯〉把凯尔万草建住宅比作蘑菇，Gordon 据此对读。译「一屋屋蘑菇」。",
+      "source_ids": [
+        "ulysses-gutenberg-4300",
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-625-01-n32",
+      "lemma": "Look, agres of roofs in parshes.",
+      "kind": "wordplay",
+      "text": "agres 近 acres，parshes 近 parishes。正文让成亩的新屋顶分属一片片教区，接 muchrooms。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-625-01-n33",
+      "lemma": "Dom on dam,\ndim in dym.",
+      "kind": "sound",
+      "text": "Gordon 听教堂钟声；Mink 把 Dom on dam 拟指都柏林基督堂。堂方资料核大教堂在都柏林；原文仍只是拟音。译保四个变音节。",
+      "source_ids": [
+        "christchurch-strongbow-343",
+        "gordon-iv-opening-593",
+        "sandulescu-mink-618",
+        "jjda-iv5-compare-619"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-625-01-n34",
+      "lemma": "a capital part for olympics to ply at.",
+      "kind": "wordplay",
+      "text": "capital 既好又牵首都；part 可听 park、port，ply 既近 play，也可指来回行驶。Mink 将下句 Steadyon 连读 Stadion。中文保场地和来回耍。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "sandulescu-mink-618",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-625-01-n35",
+      "lemma": "Steadyon,\nCooloosus! Mind your stride or you'll knock.",
+      "kind": "allusion",
+      "text": "Steadyon 作走稳，也像 stadium。Cooloosus 近 colossus；Mink 具体联到罗得岛巨像，Gordon 另听麦克库尔。knock 未说撞着谁，正文留空。",
+      "source_ids": [
+        "sandulescu-mink-618",
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-625-01-n36",
+      "lemma": "While I'm dodging\nthe dustbins.",
+      "kind": "structure",
+      "text": "前句叫你当心，后句我闪垃圾桶，留 while 带出的并行动作。Gordon 读成女方一闪而过的打扫身影。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-625-01-n37",
+      "lemma": "A lintil pea.",
+      "kind": "wordplay",
+      "text": "lintil 兼 lentil、little，pea 留豆。在 I.1 恶作剧女客段有豆与问句，Gordon 据此对读。中文用小扁豆。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-625-01-n38",
+      "lemma": "This cara weeseed.",
+      "kind": "allusion",
+      "text": "cara weeseed 近 caraway seed，也听 wee 的小声。《都柏林人》〈副本〉写法林顿喝黑啤后索一粒葛缕子，《尤利西斯》另把 caraway 和 carry away 并说。正文保实物，未说这粒从哪家酒馆滚来。",
+      "source_ids": [
+        "rhs-carum-carvi-625",
+        "gutenberg-dubliners-counterparts-625",
+        "ulysses-gutenberg-4300",
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-625-01-n39",
+      "lemma": "Pretty mites, my sweetthings, was they poorloves\nabandoned by wholawidey world?",
+      "kind": "structure",
+      "text": "两粒小东西转作会受疼爱、会受冷落的小人。wholawidey 近 whole wide，译「天大地大」，原疑问保留。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-625-01-n40",
+      "lemma": "Neighboulotts for newtown.",
+      "kind": "wordplay",
+      "text": "Gordon 听 neighbour 与 lots，分邻地给新城，仍承两粒小物。Sandulescu 在不同拼式下又听 bullet。章稿依归档与 JJDA 写法。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-625-01-n41",
+      "lemma": "The Eblanamagna you behazyheld loomening up out of the\ndumblynass.",
+      "kind": "wordplay",
+      "text": "Eblanamagna 叠 Eblana 与 magna 大，Gordon 读大都柏林设想。旧地志已把 Eblana 与都柏林相牵，市府报告仍以推测措辞。behazyheld 兼看与雾，loomening 是逼近显形，dumblynass 带都柏林与哑暗。",
+      "source_ids": [
+        "lewis-eblana-553",
+        "dcc-eblana-liberties-625",
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-625-01-n42",
+      "lemma": "But the still sama sitta. I've lapped so long.",
+      "kind": "wordplay",
+      "text": "sama sitta 近 same city，也可听静坐；后句 lapped 像拍岸，又能近 lived。Gordon 读利菲河长年拍岸；正文选水声。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-625-01-n43",
+      "lemma": "As you\nsaid. It fair takes.",
+      "kind": "syntax",
+      "text": "前句回指「你说」，后句 takes 缺清楚承受语。用省略号留断声，避免补成明确快意。",
+      "source_ids": [
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iv-625-01-n44",
+      "lemma": "If I lose my breath for a minute or two don't\nspeak, remember! Once it happened, so it may again.",
+      "kind": "structure",
+      "text": "一两分钟是条件；「别出声」「记住」紧接。同一件事可以再来，内容未揭。JJDA 1939 栏 remember 后句号、2010 栏惊叹号并改 so may it，归档作 so it may。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-625-01-n45",
+      "lemma": "Why I'm\nall these years within years in soffran, allbeleaved.",
+      "kind": "wordplay",
+      "text": "soffran 同带 saffron 和 suffer，allbeleaved 兼叶与信，且隐约听离去。译让层叠年头、藏红苦与叶相接，不增黄裙。",
+      "source_ids": [
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-625-01-n46",
+      "lemma": "To hide away\nthe tear, the parted. It's thinking of all.",
+      "kind": "syntax",
+      "text": "to hide 所护先泪，后离散者或离事。tear 又可听撕破或 dear 近韵。It’s thinking of all 承一声念及，译保独句。",
+      "source_ids": [
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-625-01-n47",
+      "lemma": "The brave that gave their.\nThe fair that wore. All them that's gunne.",
+      "kind": "sound",
+      "text": "gave their 在物主词后硬断，wore 后也只留动词。gunne 近 gone，又有枪声。两句均不补命、服饰或死亡原因。",
+      "source_ids": [
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-625-01-n48",
+      "lemma": "I'll begin again in a\njiffey. The nik of a nad. How glad you'll be I waked you! My!",
+      "kind": "wordplay",
+      "text": "jiffey 把 jiffy 和 Liffey 合音，The nik of a nad 折出及时一瞬、点头等声影。wake 兼叫醒与书名回声。译以「一利菲」和「眨点儿」接两拍。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iv-628-15": [
