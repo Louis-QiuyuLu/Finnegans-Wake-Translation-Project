@@ -4248,6 +4248,226 @@
         "joyce-fp"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n82",
+      "lemma": "In the sleepingchambers. The court to go into half morning.",
+      "kind": "structure",
+      "text": "没有动作主语的场记接入睡房。half morning／full morning 兼晨光程度与 mourning 半丧、全丧近声。译合「晓丧」，移除原文没有的降半旗。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "sandulescu-linearized-565",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n83",
+      "lemma": "The four seneschals with their palfrey to be there now",
+      "kind": "syntax",
+      "text": "四个总管入场，palfrey 在归档为单数。Gordon 将四人与福音作者相听，又把乘骑转接巴兰的驴。正文保一处马名与集合指令，不替四人分配坐骑。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "usccb-numbers22-441",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n84",
+      "lemma": "all balaaming in their sellaboutes and sharping up their penisills.",
+      "kind": "allusion",
+      "text": "《民数记》22.28 巴兰的驴开口，balaaming 也牵 bleating。sellaboutes 牵 celibates 及独室。penisills 叠铅笔与身体词，2010 栏另拼 peniscils，正文只借笔尖声。",
+      "source_ids": [
+        "usccb-numbers22-441",
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n85",
+      "lemma": "The boufeither Soakersoon at holdup tent sticker.",
+      "kind": "wordplay",
+      "text": "Gordon 将 boufeither 对读 Beefeater 宫卫，湿透的 Soakersoon 近萨克森旧名。holdup、sticker 亦可听拦抢或固定帐物。名词串依旧，中文保岗与帐钉，不补他实际钉牢的动作。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n86",
+      "lemma": "The swabsister Katya to have duntalking and to keep shakenin dowan her droghedars.",
+      "kind": "wordplay",
+      "text": "抹地与哭诉者近声。duntalking 含 done talking 与 Dundalk，droghedars 兼 Drogheda 和 drawers。Gordon 旁列抖铺床草及放下衬裤两条，正文暂取抖衣物，地名兼作声响。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n87",
+      "lemma": "Those twelve chief barons to stand by duedesmally with their folded arums",
+      "kind": "wordplay",
+      "text": "duedesmally 可听 dismally 与 twelve 的计数词，arums 牵折臂和植物名，串入下文 -arum 韵。小说明说十二位，1215 年宪章第 61 条则规定选二十五名男爵监督条款。",
+      "source_ids": [
+        "avalon-magna-carta-566",
+        "tna-magna-carta-525",
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n88",
+      "lemma": "put down all excursions and false alarums",
+      "kind": "sound",
+      "text": "alarums 有警报和旧戏场混战声。excursions 可带闯入、出击以及出游。译保压住、横冲与假警，不假定已发生具体案件。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n89",
+      "lemma": "to go back now to their runameat farums and recompile their magnum chartarums",
+      "kind": "allusion",
+      "text": "runameat、chartarums 扭动兰尼米德与 Magna Carta，兼有肉、田庄和拟拉丁词尾。档案与落款可核 1215 年兰尼米德的文件，小说另写归家重新编订。",
+      "source_ids": [
+        "tna-magna-carta-525",
+        "avalon-magna-carta-566",
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n90",
+      "lemma": "with the width of the road between them and all harrums.",
+      "kind": "syntax",
+      "text": "横隔一个道路的宽度，隔开男爵和一切伤害。harrums 押 arums、farums、chartarums；通行方向、谁隔谁都保原关系。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n91",
+      "lemma": "The maidbrides all, in favours gay, to strew sleety cinders on their falling hair",
+      "kind": "wordplay",
+      "text": "maidbrides 卷入伴娘和新娘。favours 可作婚礼佩饰，霰与灰并落，falling hair 兼披垂和掉发。Gordon 旁联灰姑娘。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n92",
+      "lemma": "for wouldbe joybells to ring sadly ringless hands.",
+      "kind": "wordplay",
+      "text": "同一个 ring 先指敲钟后带戒指。敲的是无戒指的手，环声替代本该响的喜铃，句中并没有实际钟声。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n93",
+      "lemma": "The dame dowager to stay kneeled how she is, as first mutherer with cord in coil.",
+      "kind": "wordplay",
+      "text": "保持眼前跪姿。mutherer 同听 mother 与 murderer，cord 既可读脐带也可作盘绳。Gordon 对读《尤利西斯》〈独眼巨人〉行刑绳和〈普洛透斯〉脐带。译用「娘凶」保两声。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "ulysses-panther-565",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n94",
+      "lemma": "The two princes of the tower royal, daulphin and deevlin",
+      "kind": "allusion",
+      "text": "塔中王子形象可联 1483 年下落未明的爱德华五世与弟弟理查。原文只给拟名，daulphin 叠 dauphin／dolphin，deevlin 带 devil 与幼称，不往小说里填史上姓名。",
+      "source_ids": [
+        "hrp-tower-princes-566",
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n95",
+      "lemma": "to lie how they are without to see.",
+      "kind": "syntax",
+      "text": "照眼下姿态躺着。without 可解看也不看，亦可解在外面看。中文分顿为「在外，不见」，保歧义。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n96",
+      "lemma": "The dame dowager's duffgerent to present wappon, blade drawn to the full and about wheel without to be seen of them.",
+      "kind": "wordplay",
+      "text": "duffgerent 近摄政与老糊涂两声，wappon、blade 是仪仗示兵的字面，同时转身与遮挡可叠卧房视角。without 再转一义，孩子没有看见还是转到外面，原句读法仍叠。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n97",
+      "lemma": "The infant Isabella from her coign to do obeisance toward the duffgerent, as first futherer with drawn brand.",
+      "kind": "syntax",
+      "text": "伊莎贝拉从角处行礼，as 可接前后两方。futherer 杂父与性交俗音，brand 兼刃、火木与标记。译把「如」留在行礼之后，不明确谁手里有火刃。2010 栏改 infant 为 infanta。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n98",
+      "lemma": "Then the court to come in to full morning. Herein see ye fail not!",
+      "kind": "structure",
+      "text": "全晓收半晓，仍可叠全丧。末句有场记嘱令，Herein see ye 近 HCE 拼音节拍，中文取看与不可失误。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n99",
+      "lemma": "Vidu, porkego! Ili vi rigardas. Returnu, porkego! Maldelikato!",
+      "kind": "wordplay",
+      "text": "世界语 vidu、returnu 是命令。porkego 是大猪，重复两次。Ili vi rigardas 的 vi 未用宾格 vin，译作「人家你盯着」保对象倒涩。maldelikato 是粗俗或失礼的斥称。保独立对白，2010 栏标点另读。",
+      "source_ids": [
+        "modernism-esperanto-438",
+        "jjda-iii4-555-compare",
+        "sandulescu-linearized-565",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iii4-568-01": [
