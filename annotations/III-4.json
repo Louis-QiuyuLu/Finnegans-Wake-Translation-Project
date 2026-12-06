@@ -8361,9 +8361,10 @@
       "id": "fw-iii4-576-01-n58",
       "lemma": "vesting their characters vixendevolment, andens aller, athors err, our first day man and your dresser and mine",
       "kind": "syntax",
-      "text": "vesting 同着装、赋予相邻，characters 可指性情或角色，dresser 接换装。中间两短语辨义未定。正文留错声和断续节拍，免坐实哪位作者出了错。",
+      "text": "Sandulescu 对出丹麦语 anden（第二、别一位）及二选一说法的错声。vesting 连衣装与赋予，characters 指性情或角色。正文以音近词留中间两短语，未坐实哪位作者出了错。",
       "source_ids": [
-        "joyce-fp"
+        "joyce-fp",
+        "sandulescu-scandinavian-579"
       ],
       "certainty": "uncertain"
     },
@@ -8476,11 +8477,12 @@
       "id": "fw-iii4-576-01-n68",
       "lemma": "Bolt the grinden. Cave and can em.",
       "kind": "allusion",
-      "text": "奥斯陆大学易卜生文集《高原上》可见 grinden 用作栅门。Gordon 另转述 Christiani 所指新婚场面，本轮未核该项出处。Cave 可读作警告，can 与装罐、关起相邻，保底本 can。",
+      "text": "奥斯陆大学易卜生文集《高原上》可见 grinden 用作栅门，Sandulescu 也把此词对到该诗。Gordon 转述的具体关门情节仍待核。Cave 可读作警告，can 与装罐、关起相邻，保底本 can。",
       "source_ids": [
         "ibsen-paa-vidderne-579",
         "gordon-iii4-555-opening",
-        "joyce-fp"
+        "joyce-fp",
+        "sandulescu-scandinavian-579"
       ],
       "certainty": "uncertain"
     },
@@ -8544,10 +8546,11 @@
       "id": "fw-iii4-576-01-n74",
       "lemma": "Hold the raabers for the kunning his plethoron.",
       "kind": "wordplay",
-      "text": "Sandulescu 词表从 raabers 对出德语 Rabe（渡鸦），形亦近 robbers。kunning 或叠 king 与 cunning，plethoron 所指待核。译留鸦贼和狡王，并保拟名音。",
+      "text": "Sandulescu 德语表从 raabers 对出 Rabe（渡鸦），斯堪的纳维亚词表另列丹麦语报喊者，并从 kunning 对出君王声。译保鸦贼与狡王。plethoron 未定，留下拟名音。",
       "source_ids": [
         "sandulescu-german-579",
-        "joyce-fp"
+        "joyce-fp",
+        "sandulescu-scandinavian-579"
       ],
       "certainty": "uncertain"
     },
@@ -8650,6 +8653,221 @@
       "text": "油井与 all’s well 叠音，「井井有油」兼报喜。earwigger 邻 Earwicker 与 earwig，wivable 带妻称与轻佻挑逗。教舞一句接回女子出场时的邀舞。",
       "source_ids": [
         "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-576-01-n84",
+      "lemma": "Now their laws assist them and ease their fall!",
+      "kind": "structure",
+      "text": "归到律法托手，fall 同跌落与衰败。Faded Page 将此句独立排出，下一段以 For 引出夫妇事迹。",
+      "source_ids": [
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-576-01-n85",
+      "lemma": "met and mated and bedded and buckled and got and gave and reared and raised",
+      "kind": "sound",
+      "text": "四组动词连着走。Gordon 将 buckled 读作成婚，顺次在上床之后。取与给不限定具体财物，生养也保成对节拍。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-576-01-n86",
+      "lemma": "brought Thawland within Har danger",
+      "kind": "allusion",
+      "text": "Mink 对出挪威哈当厄峡湾，Thawland 又可近雷神 Thor 及 thaw 解冻。Sandulescu 另系《哈当厄送亲》一曲，挪威国家图书馆记安德烈亚斯·蒙克作诗、克耶鲁尔夫谱曲。译让险字和湾名同在。",
+      "source_ids": [
+        "mink-579-580",
+        "sandulescu-scandinavian-579",
+        "nb-hardanger-bridal-579",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-576-01-n87",
+      "lemma": "turned them, tarrying to the sea and planted and plundered",
+      "kind": "syntax",
+      "text": "turned them 可按自行转身读。Gordon 指另版标点导致 then 猜读，本稿照 them。planted 连开垦与移殖，下一动词转掠夺。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-576-01-n88",
+      "lemma": "pawned our souls and pillaged the pounds of the extramurals",
+      "kind": "wordplay",
+      "text": "典押灵魂不是卖断。Gordon 把 pounds 读作关牲畜的圈栏，extramurals 指城墙或管辖线外。pounds 同听镑钱，正文两义并留。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-576-01-n89",
+      "lemma": "fought and feigned with strained relations and bequeathed us their ills",
+      "kind": "wordplay",
+      "text": "relations 兼关系、亲族，fought 和 feigned 并列。末尾把病殃遗给「咱」，恢复受事，省去原稿自加的后世。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-576-01-n90",
+      "lemma": "recrutched cripples gait and undermined lungachers",
+      "kind": "culture",
+      "text": "新拐撑住跛步，词串又贴 Cripplegate。伦敦市资料可核古城门。Mink 从 lungachers 听 Long Acre，正文仍按掏空疼肺走，街名留注。",
+      "source_ids": [
+        "city-london-cripplegate-579",
+        "mink-579-580",
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-576-01-n91",
+      "lemma": "manplanting seven sisters while wan warmwooed woman scrubbs",
+      "kind": "wordplay",
+      "text": "七姊妹兼伦敦地名，Gordon 又读七姊妹星及男女调情。Mink 将擦洗声试连 Wormwood Scrubbs。while 同时拉出两面，译留播种错声与今昔冷暖。",
+      "source_ids": [
+        "mink-579-580",
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-576-01-n92",
+      "lemma": "turned out coats and removed their origins and never learned the first day's lesson",
+      "kind": "wordplay",
+      "text": "Gordon 从外衣翻面听易帜，抹掉出身和从未学会首课依次排开。首日照应 578.34 first day。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-576-01-n93",
+      "lemma": "tried to mingle and managed to save and feathered foes' nests and fouled their own",
+      "kind": "sound",
+      "text": "想混合，攒下些，给敌巢铺羽，弄脏自家巢。feather／foul 和 foes／their own 两两相打。",
+      "source_ids": [
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-576-01-n94",
+      "lemma": "wayleft the arenotts and ponted vodavalls for the zollgebordened",
+      "kind": "wordplay",
+      "text": "arenotts 可指给丢到路边的不入流者，Mink 仅把阿诺特百货列为候选。Gordon 在 vodavalls 听水与瀑，zoll 连关税。旧稿「浮桥」未见于本句。",
+      "source_ids": [
+        "mink-579-580",
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-576-01-n95",
+      "lemma": "escaped from liquidation by the heirs of their death",
+      "kind": "wordplay",
+      "text": "liquidation 连清算与沉水，heirs 近 hairs。Gordon 听作从水里揪头发捞起，后嗣与身死仍挂在词上。译将两层并放，情节不据此坐实。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-576-01-n96",
+      "lemma": "were responsible for congested districts",
+      "kind": "culture",
+      "text": "爱尔兰国家博物馆记 Congested Districts Board 设于 1891 年，并扶助乡村家庭工业。responsible for 也可指对拥塞负责，正文取管辖，反讽留在词目。",
+      "source_ids": [
+        "nmi-congested-districts-580",
+        "mink-579-580",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-576-01-n97",
+      "lemma": "rolled olled logs into Peter's sawyery and werfed new woodcuts on Paoli's wharf",
+      "kind": "wordplay",
+      "text": "rolled olled 让滚动与旧木同响。Gordon 以德语 werfen（抛）说 werfed。Mink 列伦敦圣彼得与保罗木栈为候选，未坐实彼得和保利身份。",
+      "source_ids": [
+        "mink-579-580",
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-576-01-n98",
+      "lemma": "ewesed Rachel's lea and rammed Dominic's gap and looked haggards after lazatables",
+      "kind": "allusion",
+      "text": "ewesed 与 rammed 让母羊、公羊成对。Mink 对草地与山口均标问号。Gordon 把 lazatables 对上《路加福音》16:19–31 的拉撒路和财主饭桌，haggards 留饥瘦。",
+      "source_ids": [
+        "mink-579-580",
+        "gordon-iii4-555-opening",
+        "usccb-luke16-579",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-576-01-n99",
+      "lemma": "rode fourscore oddwinters and struck rock oil and forced a policeman",
+      "kind": "wordplay",
+      "text": "fourscore 是八十，odd 又可指零头或古怪。strike oil 可钻见石油，亦有发横财意味。forced 给了压迫动作，原句没交代逼警察做什么。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-576-01-n100",
+      "lemma": "collaughsed at their phizes in Toobiassed and Zachary and left off leaving off and kept on keeping on",
+      "kind": "sound",
+      "text": "collaughsed 可并听合笑与崩塌。phizes 指脸。人名保拟声，两组动词保「停」与「继续」各自翻卷，所指待核。",
+      "source_ids": [
+        "joyce-fp"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii4-576-01-n101",
+      "lemma": "roused up drink and poured balm down and were cuffed by their customers",
+      "kind": "sound",
+      "text": "up 和 down 一提一落，客人随后动手。cuffed 有掌掴或打击义，译不加出拳位置。",
+      "source_ids": [
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-576-01-n102",
+      "lemma": "bit the dust at the foot of the poll when in her deergarth he gave up his goat after the battle of Multaferry.",
+      "kind": "wordplay",
+      "text": "bite the dust 可指败亡，poll 兼杆、投票或头。goat 顶换 ghost，留下交羊与咽气两层。Mink 列 Mullafarry、Multyfarnham，地名暂依原形音译。",
+      "source_ids": [
+        "mink-579-580",
         "joyce-fp"
       ],
       "certainty": "proposal"
