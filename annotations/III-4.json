@@ -4079,6 +4079,175 @@
         "joyce-fp"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n68",
+      "lemma": "Sonly all in your imagination, dim.",
+      "kind": "wordplay",
+      "text": "Sonly 带 son 与 only，像继续哄孩子。dim 尾音悬着，可作昏暗也可作低声称呼，并在下一句回响。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n69",
+      "lemma": "Poor little brittle magic nation, dim of mind!",
+      "kind": "sound",
+      "text": "magic nation 把 imagination 拆成魔幻国声。brittle 是易碎，dim 回开句。本译用魔想国接想声，不把它指定为实体国家。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n70",
+      "lemma": "Shoe to me now, dear! Shoom of me!",
+      "kind": "sound",
+      "text": "两处嘘音靠近，方向从向我再拐到 of me。2010 栏首字作 Shoo。中文两次嘘，后一处按安抚动作顺接，仍留儿语。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n71",
+      "lemma": "While elvery stream winds seling on",
+      "kind": "wordplay",
+      "text": "elvery 融 every、elver（小鳗）及 elf 音。winds 是曲行，seling 尚可接鳗。2010 栏作 eeling，逐行本亦有 every，正文随归档保小鳗和条条水。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "sandulescu-linearized-565",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n72",
+      "lemma": "to keep this barrel of bounty rolling and the nightmail afarfrom morning nears.",
+      "kind": "syntax",
+      "text": "保持滚的是盛恩惠的大桶，可听 keep the ball rolling。夜邮渐近，清晨却仍远。Gordon 联利菲河与列车相伴，只作背景线索。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n73",
+      "lemma": "When you're coaching through Lucalised, on the sulphur spa to visit",
+      "kind": "culture",
+      "text": "Lucalised 让 Lucan 与 Chapelizod、localised 可相听。2010 栏作 Lucalizod。地方设计档案确认卢肯硫磺泉沿利菲河；coaching 可是客车或旧式马车，译暂不锁定。",
+      "source_ids": [
+        "heritage-lucan-spa-565",
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n74",
+      "lemma": "it's safer to hit than miss it, stop at his inn!",
+      "kind": "syntax",
+      "text": "先作撞中／错过的对句，再叫人在客店停。Gordon 听出穆林加客店招徕口吻，未由地名资料证明叙述中客店就是硫泉处那家。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "heritage-lucan-spa-565",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n75",
+      "lemma": "The hammers are telling the cobbles, the pickts are hacking the saxums",
+      "kind": "wordplay",
+      "text": "槌给石头说，也是在敲响。pickts 叠镐与 Picts，saxums 叠拉丁语 saxum（石）和 Saxons 的近声；中文留镐皮克与撒克石，而不安插战事。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n76",
+      "lemma": "it's snugger to burrow abed than ballet on broadway.",
+      "kind": "wordplay",
+      "text": "burrow 与 abed 同指钻床窝。ballet 可闻芭蕾，Gordon 又听 billet（宿营）；2010 栏作 ballot。broadway 保阔路并容舞台联想，注列纽约常称，正文不指定城市。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n77",
+      "lemma": "Tuck in your blank!",
+      "kind": "wordplay",
+      "text": "blank 跨到 566 页第一词，可连 blanket 与留白。归档跨页，中文版不断句，译「空毯」保字面怪音。",
+      "source_ids": [
+        "sandulescu-linearized-565",
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n78",
+      "lemma": "race pound race the hosties rear all roads to ruin",
+      "kind": "sound",
+      "text": "首三拍复现 race，pound 可闻镑或敲打。hosties 连旅店主人和圣体近声。roads to ruin 保通往败落，不先替 race 写成一场确知的赌博。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n79",
+      "lemma": "and layers by lifetimes laid down riches from poormen.",
+      "kind": "syntax",
+      "text": "layers、lifetimes、laid 三处将累积压成一串。钱财出自穷人。Gordon 旁联婚誓中贫富对举，正文仍是从穷向富转移。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n80",
+      "lemma": "Cried unions to chip, saltpetre to strew, gallpitch to drink, stonebread to break but it's bully to gulp good blueberry pudding.",
+      "kind": "wordplay",
+      "text": "四个不定式依次切、撒、饮、掰，第五拍才大吞蓝莓布丁。unions 近 onions，cried 引切葱流泪；gallpitch 叠苦胆与沥青，stonebread 留坚硬质感。没有把四件事写成高声号令。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n81",
+      "lemma": "Doze in your warmth! While the elves in the moonbeams, feeling why, will keep my lilygem gently gleaming.",
+      "kind": "sound",
+      "text": "先哄打盹，再轻声转入月中精怪。elves 遥接 elvery。lilygem 兼百合与宝石；feeling why 保晓得缘故，末尾两拍轻亮。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "sandulescu-linearized-565",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iii4-568-01": [
