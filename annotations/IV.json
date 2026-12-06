@@ -11586,12 +11586,14 @@
     },
     {
       "id": "fw-iv-625-01-n03",
-      "lemma": "cold mad father",
+      "lemma": "my cold mad feary father",
       "kind": "allusion",
       "certainty": "proposal",
-      "text": "冰冷父亲与海量、盐、浪及回返相邻，本项目读作河水归海的父亲形象。不能据此径定外洋名称或声称地理全貌已经核实。",
+      "text": "冰冷父亲与海量、盐、浪及回返相邻，可听作河水归海。正文仍在你与他之间换人称；仅凭一声父亲不能指认海域。",
       "source_ids": [
-        "joyce-fp"
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
       ]
     },
     {
@@ -11599,9 +11601,11 @@
       "lemma": "Avelaval",
       "kind": "sound",
       "certainty": "proposal",
-      "text": "告别（拉丁文 ave / vale）与流水淘洗（lave / avalanche），树叶顺流漂尽，象征生命衰朽随波消逝。",
+      "text": "可听拉丁 ave、vale 一迎一别，或听 lave 的洗意；独词紧接落叶，不让叶意盖过声。正文拟「阿维拉瓦勒」。",
       "source_ids": [
-        "joyce-fp"
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
       ]
     },
     {
@@ -11609,9 +11613,11 @@
       "lemma": "Whish! A gull. Gulls. Far calls.",
       "kind": "sound",
       "certainty": "proposal",
-      "text": "单只海鸥转为群鸥，呼声渐远，短句与气音相接。正文保此声序；海潮吞没与重归母体只是解释，不是新增情节。",
+      "text": "拟声后单鸥转群鸥，再有远呼。保远处有呼声，方向与是谁在喊仍未定。",
       "source_ids": [
-        "joyce-fp"
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
       ]
     },
     {
@@ -11619,9 +11625,11 @@
       "lemma": "Bussoftlhee, mememormee! Till thousendsthee.",
       "kind": "wordplay",
       "certainty": "uncertain",
-      "text": "本项目听buss、soft、remember me、thousand等回声，取轻吻与记忆一路。thousendsthee的词界与告别对象仍有歧义；希腊记忆女神及死亡语源未查，不列定说。",
+      "text": "可听 buss、soft、thee，继而 me 的重复与 remember。thousendsthee 留千、尽、你，未写永诀。JJDA 2010 栏作 Bussofthlee；中文从归档保吻与记声。",
       "source_ids": [
-        "joyce-fp"
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
       ]
     },
     {
@@ -11629,9 +11637,12 @@
       "lemma": "Lps. The keys to. Given!",
       "kind": "structure",
       "certainty": "proposal",
-      "text": "Lps可听lips；The keys to.把to的承接悬住，随后骤写Given!。本轮不把交付者或受领者确定为母女，也不称此处全书已经结束；它紧接A way片段。",
+      "text": "Lps 去掉嘴唇的元音。The keys to 独留介词，下一声才说给了。《马太》16.19 有天国钥匙，亦回照 626.30–31 心钥；正文保去处及授受悬空。",
       "source_ids": [
-        "joyce-fp"
+        "bible-matthew-16-usccb",
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
       ]
     },
     {
@@ -13047,6 +13058,218 @@
         "sandulescu-total-lexicon-608"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-625-01-n125",
+      "lemma": "Loonely in me loneness. For all their faults. I am passing out.",
+      "kind": "sound",
+      "text": "Loonely 同闻 lonely 与 loon，loneness 再减一拍。passing out 兼消逝、昏去，For all their faults 独占一句，不把过错套成唯一因果。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-625-01-n126",
+      "lemma": "I'll slip away before they're up. They'll never see.\nNor know. Nor miss me.",
+      "kind": "structure",
+      "text": "人尚未起，安娜悄走。三否从眼见到知觉再到想念。最后仍说我，不能只译无所恋。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608",
+        "oshima-iv-2-627"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-625-01-n127",
+      "lemma": "And it's old and old it's sad and old it's\nsad and weary I go back to you,",
+      "kind": "sound",
+      "text": "old 三回，sad 两回，weary 才领我回去。627／628 页签在 it’s 后，语流不断。译照老、愁、倦接声。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-625-01-n128",
+      "lemma": "my cold father, my cold mad\nfather, my cold mad feary father,",
+      "kind": "sound",
+      "text": "父亲三呼逐字加码，cold 不必只指性情，feary 近 fearful，也像 fairy。正文留冷、狂、怕，近声由注保。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608",
+        "oshima-iv-2-627"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-625-01-n129",
+      "lemma": "till the near sight of the mere\nsize of him, the moyles and moyles of it, moananoaning,",
+      "kind": "wordplay",
+      "text": "mere 在 size 前是单凭大小，也可听水面。moyles 近 miles，北海峡别名 Straits of Moyle；重复量其广大。moananoaning 有反复呻吟。译保近望、迈尔与叠声，不据地名定航路。",
+      "source_ids": [
+        "planning-inspectorate-moyle-628",
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-625-01-n130",
+      "lemma": "makes me\nseasilt saltsick and I rush, my only, into your arms.",
+      "kind": "wordplay",
+      "text": "seasilt 有海淤，saltsick 叠盐、晕海。him 到 your 唤向一换，不替代词同一化。大岛的日文译述补人物所指，本句依归档只保代词。",
+      "source_ids": [
+        "oshima-iv-2-627",
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-625-01-n131",
+      "lemma": "I see them\nrising! Save me from those therrble prongs!",
+      "kind": "wordplay",
+      "text": "rising 可谓起身或升起，them 无定名；prongs 是叉齿，回听 626.12 叉肉，也可入仪式猜想。Gordon 还听 thurible，译保尖叉与磕声。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-625-01-n132",
+      "lemma": "Two more. Onetwo\nmoremens more.",
+      "kind": "sound",
+      "text": "短数后把一二连念，more 回三拍，mens 才露人。原文无停留片刻，译用短报数。",
+      "source_ids": [
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-625-01-n133",
+      "lemma": "My leaves have drifted from me.\nAll. But one clings still. I'll bear it on me.",
+      "kind": "allusion",
+      "text": "落叶先说全，再保一片，随身的部位未指。Gordon 对读欧·亨利《最后一片叶子》，原篇末叶是画的；这里只保一片留着。",
+      "source_ids": [
+        "ohenry-last-leaf-628",
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-625-01-n134",
+      "lemma": "To remind me of. Lff!",
+      "kind": "sound",
+      "text": "of 后无宾语，再一声去元音的 Lff。Gordon 听利菲及另一人插声，本句不署说话者。译把想起留下空口。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-625-01-n135",
+      "lemma": "So soft this morning, ours. Yes.",
+      "kind": "allusion",
+      "text": "形容词先来，ours 迟至句尾。Gordon 对读《尤利西斯》结尾 Molly 的 Yes。归档逗号分早晨及咱的，JJDA 2010 栏删。",
+      "source_ids": [
+        "ulysses-gutenberg-4300",
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-625-01-n136",
+      "lemma": "Carry me along, taddy, like you\ndone through the toy fair!",
+      "kind": "wordplay",
+      "text": "taddy 近 daddy，又带童声。toy fair 是玩具集，Gordon 转述 Bonheim 比德语 Täufer；正文不实化为洗礼。JJDA 1939 栏句号，归档叹号。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-625-01-n137",
+      "lemma": "If I seen him bearing down on me now\nunder whitespread wings like he'd come from Arkangels,",
+      "kind": "allusion",
+      "text": "If 保假设，him 和前面的 you 分留。Arkangels 看似大天使，又呈地名拼法。Gordon 比《路加福音》1.26–38 加百列报信，那段经文本身未描白翼。译保白翼、来势与天使拟名。",
+      "source_ids": [
+        "usccb-luke-annunciation-628",
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-625-01-n138",
+      "lemma": "I sink\nI'd die down over his feet, humbly dumbly, only to washup.",
+      "kind": "wordplay",
+      "text": "sink 似 think，又明有沉；washup 可冲刷或由水冲上岸。Gordon 另比足边洗涤，《路加》7.38 描无名女子以泪湿足，不径定人物身份。译保脚、俯伏哑声与水的回涌。",
+      "source_ids": [
+        "usccb-luke-feet-628",
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-625-01-n139",
+      "lemma": "Yes,\ntid. There's where. First.",
+      "kind": "sound",
+      "text": "tid 近 tide 也近时间用语，Yes 承音前后反复。There’s where 指处，First 独句，不添第一道浪。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-625-01-n140",
+      "lemma": "We pass through grass behush the bush\nto. Whish!",
+      "kind": "wordplay",
+      "text": "grass／bush 拍中有 hush。to 自己停住，再起风声。Gordon 对读《镜中奇遇》，借草与镜的近听；正文只再进草声，不写已进镜。",
+      "source_ids": [
+        "carroll-through-looking-glass",
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-625-01-n141",
+      "lemma": "Coming, far! End here. Us\nthen. Finn, again! Take.",
+      "kind": "sound",
+      "text": "far 再响，end 与 again 交替，Finn 可听芬恩及法语 fin。Us then 按短拍念，Take 不补宾语，译「接着」兼领受和再来。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iv-628-15": [
@@ -13056,8 +13279,10 @@
       "page_col_line": "628.15",
       "kind": "structure",
       "certainty": "supported",
-      "text": "这条页行坐标只标收束的短句。此前独白已收入 625.01–628.14 段。本页止于 the，既无句号，也未交代后接名词。",
+      "text": "本段从 628.15 行中 A way 起。该行前半 Lps. The keys to. Given! 已随上一稿段保留。归档在 the 停笔，无句号。JJDA 2010 栏在 a lone 后另增 a lost，归档与 1939 栏无此词。",
       "source_ids": [
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608",
         "joyce-fp"
       ]
     },
@@ -13089,11 +13314,11 @@
       "page_col_line": "628.16",
       "kind": "structure",
       "certainty": "proposal",
-      "text": "末尾「长长一脉」与 003.01「河水流」连读，末字没有句号。以「一脉」接水流名词，换取跨页句法，沿行义交给开头的「流」。",
+      "text": "连读「长长一脉」与 003.01「河水流」。中文以量词一脉向后牵河水，不能逐拍复制英语重复的 a 和末尾定冠词。照旧收在「脉」，无句号。",
       "source_ids": [
-        "joyce-fp",
-        "jjda-i1",
-        "jjda-i1-compare-003"
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608",
+        "joyce-fp"
       ]
     },
     {
