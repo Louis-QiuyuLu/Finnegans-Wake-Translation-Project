@@ -5416,6 +5416,255 @@
         "joyce-fp"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-568-01-n31",
+      "lemma": "Thisafter, swift's mightmace deposing",
+      "kind": "wordplay",
+      "text": "Thisafter 把时序粘在前景句后，swift 可读迅速，也有斯威夫特姓名。JJDA 的 2010 栏将首字母大写；归档小写。mightmace 兼威仪权杖与夜魔歪声，卸杖过渡到朗读。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-568-01-n32",
+      "lemma": "he shall aidress to His Serenemost by a speechreading from his miniated vellum",
+      "kind": "wordplay",
+      "text": "aidress 扭写 address，Serenemost 把静穆尊号推到最高级。miniated 指着朱或彩饰，vellum 为皮纸。译「扶辞」「朱彩犊皮书」，保宣读出声，未加金泥。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-568-01-n33",
+      "lemma": "alfi byrni gamman dealter etcera zezera eacla treacla youghta kaptor lomdom noo",
+      "kind": "sound",
+      "text": "Gordon 听出希腊字母开头 alpha、beta、gamma、delta 与 gammon（胡扯）。etcera 似 etcetera，也在连响内。归档保完整拟音串；译逐节转写，未把末尾坐实成伦敦事件。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-568-01-n34",
+      "lemma": "who meaningwhile that illuminatured one, Papyroy of Pepinregn",
+      "kind": "wordplay",
+      "text": "who 和 that 使句法悬空；meaningwhile 在 meanwhile 中添 meaning。illuminatured 让照亮、脾性同响，Papyroy 兼 papyrus、roy，Pepinregn 可旁听丕平王名与埃及佩皮王。译保纸草、王声与佩皮朝，未给出确指谱系。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-568-01-n35",
+      "lemma": "his scaffold is there set up, as to edify, by Rex Ingram, pageantmaster",
+      "kind": "allusion",
+      "text": "传记可核雷克斯·英格拉姆是都柏林出身的电影导演；Rex 又可读王。scaffold 兼台架与刑台，edify 兼搭建与教化。场记留在括号中，未把他写作史实中的王访司仪。",
+      "source_ids": [
+        "dib-rex-ingram-568",
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-568-01-n36",
+      "lemma": "will be poking out with his canule into the arras of",
+      "kind": "allusion",
+      "text": "canule 是细管近声，也可牵 cane 或 candle。Gordon 联《哈姆雷特》第三幕第四场以剑刺挂毯；此处只写拿物戳帷。归档在 of 后换页，不能当句号。",
+      "source_ids": [
+        "folger-hamlet-arras-568",
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-568-01-n37",
+      "lemma": "what brilliant bridgecloths and joking up with his tonguespitz",
+      "kind": "wordplay",
+      "text": "bridgecloths 旁近 broadcloths（细密呢料），也留桥与布。tonguespitz 发舌尖声，Spitz 邻尖梢。衣饰感叹转成取笑动作。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-568-01-n38",
+      "lemma": "to the crimosing balkonladies, here's a help undo their modest stays",
+      "kind": "wordplay",
+      "text": "crimosing 可听 crimsoning 与 grimacing，故同时留羞红和作脸。balkon 保阳台。stays 为束衣，modest 与 majesty 的侧音可伴玩笑；这里是主动伸手的俏话。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-568-01-n39",
+      "lemma": "with a fullbelow may the funnyfeelbelong. Oddsbones, that may it!",
+      "kind": "sound",
+      "text": "fullbelow 牵 furbelow（饰褶）与 full below。funnyfeelbelong 邻 funny bone，兼痒感和归属声。Oddsbones 藏 God’s bones 一类避讳誓词；跟着还有一声应和。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-568-01-n40",
+      "lemma": "Carilloners will ring their gluckspeels. Rng rng! Rng rng!",
+      "kind": "sound",
+      "text": "排钟手敲出 glockenspiel 与 gospel 邻响；译作「福音排铃」。两组各两下，照留四下。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-568-01-n41",
+      "lemma": "S. Presbutt-in-the-North, S. Mark Underloop, S. Lorenz-by-the-Toolechest, S. Nicholas Myre.",
+      "kind": "culture",
+      "text": "Mink 对照芬德莱特长老会堂、环线铁路桥旁圣马可堂、圣劳伦斯·奥图尔堂和米拉的圣尼古拉堂。正文保北面、桥环、工具箱、沼地四层，没把变形名换成地图真名。",
+      "source_ids": [
+        "mink-dublin-churches-569",
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-568-01-n42",
+      "lemma": "You shall hark to anune S. Gardener, S. George-le-Greek, S. Barclay Moitered, S. Phibb, Iona-in-the-Fields with Paull-the-Aposteln.",
+      "kind": "culture",
+      "text": "听令后连点六处。Mink 以加德纳街的方济各·沙勿略堂释 Gardener，以圣乔治堂释 George，并分别列出伯克利街和菲布斯伯勒一带候选；Moitered 邻 mitred。末尾 Aposteln 给使徒再添德语复数影。",
+      "source_ids": [
+        "mink-dublin-churches-569",
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-568-01-n43",
+      "lemma": "And audialterand: S. Jude-at-Gate, Bruno Friars, S. Weslen-on-the-Row, S. Molyneux Without, S. Mary Stillamaries",
+      "kind": "wordplay",
+      "text": "audi 带听令，alter 又转往另一边。Jude-at-Gate 邻 Judas goat；Bruno 有修士名也响油煎。Weslen 可连卫斯理，Without 可是城外称号，即便历史教堂也保拟名；Stillamaries 另有静声。",
+      "source_ids": [
+        "mink-dublin-churches-569",
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-568-01-n44",
+      "lemma": "Bride-and-Audeons-behind-Wardborg",
+      "kind": "culture",
+      "text": "Mink 对看圣布赖德与圣奥登。爱尔兰公共工程署资料证圣奥登在中世纪城垣范围，尚有钟楼钟声。原文 Wardborg 仍保堡卫意，不指定某座堡垒。",
+      "source_ids": [
+        "opw-audoens-bells-569",
+        "mink-dublin-churches-569",
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-568-01-n45",
+      "lemma": "How chimant in effect! Alla tingaling pealabells! So a many of churches one cannot pray own's prayers.",
+      "kind": "sound",
+      "text": "chimant 牵 chime；alla、tingaling、pealabells 让钟响压过祷声。pray own’s prayers 也像听不见自个儿思路，译保自己无法念下去。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-568-01-n46",
+      "lemma": "'Tis holyyear's day! Juin jully we may!",
+      "kind": "sound",
+      "text": "Juin 是法语六月，jully 同响 July 和 jolly，may 既是可以，也逗五月次序。译留六月七月和准许欢腾。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-568-01-n47",
+      "lemma": "Agithetta and Tranquilla shall demure umclaused but Marlboroughthe-Less, Greatchrist and Holy Protector shall have open virgilances.",
+      "kind": "wordplay",
+      "text": "前两名像贞静女子，umclaused 有闭锁声；后句 open 与之相对，virgilances 叠 virgin、vigil 与 vigilance。Mink 将后两大堂与都柏林基督堂、圣帕特里克座堂相联。归档跨行作 Marlborough-／the-Less，段原文合行为 Marlboroughthe-Less；照留原文锚点。先关再开，人名与堂名同响。",
+      "source_ids": [
+        "mink-dublin-churches-569",
+        "stpatrick-worship-history-569",
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-568-01-n48",
+      "lemma": "Beata Basilica! But will be not pontification? Dock, dock, agame! Primatially. At wateredge.",
+      "kind": "sound",
+      "text": "拉丁语赞叹接发问，pontification 兼主教典礼与摆架势讲话。两声 Dock 随 agame 再起。Primatially 牵首牧，随后另点水沿。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-568-01-n49",
+      "lemma": "Cantaberra and Neweryork may supprecate when, by vepers, for towned and travalled",
+      "kind": "wordplay",
+      "text": "Gordon 两层并举，坎特伯雷与约克各有首牧，异写又牵堪培拉与纽约。supprecate 邻恳祷，vepers 牵晚祷，towned、travalled 分城中与路上，也听劳顿。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-568-01-n50",
+      "lemma": "his goldwhite swaystick aloft ylifted, umbrilla-parasoul, Monsigneur of Deublan shall impart to all.",
+      "kind": "wordplay",
+      "text": "权杖金白色，高举再套古旧前缀。umbrilla-parasoul 把伞和灵魂并写。Monsigneur 近法语尊称，Deublan 牵都柏林。impart 后只有受者，留所颁何物未说。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "sandulescu-lines-569",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iii4-572-01": [
