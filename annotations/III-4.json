@@ -3792,6 +3792,293 @@
         "joyce-fp"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n45",
+      "lemma": "Whervolk dorst ttou begin to tremble by our moving pictures",
+      "kind": "wordplay",
+      "text": "Volk 带民众，dorst 与 ttou 把旧时敢问和结巴口吻揉到一起。moving pictures 兼影像和所见会动。Gordon 在此划导览与安抚对话边界，归档段落仍接前文。",
+      "source_ids": [
+        "sandulescu-german-565",
+        "sandulescu-linearized-565",
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n46",
+      "lemma": "my hand of our true friendshapes upon thee knee to mark well what I say?",
+      "kind": "syntax",
+      "text": "手须落在膝上，引人听清，未写已经搭到。friendshapes 叠 friendship 与 shapes，thee 的格异常，2010 栏改 thy。译保真友、形与动作。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n47",
+      "lemma": "Throu shayest who? In Amsterdam there lived a . . . But how?",
+      "kind": "sound",
+      "text": "古称、口齿和听错叠在问谁上。阿姆斯特丹起了个故事，a 后悬空，再转问如何。地名可查，人物未说，译保省略。",
+      "source_ids": [
+        "mink-place-565",
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n48",
+      "lemma": "You are tremblotting, you retchad, like a verry jerry!",
+      "kind": "sound",
+      "text": "tremblotting 是颤抖带 blotting，retchad 有 wretch 和 retch，verry jerry 近 very 与 Jerry 并押音。译用两叠抖、洒与干呕。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n49",
+      "lemma": "Niet? Will you a guineeser?",
+      "kind": "wordplay",
+      "text": "Niet 可接荷语否定。guineeser 听见几尼与 Guinness，Gordon 联 299.30 的问句。中文仍是没说完整的邀问，暂不指定要钱还是要啤酒。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "mink-place-565",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n50",
+      "lemma": "Gaij beutel of staub?",
+      "kind": "wordplay",
+      "text": "Sandulescu 对出 Beutel 是袋、Staub 是尘土。原句夹英语 of。Gaij 待核，译暂留「凯」声，尘土未译成金粉。",
+      "source_ids": [
+        "sandulescu-german-565",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n51",
+      "lemma": "To feel, you? Yes, how it trembles, the timid!",
+      "kind": "syntax",
+      "text": "先说摸，再一顿点到你。后一答用 it 及省称 the timid，指谁或何物仍悬。2010 栏把 trembles 换 tremules。",
+      "source_ids": [
+        "jjda-iii4-555-compare",
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n52",
+      "lemma": "Vortigern, ah Gortigern! Overlord of Mercia!",
+      "kind": "allusion",
+      "text": "《不列颠人史》传说写沃蒂根筑堡与地下异象，不等同麦西亚历史王号。Mink 又把 Gortigern 拼形牵到本书巴别塔称名。Gordon 听见 Lord have mercy，译保两名字及麦西亚。",
+      "source_ids": [
+        "vortigern-historia-brittonum-565",
+        "mink-place-565",
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n53",
+      "lemma": "Or doth brainskin flinchgreef? Stemming! What boyazhness!",
+      "kind": "wordplay",
+      "text": "brainskin 可想脑膜，stemming 兼止、梗及脑干声。boyazhness 近孩子气，三拍急落；未指筑一道实体堤。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n54",
+      "lemma": "Sole shadow shows. Tis jest jibberweek's joke.",
+      "kind": "sound",
+      "text": "连续 s 和 j 撞音。just、jest 都近，jibberweek 带胡说、怪名，Gordon 还听乔伊斯戏拟。译保影现与笑话，拟名暂用「吉卜周克」。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n55",
+      "lemma": "It must have stole. O, keve silence, both! Putshameyu!",
+      "kind": "wordplay",
+      "text": "stole 可作偷走，也可听悄入，本句留无宾语。keve 缀 keep 和 Kev 音，both 确指两个听者。Putshameyu 近羞责话。",
+      "source_ids": [
+        "jjda-iii4-555-compare",
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n56",
+      "lemma": "I have heard her voice somewhere else's before me in these ears still that now are for mine.",
+      "kind": "syntax",
+      "text": "先前听见谁的声音和如今谁的耳朵错接，译保她、先前、另一处、今归我的耳四节点。未给她落名字，也未把 still 作持续时长。",
+      "source_ids": [
+        "jjda-iii4-555-compare",
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n57",
+      "lemma": "Let op. Slew musies. Thunner in the eire.",
+      "kind": "sound",
+      "text": "Let op 可从荷语 opletten 理解。后两拍让乐声歇、雷声起，eire 同带 air 与 Éire。原本这三句单列，译文单列。",
+      "source_ids": [
+        "cambridge-dutch-opletten-565",
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n58",
+      "lemma": "You were dreamend, dear. The pawdrag? The fawthrig?",
+      "kind": "wordplay",
+      "text": "安抚句完结，随即两个拟问。pawdrag 可听爪拖，亦近父名混拼；fawthrig 同牵父与 fright。译不把两问固定为父权。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n59",
+      "lemma": "Shoe! Hear are no phanthares in the room at all, avikkeen.",
+      "kind": "allusion",
+      "text": "Shoe 近 Shoo，Hear 牵听与这儿。phanthares 可并听幽灵和豹；Gordon 对读《尤利西斯》〈忒勒马科斯〉海恩斯的黑豹夜惊。中译用幻豹，种属未定。",
+      "source_ids": [
+        "ulysses-panther-565",
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n60",
+      "lemma": "No bad bold faathern, dear one.",
+      "kind": "sound",
+      "text": "bad、bold 相接，faathern 拖长父音。话在驱散夜惊，否认句另留，2010 栏父名拼法有异。",
+      "source_ids": [
+        "jjda-iii4-555-compare",
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n61",
+      "lemma": "Opop opop capallo, muy malinchily malchick!",
+      "kind": "sound",
+      "text": "Opop 连拍像催马，capallo 近马名常词，muy 与 malchick 又串异语。Gordon 联膝上骑马童谣，Halliwell 选本可对读歌拍，不当直接引句。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "halliwell-cock-horse-565",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n62",
+      "lemma": "Gothgorod father godown followay tomollow the lucky load to Lublin for make his thoroughbass grossman's bigness.",
+      "kind": "wordplay",
+      "text": "gorod、godown、tomollow 连吞辅音，明日、下去、负载与路歧听，终到卢布林。thoroughbass 指通奏低音，grossman 可带大人物或商人声，译保音乐，不直接补成巨贾。",
+      "source_ids": [
+        "sandulescu-german-565",
+        "mink-place-565",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n63",
+      "lemma": "Take that two piece big slap slap bold honty bottomsside pap pap pappa.",
+      "kind": "sound",
+      "text": "两记连拍，另有 pap pap pappa 三拍。bottomsside 留臀边；Gordon 旁听拍手童谣。译不加打后果或身体外形。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n64",
+      "lemma": "Li ne dormis?",
+      "kind": "syntax",
+      "text": "世界语 li 是他，ne 是否定，-is 是过去式。问题是此前睡了没有，下句 dormas 转现在。手稿与终稿此句同向。",
+      "source_ids": [
+        "modernism-esperanto-438",
+        "jjda-iii4-early-esperanto-565",
+        "sandulescu-linearized-565",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n65",
+      "lemma": "S! Malbone dormas.",
+      "kind": "syntax",
+      "text": "先一声嘘。malbone 指不好，dormas 改用现在时，主语靠上句，不补成醒了。",
+      "source_ids": [
+        "modernism-esperanto-438",
+        "jjda-iii4-early-esperanto-565",
+        "sandulescu-linearized-565",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n66",
+      "lemma": "Kia li krias nikte?",
+      "kind": "wordplay",
+      "text": "此处问夜里哭。规范世界语问缘由用 kial，night 的副词拼 nokte。JJDA G.0 可见 Kial 和 nokte，2010 栏也正了 nokte；归档留 kia、nikte，译以「啥样」留问法偏音。",
+      "source_ids": [
+        "modernism-esperanto-438",
+        "jjda-iii4-early-esperanto-565",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n67",
+      "lemma": "Parolas infanetes. S!",
+      "kind": "wordplay",
+      "text": "parolas 是说。infanetes 近 infanete，像小孩那样，末 s 不合副词常态。JJDA 早稿作 infanete；归档配置第二声嘘，译保各问答独行。",
+      "source_ids": [
+        "modernism-esperanto-438",
+        "jjda-iii4-early-esperanto-565",
+        "sandulescu-linearized-565",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iii4-568-01": [
