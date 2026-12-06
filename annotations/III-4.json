@@ -5665,6 +5665,289 @@
         "joyce-fp"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-568-01-n51",
+      "lemma": "Benedictus benedicat! To board! And mealsight!",
+      "kind": "allusion",
+      "text": "剑桥王后学院档案有同形简式餐前祝词，词根重复。To board 转开席，mealsight 近德语 Mahlzeit，还牵 meal／sight。译「好食光」并时与可见之席，不替祝词添降雨。",
+      "source_ids": [
+        "queens-dinner-grace-569",
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-568-01-n52",
+      "lemma": "Unjoint him this bittern, frust me this chicken, display yon crane, thigh her her pigeon, unlace allay rabbit and pheasant!",
+      "kind": "culture",
+      "text": "Jenks 1768 年餐书分肉术语逐种对应，分开兔的 unlace 和雉的 allay。乔伊斯连写两个动词，him、me、her 与 this、yon 交错。译保六种禽兽、受者轮换与末尾两项动作。",
+      "source_ids": [
+        "jenks-carving-569",
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-568-01-n53",
+      "lemma": "Old Finncoole, he's a mellow old saoul when he swills with his fuddlers free!",
+      "kind": "allusion",
+      "text": "旧童谣唱 Old King Cole，押 soul／bowl，并唤来三名琴手。小说换入芬恩·麦库尔，mellow 带醇熟，fuddlers 让 fiddlers 带醉，saoul 可听 soul 与法语醉字。借双声唱回酒席。",
+      "source_ids": [
+        "gutenberg-old-king-cole-569",
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-568-01-n54",
+      "lemma": "Poppop array! For we're all jollygame fellhellows which nobottle can deny!",
+      "kind": "sound",
+      "text": "Poppop 两响先作开瓶或欢呼。后句牵酒歌中快活伙计及无人可否认的句式，nobottle 把人换成酒瓶，不能还原为泛指酒鬼。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-568-01-n55",
+      "lemma": "trouts culponed for ye and salmons chined and sturgeons tranched, sanced capons, lobsters barbed",
+      "kind": "culture",
+      "text": "餐书可比对切段、剖脊、切片及佐汁动作。sanced 若从 sauced，落汁；barbed 牵龙虾修整及倒刺。译保五种材料与五个刀手动作。",
+      "source_ids": [
+        "jenks-carving-569",
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-568-01-n56",
+      "lemma": "Call halton eatwords! Mumm me moe mummers!",
+      "kind": "sound",
+      "text": "前声喊停，也有吃字、收回话头层。Mumm 与 mummers 重叠沉默和扮装戏，moe 续催更多。两声从吃食转上场。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-568-01-n57",
+      "lemma": "What, no Ithalians? How, not one Moll Pamelas? Accordingly!",
+      "kind": "wordplay",
+      "text": "两问带否定，接一个截短应声。Ithalians 近 Italians，也可牵 Thalia；Moll Pamelas 保不定身份及突兀复数。译以错音和单个反问回响。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-568-01-n58",
+      "lemma": "Play actors by us ever have crash to their gate. Mr Messop and Mr Borry",
+      "kind": "allusion",
+      "text": "crash to their gate 有观众撞门及戏院票房声。McHugh 联同在十八世纪都柏林竞争的演员经理莫索普与巴里；加里克俱乐部藏品并记巴里扮过诺瓦尔，后文确有诺瓦尔台词扭写。",
+      "source_ids": [
+        "mchugh-sigla-552",
+        "dib-mossop-569",
+        "garrick-douglas-norval-569",
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-568-01-n59",
+      "lemma": "as they're two genitalmen of Veruno, Senior Nowno and Senior Brolano (finaly! finaly!)",
+      "kind": "allusion",
+      "text": "莎剧题名 The Two Gentlemen of Verona 可对。genitalmen 给绅士另加身体字根，Veruno 留 Verona 和 uno 近音。Senior 可听 signor，括号双呼拼写将 finally 与 finale 拉近。译留两称号和终声。",
+      "source_ids": [
+        "folger-two-gentlemen-569",
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-568-01-n60",
+      "lemma": "a fair penitent that, a she be broughton, rhoda's a rosy she.",
+      "kind": "wordplay",
+      "text": "penitent 把忏悔声带进争爱戏。that 领起未平的句法，broughton 可读带上场，也有姓氏形。Rhoda 夹在玫瑰邻音和姑娘之间；未给她补足身份。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-568-01-n61",
+      "lemma": "Their two big skins! How they strave to gat her! Such a boyplay!",
+      "kind": "wordplay",
+      "text": "skins 留皮相及可暗示的装扮。strave 近 strive 的歪写，gat 兼 get 与枪的俗语，争抢挟枪声。boyplay 同余 boy、byplay、playboy。译保夸喊与扮戏口吻。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-568-01-n62",
+      "lemma": "Their bouchicaulture! What tyronte power! Buy our fays!",
+      "kind": "allusion",
+      "text": "bouchicaulture 把剧作家 Boucicault 融入 culture；tyronte 同响 Tyrone Power 与 tyrant 的暴力感。十九世纪爱尔兰演员与后辈同名，《旧芝加哥》银幕搭档 Faye 之联想据 Gordon，存疑。fays 又可听仙灵与市集叫卖。",
+      "source_ids": [
+        "dnb-boucicault-569",
+        "dib-tyrone-power-569",
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-568-01-n63",
+      "lemma": "My name is novel and on the Granby in hills.",
+      "kind": "allusion",
+      "text": "可对读约翰·霍姆《道格拉斯》诺瓦尔在格兰扁山开口自报姓名。小说让 novel 与 Norval 相错、Granby 与 in hills 另接，并未替角色完句。译留说到山上即停。",
+      "source_ids": [
+        "garrick-douglas-norval-569",
+        "mchugh-sigla-552",
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-568-01-n64",
+      "lemma": "Bravose! Thou traitor slave!",
+      "kind": "allusion",
+      "text": "bravose 献彩突接叛奴骂声。Gilfillan 选本所载查特顿〈布里斯托悲歌〉有 traitor slave 一语，Gordon 联二者。这里只留舞台接声。",
+      "source_ids": [
+        "gilfillan-chatterton-569",
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-568-01-n65",
+      "lemma": "Mine name's Apnorval and o'er the Grandbeyond Mountains. Bravossimost!",
+      "kind": "wordplay",
+      "text": "再报诺瓦尔，ap 也像威尔士父名粒子。Grandbeyond 将格兰扁山说成大山那边，Bravossimost 把意式喝彩推到英式最高级。前后报号两声都留。",
+      "source_ids": [
+        "garrick-douglas-norval-569",
+        "mchugh-sigla-552",
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-568-01-n66",
+      "lemma": "The royal nusick their show shall shut with songslide to nature's solemn silence.",
+      "kind": "sound",
+      "text": "nusick 把 music 拧得发病或带噪；songslide 将滑奏化作退场，show／shut／songslide／solemn silence 的齿音让声渐止。译「乐噪」「滑出」「收」「肃静」补尾音。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-568-01-n67",
+      "lemma": "Deep Dalchi Dolando! Might gentle harp addurge!",
+      "kind": "allusion",
+      "text": "Dalchi Dolando 邻 dolce、dolendo，也邻 Dowland。约翰·道兰《泪泉》有 Dowland／Dolens 双声，作为乐名类比。这里明写竖琴，不据比附替换成鲁特琴；addurge 又添催促、挽曲候选。",
+      "source_ids": [
+        "dowland-lute-corpus-570",
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-568-01-n68",
+      "lemma": "It will give piketurns on the tummlipplads and forain dances and crosshurdles and dollmanovers and viceuvious pyrolyphics",
+      "kind": "wordplay",
+      "text": "Gordon 引 Christiani 以游乐场释 tummlipplads，并列操练场可能。后串依次有异域或市集舞、交栏、娃娃操演、维苏威与火字（pyro／hieroglyphics）。译不把操演一并归为舞步。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-568-01-n69",
+      "lemma": "a snow of dawnflakes, at darkfall for Grace's Mamnesty and our fancy ladies, all assombred.",
+      "kind": "wordplay",
+      "text": "破晓的雪屑撒在落黑时。Grace’s Mamnesty 扭转前文皇家称呼，同时牵 grace、Majesty 与 amnesty；assombred 兼惊愕和阴影，译留敬称、赦与满场惊影。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-568-01-n70",
+      "lemma": "Some wholetime in hot town tonight! You do not have heard? It stays in book of that which is.",
+      "kind": "sound",
+      "text": "wholetime 给通宵欢娱声，hot town tonight 步步押入夜城。短问保错置语气，末句只说记在描述现世的书中，没给书落实书名。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-568-01-n71",
+      "lemma": "I have heard anyone tell it jesterday (master currier with brassard was't) how one should come on morrow here but it is never here that one today.",
+      "kind": "allusion",
+      "text": "jesterday 夹昨日与玩笑，currier 为熟皮匠，brassard 是臂章。Gordon 把明日、昨日与从不在今日比较《镜中奇遇》第五章。原作说果酱规则的是白王后。译不预言某位具名君王必来。",
+      "source_ids": [
+        "carroll-through-looking-glass",
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-568-01-n72",
+      "lemma": "you where yestoday Ys Morganas war and that it is always tomorrow in toth's tother's place. Amen.",
+      "kind": "wordplay",
+      "text": "yestoday 将两天挪到同一个词，Ys／Morganas 可引到拟城、女巫与幻景，Sandulescu 对出德语 morgen（明日）和 war（曾是），同英文时序一并错响。toth 的两道他者所有格复套，末以 Amen 收束。译保地点疑问及明日延宕。",
+      "source_ids": [
+        "sandulescu-german-570",
+        "carroll-through-looking-glass",
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iii4-572-01": [
