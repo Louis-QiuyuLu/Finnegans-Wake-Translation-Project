@@ -214,6 +214,249 @@
         "sandulescu-lines-555-opening"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-555-01-n19",
+      "lemma": "So gladdied up when nicechild Kevin Mary",
+      "kind": "wordplay",
+      "text": "乖孩子露脸便欢喜，对照下文坏孩子一皱眉便害怕。Gordon 从 Kevin Mary 与 brigade 联想到都柏林旅的 Kevin Barry，档案可核人名与所属。这里还有唱诗童子军和 Mary 名音，仍译凯文·玛丽。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "ucd-kevin-barry-555",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-555-01-n20",
+      "lemma": "irishsmiled in his milky way",
+      "kind": "allusion",
+      "text": "Gordon 辨出 When Irish Eyes Are Smiling。国会图书馆藏 1913 年录音，题名可核。milky way 一语兼银河与乳食，译「奶银河」，「爱尔笑开」留歌名声形。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "loc-irish-eyes-555",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-555-01-n21",
+      "lemma": "cream dwibble and onage tustard and dessed tabbage",
+      "kind": "sound",
+      "text": "三样食物带儿语错音，约听 cream dribble、orange custard、dressed cabbage。tustard 也近 mustard。译留奶滴、橘味糊羹和拌甘蓝，靠叠音与小错字连起奶食语调。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-555-01-n22",
+      "lemma": "badbrat Jerry Godolphing",
+      "kind": "allusion",
+      "text": "Gordon 将 Godolphing 与本章 553.35 所涉戈多尔芬马名对读。此处先有顽童谑称，人物与马名的对应留待旁证。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-555-01-n23",
+      "lemma": "cardinal scullion in a night refuge as bald as he was cured enough unerr all the hospitals",
+      "kind": "wordplay",
+      "text": "cardinal 有红衣主教也有首要义，scullion 是低阶厨役。bald 可近听 bad 或 bold，unerr 在 JJDA 2010 对照作 under。语链将秃头和治好并列，病因仍悬。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-555-01-n24",
+      "lemma": "furrinfrowned down his wrinkly waste of methylated spirits",
+      "kind": "sound",
+      "text": "furrin 近 foreign，与上一句 Irish 对响。methylated spirits 为变性酒精，waste 带废液，亦和皱褶同听；译先保皱眉与一摊废物。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-555-01-n25",
+      "lemma": "ick, and lemoncholy lees, ick, and pulverised rhubarbarorum, icky",
+      "kind": "sound",
+      "text": "三声嫌恶，末声多一音节。lemoncholy 拼柠檬与忧郁，lees 是沉渣；rhubarbarorum 留大黄、拟拉丁尾声。中文从两声「呃」加到「呃咿」，第三件仍是磨成粉的大黄。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-555-01-n26",
+      "lemma": "night by silentsailing night while infantina Isobel",
+      "kind": "wordplay",
+      "text": "555 页尾与 556 页首之间另起自然段。夜如静船反复过，infantina 从乳儿又可听 infanta 王女，女王般珍珠在后，身份仍悬。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-555-01-n27",
+      "lemma": "Saint Holy and Saint Ivory",
+      "kind": "allusion",
+      "text": "可听传统圣诞颂歌 The Holly and the Ivy。Holy 仍带圣洁，Ivory 保象牙，曲名另有常春藤。译保「冬青」与「象牙」两头，不补册封动作。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "loc-holly-ivy-556",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-555-01-n28",
+      "lemma": "the beautiful presentation nun, so barely twenty, in her pure coif",
+      "kind": "allusion",
+      "text": "presentation nun 可指献堂会修女，会方记录可核名称。barely twenty 是刚够二十，pure coif 只见洁净头巾。前面的 taking the veil 指入修女之列，纱色无明文。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "pbvm-presentation-sisters-556",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-555-01-n29",
+      "lemma": "Mistlemas, when she looked a peach, the beautiful Samaritan",
+      "kind": "allusion",
+      "text": "Mistlemas 拼 mistletoe 和节日词尾，兼近 Christmas、Michaelmas；peach 兼桃与赞美。护士呼应《路加福音》慈善撒玛利亚人。底本 beautiful，JJDA 2010 栏作 bountiful，本译从底本。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "usccb-luke-10-556"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-555-01-n30",
+      "lemma": "the wonderful widow of eighteen springs, Madame Isa Veuve La Belle",
+      "kind": "wordplay",
+      "text": "第三身是十八度春光的寡妇，与约二十岁修女和仍十几岁的护士并置。法语 veuve 指寡妇，la belle 有美人义，又能拼回 Isabelle。中文先译寡妇，后保半谐音称谓。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-555-01-n31",
+      "lemma": "in her boyblue's long black with orange blossoming weeper's veil",
+      "kind": "wordplay",
+      "text": "蓝童所有格、长黑衣、橙花与哭丧纱挤在一起，婚丧兼见。Gordon 对 boyblue 有人物联想，所有者和服饰由来仍悬。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-555-01-n32",
+      "lemma": "the queenly pearl you prize",
+      "kind": "allusion",
+      "text": "Gordon 并读《马太福音》13.45–46 寻得重价珍珠及 553 页首相近珍珠称语。这里 you 另指听者，前是 they，下接 we 和 I。译文保存换人称。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "usccb-matthew-13-542",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-555-01-n33",
+      "lemma": "because of the way the night that first we met she is bound to be, methinks, and not in vain",
+      "kind": "syntax",
+      "text": "初逢之夜插在因由与命定之间，methinks 是说话者插评，and not in vain 接续未完的话。正文以短停顿留折返，不增添誓言或把三组人称归一。",
+      "source_ids": [
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-555-01-n34",
+      "lemma": "sleeping in her april cot, within her singachamer",
+      "kind": "wordplay",
+      "text": "april cot 可听四月小床及 apricot 杏，singachamer 合唱声与 chamber。译「四月杏摇床」「歌唱室」保两层音义。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-555-01-n35",
+      "lemma": "her greengageflavoured candywhistle duetted to the crazyquilt",
+      "kind": "wordplay",
+      "text": "greengage 是绿皮李，candywhistle 可听糖哨。duetted 把哨与拼布被牵进二重唱，也可能承上睡人。译保二重唱与拼布杂色。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "rhs-greengage-556",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-555-01-n36",
+      "lemma": "wildwood's eyes and primarose hair",
+      "kind": "wordplay",
+      "text": "wildwood 是野林，primarose 兼 primrose 报春花及第一重花声，随后又有桃、青李、苔色等花果底色。译「初樱草」留初与报春。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-555-01-n37",
+      "lemma": "in mauves of moss and daphnedews, how all so still she lay",
+      "kind": "allusion",
+      "text": "Gordon 对读旧颂歌 I Sing of a Maiden。歌中 all so still 与四月露水反复出现。daphnedews 还可引达芙妮树化，词形又近瑞香属 Daphne。译保苔色、露水与躺得静。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "pf-i-sing-of-a-maiden-556",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-555-01-n38",
+      "lemma": "child of tree, like some losthappy leaf, like blowing flower stilled",
+      "kind": "wordplay",
+      "text": "tree 可近听 three，losthappy 将迷失与欢喜同置。blowing 于花有开放义，紧接 stilled，使开花与停静同在。译保叶的矛盾心绪和花的静态。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-555-01-n39",
+      "lemma": "win me, woo me, wed me, ah weary me!",
+      "kind": "sound",
+      "text": "赢、求、娶、倦四步，英语齐用 w 起声，最后一拍由求偶落入疲累。中文保四次「我」和末拍叹词。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iii4-560-01": [
