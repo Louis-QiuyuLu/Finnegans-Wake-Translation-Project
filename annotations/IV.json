@@ -11414,6 +11414,147 @@
         "sandulescu-total-lexicon-608"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-620-01-n187",
+      "lemma": "When that hark from the air said",
+      "kind": "sound",
+      "text": "hark 像叫人听，也近 lark、harp。Gordon 对读 I.5 115.06。爱尔兰国家图书馆谱目把同名歌歌词归塞缪尔·弗格森；Gordon 在此提艾米莉·勃朗特，未列所据文本，正文只留天外来声。",
+      "source_ids": [
+        "nli-clear-air-lark-624",
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-620-01-n188",
+      "lemma": "Captain Finsen makes cum-\nhulments",
+      "kind": "sound",
+      "text": "船长报上芬森，问候扭成 cumhulments。可听 compliments，也可按 Sandulescu 联想云团、圣餐。船长所指待证，正文保礼貌声。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iv-620-01-n189",
+      "lemma": "was mayit pressing for his suit",
+      "kind": "wordplay",
+      "text": "mayit 留「也许」。Gordon 对读追求婚事和催取、压烫套装，并指 II.3 的船长与裁缝。译「催他那套求亲衣」，两种催法同留。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-620-01-n190",
+      "lemma": "I said are you there\nhere's nobody here only me.",
+      "kind": "syntax",
+      "text": "said 后迅速滑入问候与自答，底本无引号和中间标点。中文保连续对白，又保「旁人」与「我」的抵牾。",
+      "source_ids": [
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-620-01-n191",
+      "lemma": "I near fell off the pile of samples.",
+      "kind": "structure",
+      "text": "near 保差点，堆上仍是样品。样品可随 suit 读成裁缝铺旧景，但原句没写布样。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-620-01-n192",
+      "lemma": "your tinger winged ting to me hear.",
+      "kind": "sound",
+      "text": "tinger 把指尖和叮响捻在一处；Gordon 另听店铃和舌。winged 是带声飞来，hear 近 ear。译让声音飞进耳边。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-620-01-n193",
+      "lemma": "your brothermilk in Bray bes telling the district",
+      "kind": "wordplay",
+      "text": "brothermilk 近奶兄弟，也可听 buttermilk；bes telling 像反复传话。布雷郡方资料确认 Bray 地名；乳亲关系仍止于拟词。",
+      "source_ids": [
+        "wicklow-dargle-bray-460",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-620-01-n194",
+      "lemma": "you were bragged\nup by Brostal",
+      "kind": "wordplay",
+      "text": "bragged up 兼夸口、抚养或拖去，Brostal 近 Borstal，英国议会沿革载其为少年拘教机构。正文保拟名与反问，不能坐实有人入院。",
+      "source_ids": [
+        "ukparl-borstal-624",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-620-01-n195",
+      "lemma": "your parents would be always tumbling\ninto his foulplace and losing her pentacosts after drinking their\npledges?",
+      "kind": "wordplay",
+      "text": "his、her、their 依次换主。foulplace 像污地和炉口，pentacosts 混衬裙与五旬节，pledges 同为祝酒、誓约。译保其三组指代和先喝后失。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-620-01-n196",
+      "lemma": "Howsomendeavour, you done me fine!",
+      "kind": "sound",
+      "text": "开头在 however、endeavour 等声音间打弯。话声从流言转回你待我好，译「怎么着吧」。",
+      "source_ids": [
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-620-01-n197",
+      "lemma": "The only man\nwas ever known could eat the crushts of lobsters.",
+      "kind": "wordplay",
+      "text": "crushts 把 crush、crust 并近，龙虾仍连壳吃。这是私语夸口，译用「还没听说有第二个」保说话范围。",
+      "source_ids": [
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-620-01-n198",
+      "lemma": "Our native",
+      "kind": "structure",
+      "text": "第 624 页只剩这两词，625.01 才续 night。Faded Page 在页签前闭段，页签后用 noindent 续。中文跨页合读为「咱乡里那一夜」。",
+      "source_ids": [
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iv-625-01": [
@@ -11421,11 +11562,14 @@
       "id": "fw-iv-625-01-n01",
       "lemma": "Marienne Sherry",
       "kind": "allusion",
-      "certainty": "uncertain",
-      "text": "本项目保Marienne、酒名般的Sherry与误认语气。确切人物和酒名如何叠合尚未查外证；未将虚构名字认作现实女郎。",
+      "text": "爱丽舍宫资料记 Marianne 象征法国共和国；Gordon 由 Marienne 牵入这层。Sherry 可像酒名或姓氏，正文全名存音，没有另添卖酒女郎。",
       "source_ids": [
-        "joyce-fp"
-      ]
+        "elysee-marianne-625",
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
     },
     {
       "id": "fw-iv-625-01-n02",
@@ -11486,6 +11630,76 @@
       "source_ids": [
         "joyce-fp"
       ]
+    },
+    {
+      "id": "fw-iv-625-01-n08",
+      "lemma": "night when you twicetook me for some Marienne Sherry and",
+      "kind": "structure",
+      "text": "接 624.36。twicetook 领两次错认，第一次是 Marienne Sherry，and then 才换表亲。中文第二拍复点「错认作」。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-625-01-n09",
+      "lemma": "your Jermyn cousin who signs hers with exes",
+      "kind": "wordplay",
+      "text": "Jermyn 与 German 近声，exes 即 X，也像旧情人。hers 所指可顺签名与信读，正文保「落款」。政治人物指认缺直接书信证据。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-625-01-n10",
+      "lemma": "the beardwig\nI found in your Clarksome bag.",
+      "kind": "wordplay",
+      "text": "beard 和 wig 并作一件，包中翻得；Clarksome 是拟名。保须发与包，具体品牌未核。",
+      "source_ids": [
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iv-625-01-n11",
+      "lemma": "Pharaops you'll play you're\nthe king of Aeships.",
+      "kind": "wordplay",
+      "text": "Pharaops 可闻 pharaoh 和 perhaps，Aeships 可闻 Egypt 和 ships。Gordon 对读 104.22 的埃及词。译保「兴许」、扮演、船及王。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-625-01-n12",
+      "lemma": "You certainly make the most royal of noises.",
+      "kind": "sound",
+      "text": "royal 修饰 noises，王气从耳中听，不必定为轰鸣。保对方发声。",
+      "source_ids": [
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-625-01-n13",
+      "lemma": "I will tell you all sorts of makeup things, strangerous.",
+      "kind": "wordplay",
+      "text": "makeup 兼化妆与编造，Gordon 指紧邻扮王；strangerous 可听 strange 加 dangerous。译保编话、妆与惊，未补化妆动作发生。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iv-628-15": [
