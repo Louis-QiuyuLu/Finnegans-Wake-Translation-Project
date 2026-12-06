@@ -9115,8 +9115,10 @@
       "id": "fw-iii4-581-01-n03",
       "lemma": "Cainmaker's mace",
       "kind": "allusion",
-      "text": "待核联想：Cainmaker's mace（造该隐者之权杖／杀戮狼牙棒）：融合创世记该隐杀弟（Cain）与 kingmaker（立王者），暗指生殖繁衍中的暴力冲突与原罪遗传。本轮仅核见证本文字，外部史实、词源及确切所指尚未核证。",
+      "text": "Cainmaker 同听立王者 kingmaker 和该隐名。mace 可指权杖或棍棒。《创世记》4:15 有记号，下句恰说额上烙印。本项目保棍棒、权位及该隐回声，未由此坐实器物。",
       "source_ids": [
+        "bible-genesis-4-usccb",
+        "gordon-iii4-555-opening",
         "joyce-fp"
       ],
       "certainty": "uncertain"
@@ -9807,6 +9809,213 @@
       "text": "Gordon 引 Mink 将 Bossford 对博斯普鲁斯，ford 也有渡口；phospherine 留磷光及似商标音，不认作具体药剂。一赔一接续前句。",
       "source_ids": [
         "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii4-581-01-n62",
+      "lemma": "O, O, her fairy setalite! Casting such shadows to Persia's blind!",
+      "kind": "wordplay",
+      "text": "setalite 近 satellite，又可听 set alight。Gordon 连 fairy 与 fiery。Persia’s blind 保波斯百叶窗，接路人看见影子。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-581-01-n63",
+      "lemma": "The man in the street can see the coming event. Photoflashing it far too wide.",
+      "kind": "allusion",
+      "text": "《尤利西斯》第八章布卢姆也想到将来事先投下影子。此处街上人先见灯影，再变成传太广的闪照。句法不明说谁拍照片。",
+      "source_ids": [
+        "gutenberg-ulysses-shadows-583",
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-581-01-n64",
+      "lemma": "It will be known through all Urania soon.",
+      "kind": "wordplay",
+      "text": "Gordon 听 Urania 与 Eurasia 邻声；赫西俄德《神谱》另载 Urania 这一名字。上承卫星、下接诸星，正文保乌拉尼亚，地理回声留注。",
+      "source_ids": [
+        "harvard-hesiod-583",
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-581-01-n65",
+      "lemma": "Like jealousjoy titaning fear; like rumour rhean round the planets;",
+      "kind": "allusion",
+      "text": "开头两次 like 追回比拟。titaning 让恐惧变大；rhean 同听瑞亚与奔传。赫西俄德 133–138 行有瑞亚与菲比。",
+      "source_ids": [
+        "harvard-hesiod-583",
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-581-01-n66",
+      "lemma": "like china's dragon snapping japets; like rhodagrey up the east.",
+      "kind": "wordplay",
+      "text": "Gordon 从 japets 听日本与雅弗，前文又引出泰坦伊阿佩托斯的近声。译「雅佩兹」留可转余地。rhodagrey 把玫瑰红染灰，东方朝光接上。",
+      "source_ids": [
+        "harvard-hesiod-583",
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-581-01-n67",
+      "lemma": "Satyrdaysboost besets Phoebe's nearest.",
+      "kind": "allusion",
+      "text": "开头词叠 Satyr、Saturday、boost，也连土星。菲比既见《神谱》，也是土卫九。nearest 留「近旁」，本句未指定哪颗邻星。",
+      "source_ids": [
+        "nasa-phoebe-415",
+        "harvard-hesiod-583",
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-581-01-n68",
+      "lemma": "Here's the flood and the flaxen flood that's to come over helpless Irryland.",
+      "kind": "wordplay",
+      "text": "同一个 flood 喊两次，第二次带亚麻淡金色。Gordon 读入泛来的朝光；Irryland 保爱尔兰错声，译「爱泪兰」。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-581-01-n69",
+      "lemma": "to malahide Liv and her bettyship?",
+      "kind": "culture",
+      "text": "Mink 对出都柏林北面滨海镇 Malahide，芬戈尔郡资料可核港湾。malahide 在句中作动词，搭着 hide；bettyship 同时像称呼与小船，译用贝蒂舟。",
+      "source_ids": [
+        "fingal-malahide-583",
+        "mink-583-malahide",
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-581-01-n70",
+      "lemma": "rosebuds, jettyblack rosebuds, ninsloes of nivia, nonpaps of nan?",
+      "kind": "sound",
+      "text": "先重喊玫瑰苞，再由 jettyblack 加墨黑色，似煤玉，也近码头。连环 n 音不省。sloe 是黑刺李，nonpaps 尚无实指，保无峰声。",
+      "source_ids": [
+        "jjda-iii4-555-compare",
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii4-581-01-n71",
+      "lemma": "From the fall of the fig to doom's last post every ephemeral anniversary",
+      "kind": "allusion",
+      "text": "无花果与堕落相扣，《创世记》3:7 有遮身的无花果叶。Last Post 又是纪念阵亡者的军号，战争博物馆档案可核具体哀悼仪式。周年与朝生暮死顶在一起。",
+      "source_ids": [
+        "bible-genesis-3-usccb",
+        "iwm-last-post-583",
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-581-01-n72",
+      "lemma": "the park's police peels peering by for to weight down morrals from county bubblin.",
+      "kind": "wordplay",
+      "text": "police、peels 和 peering 一连三拍。Gordon 将 morrals 并读为世风与羊肚菌，bubblin 邻 Dublin 兼沸煮。正文给「都柏泡」保城郡与泡声。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-581-01-n73",
+      "lemma": "That trainer's trundling! Quick, pay up!",
+      "kind": "sound",
+      "text": "trainer、trundling 连轰动与跑场，接押注、付款的促声。Gordon 连读章前 Kick 与 Playup。译让「快」在下段落到脚上。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-581-01-n74",
+      "lemma": "Kickakick. She had to kick a laugh. At her old stick-in-the-block.",
+      "kind": "sound",
+      "text": "先连踢两下，再踢出笑声，stick 接第三声短拍。旧木桩兼僵直老熟人，独句的 At 保半截逗顿。",
+      "source_ids": [
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-581-01-n75",
+      "lemma": "The way he was slogging his paunch about, elbiduubled, meet oft mate on, like hale King Willow, the robberer.",
+      "kind": "wordplay",
+      "text": "elbiduubled 双肘折合，uu 双字挤在词内。Willow 是板球棒常用材质，MCC 说明柳木传统。译保柳木称王，slog 又能听猛击与费力拖动。",
+      "source_ids": [
+        "mcc-willow-bats-583",
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-581-01-n76",
+      "lemma": "waxened capapee. But the tarrant's brand on his hottoweyt brow. At half past quick in the morning.",
+      "kind": "wordplay",
+      "text": "capapee 听 cap-à-pie，从头到脚；waxened 可指涂蜡，Gordon 并提球棒擦蜡。tarrant 近 tyrant，hottoweyt 保热与湿。快点半使时间名又变急促命令。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-581-01-n77",
+      "lemma": "And her lamp was all askew and a trumbly wick-in-her, ringeysingey.",
+      "kind": "sound",
+      "text": "灯斜与芯颤在同一句。ringey、singey 兼响、唱、焦。译留「叮」与「滋」两种声音，接下一句大火舌。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-581-01-n78",
+      "lemma": "She had to spofforth, she had to kicker, too thick of the wick of her pixy's loomph, wide lickering jessup the smooky shiminey.",
+      "kind": "wordplay",
+      "text": "两次 had to 推进。spofforth 可读喷吐，亦像历史投球手 Fred Spofforth，Wisden 可核其人；本句未直接写名。wick、lick 和 shiminey 让芯、舔、烟囱各自发声。",
+      "source_ids": [
+        "wisden-spofforth-583",
         "jjda-iii4-555-compare",
         "joyce-fp"
       ],
