@@ -2891,6 +2891,189 @@
         "joyce-fp"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-560-01-n116",
+      "lemma": "O, foetal sleep! Ah, fatal slip!",
+      "kind": "sound",
+      "text": "胎儿的睡与致命的滑失共享重音和辅音。Harder 引修订稿，读作入世与堕落两线相撞。正文用「胎眠／祸跌」让声口紧跟。",
+      "source_ids": [
+        "harder-blake-drafts-563",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-560-01-n117",
+      "lemma": "the one loved, the other left, the bride of pride leased to the stranger!",
+      "kind": "structure",
+      "text": "loved、left、leased 三拍转折，由双童转向新娘。Gordon 联雅各、以扫；《创世记》25.28 明说父母分别偏爱两子，本句未指明谁宠谁。leased 是租与，不是典当。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "usccb-genesis-25-543",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-560-01-n118",
+      "lemma": "He will be quite within the pale",
+      "kind": "wordplay",
+      "text": "pale 可指围栏、界内，近后句苍白义。此处像宣称纳入圈内，同时为下文 pale blake 铺声；不落实为跨过可见的栅栏。",
+      "source_ids": [
+        "harder-blake-drafts-563",
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-560-01-n119",
+      "lemma": "with lordbeeron brow he vows him so tosset",
+      "kind": "allusion",
+      "text": "Harder 读出 Lord Byron 与德语 Lorbeeren（月桂）；Gordon 另听酒商大亨声。布莱克《亚伯之灵》献辞直呼拜伦勋爵，可证互文线索。译以酒桂保声影，tosset 仍系誓语，不补宣誓礼。",
+      "source_ids": [
+        "harder-blake-drafts-563",
+        "blake-ghost-of-abel-563",
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-560-01-n120",
+      "lemma": "to be of the sir Blake tribes bleak",
+      "kind": "wordplay",
+      "text": "Harder 所引早稿明说 blake 指墨，另述终稿如何带出威廉·布莱克。终稿 Blake 与 bleak 同列，爵称、氏族、凄冷、墨互相牵引。2010 栏小写 blake 并去此处 bleak，另起惊呼。",
+      "source_ids": [
+        "harder-blake-drafts-563",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-560-01-n121",
+      "lemma": "while through life's unblest he rodes backs of bannars.",
+      "kind": "sound",
+      "text": "原句把一生、无福和骑行并排。bannars 近 banners；骑旗背的怪像留在译句。2010 栏添 by，译照归档。",
+      "source_ids": [
+        "jjda-iii4-555-compare",
+        "harder-blake-drafts-563",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-560-01-n122",
+      "lemma": "Are you not somewhat bulgar with your bowels?",
+      "kind": "sound",
+      "text": "bulgar 与 vulgar 只差首音，又近保加利亚称名。肚肠连着口粗，译「粗保加」保撞音，不替发问者作判定。",
+      "source_ids": [
+        "mink-cat-cage-563",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-560-01-n123",
+      "lemma": "With pale blake I write tintingface.",
+      "kind": "wordplay",
+      "text": "pale blake 重接界限与布莱克，墨义有早稿自释可证。Sandulescu 提示德语 Tintenfaß（墨水壶）；Harder 所引较早稿本确为 inkhorn。终稿另有 face，译「蘸墨脸」不抹掉末音。",
+      "source_ids": [
+        "harder-blake-drafts-563",
+        "sandulescu-inkpot-563",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-560-01-n124",
+      "lemma": "with steelwhite and blackmail I ha'scint",
+      "kind": "wordplay",
+      "text": "钢白与 blackmail 对照颜色。blackmail 又是勒索，和下句 letter 连起来可听黑信。ha’scint 近 hyacinth 与 scent；2010 栏改 scent，译保香气与风信花。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-560-01-n125",
+      "lemma": "for my sweet an anemone's letter with a gold of my bridest hair betied.",
+      "kind": "syntax",
+      "text": "anemone 可读银莲花，又近匿名声。betied 描写信系好，a gold 从一缕金发理解；my 指说话人，bridest 又带新娘称式。不指定收信人。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-560-01-n126",
+      "lemma": "Donatus his mark, address as follows. So you did? From the Cat and Cage.",
+      "kind": "culture",
+      "text": "his mark 像签押，address 与 From 紧接。都柏林 Drumcondra 确有猫与笼酒馆，Mink 亦列本句；现有档案只证地名，不锁定信件真正出自酒馆或伊西房间。",
+      "source_ids": [
+        "pleanala-cat-cage-563",
+        "mink-cat-cage-563",
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-560-01-n127",
+      "lemma": "O, I see and see!",
+      "kind": "sound",
+      "text": "重复 see，又可听伊西之名，接回 562.18 警官惊呼。中文只把复声读出来。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-560-01-n128",
+      "lemma": "In the ink of his sweat he will find it yet.",
+      "kind": "allusion",
+      "text": "Harder 指汗墨句在 1937 年加进，并联系《创世记》3.19 汗流满面才得糊口。正文保「找着」与悬空的 it，不加真谛等宾语。",
+      "source_ids": [
+        "harder-blake-drafts-563",
+        "usccb-genesis-3-eden-597",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-560-01-n129",
+      "lemma": "What Gipsy Devereux vowed to Lylian and why the elm and how the stone.",
+      "kind": "structure",
+      "text": "誓词、榆树、石头串成三问，尾无问号。Gordon 对读 I.8 两岸洗衣妇与屋名 The Elms；Mink 则列查珀利佐德村榆。译保余问，未给石或树定址。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "mink-cat-cage-563",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-560-01-n130",
+      "lemma": "You never may know in the preterite all perhaps that you would not believe that you ever even saw to be about to. Perhaps.",
+      "kind": "syntax",
+      "text": "preterite 可读过去时，Gordon 又听神学上未蒙拣选者，回接无福。曾看见某事将发生是层层套入的怀疑，句末独立的 Perhaps 再落一拍。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iii4-564-01": [
