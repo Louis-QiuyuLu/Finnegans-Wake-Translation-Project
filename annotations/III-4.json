@@ -9127,8 +9127,12 @@
       "id": "fw-iii4-581-01-n04",
       "lemma": "paratonnerwetter",
       "kind": "wordplay",
-      "text": "待核联想：paratonnerwetter（普罗米修斯式避雷雷暴针）：融合法语 paratonnerre（避雷针）与德语 Donnerwetter（雷雨、训斥），比喻避孕套或引导性欲雷击的保护装置。本轮仅核见证本文字，外部史实、词源及确切所指尚未核证。",
+      "text": "法语 paratonnerre 是避雷针，德语 Donnerwetter 有雷暴、叱责和感叹义。词形把引雷与避雷相叠。Gordon 读下文 conduct 为导电；同时仍有处世检点义，器物所指保持存疑。",
       "source_ids": [
+        "cnrtl-paratonnerre-585",
+        "duden-donnerwetter-283",
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
         "joyce-fp"
       ],
       "certainty": "uncertain"
@@ -10251,6 +10255,222 @@
       "text": "dirty too 擦着 thirty-two，又不肯只报数字。Gordon 保 932 未出局的戏拟高分。摩根家公鸡对上多兰家母鸡，morgans 又响 morning。",
       "source_ids": [
         "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-581-01-n98",
+      "lemma": "How blame us?",
+      "kind": "structure",
+      "text": "承上一段球场怪叫，另起一段短问。归档 Faded Page 与 JJDA 1939 顺序均先问再鸡鸣，章稿照排。",
+      "source_ids": [
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-581-01-n99",
+      "lemma": "Cocorico!",
+      "kind": "sound",
+      "text": "法语拟鸡啼，归档见证本另起一段。后面缩成 Rico，又换 Cocoree、chorico，译各留尾音差别。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-581-01-n100",
+      "lemma": "Armigerend everfasting horde. Rico! So the bill to the bowe. As the belle to the beau.",
+      "kind": "wordplay",
+      "text": "armiger 写佩纹章，也带武装声，everfasting 可听常斋与长久。bill 是喙又是单据，bowe 兼鞠躬、拱弧等。Mink 对 belle／beau 另列公园步道与伦敦钟声候选。",
+      "source_ids": [
+        "mink-584-585-wedding",
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-581-01-n101",
+      "lemma": "We herewith pleased returned auditors' thanks for those and their favours since safely enjoined.",
+      "kind": "syntax",
+      "text": "听客答谢套话接窥听一幕。auditors 可听听众也似账目审查者，enjoined 兼奉命与合在一起。保突然换口吻，旧稿「一路庇佑」于此无据。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-581-01-n102",
+      "lemma": "Tellaman tillamie. Tubbernacul in tipherairy, sons, travellers in company and their carriageable tochters",
+      "kind": "culture",
+      "text": "tell me 的回响接八卦话。Mink 对出蒂珀雷里，Tubbernacul 近 tabernacle 帐幕。tochters 近苏格兰语女儿，carriageable 兼车驾与 marriageable（适婚）。",
+      "source_ids": [
+        "mink-584-585-wedding",
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-581-01-n103",
+      "lemma": "tanks tight anne thynne for her contractations tugowards his personeel.",
+      "kind": "wordplay",
+      "text": "Gordon 将 tanks tight 听作 thanks to，anne thynne 听 anything。contractations 并有立约与收缩，tugowards 擦着拔河。译留安妮音，身份不坐实。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii4-581-01-n104",
+      "lemma": "Echo, choree chorecho! O I you O you me!",
+      "kind": "sound",
+      "text": "回声、合唱与鸡啼各接一截。Gordon 听 I O U 欠条互倒，也听法语 oui。正文保你我翻位。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-581-01-n105",
+      "lemma": "rendering gratias, well, between loves repassed",
+      "kind": "allusion",
+      "text": "拉丁 gratias 是致谢，Gordon 连餐桌祝谢语；repassed 同时听已过与 repast 餐食。保答谢句口吃般的 well。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-581-01-n106",
+      "lemma": "exclusive pigtorial rights of herehear fond tiplady his weekreations",
+      "kind": "wordplay",
+      "text": "pigtorial 把 pictorial（图像的）扭成猪图，Gordon 回连 583.15 闪照。herehear 可听现场和应声，weekreations 邻周末、消遣、再造成。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-581-01-n107",
+      "lemma": "the Neptune's Centinel and Tritonville Lightowler with well the widest circulation round the whole universe.",
+      "kind": "allusion",
+      "text": "两个拟报头并列。NASA 可核 Triton 是海王星卫星；Gordon 将 Lightowler 连灯塔和灯光旋转。都柏林港记录可核普尔贝格灯塔，未据此认定报刊实存。circulation 兼发行与转圈。",
+      "source_ids": [
+        "nasa-triton-585",
+        "dublin-port-poolbeg-585",
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-581-01-n108",
+      "lemma": "Echolo choree choroh choree chorico! How me O my youhou my I youtou to I O?",
+      "kind": "sound",
+      "text": "合、回、鸡叫不断滑音，字母 I O U 的债声与 Io 星名续响。各次 oh、you、I 留问句中的打结。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-581-01-n109",
+      "lemma": "modest Miss Glimglow and neat Master Mettresson who so kindly profiteered their serwishes as demysell of honour and, well, as strainbearer respectively.",
+      "kind": "wordplay",
+      "text": "第一位微光，第二位名字可听 mattress。profiteered 擦着 proffered，serwishes 并 service 与 wishes。两项职分次序对应，第二项似托裙童，还带 strain 负荷。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-581-01-n110",
+      "lemma": "a cordiallest brief nod of chinchin dankyshin to, well, patient ringasend as prevenient (by your leave), to all such occasions, detachably replaceable (thanks too! twos intact!).",
+      "kind": "wordplay",
+      "text": "chinchin 有敬酒声，dankyshin 近德语致谢。Gordon 从 ringasend 听都柏林 Ringsend，也把 prevenient 与预防相连。中文先留环尾、事先、可卸可换，实物未定。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii4-581-01-n111",
+      "lemma": "his auricular of Malthus, the promethean paratonnerwetter",
+      "kind": "allusion",
+      "text": "auricular 带入耳、耳语声，Gordon 又提马耳他神谕的声影。剑桥耶稣学院可核马尔萨斯人口著作背景。普罗米修斯与引雷叠进物名，照见证本保 auricular。",
+      "source_ids": [
+        "cambridge-malthus-585",
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-581-01-n112",
+      "lemma": "(Pray go! pray go!) taught love's lightning the way (pity shown) to, well, conduct itself (mercy, good shot! only please don't mention it!).",
+      "kind": "wordplay",
+      "text": "两次祈请夹开主句，另两声怜悯与叫好即兴穿插。conduct 自行处身又是导电，good shot 也回扣上一段赛场。译保四处吞吐与插话。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-581-01-n113",
+      "lemma": "Come all ye goatfathers and groanmothers, come all ye markmakers and piledrivers, come all ye laboursaving devisers and chargeleyden dividends, firefinders, waterworkers, deeply condeal with him!",
+      "kind": "structure",
+      "text": "三呼「来呀」，先亲族，次划记号和打桩，末到工匠。Smithsonian 馆藏证实莱顿瓶蓄电，dividends 又像分红。condeal 叠共情和来往，译保面向他。",
+      "source_ids": [
+        "smithsonian-leyden-585",
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-581-01-n114",
+      "lemma": "All that is still life with death inyeborn, all verbumsaps yet bound to be, to do and to suffer, every creature, everywhere, if you please, kindly feel for her!",
+      "kind": "wordplay",
+      "text": "still life 可读静物，亦说仍有命。verbum 为词，sap为汁，合成词汁。三动词保持平行，末句把同情转向她。",
+      "source_ids": [
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-581-01-n115",
+      "lemma": "While the dapplegray dawn drags nearing nigh for to wake all droners that drowse in Dublin.",
+      "kind": "sound",
+      "text": "dapplegray、dawn、drags、droners、drowse、Dublin 用 d 声拽住黎明。「拖」「打盹」「打鼾」「都柏林」依次补回。",
+      "source_ids": [
         "jjda-iii4-555-compare",
         "joyce-fp"
       ],
