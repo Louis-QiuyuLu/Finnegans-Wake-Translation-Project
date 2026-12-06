@@ -7711,8 +7711,10 @@
       "id": "fw-iii4-576-01-n05",
       "lemma": "flispering",
       "kind": "sound",
-      "text": "flispering（细语飘飞）：融合 flirting（调情）、whispering（耳语低语）与 fluttering（飘动），描摹夜叶婆娑下的诱惑私语。",
+      "text": "耳语 whispering 混进 fl-，和夜叶、奉承的辅音相连。Gordon 又听 dinsiduously 近 insidiously、deciduously。译留叶声及话里藏心机。",
       "source_ids": [
+        "gordon-iii4-555-opening",
+        "sandulescu-segmentation-580",
         "joyce-fp"
       ],
       "certainty": "proposal"
@@ -7721,8 +7723,9 @@
       "id": "fw-iii4-576-01-n06",
       "lemma": "licensed vintner",
       "kind": "culture",
-      "text": "原文明写特许酒商，并说nine hosts in himself。后者保留“一身兼九主”的夸张，不据此断定他实际经营九座酒肆。",
+      "text": "持照酒商「一身兼九主」。Gordon 另听 mine host、Hosty 及 hosts 的成群义。这是人物肖像的夸张，单句不足以判断酒馆数。",
       "source_ids": [
+        "gordon-iii4-555-opening",
         "joyce-fp"
       ],
       "certainty": "proposal"
@@ -8868,6 +8871,216 @@
       "text": "bite the dust 可指败亡，poll 兼杆、投票或头。goat 顶换 ghost，留下交羊与咽气两层。Mink 列 Mullafarry、Multyfarnham，地名暂依原形音译。",
       "source_ids": [
         "mink-579-580",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-576-01-n103",
+      "lemma": "Pharoah with fairy, two lie, let them!",
+      "kind": "sound",
+      "text": "Pharoah 和 fairy 起音相邻，two lie 与 let them 一停一放。译让两人躺着便罢，lie 的说谎影留注。",
+      "source_ids": [
+        "sandulescu-segmentation-580",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-576-01-n104",
+      "lemma": "Yet they wend it back, qual his leif, himmertality",
+      "kind": "wordplay",
+      "text": "wend it back 可指走回，Gordon 又听 wind 回拨，接 579.05 钟针。himmertality 邻 him、immortality，qual his leif 句义仍摇摆，正文取他一生好歹。",
+      "source_ids": [
+        "sandulescu-segmentation-580",
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii4-576-01-n105",
+      "lemma": "bullseaboob and rivishy divil, light in hand, helm on high",
+      "kind": "wordplay",
+      "text": "Gordon 在前词听到 Beelzebub 和公牛入海，后词叠河、ravishing 与活泼的 devil 叫法。灯与高盔并列，正文不替两物各指定持者。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-576-01-n106",
+      "lemma": "peekaboo durk the thicket of slumbwhere",
+      "kind": "sound",
+      "text": "peekaboo 是忽藏忽现的叫声，durk 边缘同时近 dark 和 dirk，slumbwhere 叠睡乡与某处。Gordon 读灯光穿暗，译靠藏脸和暗丛呈现。",
+      "source_ids": [
+        "sandulescu-segmentation-580",
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-576-01-n107",
+      "lemma": "till their hour with their scene be struck for ever and the book of the dates he close",
+      "kind": "wordplay",
+      "text": "strike 可敲钟，也可撤景。Brett Page 的舞台术语将 strike 解为清场撤景。book of the dates 又像日历或年鉴。译把一敲一撤并列，继以合簿。",
+      "source_ids": [
+        "page-vaudeville-579",
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-576-01-n108",
+      "lemma": "he clasp and she and she seegn her tour d'adieu, Pervinca calling, Soloscar hears.",
+      "kind": "structure",
+      "text": "and she 重复一次；clasp 可扣簿或抱她，seegn 可签署或打手势。Mink 分别给 Bluebell、Selskar 两个存疑线索。译保呼唤与听见，名字依本句音形。",
+      "source_ids": [
+        "mink-580-farewell-bridges",
+        "sandulescu-segmentation-580",
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii4-576-01-n109",
+      "lemma": "(O Sheem! O Shaam!), and gentle Isad Ysut gag,",
+      "kind": "sound",
+      "text": "两次呼叫隔在括号里，Gordon 另听 Shaun、Ham 与 shame。Isad Ysut 仍用两拍拟名，gag 留声口一梗，不替人物补身份。",
+      "source_ids": [
+        "sandulescu-segmentation-580",
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-576-01-n110",
+      "lemma": "to Finnegan, to sin again and to make grim grandma grunt and grin again",
+      "kind": "sound",
+      "text": "Finnegan、sin again、grin again 连押，grim grandma grunt 三声接续。Gordon 指向 Barnaby Finnegan 歌谣，本轮未核该歌全文。译用再犯、又哼又咧嘴还其回拍。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-576-01-n111",
+      "lemma": "the first grey streaks steal silvering by for to mock their quarrels in dollymount tumbling.",
+      "kind": "culture",
+      "text": "天将亮，灰缕转银。Mink 对出都柏林 Dollymount，另听 tumbling 与 Dublin。译保地名和翻滚，银光取最初的曙色。",
+      "source_ids": [
+        "mink-580-farewell-bridges",
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-576-01-n112",
+      "lemma": "They near the base of the chill stair, that large incorporate",
+      "kind": "syntax",
+      "text": "两人更近冷梯脚，逗号后将酒商及伴侣逐一近描。incorporate 可听身体聚合，本处可连「一身兼九主」读。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-576-01-n113",
+      "lemma": "in his hydrocomic establishment and his ambling limfy peepingpartner",
+      "kind": "wordplay",
+      "text": "hydrocomic 同听水疗与滑稽。Mink 对出卢坎水疗旅馆候选，limfy 对出 Liffey，Gordon 又听 limp 与 lymph。译留水戏、利菲和蹒跚。",
+      "source_ids": [
+        "mink-580-farewell-bridges",
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-576-01-n114",
+      "lemma": "the slave of the ring that worries the hand that sways the lamp that shadows the walk",
+      "kind": "syntax",
+      "text": "that 每次紧扣上一名词：戒圈磨手、手摇灯、灯映暗路。婚戒之奴承接人，可与屋内外光影同读。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-576-01-n115",
+      "lemma": "that bends to his bane the busynext man that came on the cop with the fenian's bark",
+      "kind": "wordplay",
+      "text": "bends 保屈折与改道。Gordon 在 busynext 同听生意人、管闲事者。Mink 指 fenian’s bark 贴 Phoenix Park，正文留犬吠和芬尼亚声。",
+      "source_ids": [
+        "mink-580-farewell-bridges",
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-576-01-n116",
+      "lemma": "pickled his widow that primed the pope that passed it round on the volunteers' plate",
+      "kind": "syntax",
+      "text": "腌寡妇、撺掇教皇、托盘传一圈，施受者上一拍接下一拍。Gordon 另读自愿奉献盘，旧稿把教皇当托盘所传的物件。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-576-01-n117",
+      "lemma": "croppied the ears of Purses Relle",
+      "kind": "wordplay",
+      "text": "Gordon 并听剪耳、钻进耳孔和爱尔兰短发义军 Croppies。变名牵 Persse O’Reilly 和法语 perce-oreille（蠼螋），正文用「钻剪」保双动作。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-576-01-n118",
+      "lemma": "kneed O'Connell up out of his doss that shouldered Burke that butted O'Hara that woke the busker that grattaned his crowd",
+      "kind": "culture",
+      "text": "膝顶、肩撞、头顶、唤醒，各自接人。Mink 从 O’Connell、butted、grattaned 听出跨利菲河的桥名链。都柏林市文件可核桥名，Gordon 又以 gladdened 解释歌手取悦人群。",
+      "source_ids": [
+        "mink-580-farewell-bridges",
+        "dcc-liffey-bridges-580",
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-576-01-n119",
+      "lemma": "bucked the jiggers to rhyme the rann that flooded the routes in Eryan's isles from Malin to Clear and Carnsore Point to Slynagollow",
+      "kind": "structure",
+      "text": "rann 是短韵文。Gordon 对照第一卷第二章短谣同样牵起洪流，Mink 从 Malin 等对出疆界地名。译以谣水漫路，四端照原顺序。",
+      "source_ids": [
+        "mink-580-farewell-bridges",
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-576-01-n120",
+      "lemma": "cleaned the pockets and ransomed the ribs of all the listeners, leud and lay, that bought the ballad that Hosty made.",
+      "kind": "wordplay",
+      "text": "掏袋与赎肋骨并列，各指听客。Gordon 听出 lord／lady；lay 也近俗众。译按尊卑兼收受众，谣水落到第一卷第二章的编谣人霍斯蒂。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
         "joyce-fp"
       ],
       "certainty": "proposal"
