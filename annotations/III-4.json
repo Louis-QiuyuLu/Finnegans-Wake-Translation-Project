@@ -39,8 +39,10 @@
       "id": "fw-iii4-555-01-n04",
       "lemma": "Mesopotomac",
       "kind": "wordplay",
-      "text": "待核联想：美索不达米亚（Mesopotamia）与美国华盛顿波托马克河（Potomac）合体，将两河文明之母投射于女主。本轮仅核见证本文字，外部史实、词源及确切所指尚未核证。",
+      "text": "合美索不达米亚与波托马克的词形。Gordon 以多条河同映奔跑的母亲，中文合成「美索波托马克」，两地身份无须坐实。",
       "source_ids": [
+        "gordon-iii4-555-opening",
+        "finwake-stage-glosses-559",
         "joyce-fp"
       ],
       "certainty": "uncertain"
@@ -49,8 +51,10 @@
       "id": "fw-iii4-555-01-n05",
       "lemma": "nanny's gambit",
       "kind": "wordplay",
-      "text": "待核联想：国际象棋“后翼弃兵”（Queen’s Gambit）与母山羊/老保姆（nanny）双关，指母亲仓促掀被下床的敏捷棋步。本轮仅核见证本文字，外部史实、词源及确切所指尚未核证。",
+      "text": "gambit 是以弃子争主动的开局，nanny 同听保姆和母羊，后接 billy 公羊，末尾又有棋后。引向后翼弃兵是一条读法，正文未指定棋子坐标。",
       "source_ids": [
+        "gordon-iii4-555-opening",
+        "finwake-stage-glosses-559",
         "joyce-fp"
       ],
       "certainty": "uncertain"
@@ -59,8 +63,10 @@
       "id": "fw-iii4-555-01-n06",
       "lemma": "knightlamp",
       "kind": "wordplay",
-      "text": "待核联想：国际象棋骑士马步（knight）与床头夜灯（night-lamp）融汇，描摹手提夜灯在暗室穿行的诡谲步态。本轮仅核见证本文字，外部史实、词源及确切所指尚未核证。",
+      "text": "night lamp 与棋马 knight 只差起首字母。她带走夜灯，跨页转暗；走马与棋后并出，本译「马步夜灯」。",
       "source_ids": [
+        "gordon-iii4-555-opening",
+        "fide-laws-board-559",
         "joyce-fp"
       ],
       "certainty": "uncertain"
@@ -1309,6 +1315,218 @@
         "joyce-fp"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-555-01-n112",
+      "lemma": "A time. Act: dumbshow. Closeup. Leads.",
+      "kind": "structure",
+      "text": "三个独立舞台条目，一拍计时、一拍无言表演、一拍推进特写。Leads 是两位主要演员，Finwake 转述 Fay 也明列男女主角。",
+      "source_ids": [
+        "jjda-iii4-555-compare",
+        "finwake-stage-glosses-559",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-555-01-n113",
+      "lemma": "Man with nightcap, in bed, fore. Woman, with curlpins, hind.",
+      "kind": "syntax",
+      "text": "男子躺在床上，靠前是和女子相对的景深。女用卷发夹居后；原句不说男子卧在床前地上。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-555-01-n114",
+      "lemma": "Discovered. Side point of view. First position of harmony.",
+      "kind": "culture",
+      "text": "舞台指人物已在场并显出，也有撞见义。此处侧视，对照 564.01–02、582.29–30、590.22–23 后续三个方位。Gordon 也读到音乐和声、位置变化。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "finwake-stage-glosses-559",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-555-01-n115",
+      "lemma": "Say! Eh? Ha! Check action. Matt.",
+      "kind": "wordplay",
+      "text": "Eh、Ha、Check 还可从声序听出 HCE 名首字母错位，Finwake 提供这一线索。Check action 使动作止住，也有将军影子；Matt 兼暗哑和将死近声。本译用「哑光」留视觉层。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "finwake-stage-glosses-559",
+        "jjda-iii4-555-compare",
+        "fide-laws-board-559"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-555-01-n116",
+      "lemma": "Male partly masking female.",
+      "kind": "structure",
+      "text": "masking 在此指身位遮挡，也近戏台遮景。保「半遮」为视线关系，不加面罩或主动掩护。JJDA 2010 紧接另有 Domicy。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-555-01-n117",
+      "lemma": "looking round, beastly expression, fishy eyes, paralleliped homoplatts, ghazometron pondus",
+      "kind": "wordplay",
+      "text": "回头也可听圆身；fishy 留鱼眼，homoplatts 邻肩胛词 omoplate，paralleliped 近六面体。Mink 从 ghazometron 听 gasometer，pondus 又是重量。译以煤气重秤和硬角肩胛保存物件感。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "finwake-stage-glosses-559",
+        "sandulescu-mink-558-559",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-555-01-n118",
+      "lemma": "Business. Ruddy blond, Armenian bole, black patch, beer wig",
+      "kind": "culture",
+      "text": "Business 是台上身段。馆藏 Armenian bole 为红土样本，Finwake 据转述列化妆用法。black patch 可能是眼布或妆贴；beer wig 近法庭 bar wig，也带啤酒。译保黑贴片，暂悬部位。",
+      "source_ids": [
+        "mfa-cameo-armenian-bole-559",
+        "theatrecrafts-stage-management-559",
+        "gordon-iii4-555-opening",
+        "finwake-stage-glosses-559"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-555-01-n119",
+      "lemma": "gross build, episcopalian, any age",
+      "kind": "structure",
+      "text": "体量、宗派、年龄并列，像角色卡。any age 可由演员年龄任意，和后面 no age 故意写得不同。episcopalian 指主教制教派，范围比“国教”宽。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "finwake-stage-glosses-559",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-555-01-n120",
+      "lemma": "haggish expression, peaky nose, trekant mouth, fithery wight",
+      "kind": "wordplay",
+      "text": "老巫相、尖鼻、三角嘴与轻小身形相接。旧丹麦语词典可核 trekant 是三角形。fithery 近 feathery，wight 同时带人影与 weight 之声。译「羽量小身」。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "finwake-stage-glosses-559",
+        "ods-trekant-559",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-555-01-n121",
+      "lemma": "Welshrabbit teint, Nubian shine, nasal fossette, turfy tuft",
+      "kind": "wordplay",
+      "text": "旧刊可核 Welsh rabbit 为烤面包配奶酪。teint 是肤色，紧邻努比亚光泽。Gordon 指出 shine 在当时英语还可带贬称，译先保光与色的对照。fossette 是小窝，泥炭与一撮发对响。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "finwake-stage-glosses-559",
+        "nz-welsh-rarebit-1911-559",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-555-01-n122",
+      "lemma": "undersized, free kirk, no age. Closeup. Play!",
+      "kind": "structure",
+      "text": "自由教会与男方主教派相对；身量和年龄仍用清单语。Play! 从摄影推进表演，也可转为开局。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "finwake-stage-glosses-559",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-555-01-n123",
+      "lemma": "Callboy. Cry off. Tabler. Her move.",
+      "kind": "wordplay",
+      "text": "Callboy 是旧剧场唤演员上场的助手。Cry off 回响 558.32 的台外声，也可指取消原动作。Tabler 既可闻一张棋桌，也可联双陆棋盘；下一拍已轮女方走子。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "theatrecrafts-stage-management-559",
+        "finwake-stage-glosses-559",
+        "jjda-iii4-555-compare"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-555-01-n124",
+      "lemma": "Footage.",
+      "kind": "wordplay",
+      "text": "胶片尺数；Gordon 亦听脚步，紧接跃床与追赶。单独一段，译并列两声，不补实际镜头尺数。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "finwake-stage-glosses-559",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-555-01-n125",
+      "lemma": "the sinewy forequarters of the mare Pocahontas",
+      "kind": "allusion",
+      "text": "原文明确说牝马和前躯。旧赛马资料可核英国有同名赛马，可能为此处线索；本译不钉死种系或身份。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "finwake-stage-glosses-559",
+        "horse-breeding-pocahontas-559",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-555-01-n126",
+      "lemma": "the white shoulders of Finnuala",
+      "kind": "allusion",
+      "text": "爱尔兰《利尔诸子之命运》可核 Fionnghuala 及变为白天鹅。原句只用白肩起誓，保芬纽拉名形。白也可续到开局的棋色。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "finwake-stage-glosses-559",
+        "celt-children-lir-559",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-555-01-n127",
+      "lemma": "in eight and eight sixtyfour she was off, door",
+      "kind": "sound",
+      "text": "八、八、六十四接连三拍，呼应棋盘八行八列共六十四格；旧英语也可听疾速口令。door 突插，只保门的镜头，不添楼梯方向。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "fide-laws-board-559",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-555-01-n128",
+      "lemma": "billy's largelimbs prodgering",
+      "kind": "wordplay",
+      "text": "billy 是公羊，和上文 nanny 母羊互扣，亦可当名字。prodgering 留向前拱与笨步。句跨页续他的追随，未在本页落句点。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "finwake-stage-glosses-559",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iii4-560-01": [
@@ -1316,9 +1534,11 @@
       "id": "fw-iii4-560-01-n01",
       "lemma": "Fiammelle la Diva",
       "kind": "allusion",
-      "text": "待核联想：薄伽丘《菲亚梅塔》（Fiammetta）与歌剧名伶（la Diva）之交融，指代卧室戏剧里风情万种的母亲形象。本轮仅核见证本文字，外部史实、词源及确切所指尚未核证。",
+      "text": "Glasheen 辨意大利语 fiammella「小火苗」，与 Diva 名伶并称。底本 Fiammelle，JJDA 2010 栏作 Fiammella。正文保灯焰与名角，薄伽丘人名关联证据不足。",
       "source_ids": [
-        "joyce-fp"
+        "glasheen-fiammelle-560",
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare"
       ],
       "certainty": "uncertain"
     },
@@ -1368,6 +1588,42 @@
       "kind": "culture",
       "text": "舞台聚光灯指令，照亮舞台布景并引导读者审视家庭各成员在暗夜里的微观举止。",
       "source_ids": [
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-560-01-n07",
+      "lemma": "after to queen's lead",
+      "kind": "syntax",
+      "text": "接上一页大手大脚的公羊比利，追的是棋后领步；lead 同前面戏剧主角对响。底本未写出标准棋谱。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "fide-laws-board-559",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-560-01-n08",
+      "lemma": "Promiscuous Omebound",
+      "kind": "wordplay",
+      "text": "Omebound 近 homebound，起首脱落 h，又紧贴名伶与夜灯的戏拟。译「混混归家」，不补人物的归处。",
+      "source_ids": [
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-560-01-n09",
+      "lemma": "Huff! His move. Blackout.",
+      "kind": "wordplay",
+      "text": "Huff 先是喘声，旧跳棋规则也可用 huff 指移走对方漏吃的棋子。下一拍轮他走，末拍舞台全暗，亦应她带走灯。棋语在这里混用。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "theatrecrafts-stage-management-559",
+        "dick-american-hoyle-huff-560",
         "joyce-fp"
       ],
       "certainty": "proposal"
