@@ -7818,6 +7818,231 @@
         "joyce-fp"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-576-01-n14",
+      "lemma": "—He sighed in sleep. —Let us go back. —Lest he forewaken. —Hide ourselves.",
+      "kind": "structure",
+      "text": "四声各自起段。第一声承四口呼气，第三声把醒说成预先醒；人数与发话者仍由声口游移。译逐声留段。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-576-01-n15",
+      "lemma": "While hovering dreamwings, folding around, will hide from fears my wee mee mannikin",
+      "kind": "sound",
+      "text": "悬起 While，后面没有独立主句。梦翼在周围收拢，wee mee 将小与我缩音，mannikin 兼小人形和亲昵。译保悬起的盼语。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-576-01-n16",
+      "lemma": "keep my big wig long strong manomen, guard my bairn, mon beau.",
+      "kind": "wordplay",
+      "text": "big wig 兼假发与大人物，long／strong 拉长重声，manomen 又牵男子和征兆。bairn 是孩儿，mon beau 留法语亲昵称谓；护卫对象不硬定两个角色。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-576-01-n17",
+      "lemma": "Prospector projector and boomooster giant builder of all causeways woesoever",
+      "kind": "allusion",
+      "text": "prospector／projector 连探勘和筹划。Christiani 对北欧语 bygmester，易卜生剧名 Bygmester Solness 可核。causeways 仍是堤道，woesoever 把处处与苦愁错说。",
+      "source_ids": [
+        "ibsen-solness",
+        "scand-571-572",
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-576-01-n18",
+      "lemma": "hopping offpoint and true terminus of straxstraightcuts and corkscrewn perambulaups",
+      "kind": "wordplay",
+      "text": "蹦起点与真终站成对。Christiani 对 strax 的立即义，straightcut 带取直捷径；corkscrew 盘旋，perambulaups 带漫走和往上。译保直与螺旋两路。",
+      "source_ids": [
+        "scand-571-572",
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-576-01-n19",
+      "lemma": "zeal whence to goal whither, wonderlust",
+      "kind": "sound",
+      "text": "whence 与 whither 折返两端，zeal 追 goal，wonderlust 又扭 wanderlust。中文保从哪、到哪及惊游，不删求索的歪声。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-576-01-n20",
+      "lemma": "every muckle must make its mickle, as different as York from Leeds",
+      "kind": "wordplay",
+      "text": "苏格兰语词典列 muckle 与 mickle 同属「大」异形，又记俗谚误用。小说说每个 muckle 造自己一份 mickle，译用两个「大」留下扭谚。约克和利兹同在约克郡，仍听夸张差别。",
+      "source_ids": [
+        "dsl-muckle-576",
+        "mink-lines-576",
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-576-01-n21",
+      "lemma": "the only wise in a muck's world to look on itself from beforehand",
+      "kind": "wordplay",
+      "text": "wise 可兼聪明和具身者，muck 是污泥并回响 muckle。itself 与 from beforehand 同时回照自己及预先看来；不另下评判。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-576-01-n22",
+      "lemma": "mirrorminded curiositease and would-to-the-large which bring hills to molehunter",
+      "kind": "wordplay",
+      "text": "镜心旁听〈斯库拉与卡律布狄斯〉所引莎士比亚 myriadminded。curiosity 加 tease，would-to-the-large 带欲大；丘岗与捕鼹者让大与小错位。",
+      "source_ids": [
+        "ulysses-panther-565",
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-576-01-n23",
+      "lemma": "home through first husband, perils behind swine and horsepower down to hungerford",
+      "kind": "wordplay",
+      "text": "home 还须经首夫，不补婚史；swine 与 horsepower 兼兽与力，hungerford 拼饥与渡，也有地名声。译以「饥饿渡」收路向。",
+      "source_ids": [
+        "mink-lines-576",
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-576-01-n24",
+      "lemma": "prick this man and tittup this woman, our forced payrents",
+      "kind": "sound",
+      "text": "prick 带刺与催马，tittup 可听马蹄行声。payrents 把父母写成不得不付房租的人。两次指示辞及性别照留。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-576-01-n25",
+      "lemma": "Bogy Bobow with his cunnyngnest couchmare, Big Maester Finnykin with Phenicia Parkes",
+      "kind": "wordplay",
+      "text": "cunnyngnest 有巧、窝和身体暗响，couchmare 叠床伴、母马与梦魇。Finnykin 邻挑细与鱼鳍，Phenicia Parkes 可牵腓尼基与凤凰公园。两对各自成列。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-576-01-n26",
+      "lemma": "lame of his ear and gape of her leg, most correctingly, we beseach of you",
+      "kind": "wordplay",
+      "text": "跛耳回联 568.26 弱耳，裂腿留 gape。beseach 扭 beseech，祈请到此才露发话者。译「纠正着」仍挂呼告，未改作相貌叙述。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-576-01-n27",
+      "lemma": "down their laddercase of nightwatch service and bring them at suntime flush with the nethermost gangrung of their stepchildren",
+      "kind": "wordplay",
+      "text": "laddercase 可是梯阶且听 latter case，nightwatch 兼夜值守夜。flush 有齐平、泛红，gangrung 有舷梯末档和坏疽音，stepchildren 同指继儿女、阶梯。译保下梯、时间和齐平动作。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-576-01-n28",
+      "lemma": "through the labyrinth of their samilikes and the alteregoases of their pseudoselves",
+      "kind": "wordplay",
+      "text": "samilikes 并 same、similar、alike；alteregoases 加 alter ego 与 oases 或沼声，pseudoselves 为假自我。译保同似、另我、假我层叠。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-576-01-n29",
+      "lemma": "hedge them bothways from all roamers whose names are ligious",
+      "kind": "allusion",
+      "text": "双边设篱挡游荡人。roamers／ligious 夹罗马军团、宗教者，Gordon 对〈食莲人〉圣弥额尔祷词的游荡恶灵。译保军团和宗教边声，不落实人数。",
+      "source_ids": [
+        "ulysses-panther-565",
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-576-01-n30",
+      "lemma": "from loss of bearings deliver them; so they keep to their rights and be ware of duty frees",
+      "kind": "wordplay",
+      "text": "bearings 是方位，rights 兼权利和靠右，be ware 拆出货品，再接免税或免义务。后面人物配对连写在同一长句，保这两项提醒。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-576-01-n31",
+      "lemma": "neoliffic smith and magdalenian jinnyjones,",
+      "kind": "wordplay",
+      "text": "Mink 列 Liffey 与新石器时代，另在 magdalenian 见 La Madeleine。Gordon 又从 jinnyjones 听出作者姓名的近声，仍是候选。译照两名连配，页末逗号待接。",
+      "source_ids": [
+        "mink-lines-576",
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iii4-581-01": [
