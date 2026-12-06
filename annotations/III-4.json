@@ -6556,11 +6556,15 @@
       "id": "fw-iii4-572-01-n06",
       "lemma": "jurisfiction",
       "kind": "wordplay",
-      "text": "待核联想：jurisfiction（司法虚构／法律拟制管辖）：融合 jurisdiction（司法管辖权）与 fiction（虚构、小说），讽刺法官逾越法定裁判权、自行编造法律神话。本轮仅核见证本文字，外部史实、词源及确切所指尚未核证。",
+      "text": "jurisfiction 迭 jurisdiction（审判权限）和 fiction（小说或虚构）。小说先说越界，再下扣第三人债款的令。译「虚辖权」保一词里两层，未替虚构案确认法官确有管辖。",
       "source_ids": [
+        "irish-circuit-garnishee-574",
+        "cowan-law-573",
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
         "joyce-fp"
       ],
-      "certainty": "uncertain"
+      "certainty": "proposal"
     },
     {
       "id": "fw-iii4-572-01-n07",
@@ -7035,6 +7039,353 @@
       "source_ids": [
         "cowan-law-573",
         "sandulescu-episode16-lines-573",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-572-01-n45",
+      "lemma": "This, lay readers and gentilemen, is perhaps the commonest of all cases arising out of umbrella history in connection with the wood industries in our courts of litigation.",
+      "kind": "wordplay",
+      "text": "lay reader 可是俗人读者，也有教会宣读职；gentilemen 同合绅士及外邦人，接异教基金。umbrella 兼雨伞与笼统覆盖，wood 连回斯威夫特《布商书简》的伍德铜币候选。保「怕是」与 common 普通法邻义。",
+      "source_ids": [
+        "swift-drapier-574",
+        "cowan-law-573",
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-572-01-n46",
+      "lemma": "D'Oyly Owens holds (though Finn Magnusson of himself holds also)",
+      "kind": "allusion",
+      "text": "两次 holds 一为欧文斯立说，一为芬恩自己也赞同；though 却给两同意见作转折。博物馆档案记冰岛学者 Finnur Magnússon 的姓名及北欧化拼法，Workbook 还并列芬恩·麦库尔候选。译留双持论。",
+      "source_ids": [
+        "thorvaldsen-finnur-574",
+        "fwa-workbook-574",
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-572-01-n47",
+      "lemma": "a joint deposit account in the two names a mutual obligation is posited",
+      "kind": "wordplay",
+      "text": "联名存款只是此人主张义务成立的条件，小说并未裁定一律如此。deposit 后文继续同落种与合偶义务互响，数词二与共同两层照留。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "cowan-law-573",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-572-01-n48",
+      "lemma": "Brerfuchs and Warren, a foreign firm, since disseized, registered as Tangos, Limited",
+      "kind": "wordplay",
+      "text": "Brerfuchs 听 Brer Fox，Fuchs 是德语狐，Warren 也可听兔窝。Harris 原作可核狐兄。disseized 指失去占有，后半句只有注册名，未给注销、清算或改注册时间。",
+      "source_ids": [
+        "gutenberg-brer-fox-574",
+        "fwa-workbook-574",
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-572-01-n49",
+      "lemma": "for the sale of certain proprietary articles",
+      "kind": "wordplay",
+      "text": "proprietary 可谓享有专属权，也可谓带专门牌号的货，不必落实成注册专利。这里同 Articles 的宗教条文语感并响，接异教教会。",
+      "source_ids": [
+        "cowan-law-573",
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-572-01-n50",
+      "lemma": "at the instance of the trustee of the heathen church emergency fund, suing by its trustee, a resigned civil servant",
+      "kind": "syntax",
+      "text": "一前一后两次 trustee，前作倡诉，后以受托人身份出面。a resigned civil servant 紧跟第二称谓。译保重复，不凭重复擅拆两个具名人。",
+      "source_ids": [
+        "cowan-law-573",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-572-01-n51",
+      "lemma": "for the payment of tithes due was heard by Judge Doyle and also by a common jury.",
+      "kind": "culture",
+      "text": "tithes 是什一捐，due 为欠缴。Doyle 邻 Dáil，Gordon 引 Mink，后有众多多伊尔；法官和普通陪审团一同听审，原句无判决。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "cowan-law-573",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-572-01-n52",
+      "lemma": "No question arose as to the debt for which vouchers spoke volumes. The defence alleged that payment had been made effective.",
+      "kind": "syntax",
+      "text": "债额或债本身未生争问，凭证堆得能说话。辩方只说付款已生效；下句受托方反诉，即不写成已证实付清。",
+      "source_ids": [
+        "cowan-law-573",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-572-01-n53",
+      "lemma": "Jucundus Fecundus Xero Pecundus Coppercheap",
+      "kind": "wordplay",
+      "text": "前串层叠欢喜、丰产、干枯与金钱邻音，末名兼铜、便宜，Gordon 联 Coppinger。译保四音及铜价讽声，未配具体历史受托人。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-572-01-n54",
+      "lemma": "having been tendered to creditor under cover of a crossed cheque",
+      "kind": "culture",
+      "text": "交付给债权人者叫 tender。1882 年《票据法》第 76–79 条可核划线与银行支付方式。小说说受托人以此反驳付款有效；不把划线本身解释为付款天然无效。cover 照留包裹和遮掩两声。",
+      "source_ids": [
+        "irish-bills-exchange-1882-574",
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-572-01-n55",
+      "lemma": "signed in the ordinary course, in the name of Wieldhelm, Hurls Cross, voucher copy provided",
+      "kind": "wordplay",
+      "text": "此处只说通常签署、有凭单副本。Wieldhelm 拼 wield、helm，未直接化 William。Hurls Cross 形似地名及十字投掷，仍按地址模样保留，不把 voucher 变传票。",
+      "source_ids": [
+        "fwa-workbook-574",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-572-01-n56",
+      "lemma": "and drawn by the senior partner only by whom the lodgment of the species had been effected but in their joint names.",
+      "kind": "syntax",
+      "text": "资深合伙人独立签发，也只有他存入款，但名称仍在两人名下。species 邻硬币的 specie，也牵种属；Gordon 兼听播种。译保主语、独自与联名，不混成任一合伙人均能出票。",
+      "source_ids": [
+        "irish-bills-exchange-1882-574",
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-572-01-n57",
+      "lemma": "the national misery (now almost entirely in the hands of the four chief bondholders for value in Tangos)",
+      "kind": "wordplay",
+      "text": "以 national misery 扭 national treasury。bondholder 是债券持有人，for value 保存对价或有价词域；四人集掌该行乃括注里的荒唐说法。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "cowan-law-573",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-572-01-n58",
+      "lemma": "declined to pay the draft, though there were ample reserves to meet the liability",
+      "kind": "syntax",
+      "text": "储备足以应付债责、却拒付，原因未细说。draft 沿刚才的支票，拒付不同于未承兑的假定；译统一票据流转的物项。",
+      "source_ids": [
+        "irish-bills-exchange-1882-574",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-572-01-n59",
+      "lemma": "the trusty Coppercheap negociated it for and on behalf of the fund of the thing to a client of his, a notary",
+      "kind": "culture",
+      "text": "negociated 的票据用法可对 1882 年法第 31 条转让含义。受托人经手转给自己的客户公证人，for and on behalf 同义叠句照留。未明贴现或公证人就是付款人。",
+      "source_ids": [
+        "irish-bills-exchange-1882-574",
+        "cowan-law-573",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-572-01-n60",
+      "lemma": "from whom, on consideration, he received in exchange legal relief as between trusthee and bethrust, with thanks.",
+      "kind": "wordplay",
+      "text": "consideration 同时可听考虑与交易对价。释放或救济来自公证人；trusthee、bethrust 把信托、你与刺入声互扭，不分配确定法律身份。道谢一声原留。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "cowan-law-573",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-572-01-n61",
+      "lemma": "a good washable pink, embossed D you D No 11 hundred and thirty 2, good for the figure and face",
+      "kind": "wordplay",
+      "text": "粉红、耐洗和凸印编号为实写；D you D 可旁听骂声与 Doyle 头音，末称数额和票面都好。Gordon 另听橡胶与身体旁响；译保编号异混读法。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-572-01-n62",
+      "lemma": "circulating in the country for over thirtynine years among holders of Pango stock, a rival concern",
+      "kind": "syntax",
+      "text": "三十九年有余，股票持有人姓商号潘戈，与探戈竞争。支票流转而下句强调无硬币和现金流过，把周转和兑付照次序分开。三十九旁响照 573.20。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "cowan-law-573",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-572-01-n63",
+      "lemma": "though not one demonetised farthing had ever spun or fluctuated across the counter in the semblance of hard coin or liquid cash",
+      "kind": "wordplay",
+      "text": "farthing 为四分之一旧便士，demonetised 写退出货币流通。spun／fluctuated 让硬币翻转与流动资金互照。Gordon 旁联伍德钱币，史实中的半便士不能替代小说的法寻。",
+      "source_ids": [
+        "swift-drapier-574",
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-572-01-n64",
+      "lemma": "a sour dozen of stout fellows all of whom were curiously named after doyles) naturally disagreed jointly and severally",
+      "kind": "wordplay",
+      "text": "sour 与 stout 也可听酸酒和黑啤，一打仍是十二人。「连带且各别」原是义务式措辞，此处滑稽用来写意见不合；多伊尔姓群与前面法官叠音。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-572-01-n65",
+      "lemma": "the belligerent judge, disagreeing with the allied jurors' disagreement",
+      "kind": "wordplay",
+      "text": "disagreeing 再打 disagreement，belligerent、allied 及下一词 neutral 为交战、中立词组。译保法官对不合再不服，没外加陪审意见具体内容。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-572-01-n66",
+      "lemma": "ordered a garnishee attachment to the neutral firm",
+      "kind": "culture",
+      "text": "爱尔兰巡回法院规则第 38 令可核扣第三人债款的程序词。小说叙述的是下指令，未说中立商号已受全面查封。此处仅用规则核词义。",
+      "source_ids": [
+        "irish-circuit-garnishee-574",
+        "cowan-law-573",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-572-01-n67",
+      "lemma": "No mandamus could locate the depleted whilom Breyfawkes",
+      "kind": "wordplay",
+      "text": "mandamus 是强制令，戏拟以令觅人。depleted 带钱尽与形体空耗，whilom 是从前；Breyfawkes 扭 Fox 与 Guy Fawkes。英国议会可核人名，不能以此把虚构案当火药阴谋案。",
+      "source_ids": [
+        "parliament-guy-fawkes-574",
+        "gutenberg-brer-fox-574",
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-572-01-n68",
+      "lemma": "entered into an ancient moratorium, dating back to the times of the early barters",
+      "kind": "wordplay",
+      "text": "moratorium 为延付或暂停；进到一个延付期把制度化成去处。早期以物换物回扣没有现钱流转，历史远期用作嘲谑。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "cowan-law-573",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-572-01-n69",
+      "lemma": "only the junior partner Barren could be found, who entered an appearance and turned up",
+      "kind": "wordplay",
+      "text": "Barren 扭 Warren，又留不产。只有这位资历较浅者可觅；entered an appearance 兼应诉与出场，下句才显出安与泥炭妇。译先不替对方补性别。",
+      "source_ids": [
+        "mink-lines-575",
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-572-01-n70",
+      "lemma": "upon a notice of motion and after service of the motion by interlocutory injunction",
+      "kind": "wordplay",
+      "text": "先有动议通知，再把动议说成借临时禁令送达。小说把程序名称连得古怪，保怪处，不据现实程序重新排序。",
+      "source_ids": [
+        "cowan-law-573",
+        "mink-lines-575",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-572-01-n71",
+      "lemma": "among the male jurors to be an absolete turfwoman, originally from the proletarian class, with still a good title to her sexname of Ann Doyle, 2 Coppinger's Cottages, the Doyle's country.",
+      "kind": "wordplay",
+      "text": "absolete 合过时与绝对字形，turf 有草皮、泥炭、赛马场。Gordon 对看 I.1 的泥炭妇与炉火；这里变性称谓与 good title 的产权口吻相错。二号小屋一并保留。",
+      "source_ids": [
+        "mink-lines-575",
+        "gordon-iii4-555-opening",
         "jjda-iii4-555-compare",
         "joyce-fp"
       ],
