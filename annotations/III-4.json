@@ -9103,8 +9103,10 @@
       "id": "fw-iii4-581-01-n02",
       "lemma": "multimirror megaron",
       "kind": "allusion",
-      "text": "待核联想：multimirror megaron（多面镜大殿）：megaron 为迈锡尼卫城中心大厅（大殿）。在此指代四维万镜互映的循环大殿，呼应维柯的历史回圈理论。本轮仅核见证本文字，外部史实、词源及确切所指尚未核证。",
+      "text": "megaron 可指古代长方建筑或大厅。大都会馆刊所举例包括弗里吉亚戈尔迪翁，单凭本词无法坐实迈锡尼卫城。multimirror 直写多镜，returningties 兼回返岁时与关系。此处未给出镜数，也未指定循环理论。",
       "source_ids": [
+        "met-megaron-assyria-582",
+        "jjda-iii4-555-compare",
         "joyce-fp"
       ],
       "certainty": "uncertain"
@@ -9349,6 +9351,234 @@
       "text": "开头短叹后立刻禁说，三次道歉裹两次看见。正文保三、二顺序，译「我得说我看见了」收在目击。",
       "source_ids": [
         "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-581-01-n24",
+      "lemma": "after all events (or so grunts a leading hebdromadary)",
+      "kind": "wordplay",
+      "text": "events 把常套 at all events 扭成事后话。hebdromadary 兼 hebdomadary（周刊）与 dromedary（单峰骆驼），grunts 又近 grants。译保社论位分与一哼，不落实为某报主编。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-581-01-n25",
+      "lemma": "some togethergush of stillandbutallyouknow that, insofarforth as",
+      "kind": "sound",
+      "text": "把套语压成一串。众声一齐涌，开口可到底，接着又绕一层条件，中文保在同一长问内。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-581-01-n26",
+      "lemma": "all up and down the whole concreation say, efficient first gets there finally every time, as a complex matter of pure form",
+      "kind": "allusion",
+      "text": "efficient、finally、matter、form 在一句内凑齐动因、目的、质料、形式四组声影。亚里士多德条只核术语，Gordon 从 concreation 另听 concrete creation。正文保首尾倒接，不把问话写成哲学结论。",
+      "source_ids": [
+        "sep-aristotle-causes-581",
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-581-01-n27",
+      "lemma": "for those excess and that pasphault hardhearingness from their eldfar, in grippes and rumblions",
+      "kind": "wordplay",
+      "text": "Gordon 从 pasphault 听 asphalt，把耳背写硬如沥青；eldfar 是年老的父辈声。前后还有抓扯和隆隆声，译不把 excess 扩成已定罪名。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-581-01-n28",
+      "lemma": "through fresh taint and old treason, another like that alter but not quite such anander",
+      "kind": "allusion",
+      "text": "新污对旧叛。alter、another、anander 三声互绞，Gordon 将这一串与柏拉图读在一起。《蒂迈欧篇》35a–b 确有同一和他异的对举。",
+      "source_ids": [
+        "perseus-timaeus35-581",
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-581-01-n29",
+      "lemma": "stillandbut one not all the selfsame and butstillone just the maim and encore emmerhim may always",
+      "kind": "sound",
+      "text": "同一个、又差一点、还是一个，再三翻口。maim 擦着 same，兼伤残。encore、emmerhim 反覆唱回他；中文留「可」「又」的磨蹭。",
+      "source_ids": [
+        "perseus-timaeus35-581",
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-581-01-n30",
+      "lemma": "with a little difference, till the latest up to date so early in the morning, have evertheless been allmade amenable?",
+      "kind": "syntax",
+      "text": "一点差异在近尾才明说。「最新」与「清早」叠加。evertheless 邻 nevertheless，allmade 还牵 all made；问号直到服帖才落。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-581-01-n31",
+      "lemma": "Yet he begottom.",
+      "kind": "structure",
+      "text": "另起一段，把上段绕口议论压成一句。begottom 可听 begot them，尾音还拖 bottom。先译生了一窝，余声留注。",
+      "source_ids": [
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-581-01-n32",
+      "lemma": "tearing ages, presently preposterose a snatchvote of thanksalot",
+      "kind": "wordplay",
+      "text": "撕岁月后抢投一票。preposterose 近 preposterous 与 propose，thanksalot 有谢词也有反话。译留次序倒转及口头「多谢啦」。",
+      "source_ids": [
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-581-01-n33",
+      "lemma": "huskiest coaxing experimenter that ever gave his best hand into chancerisk, wishing him with his famblings no end of slow poison",
+      "kind": "wordplay",
+      "text": "husky 兼粗哑、结实；hand 连出手和牌局。Gordon 从 famblings 听 fumble、family，两条同时牵上试验家。这是戏拟祝词，慢毒为原句冷笑。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-581-01-n34",
+      "lemma": "a mighty broad venue for themselves between the devil's punchbowl and the deep angleseaboard",
+      "kind": "culture",
+      "text": "Mink 将两端连到 Devil’s Punchbowl 与 Anglesey，另有魔鬼与深海间的俗语骨架。venue 保家族占场或落脚处，正文不替魔鬼碗确定县份。",
+      "source_ids": [
+        "mink-582-punchbowl",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-581-01-n35",
+      "lemma": "turn a deaf ear clooshed upon the desperanto of willynully, their shareholders from Taaffe to Auliffe",
+      "kind": "wordplay",
+      "text": "clooshed 兼 closed 错声，Gordon 引爱尔兰语耳朵线索。desperanto 连失望与 Esperanto；willynully 连不由分说及 WILL 声。两姓可读作范围，笔记释义未公开，未坐实其人。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii4-581-01-n36",
+      "lemma": "curse them below par and mar with their descendants, shame, humbug and profit",
+      "kind": "wordplay",
+      "text": "below par 是低于面值，也是身价不振。Gordon 从 mar 并听 marry。羞耻、欺瞒、赢利照见证次序分列，仍是股东话。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-581-01-n37",
+      "lemma": "to greenmould upon mildew over jaundice as long as ever there's wagtail surtaxed to a testcase on enver a man.",
+      "kind": "wordplay",
+      "text": "三层颜色与病霉依序叠放。鹡鸰摆尾接人体联想，testcase 同时含判例与身体回声。Gordon 保 surtax 加征义，enver 照任何一人读。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii4-581-01-n38",
+      "lemma": "We have to had them whether we'll like it or not. They'll have to have us now then we're here on theirspot.",
+      "kind": "structure",
+      "text": "have to had 把不得不和已经有过叠起，接着角色一换，以 have to have 改指当下。译保过去来不及选、此刻也得接纳两层。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-581-01-n39",
+      "lemma": "life's high carnage of semperidentity by subsisting peasemeal upon variables",
+      "kind": "wordplay",
+      "text": "Gordon 以拉丁 semper idem 解恒同；peasemeal 擦着 piecemeal，保豌豆粉与零碎吃食。旁边的血肉、素食、变量并置，未预设理论。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-581-01-n40",
+      "lemma": "ere smellful demise surprends us on this concrete that down the gullies of the eras we may catch ourselves looking forward",
+      "kind": "wordplay",
+      "text": "surprends 搅入突袭、赶上与停住，concrete 扣回前段混凝造化。前瞻要在时代沟里撞见自个儿。译留突死臭味和往前的眼光。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-581-01-n41",
+      "lemma": "what will in no time be staring you larrikins on the postface",
+      "kind": "wordplay",
+      "text": "looking forward 对马上回瞪。larrikins 是街头顽童口气；postface 可指跋，也可拆成后脸，正文取能回瞪的后脸，书末位置留在注里。",
+      "source_ids": [
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-581-01-n42",
+      "lemma": "of returningties, whirled without end to end.",
+      "kind": "structure",
+      "text": "returningties 可连回返之时及纽带，whirled 的旋转兼 world 音。without end to end 把不止、首尾相接叠起。下一句转入断续故事。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
         "joyce-fp"
       ],
       "certainty": "proposal"
