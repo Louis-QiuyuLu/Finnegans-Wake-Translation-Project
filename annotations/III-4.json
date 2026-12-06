@@ -1887,6 +1887,323 @@
         "joyce-fp"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-560-01-n31",
+      "lemma": "after their shadowstealers in the newsbaggers",
+      "kind": "wordplay",
+      "text": "after 可指依照报刊影像，或在拍照之后。Gordon 转述乔伊斯笔记里偷影人旁的 photographes，今译留报袋和偷影，未写成小报记者查私事。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-560-01-n32",
+      "lemma": "Very, all fourlike tellt.",
+      "kind": "syntax",
+      "text": "very 回答上一问，四声像合口作答。Gordon 联系乔伊斯四口之家，句子仍只呈四重说法，未明点家中人数。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-560-01-n33",
+      "lemma": "heavy man, astern, mackerel shirt, hayamatt peruke",
+      "kind": "wordplay",
+      "text": "仍用舞台速写。astern 是靠后，海语又为船尾，照应 559.20 男先在前。mackerel 是鲭鱼，peruke 是假发，hayamatt 可听草垫。正文不立舵手身份。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-560-01-n34",
+      "lemma": "leading lady, a poopahead, gaffneysaffron nightdress, iszoppy chepelure",
+      "kind": "wordplay",
+      "text": "领角与领前同响，poop 是艉楼，ahead 却朝先。睡衣有 saffron 色，gaffney 暂留声。chepelure 近法语 chevelure 发，iszoppy 可听 Issy 的旁音，毛发样式未定。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp",
+        "cnrtl-chevelure-560"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-560-01-n35",
+      "lemma": "an excellent forefather and Mrs Porter",
+      "kind": "wordplay",
+      "text": "forefather 是祖先，与 Mr Porter 的亲眼速写重叠，还含 fore 前，与靠艉成反差。译「前头老父」接下一称母。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-560-01-n36",
+      "lemma": "a most kindhearted messmother",
+      "kind": "wordplay",
+      "text": "mess 兼伙食、同桌与纷乱。前有船舱方位，故译「掌伙娘」，未定她经营食堂。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-560-01-n37",
+      "lemma": "family pateramater is not more existing on papel or off of it",
+      "kind": "wordplay",
+      "text": "pater 与 mater 合家中父母，也近主祷文 Pater noster 的起声。西班牙语 papel 可指纸及角色，Gordon 另闻教宗语音。译「纸上纸下」保写本与实处，另把角色层留注。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "bible-matthew-6-usccb",
+        "rae-papel-560",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-560-01-n38",
+      "lemma": "As keymaster fits the lock it weds so this bally builder to his streamline secret",
+      "kind": "wordplay",
+      "text": "开锁与 wedlock 的声序倒接，把造屋者配给秘密，stream 带水流。Gordon 提出夫妻隐事读法，中文保配锁和婚配，不添器械或地点。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-560-01-n39",
+      "lemma": "They care for nothing except everything that is allporterous. Porto da Brozzo!",
+      "kind": "sound",
+      "text": "nothing／everything 故弄互反，allporterous 将波特姓扩成全家事。拟意大利语呼声延 Porto，词义未定；不据港口声形指定地理。底本斜体，中文转音。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-560-01-n40",
+      "lemma": "rarely old family by their costumance",
+      "kind": "wordplay",
+      "text": "costumance 将装束与习尚并在，衣着让旁观者推知家世。rarely 兼稀有与格外，译保老家族和衣装习尚。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-560-01-n41",
+      "lemma": "one must togive that one supped of it in all tonearts from awe to zest",
+      "kind": "wordplay",
+      "text": "togive 可近承认，supped 保入口品尝。Tonart 是德语调性，tonearts 叠多调与情态。从 awe 到 zest 也有 A 到 Z 首字母回环。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "duden-tonart-560",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-560-01-n42",
+      "lemma": "Only snakkest me truesome! I stone us I'm hable.",
+      "kind": "wordplay",
+      "text": "丹麦语 snakke 是说话闲谈，西语 hable 属 hablar 的变位，hable 也近 able。truesome 与 stone 又可呼应 I.8 树石，Gordon 将这句并读洗衣妇叙事。译用「拉呱」「石敢说」保口语和矿形。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "ods-snakke-560",
+        "rae-hablar-560",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-560-01-n43",
+      "lemma": "To reachy a skeer do! Still hoyhra, till venstra!",
+      "kind": "sound",
+      "text": "首句像上楼催促，skeer 可闻 scare。瑞典语 högra、vänstra 可指左右，till 贴方向介词。译以短令保右后转左，未指定楼梯构造。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "saob-hoger-561",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-560-01-n44",
+      "lemma": "at forkflank and at knifekanter. Whom in the wood are they for?",
+      "kind": "wordplay",
+      "text": "叉、刀并左右。Gordon 从 fork 另听棋马双攻，knifekanter 带刃边和马小跑的 canter。wood 转成反问处境，不补房间在林中。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "fide-laws-board-559",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-560-01-n45",
+      "lemma": "little Porter babes, to be saved! The coeds, boytom thwackers and timbuy teaser.",
+      "kind": "wordplay",
+      "text": "娃儿得救，可听祷词，也像要人搭救。coeds 留同班男女，boytom 叠 boy、Tom、bottom，timbuy 近 Tim 与 tomboy。动作和名字彼此黏住，难坐实谁打谁。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-560-01-n46",
+      "lemma": "Here is onething you owed two noe. This one once upon awhile was the other",
+      "kind": "wordplay",
+      "text": "onething／two noe 把一与二塞进应当知道，又突然切换这个曾是那个。译保一两的自然数和互换关系，不擅补房产权属。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-560-01-n47",
+      "lemma": "The Corsicos? They are numerable. Guest them.",
+      "kind": "allusion",
+      "text": "Corsicos 可唤起大仲马《科西嘉兄弟》：原作写同胞双生互感。numerable 是可数，Guest 近 guess 又带来客，正文「猜猜客位」留声。",
+      "source_ids": [
+        "dumas-corsican-brothers-561",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-560-01-n48",
+      "lemma": "Major bed, minor bickhive. Halosobuth, sov us!",
+      "kind": "wordplay",
+      "text": "大／小床具对看，major／minor 又带长幼和大调小调。bickhive 近蜂箱，JJDA 2010 栏作 beddies。后句模仿求救，sov us 近 save us。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-560-01-n49",
+      "lemma": "A pussy, purr esimple. Cunina, Statulina and Edulia",
+      "kind": "allusion",
+      "text": "purr esimple 将猫呼噜塞进 pure and simple。Henkes、Braslasu 分列笔记转录和草稿 Statilinus，底本作 Statulina。德尔图良另记护睡的 Cunina、助站的 Statina 与进食的 Edula，可证三项职能的古典背景及姓名异写。",
+      "source_ids": [
+        "gjs-lost-notebook-561",
+        "tertullian-ad-nationes-561",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-560-01-n50",
+      "lemma": "Has your pussy a pessname?",
+      "kind": "sound",
+      "text": "pessname 近 pet name，接上段猫咪的呼噜和下文名字一谜。译“小宠名”，人物代词延续原句悬指。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-560-01-n51",
+      "lemma": "you will hear it passim in all the noveletta and she is named Buttercup",
+      "kind": "allusion",
+      "text": "passim 是散见各处，noveletta 指小小说。Gordon 联吉尔伯特、沙利文的 H.M.S. Pinafore；第二幕剧本中 Little Buttercup 唱出换错两个孩子，旁应一与二的身份互换。译名“小金凤”保花名昵称。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "gs-pinafore-buttercup-561",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-560-01-n52",
+      "lemma": "Her bare name will tellt it, a monitress.",
+      "kind": "wordplay",
+      "text": "bare name 是单凭名字本身，tellt 加一尾声。monitress 可指女训导，也似警示者；这句未锁定为实际教职。",
+      "source_ids": [
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-560-01-n53",
+      "lemma": "an excessively lovecharming missyname to forsake",
+      "kind": "wordplay",
+      "text": "missyname 可指姑娘名，Gordon 旁听 Issy；forsake 又像弃去闺名。中文不补婚礼或改姓动作。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-560-01-n54",
+      "lemma": "now that I come to drink of it filtred, a gracecup fulled of bitterness",
+      "kind": "allusion",
+      "text": "声音从小金凤花名滑入杯中苦味。gracecup 带饮前祝祷，Gordon 对读《马太福音》26.39 的苦杯祈祷；本处不等同经文直引。译「祝谢杯」。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "usccb-matthew26-499",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-560-01-n55",
+      "lemma": "dadad's lottiest daughterpearl and brooder's cissiest auntybride",
+      "kind": "allusion",
+      "text": "dadad 像叠叫爹，lottiest 可听 Lot 名，Gordon 联《创世记》19 章父女叙事。brooder 与 brother 近声，cissiest 可听 sis，和姑姑新娘在一句中换关系。译保名字边音和复合称呼。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "usccb-genesis19-561",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-560-01-n56",
+      "lemma": "Her shellback thimblecasket mirror only can show her dearest friendeen.",
+      "kind": "wordplay",
+      "text": "贝背、顶针小匣、镜子连成可开的小物，Gordon 读像妆镜。friend 加亲昵小称，映中小友可读她自身，也可能陪她对话。中文不添特定面庞。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-560-01-n57",
+      "lemma": "To speak well her grace it would ask of Grecian language, of her goodness, that legend golden.",
+      "kind": "structure",
+      "text": "先求希腊话说风姿，再求金色传奇写善。JJDA 2010 在两项之间改分号。译拆两短句，从 561.19 行中另接下一呼唤。",
+      "source_ids": [
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iii4-564-01": [
