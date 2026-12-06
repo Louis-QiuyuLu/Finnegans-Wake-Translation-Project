@@ -8460,6 +8460,199 @@
         "joyce-fp"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-576-01-n67",
+      "lemma": "In spite of all that science could boot or art could eke.",
+      "kind": "syntax",
+      "text": "In spite of 单列一截让步语，仍悬着。Gordon 用旧义说明 boot 可指救治、补益，eke 指补添。译不补主句。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-576-01-n68",
+      "lemma": "Bolt the grinden. Cave and can em.",
+      "kind": "allusion",
+      "text": "奥斯陆大学易卜生文集《高原上》可见 grinden 用作栅门。Gordon 另转述 Christiani 所指新婚场面，本轮未核该项出处。Cave 可读作警告，can 与装罐、关起相邻，保底本 can。",
+      "source_ids": [
+        "ibsen-paa-vidderne-579",
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii4-576-01-n69",
+      "lemma": "Single wrecks for the weak, double axe for the mail, and quick queck quack for the radiose.",
+      "kind": "sound",
+      "text": "三拍从 single 到 double 再到 quick。axe 可听斧，Gordon 在双击中听信差敲门。末句 queck quack 拟鸭叫，也像收音噪声，译留三拍和斧声。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-576-01-n70",
+      "lemma": "Renove that bible. You will never have post in your pocket unless you have brasse on your plate.",
+      "kind": "wordplay",
+      "text": "Gordon 并提移开经书与重新读经两向，葡语线索支持更新。post 接上句邮差，brasse on your plate 可指铜门牌，brass 也能指钱。译用门牌与入兜信件，铜钱与奉献盘的声影留注。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-576-01-n71",
+      "lemma": "Beggards outdoor. Goat to the Endth, thou slowguard!",
+      "kind": "allusion",
+      "text": "beggard 介于 beggar 与 braggart。《箴言》6:6 叫懒汉向蚂蚁学，Gordon 对出句式及 ant 的错声，还听 goat 山羊。译留驱逐，添瞧蚂蚁还原命令回声。",
+      "source_ids": [
+        "usccb-proverbs6-579",
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-576-01-n72",
+      "lemma": "Mind the Monks and their Grasps. Scrape your souls.",
+      "kind": "wordplay",
+      "text": "Gordon 将僧侣攫取叠上狐狸和葡萄，并连读本书 Mookse 与 Gripes。souls 与 soles 同音，刮鞋底动作贴到灵魂上。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-576-01-n73",
+      "lemma": "Commit no miracles. Postpone no bills. Respect the uniform.",
+      "kind": "structure",
+      "text": "同一口气从神迹转到账单，再转制服。三个命令各自落句。",
+      "source_ids": [
+        "joyce-fp",
+        "gordon-iii4-555-opening"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-576-01-n74",
+      "lemma": "Hold the raabers for the kunning his plethoron.",
+      "kind": "wordplay",
+      "text": "Sandulescu 词表从 raabers 对出德语 Rabe（渡鸦），形亦近 robbers。kunning 或叠 king 与 cunning，plethoron 所指待核。译留鸦贼和狡王，并保拟名音。",
+      "source_ids": [
+        "sandulescu-german-579",
+        "joyce-fp"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii4-576-01-n75",
+      "lemma": "Let leash the dooves to the cooin her coynth.",
+      "kind": "allusion",
+      "text": "leash 有系绳声，Let… 又可听松放。Gordon 将咕咕鸽声连读前句渡鸦，《创世记》8:7–12 正按此顺序放鸟。末词还带粗俗身体联想，译以「隐处」存双影。",
+      "source_ids": [
+        "usccb-genesis-8-dove-335",
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-576-01-n76",
+      "lemma": "Hatenot havenots. Share the wealth and spoil the weal.",
+      "kind": "sound",
+      "text": "hatenot 和 havenots 只差几声，wealth 与 weal 又近。肯放过无财者，转头却说分财便毁福。译留两个短令相撞。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-576-01-n77",
+      "lemma": "Peg the pound to tom the devil. My time is on draught. Bottle your own.",
+      "kind": "wordplay",
+      "text": "peg the pound 可指为英镑定锚，钉与挂钩同时牵货币。draught 接桶装酒和瓶装酒，Gordon 又听汇票，与时光换钱相应。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-576-01-n78",
+      "lemma": "Love my label like myself. Earn before eating. Drudge after drink. Credit tomorrow.",
+      "kind": "allusion",
+      "text": "爱酒标如爱我，把爱邻如己的句法拧成酒馆招牌。先挣才吃，饮后劳作，最后说明日才赊账。译留逐句收束和短命令。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-576-01-n79",
+      "lemma": "Follow my dealing. Fetch my price. Buy not from dives. Sell not to freund.",
+      "kind": "wordplay",
+      "text": "dealing、price 是交易口令。Gordon 对出 dives 的劣酒馆义及《路加福音》16:19–31 财主。freund 写成德语朋友形；原句禁卖，并无打折一词。",
+      "source_ids": [
+        "usccb-luke16-579",
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-576-01-n80",
+      "lemma": "Herenow chuck english and learn to pray plain.",
+      "kind": "wordplay",
+      "text": "Gordon 将 english 读作英语、英国酒、英国国教，plain 兼素朴与黑啤。正文把英国货对素口祈祷，两个语域在一句内换场。Herenow chuck english 三词首字母亦成 HCE。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-576-01-n81",
+      "lemma": "Lean on your lunch. No cods before Me. Practise preaching. Think in your stomach. Import through the nose.",
+      "kind": "allusion",
+      "text": "午饭与肚子连响。cods 把《出埃及记》20:3 禁别神改成禁别鳕。译以「进口」接商贸，用鼻子引出 Gordon 对 pay through the nose（付出大价钱）的联想。",
+      "source_ids": [
+        "usccb-exodus-20-615",
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-576-01-n82",
+      "lemma": "By faith alone. Season's weather. Gomorrha. Salong. Lots feed from my tidetable.",
+      "kind": "wordplay",
+      "text": "信条、天气、城名、道别各打一拍。Gordon 将 Lots 连罗得、Salong 连所多玛，另听英语道别。tidetable 兼潮汐表与供人吃饭的桌子，《创世记》19 载罗得在所多玛待客。",
+      "source_ids": [
+        "usccb-genesis19-561",
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-576-01-n83",
+      "lemma": "Oil's wells in our lands. Let earwigger's wivable teach you the dance!",
+      "kind": "structure",
+      "text": "油井与 all’s well 叠音，「井井有油」兼报喜。earwigger 邻 Earwicker 与 earwig，wivable 带妻称与轻佻挑逗。教舞一句接回女子出场时的邀舞。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iii4-581-01": [
