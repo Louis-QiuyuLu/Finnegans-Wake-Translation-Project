@@ -4,19 +4,23 @@
       "id": "fw-iii4-555-01-n01",
       "lemma": "What was thaas",
       "kind": "wordplay",
-      "text": "待核联想：德语Was war das（那是何物）与方言扭曲，在夜半梦回时拉开第四章惊醒探视的序幕。本轮仅核见证本文字，外部史实、词源及确切所指尚未核证。",
+      "text": "thaas 近 that 的拖声，也可听德语 das。Gordon 回指 558.32 的台外叫声，McMorran 将开篇疑问用于讨论由深睡趋醒。JJDA 2010 栏写 thass；底本保 thaas。",
       "source_ids": [
-        "joyce-fp"
+        "mcmorran-charting-555",
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare"
       ],
-      "certainty": "uncertain"
+      "certainty": "proposal"
     },
     {
       "id": "fw-iii4-555-01-n02",
       "lemma": "Too mult sleepth",
       "kind": "wordplay",
-      "text": "复合沉重睡眠（too much sleep）与长眠死亡（sleep of death），描摹沉睡深沉混沌的生理状态。",
+      "text": "Too mult 可闻 too much 及 tumult。Gordon 转述 McHugh 的闹声解释；sleepth 给睡加古语动词似的尾音。正文以「闹睡」补声，不把睡确定为死亡。",
       "source_ids": [
-        "joyce-fp"
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "sandulescu-lines-555-opening"
       ],
       "certainty": "proposal"
     },
@@ -24,9 +28,10 @@
       "id": "fw-iii4-555-01-n03",
       "lemma": "good old lousy days",
       "kind": "wordplay",
-      "text": "反讽经典怀旧口吻“过去的美好时光”（good old days）与“长满跳蚤虱子的破败岁月”（lousy days）。",
+      "text": "good old days 是怀旧套辞，lousy 既长虱也糟。此处让两层同占一拍。",
       "source_ids": [
-        "joyce-fp"
+        "jjda-iii4-555-compare",
+        "sandulescu-lines-555-opening"
       ],
       "certainty": "proposal"
     },
@@ -59,6 +64,156 @@
         "joyce-fp"
       ],
       "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii4-555-01-n07",
+      "lemma": "Fog was whaas?",
+      "kind": "sound",
+      "text": "问话第二拍留 Fog 及 whaas，前后同用拖长的啥声。Gordon 比 403.06 雾，故本句不能只作对确定一团雾的解释。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "sandulescu-lines-555-opening"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-555-01-n08",
+      "lemma": "Let sleepth.",
+      "kind": "syntax",
+      "text": "Let 可许睡，也可接英语旧式阻碍义；Gordon 另听 less sleep。sleepth 与上句同形，中文「让睡」留半句。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-555-01-n09",
+      "lemma": "But really now whenabouts? Expatiate then how much times we live in. Yes?",
+      "kind": "syntax",
+      "text": "先问大约何时，再叫展开说，不定一天几点还是哪个时世。how much times 把量和时代接起，Yes 短促。JJDA 1939 句点与归档首问问号不同。",
+      "source_ids": [
+        "mcmorran-charting-555",
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "sandulescu-lines-555-opening"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-555-01-n10",
+      "lemma": "nat by night by naught by naket",
+      "kind": "sound",
+      "text": "四词绕 n、t 拍，从夜到无到裸。nat 多留拗口音，night、naught、naket 保各义的边缘。2010 栏另用逗号框这串。",
+      "source_ids": [
+        "jjda-iii4-555-compare",
+        "sandulescu-lines-555-opening"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-555-01-n11",
+      "lemma": "the days, shall we say? of Whom shall we say?",
+      "kind": "syntax",
+      "text": "两个 shall we say 反复试起又卡住；of Whom 往主人或所属方向试探。2010 栏以括号收两问，本译仍保归档双问。",
+      "source_ids": [
+        "jjda-iii4-555-compare",
+        "sandulescu-lines-555-opening"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-555-01-n12",
+      "lemma": "while kinderwardens minded their twinsbed, therenow theystood, the sycomores, all four of them, in their quartan agues,",
+      "kind": "structure",
+      "text": "while 先带守娃者和双生床，后才叫看那四棵树。Gordon 又读四床柱和四老；quartan 带四日热型和四数，不据比喻诊断各人。译留守、双床意和四棵站位。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "sandulescu-lines-555-opening"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-555-01-n13",
+      "lemma": "the majorchy, the minorchy, the everso and the fermentarian",
+      "kind": "wordplay",
+      "text": "四拟号分别可闻大小、老是如此和发酵。Gordon 从全串对听巴利阿里群岛，末项近 Formentera，Mink 索引也给岛屿线索。译四个称呼，不把它们直接改成四座岛。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "sandulescu-mink-555-opening",
+        "jjda-iii4-555-compare",
+        "sandulescu-lines-555-opening"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-555-01-n14",
+      "lemma": "their ballyhooric blowreaper, titranicht by tetranoxst, at their pussycorners,",
+      "kind": "wordplay",
+      "text": "ballyhooric 可闻 Ballyhooly、Ballyhoura、Balearic，blowreaper 留吹风与收割。titra／tetra 都近四，Nacht 和 nox 让夜复叠；Gordon 将末词连到小猫占角。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "sandulescu-mink-555-opening",
+        "jjda-iii4-555-compare",
+        "sandulescu-lines-555-opening",
+        "blain-puss-corner-555"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-555-01-n15",
+      "lemma": "that old time pallyollogass, playing copers fearsome,",
+      "kind": "wordplay",
+      "text": "拟名末尾可听 ass，居前的 old time 先定老派。copers 拼形可邻 capers，也可带操纵交易的声影。中文保科珀拟音，何种游戏待核。",
+      "source_ids": [
+        "jjda-iii4-555-compare",
+        "sandulescu-lines-555-opening"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii4-555-01-n16",
+      "lemma": "with Gus Walker, the cuddy, and his poor old dying boosy cough,",
+      "kind": "wordplay",
+      "text": "苏格兰语词典核 cuddy 即驴，boosy 近 boozy。Gordon 另拿咳声联想 Dion Boucicault；正文不以生平推定驴的身份。",
+      "source_ids": [
+        "dsl-cuddy-555",
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "sandulescu-lines-555-opening"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-555-01-n17",
+      "lemma": "esker, newcsle, saggard, crumlin, dell me, donk, the way to wumblin.",
+      "kind": "culture",
+      "text": "Mink 将四地标作都柏林旧王室庄园，地名库可查 Esker、Newcastle、Saggart、Crumlin。dell／tell 与 donk 驴声起问路，wumblin 扭都柏林，中文保四名与问驴。",
+      "source_ids": [
+        "logainm-newcastle-esker-saggart-555",
+        "logainm-crumlin-354",
+        "sandulescu-mink-555-opening",
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "sandulescu-lines-555-opening"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-555-01-n18",
+      "lemma": "Follow me beeline and you're bumblin, esker, newcsle, saggard, crumlin. And listening.",
+      "kind": "sound",
+      "text": "bee-line 是直线，bumblin 有大黄蜂、步履跌撞及 Dublin 的落音。四地再报一轮。And listening 归档独句，2010 栏逗接前后。",
+      "source_ids": [
+        "logainm-newcastle-esker-saggart-555",
+        "sandulescu-mink-555-opening",
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "sandulescu-lines-555-opening"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iii4-560-01": [
