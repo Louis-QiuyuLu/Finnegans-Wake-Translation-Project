@@ -9582,6 +9582,235 @@
         "joyce-fp"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-581-01-n43",
+      "lemma": "So there was a raughty . . . who in Dyfflinsborg did . . .",
+      "kind": "structure",
+      "text": "从前有个……，讲故事的腔调随即落空。Mink 将词形对到都柏林堡，OPW 资料可核该址的维京遗存。译按原处留下两次空白。",
+      "source_ids": [
+        "mink-582-583-cork-and-tram",
+        "opw-dublin-castle-582",
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-581-01-n44",
+      "lemma": "With his soddering iron, spadeaway, hammerlegs and . . .",
+      "kind": "wordplay",
+      "text": "soddering 兼 soldering 焊与 sod 草皮，后接 spadeaway 挖铲及 hammerlegs 锤腿。and 把器具串引到第三处空白。",
+      "source_ids": [
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-581-01-n45",
+      "lemma": "Where there was a fair young . . . Who was playing her game of . . .",
+      "kind": "syntax",
+      "text": "fair young 后没有名词，game of 也缺宾语。中文保两处空白及她的游戏声，后文才接她开口。",
+      "source_ids": [
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-581-01-n46",
+      "lemma": "And said she you rockaby . . . Will you peddle in my bog . . .",
+      "kind": "sound",
+      "text": "rockaby 摇篮曲声，peddle 可叫卖，亦和 paddle 拨水近声。两处省略仍各停一次，全段合七处。",
+      "source_ids": [
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-581-01-n47",
+      "lemma": "And he sod her in Iarland, paved her way from Maizenhead to Youghal.",
+      "kind": "culture",
+      "text": "sod 回扣草皮工具，亦有粗俗动词音；Gordon 从 paved 听 paid。Mink 对出爱尔兰及科克郡两端，Mizen Head 见爱尔兰旅游资料，旧译「少女峰」失地名锚。",
+      "source_ids": [
+        "mink-582-583-cork-and-tram",
+        "discover-mizen-head-582",
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-581-01-n48",
+      "lemma": "Humpfrey, champion emir, holds his own. Shysweet, she rests.",
+      "kind": "structure",
+      "text": "Humpfrey／champion／emir 三词首字母顺成 HCE。holds his own 可指稳住自家局面，由她休息短句收住。译留两次落句。",
+      "source_ids": [
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-581-01-n49",
+      "lemma": "Derg rudd face should take patrick's purge.",
+      "kind": "allusion",
+      "text": "脸红连 Derg 地名，purge 同听清泻与炼狱。德格湖朝圣地自称 Saint Patrick’s Purgatory，位于多尼戈尔郡湖中。译留清炼与地名。",
+      "source_ids": [
+        "mink-582-583-cork-and-tram",
+        "lough-derg-purgatory-582",
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-581-01-n50",
+      "lemma": "Hokoway, in his hiphigh bearserk! Third position of concord! Excellent view from front. Sidome.",
+      "kind": "sound",
+      "text": "hiphigh 明齐髋，bearserk 听熊、狂战士及衣着。连列动作式、前视与单词 Sidome，后者可听侧面和所多玛。原句停顿各留。",
+      "source_ids": [
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii4-581-01-n51",
+      "lemma": "Female imperfectly masking male. Redspot his browbrand.",
+      "kind": "allusion",
+      "text": "视线如舞台或轨道相掩，女方仍只遮掉一部分。红斑烙眉，Mink 从 Redspot 听出木星大红斑；下页 Jovial 和卫星名续起星象。",
+      "source_ids": [
+        "mink-582-583-cork-and-tram",
+        "nasa-galilean-583",
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-581-01-n52",
+      "lemma": "Thon's the dullakeykongsbyogblagroggerswagginline (private judgers, change here for Lootherstown! Onlyromans, keep your seats!)",
+      "kind": "culture",
+      "text": "Mink 从粘连词读达尔基、金斯敦、黑岩电车，另从 Lootherstown 听 Booterstown。黑岩地方报告核有达尔基方向旧电车。译保站名、长列、醉话与换乘广播；路德声和罗马客相照。",
+      "source_ids": [
+        "mink-582-583-cork-and-tram",
+        "dlr-blackrock-tram-582",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-581-01-n53",
+      "lemma": "our great mettrollops. Leary, leary, twentytun nearly, he's plotting kings down for his villa's extension!",
+      "kind": "wordplay",
+      "text": "mettrollops 叠 metropolis 和 trollops。Leary 可听 leery 警觉及人名、地名音。原说近二十，不说足足二十；tun 兼大桶尺度。plot 又承上一句车路和本句扩地。",
+      "source_ids": [
+        "mink-582-583-cork-and-tram",
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-581-01-n54",
+      "lemma": "bridges are blown to babbyrags, by the lee of his hulk upright on her orbits, and the heave of his juniper arx in action",
+      "kind": "wordplay",
+      "text": "Gordon 将 bridges、lee、hulk、heave、arx 顺读为船语；orbits 又开天体线。译保船壳挡风、方舟颠簸、桥吹成婴孩碎布。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-581-01-n55",
+      "lemma": "Poor little tartanelle, her dinties are chattering, the strait's she's in, the bulloge she bears!",
+      "kind": "wordplay",
+      "text": "tartanelle 同听帆船、格呢及达达尼尔，strait 兼水道与困境，bulloge 近 bullock。译使格呢、帆、峡、小公牛并行。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-581-01-n56",
+      "lemma": "Her smirk is smeeching behind for her hills. By the queer quick twist of her mobcap and the lift of her shift at random",
+      "kind": "sound",
+      "text": "smirk／smeech 叠笑与烟声，twist、lift 分写帽和贴衣。mobcap 是罩帽，shift 为内穿衬衣。",
+      "source_ids": [
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-581-01-n57",
+      "lemma": "the rate of her gate of going the pace, two thinks at a time, her country I'm proud of. The field is down, the race is their own.",
+      "kind": "wordplay",
+      "text": "rate、gate 同韵，gate 亦擦着 gait，步态与门叠起。field、race 有赛场义。夸乡土的一句忽换成第一人称，正文保这个转调。",
+      "source_ids": [
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-581-01-n58",
+      "lemma": "The galleonman jovial on his bucky brown nightmare. Bigrob dignagging his lylyputtana.",
+      "kind": "allusion",
+      "text": "Gordon 把大帆船人听成伽利略声，jovial 又带 Jove。Swift 的巨人国、小人国供下一句对照；另可听 Laputa。栗马与噩梦合为魇马，译留两端体量。",
+      "source_ids": [
+        "swift-gulliver-first-second-491",
+        "nasa-galilean-583",
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-581-01-n59",
+      "lemma": "One to one bore one! The datter, io, io, sleeps in peace, in peace.",
+      "kind": "wordplay",
+      "text": "Gordon 将 one to one bar one 对到赛马赔率。bore 也可读生出，译掺两义。io 既呼声，也可写木卫一；两呼与两遍安睡相应。",
+      "source_ids": [
+        "nasa-galilean-583",
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-581-01-n60",
+      "lemma": "the twillingsons, ganymede, garrymore, turn in trot and trot. But old pairamere goes it a gallop, a gallop.",
+      "kind": "sound",
+      "text": "孪生儿名字 pairwise 并列，加尼米德也是木卫三。trot 复两次，gallop 也照底本复两次。pairamere 又可近 paramour 及老母马声。",
+      "source_ids": [
+        "nasa-galilean-583",
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-581-01-n61",
+      "lemma": "Bossford and phospherine. One to one on!",
+      "kind": "wordplay",
+      "text": "Gordon 引 Mink 将 Bossford 对博斯普鲁斯，ford 也有渡口；phospherine 留磷光及似商标音，不认作具体药剂。一赔一接续前句。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "uncertain"
     }
   ],
   "fw-iii4-586-01": [
