@@ -3074,6 +3074,200 @@
         "joyce-fp"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-560-01-n131",
+      "lemma": "two very blizky little portereens after their bredscrums",
+      "kind": "wordplay",
+      "text": "Sandulescu 旁列德语 Blitz（闪电）。portereens 是小波特，bredscrums 听 bread crumbs，也带生养与挤作一团。译保一对追逐面包屑的快闪孩子。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "sandulescu-german-563-end",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-560-01-n132",
+      "lemma": "Jerkoff and Eatsup, as for my part opinion indeed.",
+      "kind": "wordplay",
+      "text": "两名按动词配对，一个甩／弄，一个吞尽。前者还有手淫俗义。Gordon 对读雅各和以扫，后者一口吞食可联《创世记》25.29–34，但此处未定两人的配对身份。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "usccb-genesis-25-543",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-560-01-n133",
+      "lemma": "They would be born so, costarred, puck and prig",
+      "kind": "wordplay",
+      "text": "并星也作同台主演。puck 顽精与 prig 端持相对，后面正分两处舞台。译保两字短拍。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-560-01-n134",
+      "lemma": "the maryboy at Donnybrook Fair, the godolphinglad in the Hoy's Court.",
+      "kind": "culture",
+      "text": "Mink 识 Donnybrook Fair 与 Hoey’s Court 两个都柏林旧地名，2010 栏改作 Hoey’s，底本保 Hoy’s。court 此读巷院，而非开庭断案。两个孩子的圣名或马姓仍作混称。",
+      "source_ids": [
+        "mink-cat-cage-563",
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-560-01-n135",
+      "lemma": "How frilled one shall be as at taledold of Formio and Cigalette!",
+      "kind": "allusion",
+      "text": "frilled 有褶边，又近 thrilled；taledold 是讲旧的故事。Sandulescu 音乐词表旁列拉封丹《蝉与蚁》，法文可核 cigale、fourmi。中文拟名仍带蝉、蚁，未把这一句硬写成寓言复述。",
+      "source_ids": [
+        "sandulescu-formio-563",
+        "lafontaine-cigale-563",
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-560-01-n136",
+      "lemma": "What folly innocents! Theirs whet pep of puppyhood!",
+      "kind": "sound",
+      "text": "folly 贴近幼稚，pep 和 puppyhood 连拍。whet 可听磨利，2010 栏作 what。正文保孩气与幼犬劲。",
+      "source_ids": [
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-560-01-n137",
+      "lemma": "Both barmhearts shall become yeastcake by their brackfest.",
+      "kind": "wordplay",
+      "text": "barm 自带酵母；Sandulescu 对读德语 barmherzig（慈悲）。brackfest 近 breakfast，并留断开斋戒与破晓声。两心一起发成酵饼。",
+      "source_ids": [
+        "sandulescu-german-563-end",
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-560-01-n138",
+      "lemma": "I will to leave a my copperwise blessing between the pair of them, for rosengorge, for greenafang.",
+      "kind": "wordplay",
+      "text": "铜样祝福落在一对之间。rosen 有玫瑰，gorge 又可作喉或峡；greenafang 有绿色、牙尖和德语 Anfang（开端）近形。译用两枚称呼，未硬指两人身份。",
+      "source_ids": [
+        "sandulescu-german-563-end",
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-560-01-n139",
+      "lemma": "Blech and tin soldies, weals in a sniffbox.",
+      "kind": "wordplay",
+      "text": "德语 Blech 指薄金属板，tin soldies 近玩具锡兵；两项连写。weals 可指肿痕，sniffbox 近 snuffbox 又是嗅。Gordon 对读《青年艺术家的画像》第一章鼻烟盒，未坐实礼物收受人。",
+      "source_ids": [
+        "sandulescu-german-563-end",
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-560-01-n140",
+      "lemma": "Som's wholed, all's parted.",
+      "kind": "syntax",
+      "text": "some／sum 与 all、whole 与 part 对折。短句保部分合全、全体离散的抵牾。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-560-01-n141",
+      "lemma": "Weeping shouldst not thou be when man falls but that divine scheming ever adoring be.",
+      "kind": "syntax",
+      "text": "禁哭再转敬拜，近祷辞倒装。man falls 可指人跌落，也可带堕落，与同页胎眠、祸跌相照。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "harder-blake-drafts-563",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-560-01-n142",
+      "lemma": "So you be either man or mouse and you be neither fish nor flesh.",
+      "kind": "wordplay",
+      "text": "man or mouse 叠两头，neither fish nor flesh 两头皆拒。不要把 or 与 nor 译成同一关系。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-560-01-n143",
+      "lemma": "Take. And take. Vellicate nyche!",
+      "kind": "sound",
+      "text": "两次短促取物。vellicate 可指轻掐、拨挠，nyche 词形不定，2010 栏另作 nijche。译用挠痒短喊，未添小龛或仪式。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-560-01-n144",
+      "lemma": "Be ones as wes for gives for gives",
+      "kind": "wordplay",
+      "text": "ones／wes 绕着一体与众人，for gives 可听宽赦和赠礼。主祷文有彼此宽赦的句法回声；2010 栏末一词改 gets，归档两次相同，中文照双拍。",
+      "source_ids": [
+        "usccb-rosary-creed-563",
+        "jjda-iii4-555-compare",
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-560-01-n145",
+      "lemma": "now the hour of passings sembles quick with quelled.",
+      "kind": "allusion",
+      "text": "passings 既过时也离世；quick 与 quelled 可听活与静下去。Gordon 对读信经审判生者死者，正文留形似与不明的离时。",
+      "source_ids": [
+        "usccb-rosary-creed-563",
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-560-01-n146",
+      "lemma": "Adieu, soft adieu, for these nice presents, kerryjevin. Still tosorrow!",
+      "kind": "sound",
+      "text": "告别声两次，第二次轻。kerryjevin 把杰里、凯文卷在一起，可能是落款，未作直呼一人。tosorrow 叠明日和哀愁。下一页另起，暂留告别声。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "sandulescu-german-563-end",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iii4-564-01": [
