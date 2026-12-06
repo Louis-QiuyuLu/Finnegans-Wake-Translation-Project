@@ -693,6 +693,309 @@
         "joyce-fp"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-555-01-n60",
+      "lemma": "goodmen twelve and true at fox and geese in their numbered habitations",
+      "kind": "allusion",
+      "text": "传统陪审套语说十二名诚实男子。Gordon 并读庭位编号与旅馆号格。亨利福特博物馆的棋盘说明列一狐对十三鹅，人和棋子的数目并非一一对应。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "henryford-fox-geese-557",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-555-01-n61",
+      "lemma": "tried old wireless over boord in their juremembers",
+      "kind": "wordplay",
+      "text": "tried 的宾语是 old wireless，读作受审者。over boord 兼越舷与过棋盘，juremembers 叠陪审成员与记起。Gordon 由首字母联到王尔德和前章无线电，原文未直呼其名。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-555-01-n62",
+      "lemma": "by reverendum they found him guilty of their and those imputations",
+      "kind": "wordplay",
+      "text": "reverendum 同听公决、敬称及法语 rêver 梦。指控来自 their and those 两层来源，未具名。译保「敬梦公决」及「这伙那伙」。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-555-01-n63",
+      "lemma": "fornicolopulation with two of his albowcrural correlations",
+      "kind": "wordplay",
+      "text": "fornicolopulation 叠通奸与交媾，也可听鞘翅类近声。albowcrural 有 elbow、白义词根和腿义 crural 的回响。correlations 可拆共同关联与亲属关系；两人身份未明。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-555-01-n64",
+      "lemma": "enjoyed by anticipation when schooling them in amown",
+      "kind": "wordplay",
+      "text": "指控把预享与教学叠合。amown 可听 amo「我爱」，也可与下句草中之坐相接。保 them 到 she 的跳换，不给两人都补动作。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "dcc-latin-amo-557",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-555-01-n65",
+      "lemma": "first conjugation whose colours at standing up from the above were of a pretty carnation",
+      "kind": "wordplay",
+      "text": "conjugation 是动词变位，亦近结合，carnation 富肉色与花名双层。颜色从起身后显出，身体哪个部位未写；旧译添双颊，删去。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-555-01-n66",
+      "lemma": "if really 'twere not so, of some deretane denudation with intent to excitation",
+      "kind": "syntax",
+      "text": "if 保留退路。deretane 可借意大利语 deretano 解为后臀。下一行 his retrogradation 指他的后退，谁露出后臀仍悬。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "treccani-deretano-557",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-555-01-n67",
+      "lemma": "among firearmed forces proper to this nation but apart from all titillation",
+      "kind": "wordplay",
+      "text": "firearmed 把火器和武装部队并成一字，Gordon 也联想警方。apart from 留「另当别论」，不删掉下文挑逗、热压与缓减之争。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-555-01-n68",
+      "lemma": "under heat pressure and a good mitigation without which in any case",
+      "kind": "syntax",
+      "text": "指证借热和压解释刺激，并引出减罪；without which 后面另申供养辩词。两个层面不能合成减刑特权。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-555-01-n69",
+      "lemma": "continued alimentation for him having displayed, he says, such grand toleration",
+      "kind": "sound",
+      "text": "供养与宽容押英语长尾，插入 he says 突显自陈。连续尾韵还串上前后的指控和医学证词；汉译取成串判词节奏。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-555-01-n70",
+      "lemma": "reprobate so noted and all, as he was, with his washleather sweeds and his smokingstump",
+      "kind": "wordplay",
+      "text": "so noted 像法庭记录口吻，reprobate 又可听宗教上的弃绝。washleather 是软革，sweeds 邻 suedes，Mink 另试读瑞典。译「瑞绒」，衣物形制仍悬。smokingstump 留燃剩物，未指明雪茄或烟斗。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp",
+        "sandulescu-mink-sweeds-sammon-557"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-555-01-n71",
+      "lemma": "denying transubstantiation nevertheless in respect of his highpowered station",
+      "kind": "allusion",
+      "text": "天主教教理 1376 说明圣餐质变之义。此句否认与他那 station 并列，既可指位阶，又由无线电牵到电台；中文用「高功率台位」。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "vatican-catechism-1376-557",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-555-01-n72",
+      "lemma": "suffering genteel tortures from the best medical attestation",
+      "kind": "syntax",
+      "text": "genteel tortures 把体面与折磨相叠，medical attestation 是声称用来佐证的医学证明。句首 probably 未定其真伪。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-555-01-n73",
+      "lemma": "to implore (or I believe you have might have said better) to complore, with complete obsecration",
+      "kind": "sound",
+      "text": "括语保 have might have 的口误节拍。implore、complore、complete、obsecration 把恳求、偕求和哀祷连起来。JJDA 2010 收紧括语，本译从归档底本。",
+      "source_ids": [
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-555-01-n74",
+      "lemma": "on everybody connected with him the curse of coagulation for, he tells me outside Sammon's in King Street, after",
+      "kind": "syntax",
+      "text": "on 的对象是相涉众人，求的是凝血诅咒。接 for 后转成街外私谈中的自述，跨页并未换说话事件。 Mink 指向北国王街，原句只说国王街。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp",
+        "sandulescu-mink-sweeds-sammon-557"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-555-01-n75",
+      "lemma": "this pewterpint of Gilbey's goatswhey which is his prime consolation",
+      "kind": "wordplay",
+      "text": "锡杯一品脱与山羊乳清都在词面。Gordon 另取吉尔贝琴酒，1939 广告可核其牌名。译保原文怪饮，酒商线索入注。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "golfcanada-gilbey-1939-558",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-555-01-n76",
+      "lemma": "no uncertain amount of esophagous regurgitation, he being personally unpreoccupied to the extent of a flea's gizzard anent eructation",
+      "kind": "allusion",
+      "text": "反涌与嗳气各有位置，反说不挂怀连跳蚤砂囊大小都没有。Harold Russell 的 The Flea 印页 54–55 也相连讲 gizzard 与防止反流。Gordon 将这层联系归给 JJDA，本注据原书核措辞。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "russell-the-flea-558",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-555-01-n77",
+      "lemma": "a score and four nostrils' dilatation",
+      "kind": "structure",
+      "text": "一 score 为二十，再加四。二十四个鼻孔可与上文十二人相扣；正文保鼻孔张开与另一侧观看的感官跳换。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-555-01-n78",
+      "lemma": "for some nepmen's eyes a delectation",
+      "kind": "allusion",
+      "text": "nepmen 可指苏俄新经济政策下的私人商人。列宁 1921 年论述可核私人交换与贸易之背景；他和这些商人之间的关系未写明。",
+      "source_ids": [
+        "lenin-tax-in-kind-558",
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-555-01-n79",
+      "lemma": "prays of his faullt you would make obliteration",
+      "kind": "wordplay",
+      "text": "求抹去过错。faullt 在 2010 栏还原 fault。Gordon 从祈求、过错及随后 Adam 读出赦罪与堕落的声义，语气不等于实有认罪仪式。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-555-01-n80",
+      "lemma": "our friend behind the bars, though like Adam Findlater, a man of estimation",
+      "kind": "wordplay",
+      "text": "bars 可指狱栏又可指吧台。都柏林市馆可核同名商人；句法只把朋友与他相提。译「栏后」留狱栏，也让酒馆未退场。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "dcc-adam-findlater-619",
+        "jjda-iii4-555-compare"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-555-01-n81",
+      "lemma": "no right extinuation for contravention of common and statute legislation",
+      "kind": "wordplay",
+      "text": "extinuation 近减罪或减轻情节，搭配违反普通法与成文法。萨利的所谓补救是截肢，其后量刑三个月，两种声音相挤。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-555-01-n82",
+      "lemma": "Gubbs Jeroboam, the frothwhiskered pest of the park",
+      "kind": "wordplay",
+      "text": "Jeroboam 拟名与酒沫胡须并举，牵到篇末酿酒词群。公园祸害是判词式骂名，颜色未定。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-555-01-n83",
+      "lemma": "act one, section two, schedule three, clause four of the fifth of King Jark",
+      "kind": "structure",
+      "text": "法、节、表、款层层报一二三四，末接王之第五。Gordon 与王尔德真实案件的条文比较，中文顺拟法令数字走，真实法规不入正文。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-555-01-n84",
+      "lemma": "by Nolans Volans at six o'clock shark",
+      "kind": "wordplay",
+      "text": "执行者双声拟名。Gordon 近听不抗辩的诉讼词和不知执行者是谁的问语，shark 又贴 sharp 的准时义。译「六点鲨准」保尖音。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-555-01-n85",
+      "lemma": "the yeastwind and the hoppinghail malt mercy on his seven honeymeads and his hurlyburlygrowth, Amen, says the Clarke",
+      "kind": "sound",
+      "text": "yeast、hops、malt、mead 连作酿酒祝词，同时听风、雹、草地和喧腾疯长。Clarke 在 2010 栏小写，可兼书记官称谓与人名，正文同留。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iii4-560-01": [
