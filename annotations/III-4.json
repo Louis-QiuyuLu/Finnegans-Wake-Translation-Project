@@ -8180,6 +8180,146 @@
         "joyce-fp"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-576-01-n43",
+      "lemma": "bodikin",
+      "kind": "wordplay",
+      "text": "小身形与小刀 bodkin 叠声。Gordon 提醒读者留意《哈姆雷特》独白中那把匕首；译文先留问人，刀影见注。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-576-01-n44",
+      "lemma": "So voulzievalsshie? With ybbs and zabs?",
+      "kind": "sound",
+      "text": "Gordon 从法语 voulez-vous 和舞词听出邀舞声，Mink 另记法国河名 Voulzie。下一问译作两串水名般的音节，身份与所指仍未定。",
+      "source_ids": [
+        "mink-doublin-578",
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-576-01-n45",
+      "lemma": "Her trixiestrail is tripping her, vop!",
+      "kind": "sound",
+      "text": "trail 拖尾，tripping 兼绊脚与轻快踏步，vop 短促落地。译顺着脚步走，下一句转旋灯。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-576-01-n46",
+      "lemma": "for the lucre of smoke she's looping the lamp!",
+      "kind": "wordplay",
+      "text": "lucre 是财利，兼借上一词 Luck 错声；looping 写绕圈，Gordon 连读下文舞步。灯与烟跟人一起旋过。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-576-01-n47",
+      "lemma": "old missness wipethemdry! Well, well, wellsowells! Donauwatter!",
+      "kind": "allusion",
+      "text": "擦干的称呼引出一串招呼，well 也有井水义。Donau 是多瑙河德语名，Gordon 另听《蓝色多瑙河》圆舞曲；两者可随前文邀舞并读。",
+      "source_ids": [
+        "mink-doublin-578",
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-576-01-n48",
+      "lemma": "Ardechious me! With her halfbend as proud as a peahen, allabalmy, and her troutbeck quiverlipe, ninyananya.",
+      "kind": "allusion",
+      "text": "Mink 将 Ardechious、allabalmy、troutbeck 分别系于 Ardèche、Alabama、Troutbeck。Gordon 又听 Gracious me 与舞步半屈膝。译保惊叫、雌孔雀、温香、颤唇及末尾哼声。",
+      "source_ids": [
+        "mink-doublin-578",
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-576-01-n49",
+      "lemma": "steptojazyma's culunder buzztle",
+      "kind": "wordplay",
+      "text": "step、jazz 起舞步，culunder 近 colander（漏盆），buzztle 兼 buzz 与 bustle（裙撑）。Gordon 还读出臀部轮廓。正文留响声和器物，未坐实继祖母称呼。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-576-01-n50",
+      "lemma": "Happy tea area, naughtygay frew!",
+      "kind": "sound",
+      "text": "开头三词也可听作茶摊叫声，后半用俏皮称呼。Gordon 保留邀舞与方块舞歌曲两条读法，译先承接舞步与叫卖。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-576-01-n51",
+      "lemma": "Selling sunlit sopes to washtout winches and rhaincold draughts to the props of his pubs.",
+      "kind": "culture",
+      "text": "联合利华档案证实旧商标 Sunlight；Gordon 将阳光皂对洗衣人、桶装啤酒对酒客分读。Mink 又听莱茵与 Rheingold，应冷酒也应河水。",
+      "source_ids": [
+        "unilever-sunlight-soap-578",
+        "mink-doublin-578",
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-576-01-n52",
+      "lemma": "lipping the swells at Pont Delisle till she jumped the boom at Brounemouth.",
+      "kind": "allusion",
+      "text": "Gordon 同读亲阔佬与越浪。Mink 将 Pont Delisle 对到都柏林 Island Bridge，把 Bournemouth 仅列为 Brounemouth 候选。boom 可指拦港索，与婚俗跳扫帚只隔一字母，后者留在注中。",
+      "source_ids": [
+        "dia-sarah-bridge-570",
+        "mink-doublin-578",
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-576-01-n53",
+      "lemma": "borrid his head under Hatesbury's Hatch and loamed his fate to old Love Lane.",
+      "kind": "wordplay",
+      "text": "borrid 邻 borrow 与 bury，loamed 邻 loam 与 loaned。Gordon 同听 fate 和 feet；Mink 对出 Heytesbury Street 和 Love Lane。译以「恨葬」对「爱」、以脚命叠脚与命。",
+      "source_ids": [
+        "mink-doublin-578",
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-576-01-n54",
+      "lemma": "haporth of dripping. She's even brennt her hair.",
+      "kind": "wordplay",
+      "text": "haporth 是 halfpennyworth 的缩声，dripping 指肉烤出可食的滴油，半便士只够一点。Gordon 并列烫发、烧焦等读法；「烫焦」保热与焦，卷发和焦色仍有余地。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iii4-581-01": [
