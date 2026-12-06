@@ -3275,21 +3275,25 @@
       "id": "fw-iii4-564-01-n01",
       "lemma": "femecovert",
       "kind": "culture",
-      "text": "待核联想：普通法法律术语“有夫之妇/受夫权庇护的女人”（feme covert），指卧房双人床上被丈夫身躯部分遮盖的女主。本轮仅核见证本文字，外部史实、词源及确切所指尚未核证。",
+      "text": "Blackstone《英国法释义》卷一第十五章的 feme-covert 指婚后法律人格并入或受制于丈夫的妇人。终稿把词连写，与 eclipses 的遮蔽相接。Gordon 另读为寝室里身形遮挡；正文保夫荫与遮挡声，不指定卧姿。",
       "source_ids": [
+        "blackstone-feme-covert-564",
+        "gordon-iii4-555-opening",
         "joyce-fp"
       ],
-      "certainty": "uncertain"
+      "certainty": "proposal"
     },
     {
       "id": "fw-iii4-564-01-n02",
       "lemma": "male entail",
       "kind": "culture",
-      "text": "待核联想：限嗣继承地产（male entail），普通法中唯限定男性直系后裔继承的封地，双关男主身躯及其生殖主权。本轮仅核见证本文字，外部史实、词源及确切所指尚未核证。",
+      "text": "Blackstone《英国法释义》卷二第八章举 tail male 为例，限定财产随男嗣承继。Joyce 用 entail，字尾亦有 tail 声，Gordon 结合后身与半食解读；正文保法律词，不添器官。",
       "source_ids": [
+        "blackstone-tail-male-564",
+        "gordon-iii4-555-opening",
         "joyce-fp"
       ],
-      "certainty": "uncertain"
+      "certainty": "proposal"
     },
     {
       "id": "fw-iii4-564-01-n03",
@@ -3327,6 +3331,222 @@
       "kind": "wordplay",
       "text": "爱尔兰（Hibernian）与冰雪西伯利亚（Siberian）复合，描摹爱尔兰寒冬凄冽严寒的气候景致。",
       "source_ids": [
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n07",
+      "lemma": "Jeminy, what is the view which now takes up a second position of discordance, tell it please?",
+      "kind": "structure",
+      "text": "Jeminy 可带惊叹、Gemini、Jem 三声。第二个不协位与后续场面成组；McHugh 将此处称为视野扩大到凤凰公园的第二幅静景。正文保问句和编号次序。",
+      "source_ids": [
+        "mchugh-sigla-552",
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n08",
+      "lemma": "Mark! You notice it in that rereway",
+      "kind": "wordplay",
+      "text": "Mark 可作看、记下，也可呼马可。rereway 含 rearward／rear，承后身视角。Gordon 将马可与前台视点相连，译只留指视。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n09",
+      "lemma": "It is so called for its discord the meseedo.",
+      "kind": "sound",
+      "text": "Gordon 听 Me see。Jean Du Verger 另从固定唱名听 mi–si–do，折成 E–H–C，H 取德语音名，对读 590.24–25。本章归档拼 meseedo；该论文引 1975 年本作 mesedo。译保三音。",
+      "source_ids": [
+        "du-verger-meseedo-564",
+        "mchugh-sigla-552",
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n10",
+      "lemma": "Helius Croesus, that white and gold elephant in our zoopark?",
+      "kind": "allusion",
+      "text": "Helius 带太阳声，Croesus 带巨富称名，Gordon 旁听 Julius Caesar 与 Jesus Christ。白、金可联象牙金像，另有动物园实景；正文保双名和两色，不写成披金戴银。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "mink-park-564",
+        "phoenix-chesterfield-553",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n11",
+      "lemma": "You astonish me by it. Is it not that we are commanding from fullback, woman permitting",
+      "kind": "syntax",
+      "text": "惊叹之后接请对方认同的反问。fullback 可指后卫或全幅后身，woman permitting 暂作旁插许可，不给女性添身份。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n12",
+      "lemma": "a profusely fine birdseye view from beauhind this park?",
+      "kind": "wordplay",
+      "text": "birdseye 是俯视，beauhind 牵 behind 与 beau，接两处臀／丘双关。译用「美背后」保位置兼形容。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n13",
+      "lemma": "Finn his park has been much the admiration of all the stranger ones, grekish and romanos",
+      "kind": "wordplay",
+      "text": "Finn his park 是旧式属格声，也能牵芬恩与凤凰公园。两组来客分别留希腊、罗马色彩。2010 栏 grekish 改 greekish，仍留 romanos。",
+      "source_ids": [
+        "jjda-iii4-555-compare",
+        "mink-park-564",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n14",
+      "lemma": "The straight road down the centre (see relief map) bisexes the park",
+      "kind": "wordplay",
+      "text": "括号原是指图。园史可核切斯特菲尔德大道，导览背景可与 McHugh 园图以及书内 I.1 博物馆段对看。bisexes 在一分为二上叠两性义，项目译作两性分开。",
+      "source_ids": [
+        "phoenix-chesterfield-553",
+        "mchugh-sigla-552",
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n15",
+      "lemma": "said to be the largest of his kind in the world.",
+      "kind": "syntax",
+      "text": "最大是导览者转述，his 用拟人属格。Gordon 对读 140.10–11 另一处园林夸词。译留「据说」。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n16",
+      "lemma": "On the right prominence confronts you the handsome vinesregent's lodge",
+      "kind": "allusion",
+      "text": "园史证两处住址分别是爱尔兰总督官邸和首席事务官官邸；vinesregent 叠 vine 与 viceregent。保右侧凸起和藤声，不替它写回规范官称。",
+      "source_ids": [
+        "phoenix-chesterfield-553",
+        "mchugh-sigla-552",
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n17",
+      "lemma": "the other supreme piece of cheeks, exactly opposite",
+      "kind": "wordplay",
+      "text": "另一侧又可读另一瓣臀颊，supreme 带高位，cheek 还可听放肆。译用「另一瓣至尊腮」保人物与地势两层。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n18",
+      "lemma": "the equally handsome chief sacristary's residence.",
+      "kind": "allusion",
+      "text": "sacristary 杂入 sacristan 和 secretary，并列教堂与行政官职。Gordon 因此对读《尤利西斯》〈游岩〉。地理背景是首席事务官官邸，译留祭书声。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "phoenix-chesterfield-553",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n19",
+      "lemma": "Around is a little amiably tufted",
+      "kind": "wordplay",
+      "text": "从园景读是零星草丛，从后身读是簇毛。a little 作程度，地物未明确命名。译保可亲与簇毛。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n20",
+      "lemma": "he bewonders through the boskage how the nature in all frisko is enlivened by gentlemen's seats.",
+      "kind": "wordplay",
+      "text": "bewonders 兼穿行与惊看，boskage 为灌木丛。frisko 带 frisk，庄园席位亦能听座处。译留绅士座邸，草木和身体仍相叠。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n21",
+      "lemma": "heavysuppers—'tis for daddies housings for hundredaires of our super thin thousand.",
+      "kind": "sound",
+      "text": "先报大晚餐，破折后换老爸房舍；hundredaires 仿 millionaires，但只有百元。super thin thousand 倒弄上流阶层 upper ten thousand，薄与衰减仍在。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n22",
+      "lemma": "By gum, but you have resin!",
+      "kind": "sound",
+      "text": "by gum 是惊呼，gum、resin 又是树胶树脂；resin 近 reason。正文同时说树脂与有道理，为树事换景。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n23",
+      "lemma": "Of these tallworts are yielded out juices for jointoils and pappasses for paynims.",
+      "kind": "wordplay",
+      "text": "草木出汁，对关节油及异教徒糊食两路。Gordon 另转记 Jews／Gentiles／pagans 的谐读，以及 jointure（婚姻财产安排），接本页开头法语层。译保树液义。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n24",
+      "lemma": "Listeneth! 'Tis a tree story.",
+      "kind": "sound",
+      "text": "仿古听令，tree story 可听 true story，下一句才起树事。中文用「树事真传」并声，保过门短拍。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
         "joyce-fp"
       ],
       "certainty": "proposal"
