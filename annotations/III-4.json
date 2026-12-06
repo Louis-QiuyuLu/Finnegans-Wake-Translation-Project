@@ -1546,8 +1546,10 @@
       "id": "fw-iii4-560-01-n02",
       "lemma": "Shifting scene",
       "kind": "structure",
-      "text": "舞台戏剧术语“换景”，标志着第四章由整体鸟瞰转向具体卧室与各子女房间的镜头推移。",
+      "text": "舞台换景提示，接走廊，随后墙片升降，卧室退下。不同层次的景物依次移出视线。",
       "source_ids": [
+        "gordon-iii4-555-opening",
+        "theatrecrafts-scenic-glossary-559",
         "joyce-fp"
       ],
       "certainty": "proposal"
@@ -1586,8 +1588,10 @@
       "id": "fw-iii4-560-01-n06",
       "lemma": "Spotlight",
       "kind": "culture",
-      "text": "舞台聚光灯指令，照亮舞台布景并引导读者审视家庭各成员在暗夜里的微观举止。",
+      "text": "聚光扫到墙布，光线又溢到斜台与升降平台。Gordon 将它与上一段带出房间的灯相连，舞台光与手中灯可叠看。",
       "source_ids": [
+        "gordon-iii4-555-opening",
+        "theatrecrafts-lighting-spill-560",
         "joyce-fp"
       ],
       "certainty": "proposal"
@@ -1624,6 +1628,262 @@
         "gordon-iii4-555-opening",
         "theatrecrafts-stage-management-559",
         "dick-american-hoyle-huff-560",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-560-01-n10",
+      "lemma": "Circus. Corridor.",
+      "kind": "structure",
+      "text": "两短句独段。Circus 带环形场地，Gordon 从上一段带走的灯猜一团圆光过廊。译「环场。跑廊。」保场名、形状及入廊动作。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-560-01-n11",
+      "lemma": "Wall flats: sink and fly.",
+      "kind": "culture",
+      "text": "flat 是平面景片。sink 下落，fly 上吊。对象是墙片，不是全屋同时升降。词义见舞台词汇，实演机关未定。",
+      "source_ids": [
+        "theatrecrafts-scenic-glossary-559",
+        "theatrecrafts-stage-management-559",
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-560-01-n12",
+      "lemma": "Spill playing rake and bridges.",
+      "kind": "culture",
+      "text": "spill 为越过预定照明区的光，rake 是舞台斜面。旧剧场资料可见 bridges 作升降平台；是否特指哪种机关仍悬。译不按水涌和河桥理解。",
+      "source_ids": [
+        "theatrecrafts-lighting-spill-560",
+        "theatrecrafts-scenic-glossary-559",
+        "theatrecrafts-drury-lane-bridges-560",
+        "gordon-iii4-555-opening"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-560-01-n13",
+      "lemma": "Room to sink: stairs to sink behind room.",
+      "kind": "syntax",
+      "text": "先室内景沉，再定楼梯在房后沉隐。sink 重复，末项也可能旁响屋内水槽；译保退景次序，不随意加慢速。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-560-01-n14",
+      "lemma": "Two pieces. Haying after queue. Replay.",
+      "kind": "wordplay",
+      "text": "pieces 可读两出戏或两枚棋子。queue 近舞台 cue，Haying 带呼声也可听割草，JJDA 2010 栏作 Kaying、qeue，Gordon 由此旁听 king／queen。译循底本，重演保戏和棋重来。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-560-01-n15",
+      "lemma": "The old humburgh looks a thing incomplete so. It is so. On its dead.",
+      "kind": "allusion",
+      "text": "humburgh 兼嗡声、堡镇，Mink 另试读 Bad Homburg 或 Hamburg。Gordon 对读《尤利西斯》布卢姆想起肉罐头广告，家缺罐头便不齐整，广告紧贴讣告。这里城、屋与床上死相叠现，地点未定。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "sandulescu-mink-560",
+        "ulysses-1922-plumtree-560",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-560-01-n16",
+      "lemma": "pawn up a fine head of porter",
+      "kind": "wordplay",
+      "text": "pawn 留典当义，也接棋兵。十九世纪酿酒文献可核 porter 的泡沫层叫 head；Gordon 又读即将出场的波特一家之首。译「典出一头好波特沫」。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "accum-porter-head-560",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-560-01-n17",
+      "lemma": "In the quicktime. The castle arkwright put in a chequered staircase certainly.",
+      "kind": "allusion",
+      "text": "quicktime 作快步拍，紧接 dead 又显活声。arkwright 可合造方舟者和工匠名，Gordon 转述 Glasheen 的阿克莱特联想，馆藏可核工程师姓名。原文只见带棋格的楼梯。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "smg-arkwright-560",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-560-01-n18",
+      "lemma": "only one square step, to be steady, yet notwithstumbling",
+      "kind": "wordplay",
+      "text": "square 同指方台阶与棋格，steady 接站稳。notwithstumbling 搅合 notwithstanding 与 stumble。译「可也绊也不绊」，不把磕绊一笔抹去。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-560-01-n19",
+      "lemma": "stalemating backgammoner supstairs by skips and trestles tiltop double corner",
+      "kind": "wordplay",
+      "text": "stalemate 是国际象棋语，backgammoner 明带双陆戏。double corner 又有旧跳棋规则明载，旧书只证词义。supstairs 带往上，跳与支架再通楼梯。译维持混局。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "dick-hoyle-double-corner-560",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-560-01-n20",
+      "lemma": "Whist while and game.",
+      "kind": "sound",
+      "text": "whist 既是肃静呼声，又为牌戏名。while 可听消闲。game 近报局终的短令，旧注家也读作报胜，正文未指哪方赢。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-560-01-n21",
+      "lemma": "What scenic artist! It is ideal residence for realtar.",
+      "kind": "wordplay",
+      "text": "理想居所像卖屋广告，realtar 又可拆 real tar「真水手」，也像 realtor，称呼把海上人和地产口吻接在一起。译保水手，添卖屋语气。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-560-01-n22",
+      "lemma": "By hims ingang tilt tinkt a tunning bell",
+      "kind": "sound",
+      "text": "ingang 近入口，tilt 与 tinkt 带倾斜和敲响，tunning 又近调音。可读门铃或店铃；后句三番 shop 回扣敲响。译保叮声，不添敲铃者。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "sandulescu-german-560",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-560-01-n23",
+      "lemma": "that Limen Mr, that Boggey Godde, be airwaked. Lingling, lingling.",
+      "kind": "allusion",
+      "text": "Limen 取门槛义，Boggey 兼泥沼与鬼怪；Gordon 联系苏黎世节庆的 Böögg 与钟声，节庆资料可核两者并见。airwaked 又带 Earwicker 近音，只取风唤醒，铃声四拍保留。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "zurich-sechselaeuten-560",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-560-01-n24",
+      "lemma": "Be their maggies in all. Chump, do your ephort.",
+      "kind": "wordplay",
+      "text": "maggies 可闻名字，也近 magasin 店铺。Mink 另索引 Magazine Fort。2010 栏作 magics。ephort 近 effort，译先取用力呼喝。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "sandulescu-mink-560",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-560-01-n25",
+      "lemma": "Shop! Please shop! Shop ado please! O ado please shop!",
+      "kind": "sound",
+      "text": "shop 四次，please 三次，ado 两次，反复重排。中文留四次开店呼号，英语又近 stop 与后半段问句节拍。JJDA 2010 有删简。",
+      "source_ids": [
+        "jjda-iii4-555-compare",
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-560-01-n26",
+      "lemma": "How hominous his house, haunt it? Yesses indead it be!",
+      "kind": "wordplay",
+      "text": "hominous 合像家与不祥，haunt it 也近口头问尾。indead 同放 indeed 与 dead。中文保问答，家常语过渡到闹鬼、埋人。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-560-01-n27",
+      "lemma": "Nogen, of imperial measure, is begraved beneadher.",
+      "kind": "wordplay",
+      "text": "Nogen 邻下一句 naggins，又像人名。imperial measure 把英制量液挪到墓中人，begraved 同埋与墓。Mink 由 beneadher 听 Binn Éadair 即霍斯。译保「底下」及「埃达尔」两层，不加石阶。",
+      "source_ids": [
+        "sandulescu-german-560",
+        "sandulescu-mink-560",
+        "logainm-howth-535",
+        "jjda-iii4-555-compare"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-560-01-n28",
+      "lemma": "Here are his naggins poured, his alladim lamps.",
+      "kind": "wordplay",
+      "text": "爱尔兰词典可核 naigín 对 noggin。小量酒及量器与上句 Nogen 相牵。alladim 同听阿拉丁与 all dim，译「阿拉昏灯」。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "odonaill-naigin-560",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-560-01-n29",
+      "lemma": "Around the bloombiered, booty with the bedst.",
+      "kind": "wordplay",
+      "text": "bloombiered 叠花开、殡架和 Bier 酒声，亦可听布卢姆。bedst 同听床与 best，booty 留战利品。中文仍用无谓语清单，未指定战利品横卧。",
+      "source_ids": [
+        "sandulescu-german-560",
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-560-01-n30",
+      "lemma": "For them whom he have fordone make we newly thankful!",
+      "kind": "syntax",
+      "text": "he 是旧事施动者，we 才是感恩的说话人。fordone 兼既往、毁掉或送终，Gordon 以死者与旧事并读。中文留下祝祷式倒装。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "sandulescu-german-560",
         "joyce-fp"
       ],
       "certainty": "proposal"
