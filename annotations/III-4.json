@@ -3299,8 +3299,10 @@
       "id": "fw-iii4-564-01-n03",
       "lemma": "Tollacre",
       "kind": "wordplay",
-      "text": "地租耕地（toll-acre）与丧钟鸣响（death toll），指代公园周围划分的采邑田亩与墓地归宿。",
+      "text": "Tollacre 两声，紧接两轮、三轮、独轮。Gordon 听车铃，toll 与 acre 另留钟费、田亩。正文「叮当田」保两拍，不给词坐实为实地或墓地。",
       "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
         "joyce-fp"
       ],
       "certainty": "proposal"
@@ -3309,28 +3311,33 @@
       "id": "fw-iii4-564-01-n04",
       "lemma": "lawncastrum",
       "kind": "wordplay",
-      "text": "待核联想：草坪（lawn）与罗马军营城堡（castrum）复合，借指都柏林凤凰公园总督府邸与军营堡垒。本轮仅核见证本文字，外部史实、词源及确切所指尚未核证。",
+      "text": "lawn、Lancaster、castrum 同响。草坪与兰开斯特、军营三声可并读，前文才有王驾与场上游戏。正文留草兰开营，未指证凤凰公园中某座建筑。",
       "source_ids": [
+        "jjda-iii4-555-compare",
         "joyce-fp"
       ],
-      "certainty": "uncertain"
+      "certainty": "proposal"
     },
     {
       "id": "fw-iii4-564-01-n05",
       "lemma": "guelflinks",
       "kind": "wordplay",
-      "text": "待核联想：归尔甫派系（Guelph/Guelf，指英王汉诺威王室）与高尔夫球场链环（golf links）之双关，指代保皇派社交圈。本轮仅核见证本文字，外部史实、词源及确切所指尚未核证。",
+      "text": "guelflinks 合 Guelf（归尔甫）与 golf links（高尔夫场），前词 ghimbelling 可联 Ghibelline，又带 gambolling。两派史名并举，并非此处专指汉诺威王室。译让舞步和两派随球场同响。",
       "source_ids": [
+        "britannica-guelf-ghibelline-567",
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
         "joyce-fp"
       ],
-      "certainty": "uncertain"
+      "certainty": "proposal"
     },
     {
       "id": "fw-iii4-564-01-n06",
       "lemma": "Sibernian",
       "kind": "wordplay",
-      "text": "爱尔兰（Hibernian）与冰雪西伯利亚（Siberian）复合，描摹爱尔兰寒冬凄冽严寒的气候景致。",
+      "text": "Sibernian 叠 Siberian 与 Hibernian，Polo north 亦牵马球和北极。两层地名和运动音一起保留，不据双关推断场景天气。",
       "source_ids": [
+        "jjda-iii4-555-compare",
         "joyce-fp"
       ],
       "certainty": "proposal"
@@ -4855,6 +4862,191 @@
         "christiani-scandinavian-567",
         "gordon-iii4-555-opening",
         "sandulescu-linearized-567",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n131",
+      "lemma": "He shall come, sidesmen accostant, by aryan jubilarian",
+      "kind": "wordplay",
+      "text": "左右有趋近的人，也像堂区执事。Gordon 听 jubilarian 为纪念庆典人，并将 aryan 旁听 Erin；译保埃林声庆典人，不实指种族。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n132",
+      "lemma": "brigadier-general Nolan or and buccaneeradmiral Browne",
+      "kind": "wordplay",
+      "text": "or 与 and 连在同一连接处，译保或兼。Browne 和生于爱尔兰的阿根廷海军将领 William Brown 同名近形，有传记可核这一人选；无据落实 Nolan 或把海盗说成布朗史实。",
+      "source_ids": [
+        "dib-william-brown-567",
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n133",
+      "lemma": "with—who can doubt it?—his golden beagles and his white elkox terriers",
+      "kind": "wordplay",
+      "text": "括语在狗群出现前反问。golden 修饰比格犬，未成纯金。elkox 与 elk、ox 邻形，terriers 指梗犬，不自动定为牛头梗。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n134",
+      "lemma": "for a hunting on our littlego illcome faxes.",
+      "kind": "sound",
+      "text": "for a hunting 像起猎歌。faxes 近 foxes，Little Go 可听英国学校考试俗称；illcome 兼不受欢迎与不来运。译保考试歪声和狐名。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n135",
+      "lemma": "In blue and buff of Beaufort the hunt shall make.",
+      "kind": "culture",
+      "text": "博福特猎队资料证会员蓝袍配淡黄边，猎师和赶犬人另着绿色。此处只写蓝、淡黄，2010 栏另加 their bay，译从归档残句。",
+      "source_ids": [
+        "beaufort-livery-567",
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n136",
+      "lemma": "It is poblesse noblige.",
+      "kind": "wordplay",
+      "text": "noblesse oblige 句乱位，poblesse 可近 people 与 populace。译「民贵自有贵责」，把身份责任兼放到众人。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n137",
+      "lemma": "Ommes will grin through collars when each riders other's ass.",
+      "kind": "wordplay",
+      "text": "Ommes 近 omnes（众人），collars 可是衣领或套环，riders 亦近 rides，ass 两层是驴与屁股。Gordon 引村会换骑驴与套环龇牙比试，正文保游戏与粗声。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n138",
+      "lemma": "Me Eccls! What cats' killings overall!",
+      "kind": "sound",
+      "text": "Eccls 拟作惊喊，亦牵埃克尔斯街。Christiani 对出丹麦语 kattekillinger overalt（到处小猫），Gordon 并听好奇害死猫。译留猫崽和杀响重复。",
+      "source_ids": [
+        "christiani-scandinavian-567",
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n139",
+      "lemma": "What popping out of guillotened widows! Quick time! Beware of waiting!",
+      "kind": "wordplay",
+      "text": "widows 与 windows 只差一音，guillotened 既指断头，也可指落扇窗。Gordon 旁联《项狄传》窗框桥段。孀妇跳出后接两声操练节拍。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n140",
+      "lemma": "Squintina plies favours on us from her rushfrail",
+      "kind": "wordplay",
+      "text": "拟名带 squint。favours 既好处亦装饰小赠物，rushfrail 可读灯芯草篮；ply 让动作重复。历史人物比附留在释读，不给斜眼拟名确指。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n141",
+      "lemma": "Zosimus, the crowder, in his surcoat, sues us with souftwister.",
+      "kind": "allusion",
+      "text": "有传记可核都柏林街头念唱者迈克尔·莫兰别名 Zozimus。文本作 Zosimus；crowder 可指拉弦者，也牵招聚人，软旋风还有西南风近声。译不据外部生平替他定乐器。",
+      "source_ids": [
+        "dib-zozimus-567",
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n142",
+      "lemma": "Apart we! Here are gantlets. I believe, by Plentifolks Mixymost!",
+      "kind": "allusion",
+      "text": "先喊让道再指手甲。Plentifolks Mixymost 扭出 Pontifex Maximus 音，换成大众混聚。Gordon 对看《都柏林人》〈恩典〉说信的场面，原作 Credo 与 I believe 相接。",
+      "source_ids": [
+        "gutenberg-dubliners-grace-567",
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n143",
+      "lemma": "Yet if I durst to express the hope how I might be able to be present.",
+      "kind": "syntax",
+      "text": "if 领出迟疑，未有匹配主句。译用条件式语气及短停顿，保「或能在场」而不预告亲临。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n144",
+      "lemma": "All these peeplers entrammed and detrained on bikeygels and troykakyls and those puny farting little solitires!",
+      "kind": "wordplay",
+      "text": "电车、上下车和羁绊组声，接二轮、三轮、独轮。Christiani 还听单车姑娘及俄式三驾车 troika。solitires 把孤单和轮胎并进，farting 的放屁声照留。",
+      "source_ids": [
+        "christiani-scandinavian-567",
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n145",
+      "lemma": "Plein Pelouta will behowl ne yerking at lawncastrum ne ghimbelling on guelflinks.",
+      "kind": "wordplay",
+      "text": "Plein 近 plain／plein，Pelouta 可听 pelote 球戏，behowl 牵放行与嚎，后两次 ne 保否定及场地并列。ghimbelling 既群跳又有吉伯林党声，和另一派相对。逐行本证 567.36 句末，下一页另起。",
+      "source_ids": [
+        "britannica-guelf-ghibelline-567",
+        "gordon-iii4-555-opening",
+        "sandulescu-linearized-567",
+        "jjda-iii4-555-compare",
         "joyce-fp"
       ],
       "certainty": "proposal"
