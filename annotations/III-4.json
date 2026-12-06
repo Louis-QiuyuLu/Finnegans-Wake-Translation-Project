@@ -10020,6 +10020,241 @@
         "joyce-fp"
       ],
       "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii4-581-01-n79",
+      "lemma": "her duffed coverpoint of a wickedy batter",
+      "kind": "wordplay",
+      "text": "cover point 是偏外侧守位，并在 point 与 cover 之间。Gordon 又听 doffed coverlet，垫被掀开。wickedy 叠 wicked 与 wicket 声，译让守位与盖被重叠。",
+      "source_ids": [
+        "osterberg-fielding-584",
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-581-01-n80",
+      "lemma": "druv behind her stumps for a tyddlesly wink through his tunnilclefft bagslops after the rising bounder's yorkers",
+      "kind": "wordplay",
+      "text": "stumps 是门柱，yorker 是瞄脚尖或柱脚的投球，rising bounder 同时令人想到向上弹起的短球和无礼人。原文并接两种球势，裤缝和一瞥留居室层。",
+      "source_ids": [
+        "cricket-glossary-584",
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-581-01-n81",
+      "lemma": "as he studd and stoddard and trutted and trumpered",
+      "kind": "sound",
+      "text": "四动词接续。stoddard、trumpered 可听 Stoddart、Trumper，《威斯登》名录核两人；studd、trutted 仍可作站立、昂首错声。译不把他拆成数位球员。",
+      "source_ids": [
+        "wisden-cricketers-584",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii4-581-01-n82",
+      "lemma": "to see had lordherry's blackham's red bobby abbels",
+      "kind": "wordplay",
+      "text": "Gordon 从 lordherry 听咒语 By the Lord Harry；《威斯登》可核守门员 Blackham、击球手 R. Abel（Bobby Abel）。red、abbels 又像红苹果，正文保名及物，未指定球赛。",
+      "source_ids": [
+        "wisden-cricketers-584",
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii4-581-01-n83",
+      "lemma": "it tickled her innings to consort pitch at kicksolock in the morm.",
+      "kind": "wordplay",
+      "text": "innings 是击球局，pitch 是球道，也能指配合时的调子。clock 混进 kick，morm 仍近晨早。译保搭档和「晨踢钟」。",
+      "source_ids": [
+        "cricket-glossary-584",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-581-01-n84",
+      "lemma": "Tipatonguing him on in her pigeony linguish, with a flick at the bails for lubrication, to scorch her faster, faster.",
+      "kind": "wordplay",
+      "text": "pigeony linguish 叠鸽语与 pidgin English。bails 是搭在门柱上的两根横木，译在鸽话里听催快。末尾两次 faster 不并写。",
+      "source_ids": [
+        "cricket-glossary-584",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-581-01-n85",
+      "lemma": "Ye hek, ye hok, ye hucky hiremonger! Magrath he's my pegger, he is, for bricking up all my old kent road.",
+      "kind": "sound",
+      "text": "三次呼声由 hek、hok 到 hucky。pegger 可钉桩又能作称号，bricking up 让封道像砌墙。Gordon 转述笔记连到同姓作家，未据此为角色定人。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-581-01-n86",
+      "lemma": "He'll win your toss, flog your old tom's bowling and I darr ye, barrackybuller, to break his duck!",
+      "kind": "culture",
+      "text": "toss 是开局掷币，flog 是猛打投球。duck 指零分出局；break 又可含破零，与对手叫阵错叠。Gordon 指 barrack 含向场上喊倒彩，正文用「看台吼牛」。",
+      "source_ids": [
+        "cricket-glossary-584",
+        "gordon-iii4-555-opening",
+        "mcc-law-15-584",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-581-01-n87",
+      "lemma": "He's posh. I lob him. We're parring all Oogster till the empsyseas run googlie.",
+      "kind": "wordplay",
+      "text": "lob 取吊球。Gordon 以长寿人 Old Parr 连 parring、oldster，又听幼鲑 parr 回海。googly 是反向旋转球，海声和球路合流。",
+      "source_ids": [
+        "cricket-glossary-584",
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-581-01-n88",
+      "lemma": "Declare to ashes and teste his metch!",
+      "kind": "allusion",
+      "text": "declare 在板球可宣布本方提前收局。ashes 连英澳灰烬赛，teste his metch 错声为 Test match。译保灰烬、宣局及试场三响。",
+      "source_ids": [
+        "mcc-law-15-584",
+        "wisden-spofforth-583",
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-581-01-n89",
+      "lemma": "Three for two will do for me and he for thee and she for you.",
+      "kind": "sound",
+      "text": "三、二先打数拍，接 me、thee 的押尾与 he、she 的交换。Gordon 另读《Tea for Two》的语气，此处无须给数目指定队形。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-581-01-n90",
+      "lemma": "Goeasyosey, for the grace of the fields, or hooley pooley, cuppy, we'll both be bye and by caught in the slips",
+      "kind": "wordplay",
+      "text": "Gordon 对 hooley pooley 听 By the holy Paul。slips 名为贴近击球手的接球区，可接擦棒球；还叠失手与滑步。中文保滑接手，勿当外野跑动。",
+      "source_ids": [
+        "osterberg-fielding-584",
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-581-01-n91",
+      "lemma": "for fear he'd tyre and burst his dunlops and waken her bornybarnies making his boobybabies.",
+      "kind": "wordplay",
+      "text": "tyre 兼 tire（累）和轮胎，Dunlop 把疲惫声滚成爆胎。生儿词组反复 b 音，现有娃与紧随而来又一个娃分说。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-581-01-n92",
+      "lemma": "The game old merrimynn, square to leg, with his lolleywide towelhat and his hobbsy socks and his wisden's bosse and his norsery pinafore",
+      "kind": "culture",
+      "text": "square leg 是击球手腿侧横向守位；此句亦可取站姿。Hobbs 姓贴在袜上，Wisden 名贴在鼓出的一块上，年鉴与穿着同入清单。译无「怀揣书册」补笔。",
+      "source_ids": [
+        "osterberg-fielding-584",
+        "wisden-cricketers-584",
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-581-01-n93",
+      "lemma": "his gentleman's grip and his playaboy's plunge and his flannelly feelyfooling",
+      "kind": "sound",
+      "text": "动作由握到扑及法兰绒贴触。Gordon 从 playaboy 连 Synge 的 Playboy，语气同时逗弄球手与浪荡人。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-581-01-n94",
+      "lemma": "treading her hump and hambledown like a maiden wellheld, ovalled over, with her crease where the pads of her punishments ought to be by womanish rights",
+      "kind": "wordplay",
+      "text": "Mink 对出 Hambledon 和 The Oval。maiden 兼少女与投球手未失分的一轮，over、crease、pads 又各可作球轮、击球线与护垫。译让球场线与皱褶、护裆语域并行。",
+      "source_ids": [
+        "mink-hambledon-oval-584",
+        "cricket-glossary-584",
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-581-01-n95",
+      "lemma": "when, keek, the hen in the doran's shantyqueer began in a kikkery key to laugh it off, yeigh, yeigh, neigh, neigh",
+      "kind": "sound",
+      "text": "keek 先叫人瞧。shantyqueer 兼怪棚和公鸡名 Chanticleer 近声；笑转鸡啼，再转马嘶，后四拍照两两重复。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-581-01-n96",
+      "lemma": "the way she was wuck to doodledoo by her gallows bird (how's that? Noball, he carries his bat!)",
+      "kind": "wordplay",
+      "text": "wuck 是醒声，gallows bird 涉绞架，也可作异鸟夸称。How’s that? 是场上申诉声，Noball 判犯规投球；carry the bat 指开局击球手坚持到队伍全出局仍未出局。原句故意塞在一口叫声里。",
+      "source_ids": [
+        "mcc-no-ball-584",
+        "wisden-carry-bat-584",
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-581-01-n97",
+      "lemma": "nine hundred and dirty too not out, at all times long past conquering cock of the morgans.",
+      "kind": "wordplay",
+      "text": "dirty too 擦着 thirty-two，又不肯只报数字。Gordon 保 932 未出局的戏拟高分。摩根家公鸡对上多兰家母鸡，morgans 又响 morning。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iii4-586-01": [
