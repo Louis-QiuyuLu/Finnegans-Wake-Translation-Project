@@ -5070,8 +5070,10 @@
       "id": "fw-iii4-568-01-n02",
       "lemma": "Provideforsacrifice",
       "kind": "allusion",
-      "text": "连写的Provide、for、sacrifice读作“预备献祭”，与前后祈使语相接。是否定指亚伯拉罕献以撒，尚无本轮外证。",
+      "text": "Provide、for、sacrifice 连成献祭号令。归档 HTML 在 Pro- 后断行，段原文合为 Provideforsacrifice。此处未点出祭物。",
       "source_ids": [
+        "sandulescu-lines-571-572",
+        "jjda-iii4-555-compare",
         "joyce-fp"
       ],
       "certainty": "proposal"
@@ -5080,8 +5082,12 @@
       "id": "fw-iii4-568-01-n03",
       "lemma": "Wakenupriseandprove",
       "kind": "syntax",
-      "text": "Wakenupriseandprove（醒来起立并求证）：复合祈使短语，融合 wake（守灵／醒来）、uprise（起身、复活）与 prove（检验、核实），模仿早课祷告及晨唤号令。",
+      "text": "wake 同牵醒来和守灵，uprise 与 prove 连成晨起、验证两拍。前句核为基布尔〈清晨〉起句的连写变体，后两口号保原作另立。",
       "source_ids": [
+        "keble-christian-year-571",
+        "sandulescu-lines-571-572",
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
         "joyce-fp"
       ],
       "certainty": "proposal"
@@ -5090,8 +5096,10 @@
       "id": "fw-iii4-568-01-n04",
       "lemma": "bosomfoes",
       "kind": "wordplay",
-      "text": "bosomfoes（贴心冤家／骨肉死敌）：反用成语 bosom friends（密友、知己），转指同床共枕的亲密对头或暗中潜伏的家庭敌意。",
+      "text": "bosomfriends 式亲密声倒成 foes；外层是怀中冤家，内层又在地下动工。保牙齿、爪甲和加时声，其身份留空。",
       "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
         "joyce-fp"
       ],
       "certainty": "proposal"
@@ -5100,8 +5108,10 @@
       "id": "fw-iii4-568-01-n05",
       "lemma": "chessganglions",
       "kind": "wordplay",
-      "text": "chessganglions（棋局神经节／下层根节）：融合 chess（国际象棋）与 ganglion（神经节、淋巴结、地下组织结节）。暗喻下界组织网络如同神经脉络交错密布。",
+      "text": "归档棋字 chess 与神经结 ganglion 叠响。JJDA 2010 对照列 cheeseganglions，奶酪鼓包的解法可参照，正文仍取归档。未据词形擅加地下组织。",
       "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
         "joyce-fp"
       ],
       "certainty": "proposal"
@@ -5110,11 +5120,14 @@
       "id": "fw-iii4-568-01-n06",
       "lemma": "saltklesters",
       "kind": "wordplay",
-      "text": "待核联想：saltklesters（盐簇／晶结体）：融合 salt（盐分）、cluster（簇丛）与 kleister（德语浆糊、黏结物），指地下盐矿结晶与地质凝块。本轮仅核见证本文字，外部史实、词源及确切所指尚未核证。",
+      "text": "Christiani 对丹麦语 saltklyster（盐液灌洗），Gordon 在此提出身体冲洗声。归档 saltklesters 仍可见簇状拼形，2010 栏列 saltklosters。译取「盐洗剂」，未替原句定冲洗部位或称出自地下盐矿。",
       "source_ids": [
+        "scand-571-572",
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
         "joyce-fp"
       ],
-      "certainty": "uncertain"
+      "certainty": "proposal"
     },
     {
       "id": "fw-iii4-568-01-n07",
@@ -6270,6 +6283,211 @@
         "joyce-fp"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-568-01-n98",
+      "lemma": "O ma ma! Yes, sad one of Ziod? Sell me, my soul dear!",
+      "kind": "allusion",
+      "text": "ma 唤两拍，Ziod 同牵 Chapelizod 与 Zion。前段低价卖堂，紧接 Sell me；《以赛亚书》52.02–03 并提锡安之女及无价卖出，可对应结构。译用齐奥德叠声，不落实单一地点或人物。",
+      "source_ids": [
+        "usccb-isaiah-zion-571",
+        "niah-chapelizod-st-laurence-571",
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-568-01-n99",
+      "lemma": "Ah, my sorrowful, his cloister dreeping of his monkshood, how it is triste to death, all his dark ivytod!",
+      "kind": "wordplay",
+      "text": "his 插进呼语，人物指向摇移。monkshood 可指僧帽，也指乌头；triste 保哀声，旁牵 Tristan。ivytod 为一团常春藤，并含 tod（死）的候选，译保暗团。",
+      "source_ids": [
+        "simrock-tantris-571",
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-568-01-n100",
+      "lemma": "Where cold in dearth. Yet see, my blanching kissabelle, in the under close she is allso gay",
+      "kind": "wordplay",
+      "text": "dearth 挤合 earth、death 与匮乏，故「荒缺」留冷空。kissabelle 拼吻与拟名，under close 可读近身围合或 underclothes，译保两层。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-568-01-n101",
+      "lemma": "her kirtles green, her curtsies white, her peony pears, her nistlingsloes!",
+      "kind": "sound",
+      "text": "四短项轮换，裙绿与礼白并列，果花和巢李也逐项露面。未添在怀里或衣裳材质。JJDA 2010 栏将末项写作单形 nistlingsloe。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-568-01-n102",
+      "lemma": "I, pipette, I must also quicklingly to tryst myself softly into this littleeasechapel.",
+      "kind": "wordplay",
+      "text": "第一人称重复，pipette 兼滴管和小管；quicklingly 轻快错响，tryst 可是赴约，又近 twist。小堂连写另易听 little ease 的窄室与如厕层，前文 571.11 的便安小堂随声回来。",
+      "source_ids": [
+        "niah-chapelizod-st-laurence-571",
+        "ulysses-panther-565",
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-568-01-n103",
+      "lemma": "I would rather than Ireland! But I pray, make! Do your easiness!",
+      "kind": "syntax",
+      "text": "rather than Ireland 截去比较的明说项。make 没宾语，easiness 同映方便、放松及解除便急。保请求急停，未擅指定受词。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-568-01-n104",
+      "lemma": "peace, this is heaven! O, Mr Prince of Pouringtoher, whatever shall I pppease to do?",
+      "kind": "sound",
+      "text": "peace 和 pppease 可同时听安宁、取悦与排泄，2010 栏另写 ppeace。Pouringtoher 将倾倒连入波特家声。Gordon 对《尤利西斯》〈佩涅洛佩〉摩莉便器边的海涌独语，译让嘘声与三折同出。",
+      "source_ids": [
+        "ulysses-panther-565",
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-568-01-n105",
+      "lemma": "Why do you so lifesighs, my precious, as I hear from you, with limmenings lemantitions, after that swollen one?",
+      "kind": "wordplay",
+      "text": "lifesighs 拼生命与叹息，也有相似音。limmenings 旁联 limen（门槛），lemantitions 合情人 leman 和哀诉；swollen one 不另定为恋人或器官。译保听者发问。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-568-01-n106",
+      "lemma": "I am not sighing, I assure, but only I am soso sorry about all in my saarasplace.",
+      "kind": "sound",
+      "text": "先否认叹息，答者即以 soso 双响自诉。saarasplace 连回 570.29 的赛莉处，带 Sarah 等音，译作萨拉处，未赋予领地身份。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-568-01-n107",
+      "lemma": "Listen, listen! I am doing it. Hear more to those voices! Always I am hearing them.",
+      "kind": "structure",
+      "text": "听声从劝到答，再劝再答，短句相撞。Gordon 联 I.1 捣蛋皇后桥段的答句，楼上楼下关系留作解释。译把 doing 指回听，同时保进行感。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-568-01-n108",
+      "lemma": "Horsehem coughs enough. Annshee lispes privily.",
+      "kind": "sound",
+      "text": "Horsehem 将马、嘶哑及清嗓拧成拟名；Annshee 带 Ann、精灵与齿音。两声一重一轻；2010 栏以 Hoarsehem 代归档 Horsehem。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-568-01-n109",
+      "lemma": "Legalentitled. Accesstopartnuzz. Notwildebeestsch. Byrightofoaptz.",
+      "kind": "wordplay",
+      "text": "四个连写短句把法权、伴侣与兽声并置。wilde 也可影射 Wilde，新语未必只说兽行。Byrightofoaptz 的尾音证据不足，按归档留奥普茨，不坐实为宣誓。",
+      "source_ids": [
+        "sandulescu-lines-571-572",
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-568-01-n110",
+      "lemma": "Twainbeonerflsh. Haveandholdpp.",
+      "kind": "allusion",
+      "text": "合一肉身可对《马尔谷福音》10.08；《公祷书》婚礼形式有得之持之套语。归档末 pp 仍喷响，译以「噗噗」留尾，不替承诺增加断语。",
+      "source_ids": [
+        "usccb-mark-one-flesh-571",
+        "coe-bcp-matrimony-571",
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-568-01-n111",
+      "lemma": "—S! Let us go. Make a noise. Slee . . . —Qui . . . The gir . . .",
+      "kind": "sound",
+      "text": "四处截响依原次序，Slee、Qui、gir 只取截头。归档正写 Make a noise，Gordon 提及可能漏听否定，译保表面祈使。JJDA 2010 栏在两句间另有一段，归档无，未插。",
+      "source_ids": [
+        "sandulescu-lines-571-572",
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-568-01-n112",
+      "lemma": "Huesofrichunfoldingmorn.",
+      "kind": "allusion",
+      "text": "约翰·基布尔《基督徒之年》〈清晨〉开句可对 rich unfolding morn。原诗有定冠词，小说省去并连写。译借晨色而不把整首诗牵作本段共同说话人。",
+      "source_ids": [
+        "keble-christian-year-571",
+        "sandulescu-lines-571-572",
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-568-01-n113",
+      "lemma": "—Wait! Hist! Let us list!",
+      "kind": "sound",
+      "text": "三道短呼依次截步、禁声、开耳。list 为听候，Hist 与前头 S 短响对照，不能同清单混读。",
+      "source_ids": [
+        "sandulescu-lines-571-572",
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iii4-572-01": [
@@ -6332,6 +6550,121 @@
         "joyce-fp"
       ],
       "certainty": "uncertain"
+    },
+    {
+      "id": "fw-iii4-572-01-n07",
+      "lemma": "underfed: nagging firenibblers knockling aterman up out of his hinterclutch.",
+      "kind": "wordplay",
+      "text": "underfed 隔页回粘下界诸人，firenibblers 把吞火缩为啃火，knockling 兼指节和敲门。aterman 姓音不定，Gordon 兼听 alderman；hinterclutch 将后窝和抓紧同响。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-572-01-n08",
+      "lemma": "Tomb be their tools!",
+      "kind": "syntax",
+      "text": "be 读祈愿或诅咒，tools 与 tomb 硬声相扣。译保愿句，未添墓石变器件之事件。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-572-01-n09",
+      "lemma": "the youngdammers will be soon heartpocking on their betters' doornoggers",
+      "kind": "allusion",
+      "text": "叠年轻姑娘、咒骂与心跳扣门。易卜生《建筑大师》第一幕已有年轻一辈轰然敲门的警句，Gordon 指出互文；小说把敲门塞进心音。",
+      "source_ids": [
+        "ibsen-solness",
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-572-01-n10",
+      "lemma": "the youngfries will be backfrisking diamondcuts over their lyingin underlayers",
+      "kind": "wordplay",
+      "text": "youngfries 可听小辈、油煎与德语 Jungfer。Gordon 联〈死者〉所列菱骨牛排，故 diamondcuts 保菱形与切块，不只翻斗。lyingin 可指产褥，也可指埋在下层。",
+      "source_ids": [
+        "uva-dubliners-dead-572",
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-572-01-n11",
+      "lemma": "spick and spat trowelling a gravetrench for their fourinhand forebears. Vote for your club!",
+      "kind": "sound",
+      "text": "spick and spat 有齐净声与噼啪声。trowelling 指拿铲，grave 与 trench 合墓沟。fourinhand 兼四马车和 foreign 邻响。发号投票不改为党政指令。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-572-01-n12",
+      "lemma": "—Wait! —What! —Her door! —Ope? —See! —What? —Careful. —Who?",
+      "kind": "sound",
+      "text": "八个各自成段的短句。第二声问词带叹号，第六声带问号；保 572.13 的句点与末问。Ope 留开门动作悬着。",
+      "source_ids": [
+        "sandulescu-lines-571-572",
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-572-01-n13",
+      "lemma": "Live well! Iniivdluaritzas! Tone!",
+      "kind": "allusion",
+      "text": "Christiani 比丹麦语 Lev vel。Kjer、Rasmussen 的 1893 年《丹麦语–格陵兰语词典》在 far vel 条列 inuvdluaritse，支持告别声。归档重 i 及末尾变化照留拟音，Tone 另算一拍。",
+      "source_ids": [
+        "kjer-rasmussen-greenlandic-572",
+        "scand-571-572",
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-572-01-n14",
+      "lemma": "Cant ear! Her dorters ofe? Whofe? Her eskmeno daughters hope? Whope?",
+      "kind": "sound",
+      "text": "Cant ear 同生斜耳倾听和听不到两解。dorters、ofe、hope 等让 door open、daughter、who 连响。eskmeno 邻接上一句格陵兰语告别，汉译保错称，不把几个问语全解作女儿的指望。",
+      "source_ids": [
+        "kjer-rasmussen-greenlandic-572",
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-572-01-n15",
+      "lemma": "Ellme, elmme, elskmestoon! Soon!",
+      "kind": "wordplay",
+      "text": "树名 elm 连呼，Christiani 对出丹麦语 elske（爱）及 love me soon，同时听见榆石并声。译带榆、石和爱，保最后快声再起。",
+      "source_ids": [
+        "scand-571-572",
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iii4-576-01": [
