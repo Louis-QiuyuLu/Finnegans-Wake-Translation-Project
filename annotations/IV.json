@@ -11576,9 +11576,12 @@
       "lemma": "Londub",
       "kind": "wordplay",
       "certainty": "proposal",
-      "text": "融伦敦（London）与都柏林（爱尔兰语 Dubhlinn 黑池），利菲河出海口面向爱尔兰海与对岸英伦。",
+      "text": "既可闻 London、Dublin，也可从 laud men 连听 lord mayor。Gordon 对读伦敦婚城，并提乔伊斯笔记与黑鸟曲，后二项未查原件。布法罗大学档案有 1931 年乔伊斯与诺拉赴伦敦登记处照片；小说仍保混名。",
       "source_ids": [
-        "joyce-fp"
+        "buffalo-joyce-nora-wedding-626",
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
       ]
     },
     {
@@ -12114,6 +12117,176 @@
       "lemma": "I'll begin again in a\njiffey. The nik of a nad. How glad you'll be I waked you! My!",
       "kind": "wordplay",
       "text": "jiffey 把 jiffy 和 Liffey 合音，The nik of a nad 折出及时一瞬、点头等声影。wake 兼叫醒与书名回声。译以「一利菲」和「眨点儿」接两拍。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-625-01-n49",
+      "lemma": "How well you'll feel! For ever after.",
+      "kind": "structure",
+      "text": "醒来会舒坦，再接童话结语式的长久。Gordon 以幸福从此展开之套语比读，译保断成两拍。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-625-01-n50",
+      "lemma": "First we turn by the vagurin\nhere and then it's gooder.",
+      "kind": "wordplay",
+      "text": "vagurin 可近 vagina，句法又像地物旁转弯，gooder 保非标准比较。译「阴湾径」收水道和身体的声影，不判定实处。",
+      "source_ids": [
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-625-01-n51",
+      "lemma": "So side by side, turn agate, weddingtown,\nlaud men of Londub!",
+      "kind": "wordplay",
+      "text": "agate 兼 a gate 和 again 声，2010 栏改 agaze，并调逗点、断句。归档有转身、并行、婚城和喝彩。laud men 近 lord mayor，另见 Londub 注。",
+      "source_ids": [
+        "buffalo-joyce-nora-wedding-626",
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-625-01-n52",
+      "lemma": "I only hope whole the heavens sees\nus.",
+      "kind": "syntax",
+      "text": "whole the heavens 原是天穹作主，us 在次页才落下。归档页签断开排版，语法接续；译保「整个」与两人。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-625-01-n53",
+      "lemma": "For I feel I could near to faint away. Into the deeps.",
+      "kind": "structure",
+      "text": "feel、could、near 层叠，晕是将然。Into the deeps 独句；谁落、是否落定均不另补。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-625-01-n54",
+      "lemma": "Annamores\nleep.",
+      "kind": "wordplay",
+      "text": "Anna、amore、leap 可同听，leep 又近 sleep。Gordon 读作情人跳崖常用名；译保安娜、情、跳，睡声由注备考。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-625-01-n55",
+      "lemma": "Let me lean, just a lea, if you le, bowldstrong bigtider.",
+      "kind": "sound",
+      "text": "三次 le 声逐次缩短，意思从倚靠缩到请准许。bowldstrong 有 bold、bow、strong，bigtider 又像大潮或大人物。译保复沓与潮头。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-625-01-n56",
+      "lemma": "Allgearls is wea. At times. So. While you're adamant evar.",
+      "kind": "wordplay",
+      "text": "gearls、wea 让 girls、weak 带失音。adamant 可指坚硬，又可拆听 Adam，evar 叠 ever 和 Eva。译留短拍与「亚当硬」。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-625-01-n57",
+      "lemma": "Wrhps, that wind as if out of norewere!",
+      "kind": "sound",
+      "text": "Wrhps 先吹一声。norewere 近 nowhere，也像 Norway。as if 保拟从何处来的不确定；译保无来处和挪威两个声音。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-625-01-n58",
+      "lemma": "As on the night of the\nApophanypes.",
+      "kind": "allusion",
+      "text": "词汇册同时比 Epiphany 与 Apocalypse；Gordon 又接《使徒行传》2.2 五旬节从天而来的风声。显现、末世与五旬节可叠听，仍各有时日。译「显启末夜」。",
+      "source_ids": [
+        "usccb-acts-2-550",
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-625-01-n59",
+      "lemma": "Jumpst shootst throbbst into me mouth like a\nbogue and arrohs!",
+      "kind": "sound",
+      "text": "三动词齐带 st 尾，冲入嘴。词汇册听 bogue 为弓或神，Gordon 指同形鱼名。与 arrows 连读，译「弓鱼和箭」留水口与箭声。JJDA 1939 栏句号，归档用叹号。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-625-01-n60",
+      "lemma": "Ludegude of the Lashlanns, how he whips\nme cheeks!",
+      "kind": "wordplay",
+      "text": "Gordon 以 lewd god、lash、Lochlann 对读，cheeks 可指脸颊或臀瓣。译用拟名和鞭地保风声，正文收两腮，其他身体义留注。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-625-01-n61",
+      "lemma": "Sea, sea! Here, weir, reach, island, bridge.",
+      "kind": "structure",
+      "text": "先双呼海，后点堰、河段、岛、桥。Mink 把尾二词连作利菲河岛桥，爱尔兰建筑名录核桥的位置。正文分列，保由水入桥的顿住。",
+      "source_ids": [
+        "niah-island-bridge-626",
+        "sandulescu-mink-618",
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-total-lexicon-608"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-625-01-n62",
+      "lemma": "Where you\nmeet I. The day. Remember! Why there that moment and us\ntwo only?",
+      "kind": "syntax",
+      "text": "宾位仍用 I，口气从地名转回当面呼唤。连续抛出那一天、提醒、只两人之问。两栏均保 Remember 惊叹；2010 栏删前一句 Here 后逗号。",
       "source_ids": [
         "gordon-iv-opening-593",
         "jjda-iv5-compare-619",
