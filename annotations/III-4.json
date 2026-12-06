@@ -10621,8 +10621,10 @@
       "id": "fw-iii4-586-01-n02",
       "lemma": "heptark",
       "kind": "allusion",
-      "text": "待核联想：heptark（七国君主／七国残主）：源自英国盎格鲁-撒克逊时期的“七国时代”（Heptarchy），指HCE作为分裂古国统治者的迟暮败落残骸。本轮仅核见证本文字，外部史实、词源及确切所指尚未核证。",
+      "text": "heptark 把 hepta（七）、arch（统治者）与 ark（方舟）压入一词，收上文倒数与破产。译用「七国舟王」留统治和舟声，未指定历史人物。",
       "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
         "joyce-fp"
       ],
       "certainty": "uncertain"
@@ -10631,8 +10633,11 @@
       "id": "fw-iii4-586-01-n03",
       "lemma": "reignbolt",
       "kind": "wordplay",
-      "text": "reignbolt（彩虹权栓／统治雷栓）：融合 rainbow（彩虹，象征神圣立约与和平）、reign（统治）与 bolt（门闩、雷击），宣告其权势与神圣彩虹的终结闭幕。",
+      "text": "reign、rainbow、bolt 在衰权、虹盟、放闩或射完一栓中并转。shot 换回「射尽」，与穷尽手段相叠。《创世记》9:11–17 云虹与不再降洪相约。",
       "source_ids": [
+        "usccb-rainbow-covenant-590",
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
         "joyce-fp"
       ],
       "certainty": "proposal"
@@ -10641,8 +10646,10 @@
       "id": "fw-iii4-586-01-n04",
       "lemma": "Tableau final",
       "kind": "structure",
-      "text": "Tableau final（终幕活人画／定格终局）：戏剧术语，指舞台全剧终了时所有角色定格静止构成的收尾全景画面。",
+      "text": "Tableau final 是舞台收束时的定格景。与下文两人揭面、铃声落幕联读，中文用「终幕定景」。",
       "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
         "joyce-fp"
       ],
       "certainty": "proposal"
@@ -10651,8 +10658,12 @@
       "id": "fw-iii4-586-01-n05",
       "lemma": "Nuah-Nuah",
       "kind": "allusion",
-      "text": "待核联想：Nuah-Nuah（诺亚-诺亚）：重叠指涉圣经创世记造方舟度洪水的诺亚（Noah），呼应古埃及原初水神努（Nu），在此加冕为巨人之王。本轮仅核见证本文字，外部史实、词源及确切所指尚未核证。",
+      "text": "Nuah-Nuah 近 Noah 与云声。Nebob 有 Nebo、nabob 两响；《创世记》6:4 记 Nephilim，未称挪阿为其王。译保巨人、阔佬与云聚。",
       "source_ids": [
+        "usccb-genesis-6-nephilim",
+        "usccb-rainbow-covenant-590",
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
         "joyce-fp"
       ],
       "certainty": "uncertain"
@@ -10661,8 +10672,10 @@
       "id": "fw-iii4-586-01-n06",
       "lemma": "staggerhorned",
       "kind": "wordplay",
-      "text": "词形可拆听为stag、horn与stagger；正文保留母蜂、角与摇晃联想。原文不证明雄蜂的生物学结局，本轮不采用交尾后虚脱的说明。",
+      "text": "stag、horn 与 stagger 重音碰撞，保蜂后、鹿角和摇晃；Gordon 联鹿角甲虫。动作不确定，不据此补生理后果。",
       "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
         "joyce-fp"
       ],
       "certainty": "proposal"
@@ -11792,6 +11805,492 @@
       "lemma": "his sons booing home from afar and his daughters bridling up at his side. Finner!",
       "kind": "sound",
       "text": "booing 是嘘声，也像牛叫。bridling 兼昂头、勒缰及不悦。Finner 一声独立，译保芬纳音，不指定受呼者。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-586-01-n100",
+      "lemma": "bank it up, swank it up, the whaler in the punt",
+      "kind": "sound",
+      "text": "攒入银行与摆阔押声。punt 是平底小艇，又有拿钱押注义；捕鲸人在小艇中显得不相称。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-586-01-n101",
+      "lemma": "a guinea by a groat, his index on the balance",
+      "kind": "wordplay",
+      "text": "groat 是四便士旧币，guinea 为基尼，相差悬殊。食指压称盘，连上 589.09 分量对举。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-586-01-n102",
+      "lemma": "the boguey which he snatched in the baggage coach ahead",
+      "kind": "allusion",
+      "text": "Johns Hopkins 谱藏核 Gussie L. Davis 1896 年同名歌。Gordon 读出歌中前车灵柩和盗尸，JJDA 2010 栏作 bogey；底本留错拼，译不指明是箱。",
+      "source_ids": [
+        "jhu-davis-baggage-589",
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-586-01-n103",
+      "lemma": "master jackill, under night and creeping back, dog to hide, over morning",
+      "kind": "allusion",
+      "text": "jackill 并豺与 Jekyll；hide 明写藏匿，又听 Hyde。史蒂文森原著两名可核。昼夜关系保书中出猎、爬回的各自方向。",
+      "source_ids": [
+        "gutenberg-stevenson-jekyll-589",
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-586-01-n104",
+      "lemma": "Humbly to fall and cheaply to rise, exposition of failures.",
+      "kind": "wordplay",
+      "text": "跌落、起来一组，贫贱语和失败品展陈同台。保两句短判，不补账簿或受害人。",
+      "source_ids": [
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-586-01-n105",
+      "lemma": "Duffy's blunders and MacKenna's insurance for upper ten and lower five the band played on.",
+      "kind": "wordplay",
+      "text": "保险保费承到 590 页。upper ten 与 lower five 贴出阶层和数字，旧释「十客五民」无据。乐队畅行，把破产故事唱过。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-586-01-n106",
+      "lemma": "Ofter the fall. First for a change of a seven days license",
+      "kind": "structure",
+      "text": "Ofter 像 after 和 oft，跌后又常跌。七日酒牌由 Gordon 连到 355.24–27；保从七起数及小句单立。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-586-01-n107",
+      "lemma": "out of his farmer's health and so lost his early parishlife.",
+      "kind": "wordplay",
+      "text": "farmer’s health 和父家 father’s house 绕音，parishlife 兼教区岁月与早年乐园。Gordon 连《尤利西斯》优迈俄斯章离家问答，译留老家、体健两项。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-586-01-n108",
+      "lemma": "six junelooking flamefaces straggled wild out of their turns through his parsonfired wicket",
+      "kind": "wordplay",
+      "text": "六张火脸各脱序。parsonfired 近 personified，却明写牧师和火；wicket 是小门，也能回响板球门柱。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-586-01-n109",
+      "lemma": "showing all shapes of striplings in sleepless tights.",
+      "kind": "sound",
+      "text": "tight 裤袜、sleep tight 熟睡与 sleepless night 互扭。条条少年身形借「紧裤不眠」留原矛盾。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-586-01-n110",
+      "lemma": "a dozen generations anterior to themselves, a main chanced to burst",
+      "kind": "structure",
+      "text": "十二代的起点仍是他们自己，故「在先」而非往后。main 是总管，chanced 又近 main chance（最要紧的机会），事业与水管同时崩。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-586-01-n111",
+      "lemma": "misflooded his fortunes, wrothing foulplay over his fives' court and his fine poultryyard",
+      "kind": "wordplay",
+      "text": "misfortune 和 flood 共写倒霉。fives 是徒手击球的墙场；foulplay 兼犯规与污水，怒涨跨球场进禽院。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-586-01-n112",
+      "lemma": "a just two of a feather in wading room only",
+      "kind": "wordplay",
+      "text": "羽同成对，正好只余二。wading room 像 waiting room，等候室变成蹚水地方，限量 only 仍留。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-586-01-n113",
+      "lemma": "due reflotation, up started four hurrigan gales to smithereen his plateglass housewalls",
+      "kind": "wordplay",
+      "text": "reflotation 同再浮、筹资恢复。hurrigan 叠风暴、人名错声，四阵碎墙。拟形 smithereen 保破成小片。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-586-01-n114",
+      "lemma": "the slate for accounts his keeper was cooking",
+      "kind": "culture",
+      "text": "酒馆可把欠账写上石板。cooking the accounts 带做假账语义，账本与玻璃同遭击碎。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-586-01-n115",
+      "lemma": "three boy buglehorners who counterbezzled and crossbugled",
+      "kind": "wordplay",
+      "text": "counterbezzled 叠 embezzle，crossbugled 明留交错吹号。Gordon 记另版 crossburgled，译据本版保号声，不把另版闯窃混入。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-586-01-n116",
+      "lemma": "two hussites absconded through a breach in his bylaws",
+      "kind": "wordplay",
+      "text": "hussites 是胡斯信徒，又像 hussies，与三小号手成三二配。breach 既是漏洞又是破口。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-586-01-n117",
+      "lemma": "to pay himself off in kind remembrances",
+      "kind": "wordplay",
+      "text": "in kind 兼以物抵偿及亲切，remembrances 含回忆又近偿还声。把旧事当还账筹码，承保险段。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-586-01-n118",
+      "lemma": "the crowning barleystraw, when an explosium of his distilleries",
+      "kind": "wordplay",
+      "text": "压顶一秆同最后一根稻草、压倒一击叠；大麦承蒸馏生意，厂名复数保留。Gordon 联都柏林威士忌大火，正文未坐实。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-586-01-n119",
+      "lemma": "deafadumped all his dry goods to his most favoured sinflute",
+      "kind": "wordplay",
+      "text": "deaf、dump、dumbfound 与爆音同响，dry goods 进洪水。sinflute 见 sin 与德语 Sintflut 洪水旧写近声，译用「罪洪」。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-586-01-n120",
+      "lemma": "weeping worrybound on his bankrump.",
+      "kind": "wordplay",
+      "text": "bankrupt 转 rump（臀）。worrybound 既被忧困住，也像难脱身；哭在破产之后。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-586-01-n121",
+      "lemma": "Pepep. Pay bearer, sure and sorry, at foot of ohoho honest policist.",
+      "kind": "sound",
+      "text": "票据的付持票人句混入短响和结巴。policist 既巡警，亦像 policy（保单、处世原则）；诚实背后接保险兑现。",
+      "source_ids": [
+        "lloyds-market-history-413",
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-586-01-n122",
+      "lemma": "On never again, by Phoenis, swore on him Lloyd's",
+      "kind": "allusion",
+      "text": "Lloyd’s 档案可核保险市况。Gordon 从 never again 听出诺亚之后不再降洪的盟誓，译保不再与凤凰，语义跟在劳合社弃保之后。",
+      "source_ids": [
+        "lloyds-market-history-413",
+        "usccb-rainbow-covenant-590",
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-586-01-n123",
+      "lemma": "not for beaten wheat, not after Sir Joe Meade's father, thanks!",
+      "kind": "wordplay",
+      "text": "保两叠 not、捣过的麦子、爵称、爹和末尾道谢。Gordon 考都柏林建筑家父子，爵号视书内口吻。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-586-01-n124",
+      "lemma": "the covenanter, by rote at least, for a chameleon at last",
+      "kind": "wordplay",
+      "text": "covenanter 可听与虹立约，by rote 让熟知变背诵。变色龙恰又变换盟誓颜色。",
+      "source_ids": [
+        "usccb-rainbow-covenant-590",
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-586-01-n125",
+      "lemma": "true falseheaven colours from ultraviolent to subred tissues.",
+      "kind": "wordplay",
+      "text": "真、假、天堂与七色在 falseheaven 里相压。ultraviolent 兼紫外与暴力；subred 指低于可见红侧。tissues 带皮肉色斑，保到皮里。",
+      "source_ids": [
+        "usccb-rainbow-covenant-590",
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-586-01-n126",
+      "lemma": "last tryon to march through the grand tryomphal arch",
+      "kind": "wordplay",
+      "text": "try-on 可试穿或诈骗；tryomphal 不只凯旋，Gordon 也听到 omphalos（脐）。正文用试旋拱门保近声。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-586-01-n127",
+      "lemma": "Mista Chimepiece? You got nice yum plemyums. Praypaid my promishles!",
+      "kind": "sound",
+      "text": "chime 与 timepiece 相叠，plemyums 走调自 premiums（保费）。Praypaid 在恳付与预付间，promishles 听承诺与票据；保口头讨债动词。",
+      "source_ids": [
+        "lloyds-market-history-413",
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-586-01-n128",
+      "lemma": "Agreed, Wu Welsher, he was chogfulled to beacsate on earn as in hiving",
+      "kind": "wordplay",
+      "text": "Wu 像卡住的呼声，Welsher 是不认赌账者，兼姓名称谓。Gordon 引爱尔兰语 beach（蜂），与赚、采蜜、归巢贯为一串。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-586-01-n129",
+      "lemma": "foxold conningnesses but who, hey honey, for all values of his latters, integer integerrimost",
+      "kind": "wordplay",
+      "text": "老狐狡计之后拐进代数。Gordon 转述 JJDA 以 Hall 与 Knight 的恒等定义对所有字母取值，latters 又像后辈，最整整数答非所问。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-586-01-n130",
+      "lemma": "the formast of the firm? At folkmood hailed, at part farwailed, accwmwladed concloud",
+      "kind": "wordplay",
+      "text": "formast 前桅兼首位；迎与送带欢呼和哭。Gordon 对威尔士语 cwmwl（云），accwmwladed 把积聚、载满与云缠在一串。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-586-01-n131",
+      "lemma": "After all what followed for apprentice sake? Since the now nighs nearing as the yetst hies hin.",
+      "kind": "sound",
+      "text": "apprentice 仍喊学徒。Gordon 在 yetst 听昨日与西，hin 带德语去那边。今近、昔走分两向。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-586-01-n132",
+      "lemma": "Jeebies, ugh, kek, ptah, that was an ill man! Jawboose, puddigood, this is for true a sweetish mand!",
+      "kind": "sound",
+      "text": "旧汉过去式对甜汉现在式，四声先叹吐；Jawboose 与 puddigood 留腮和食味。声变连评价，未定病名或新人身份。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-586-01-n133",
+      "lemma": "Jumbluffer, bagdad, sir, yond would be for a once over our all honoured christmastyde easteredman.",
+      "kind": "wordplay",
+      "text": "bluffer 与 jumble 把诈与乱合唱，bagdad 近地名也像惊呼。圣诞与复活节同落一人，保 once over 的偶一动作。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-586-01-n134",
+      "lemma": "Fourth position of solution. How johnny! Finest view from horizon.",
+      "kind": "structure",
+      "text": "与 559.21–22、564.01–02、582.29–30 的前三个位次对读。johnny 让第四观察声线可辨；solution 写解题，也像和解与溶开。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-586-01-n135",
+      "lemma": "Two me see. Male and female unmask we hem. Begum by gunne!",
+      "kind": "sound",
+      "text": "me 与 we 易位，短句仍换代词。Begum 听 by gum，gunne 又成凭枪，连喊保原节拍。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-586-01-n136",
+      "lemma": "Who now broothes oldbrawn. Dawn! The nape of his nameshielder's scalp.",
+      "kind": "wordplay",
+      "text": "broothes 兼吹气与 broth，oldbrawn 带肉体及食名。Dawn 独呼；名盾者头皮的后颈用断句显出，接第四卷照来。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-586-01-n137",
+      "lemma": "After having drummed all he dun. Hun! Worked out to an inch of his core. More! Ring down.",
+      "kind": "sound",
+      "text": "鼓点 drummed 与梦过 dreamed 近，dun 像 done。算进一寸亦像把人耗到一寸。Ring down 以铃声落幕，仍保 More 喊再来。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-586-01-n138",
+      "lemma": "her funnyman's functions Tag. Rumbling.",
+      "kind": "structure",
+      "text": "底本 functions 后无句号便接 Tag。留词间一空，不写成两句；末一响隆隆。",
+      "source_ids": [
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-586-01-n139",
+      "lemma": "Tiers, tiers and tiers. Rounds.",
+      "kind": "structure",
+      "text": "末句独段。Gordon 转述层级观众席和轮番掌声，并听出 tears、轮次与周回；第四卷以报晓重启，仍保三叠和独词。",
       "source_ids": [
         "gordon-iii4-555-opening",
         "jjda-iii4-555-compare",
