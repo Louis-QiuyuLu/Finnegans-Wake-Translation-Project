@@ -6495,41 +6495,52 @@
       "id": "fw-iii4-572-01-n01",
       "lemma": "Honuphrius",
       "kind": "allusion",
-      "text": "待核联想：Honuphrius（奥努弗里乌斯／好色翁）：借用天主教圣徒圣奥努弗里乌斯（St. Onuphrius，旷野隐修者）之名，谐音 onanism（手淫）与拉丁语 honos（荣誉），在此指代充当教会法复杂奸淫案例核心主角的退役少校（HCE之化身）。本轮仅核见证本文字，外部史实、词源及确切所指尚未核证。",
+      "text": "归档在 572.21 首写 Honuphrius，572.25、27 两次作 Honophrius，此后复见 u。Gordon 将拟名回联 HCE，可并听上文男主人，未把历史圣徒或词源猜想当作指称。",
       "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
         "joyce-fp"
       ],
-      "certainty": "uncertain"
+      "certainty": "proposal"
     },
     {
       "id": "fw-iii4-572-01-n02",
       "lemma": "droit d'oreiller",
       "kind": "wordplay",
-      "text": "待核联想：droit d'oreiller（枕边特权）：仿法语封建法权 droit de seigneur（初夜权）造词，oreiller 为枕头，指奥努弗里乌斯借枕席交欢之名行背德奸通之实。本轮仅核见证本文字，外部史实、词源及确切所指尚未核证。",
+      "text": "法语 oreiller 是枕，oreille 是耳。Gordon 听出枕边权、耳边话和 Persse O’Reilly 声链，也联近似的领主权称谓；此处是人物援引的戏拟法语，并无真实法权可据。译「耳枕权」。",
       "source_ids": [
+        "cnrtl-oreiller-572",
+        "ulysses-panther-565",
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
         "joyce-fp"
       ],
-      "certainty": "uncertain"
+      "certainty": "proposal"
     },
     {
       "id": "fw-iii4-572-01-n03",
       "lemma": "Interrogarius Mealterum",
       "kind": "wordplay",
-      "text": "待核联想：Interrogarius Mealterum（审问者兼另一自我）：伪拉丁法律术语，融合 interrogare（盘问、审讯）与 alterum（另一个），指教会法庭或诉讼中向控辩双方提出刁钻两难假设的代理检察人。本轮仅核见证本文字，外部史实、词源及确切所指尚未核证。",
+      "text": "Interrogarius 听盘问，Mealterum 可分 me 与 alterum（另一个）。前称 procurator 可指代理或代诉，后面 proposer 含提问者、提议与难题。Gordon 比主持试题者；译保拟姓名及身份歧义。",
       "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
         "joyce-fp"
       ],
-      "certainty": "uncertain"
+      "certainty": "proposal"
     },
     {
       "id": "fw-iii4-572-01-n04",
       "lemma": "subdolence",
       "kind": "wordplay",
-      "text": "待核联想：subdolence（狡黠欺瞒／暗行诡计）：源自拉丁语 subdolus（狡诈、阴险的），指在教会法交媾履行中故意施展诡计导致行房不能或不完全。本轮仅核见证本文字，外部史实、词源及确切所指尚未核证。",
+      "text": "Lewis 与 Short 的 subdolus 有诡诈义。Gordon 另记 Scots subdolent 候选。小说这里说他自己弄到不能完房，手段是 subdolence；译「暗诈」，不指定某种规避手段。",
       "source_ids": [
+        "lewis-short-subdolus-573",
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
         "joyce-fp"
       ],
-      "certainty": "uncertain"
+      "certainty": "proposal"
     },
     {
       "id": "fw-iii4-572-01-n05",
@@ -6661,6 +6672,369 @@
       "source_ids": [
         "scand-571-572",
         "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-572-01-n16",
+      "lemma": "presends us this proposer.",
+      "kind": "wordplay",
+      "text": "presends 夹 present 与 send，proposer 又问提出者和 poser 难题。人物先递命题，下面换长段陈词。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-572-01-n17",
+      "lemma": "a concupiscent exservicemajor who makes dishonest propositions to all",
+      "kind": "syntax",
+      "text": "开头把欲念、退役军衔和向所有人作提议一并列入。dishonest 未说明提议内容；不替案中人物确定违法条款或把后面指控写成事实。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-572-01-n18",
+      "lemma": "simple infidelities with Felicia, a virgin",
+      "kind": "wordplay",
+      "text": "simple 与 infidelities 并置，像文书里分项，又兼不忠和不信。费莉西娅仍称处女，保同句张力。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-572-01-n19",
+      "lemma": "and to be practising for unnatural coits with Eugenius and Jeremias, two or three philadelphians.",
+      "kind": "syntax",
+      "text": "仍属 is considered 的传称句。两个名字后偏写两三个；philadelphians 兼费城人和爱弟兄者。姚恩章等处二三并数相应。译此处留兄弟声而不指籍贯。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-572-01-n20",
+      "lemma": "are consanguineous to the lowest degree",
+      "kind": "syntax",
+      "text": "四名同为血亲，亲等用最低，所指计法和实际关系未明。与前句二或三相邻，译照留矛盾边角。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-572-01-n21",
+      "lemma": "Anita the wife of Honophrius, has been told by her tirewoman, Fortissa",
+      "kind": "syntax",
+      "text": "安妮塔是妻，福蒂莎是梳妆侍女，也是供认转述者。Gordon 听 Fortissa 牵凯特·斯特朗；译保人物称呼和消息来源。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-572-01-n22",
+      "lemma": "has blasphemously confessed under voluntary chastisement that he has instructed his slave, Mauritius",
+      "kind": "syntax",
+      "text": "先是少校自愿受惩后作亵渎式供认；供认所述才是吩咐家奴。自愿修饰受罚，不擅写刑具或把家奴与安妮塔混成承命人。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-572-01-n23",
+      "lemma": "urge Magravius, a commercial, emulous of Honuphrius, to solicit the chastity of Anita",
+      "kind": "syntax",
+      "text": "毛里求斯劝行商，行商向安妮塔讨她的贞操。a commercial 可作行商，emulous 指竞争，小说故让求爱话冲撞贞操用语。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-572-01-n24",
+      "lemma": "some illegitimate children of Fortissa with Mauritius (the supposition is Ware's)",
+      "kind": "culture",
+      "text": "消息由两人私生的几个孩子传来，括语归推想于韦尔。詹姆斯·韦尔是爱尔兰史家候选，传记只能核人物，括语究竟精确修饰亲子关系还是消息，照原位。",
+      "source_ids": [
+        "dib-ware-572",
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-572-01-n25",
+      "lemma": "Gillia, the schismatical wife of Magravius",
+      "kind": "wordplay",
+      "text": "schismatical 可指教派分裂，亦可写夫妻失和。Gordon 联莉莉·金塞拉等候选，译取「闹分裂」，保名与称谓。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-572-01-n26",
+      "lemma": "Barnabas, the advocate of Honuphrius, an immoral person who has been corrupted by Jeremias",
+      "kind": "syntax",
+      "text": "巴拿巴为奥努弗里乌斯辩护。句末同位语可接巴拿巴，也可越过 of 指其当事人；Gordon 偏后者。译留「这个失德之人」供两解。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-572-01-n27",
+      "lemma": "(a cooler blend, D'Alton insists) ex equo with Poppea, Arancita, Clara, Marinuzza, Indra and Iodina",
+      "kind": "wordplay",
+      "text": "约翰·达尔顿是同姓史家，Kelleher 则提出爱尔兰史家爱德华·阿尔弗雷德·道尔顿。两说均须留作候选。原句仍像一声冷色或调配评语。ex equo 异于 ex aequo（并列同等），另像带出马。六名跨 572–573 页，仍跟在吉莉娅之后。",
+      "source_ids": [
+        "dib-dalton-572",
+        "kelleher-dalton-candidate-573",
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-572-01-n28",
+      "lemma": "has been tenderly debauched (in Halliday's view), by Honuphrius",
+      "kind": "syntax",
+      "text": "哈利迪为这一消息的评述者，少校才是动作人。debauched 可指勾引或引人变节，tenderly 刻意温软。Charles Haliday 的史家身份为候选，小说多一 l。",
+      "source_ids": [
+        "dib-haliday-573",
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-572-01-n29",
+      "lemma": "with Michael, vulgo Cerularius, a perpetual curate, who wishes to seduce Eugenius.",
+      "kind": "allusion",
+      "text": "vulgo 指俗称。Cerularius 与十一世纪君士坦丁堡宗主教同名，后面却只称长任助理牧师；who 指迈克尔，欲勾引者是他。一如探子只传安妮塔曾涉双重亵圣。",
+      "source_ids": [
+        "catholic-encyclopedia-cerularius-573",
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-572-01-n30",
+      "lemma": "by Sulla, an orthodox savage (and leader of a band of twelve mercenaries, the Sullivani)",
+      "kind": "wordplay",
+      "text": "苏拉兼罗马同名、苏利文近声。正统与野蛮并置，括号再记十二佣兵。设局恐吓者为马格拉维乌斯，苏拉是他欲借用的人。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-572-01-n31",
+      "lemma": "Gregorius, Leo, Vitellius and Macdugalius, four excavators, if she will not yield to him",
+      "kind": "syntax",
+      "text": "苏拉想把费莉西娅交给这四人；if 折回马格拉维乌斯的威胁。him 可因中间窜入苏拉和少校而摇移。掘地人可旁连第三卷前章四老，仍保四个差写名。",
+      "source_ids": [
+        "jjda-iii4-draft10-573",
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-572-01-n32",
+      "lemma": "and also deceive Honuphrius by rendering conjugal duty when demanded.",
+      "kind": "syntax",
+      "text": "婚内义务在索求时履行，恰是蒙骗手段。连接词提示她既须依从威吓者，又得如此蒙骗丈夫。另句紧接的是安妮塔自己的声称。",
+      "source_ids": [
+        "jjda-iii4-draft10-573",
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-572-01-n33",
+      "lemma": "would yield to the lewdness of Honuphrius to appease the savagery of Sulla and the mercernariness of the twelve Sullivani",
+      "kind": "syntax",
+      "text": "would 表她愿意，尚待条件。两层目的先安抚蛮行、再安抚唯利；mercernariness 把佣兵改成唯利性情，译留两个对象。",
+      "source_ids": [
+        "jjda-iii4-draft10-573",
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-572-01-n34",
+      "lemma": "to save the virginity of Felicia for Magravius when converted by Michael after the death of Gillia",
+      "kind": "syntax",
+      "text": "顺序是吉莉娅亡故，迈克尔劝改宗，方有替马格拉维乌斯保住费莉西娅童贞的条件。JJDA 较早版本在 Magravius 后置逗，归档不置。译取由他改宗；不改写成已发生。",
+      "source_ids": [
+        "jjda-iii4-draft10-573",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-572-01-n35",
+      "lemma": "Michael, who has formerly debauched Anita, dispenses her from yielding to Honuphrius",
+      "kind": "syntax",
+      "text": "迈克尔先前引安妮塔背离，如今豁免她顺从少校。dispenses 兼牧职特准，与前文婚内义务对立，未给豁免添动机。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-572-01-n36",
+      "lemma": "to possess his conjunct in thirtynine several manners (turpiter! affirm ex cathedris Gerontes Cambronses)",
+      "kind": "allusion",
+      "text": "conjunct 有合配偶、连接项双层。三十九可旁听英格兰教会《三十九条信纲》，信纲无此房事规程。turpiter 为丑声，ex cathedris 把权威席增成复数；Cambronses 有 Cambronne 等候选，不据形落实成剑桥。",
+      "source_ids": [
+        "coe-articles-religion-573",
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-572-01-n37",
+      "lemma": "comminates that he will reserve her case tomorrow for the ordinary Guglielmus",
+      "kind": "wordplay",
+      "text": "comminate 有威吓，reserve 同留置或提交上级，ordinary 兼有地区管辖的教职与平常之意。古列尔穆斯保拉丁名，不替故事安排正式开庭。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-572-01-n38",
+      "lemma": "even if she should practise a pious fraud during affrication which, from experience, she knows (according to Wadding), to be leading to nullity.",
+      "kind": "syntax",
+      "text": "即便行虔诈，威吓仍行。affrication 牵摩擦及语音塞擦，which 可接动作所致；沃丁旁述的内容为她凭经验知道会无效。卢克·沃丁为姓名候选，传记不支持把此项效力当史实。",
+      "source_ids": [
+        "jjda-iii4-draft10-573",
+        "dib-wadding-573",
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-572-01-n39",
+      "lemma": "Gregorius, Leo, Viteilius, and Magdugalius, reunitedly",
+      "kind": "wordplay",
+      "text": "复聚的四人点名重现，归档两姓由 Vitellius、Macdugalius 换为 Viteilius、Magdugalius。译以维泰利乌斯、马格杜加利乌斯标变化。",
+      "source_ids": [
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-572-01-n40",
+      "lemma": "the strong chastisements of Honuphrius",
+      "kind": "syntax",
+      "text": "of 关系开放，前文有他自愿受惩，Gordon 取由他受罚。译据相照取受，不补惩罚者或工具。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-572-01-n41",
+      "lemma": "Canicula, the deceased wife of Mauritius, with Sulla, the simoniac, who is abnegand and repents.",
+      "kind": "wordplay",
+      "text": "Canicula 带小犬名形，叙事说她是亡妻。买卖圣职、弃绝与忏悔的修饰落在苏拉。译保后接忏悔，撤原译「弃绝忏悔」歧义。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-572-01-n42",
+      "lemma": "Has he hegemony and shall she submit?",
+      "kind": "syntax",
+      "text": "两问并列，先问权，再问是否该服从。仍未作结论；从后面的鱼句切换法域。",
+      "source_ids": [
+        "sandulescu-episode16-lines-573",
+        "cowan-law-573",
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-572-01-n43",
+      "lemma": "Translate a lax, you breed a bradaun.",
+      "kind": "wordplay",
+      "text": "Christiani 记北欧 lax，Ó Dónaill 词典 bradán 均为鲑。同鱼换语、翻译与繁殖碰在一起；Gordon 又记 translake 的异文线索。译保两种音名与鲑的同指。",
+      "source_ids": [
+        "odonail-bradan-573",
+        "christiani-scandinavian-570-571",
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-572-01-n44",
+      "lemma": "In the goods of Cape and Chattertone, deceased.",
+      "kind": "structure",
+      "text": "In the goods of 是遗产案名套语，Cowan 将这里接到后一段的普通法案。两姓所指未定，译保凯普及查特通，并让案名另起一顿。",
+      "source_ids": [
+        "cowan-law-573",
+        "sandulescu-episode16-lines-573",
         "jjda-iii4-555-compare",
         "joyce-fp"
       ],
