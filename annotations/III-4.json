@@ -4596,9 +4596,9 @@
       "id": "fw-iii4-564-01-n110",
       "lemma": "To the dunleary obelisk via the rock vhat myles knox furlongs",
       "kind": "culture",
-      "text": "邓利里、岩、迈尔斯、诺克斯和弗隆挤成一段里程，miles 与 myles 亦叠人名。地方名册确有基利尼山上的 Mount Mapas 方尖碑，可作背景，不能给这行诗量定距离。跨页仍是一项。",
+      "text": "邓利里、岩、迈尔斯、诺克斯和弗隆挤成一段里程，miles 与 myles 亦叠人名。港口普查记一座立在花岗岩基岩上的乔治四世纪念方尖碑，与地名、岩石及后文王访相合。此为较直接的候选，小说里程仍无定值。跨页仍是一项。",
       "source_ids": [
-        "dlr-killiney-obelisk-567",
+        "dlr-harbour-obelisk-567",
         "mcmorran-map-567",
         "sandulescu-linearized-567",
         "jjda-iii4-555-compare",
@@ -4652,6 +4652,209 @@
       "source_ids": [
         "mcmorran-map-567",
         "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n115",
+      "lemma": "He, he, he! At that do you leer, a setting up?",
+      "kind": "sound",
+      "text": "三声笑从 567.04 行中开始，跨行不断。leer 可指斜睨，Gordon 又听丹麦语笑声；setting up 并立起与坐起。底本 At that 和问句保留。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "sandulescu-linearized-567",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n116",
+      "lemma": "With a such unfettered belly? Two cascades?",
+      "kind": "wordplay",
+      "text": "肚腹解了束，扣回 564 页系带；瀑布也像身体的两层。2010 栏作 unbuttoned。Gordon 候选关联利菲河瀑布，正文不添河名与身体褶数以外情节。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n117",
+      "lemma": "O my big, O my bog, O my bigbagbone!",
+      "kind": "sound",
+      "text": "括号内三声呼唤，big／bog 和塞词反复。Gordon 另对读 I.8 与苏黎世焚雪人 Böög。译保大、沼、包骨近声。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n118",
+      "lemma": "a buntingcap of so a pinky on the point.",
+      "kind": "allusion",
+      "text": "buntingcap 近绒帽，又牵旗布及童谣 Baby Bunting。Halliwell 可核父亲去打猎。Gordon 另联席勒《威廉·退尔》中杆顶帽。pinky 和 point 尚有小指与尖端音，正文保持帽在尖上。",
+      "source_ids": [
+        "halliwell-baby-bunting-331",
+        "schiller-tell-hat-567",
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n119",
+      "lemma": "It is for a true glover's greetings",
+      "kind": "wordplay",
+      "text": "glover 与 greetings 音节相应，纸面是手套匠问候。2010 栏末用单数。译保匠人与礼节，不指定动作是递手套还是敬礼。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n120",
+      "lemma": "many burgesses by us, greats and grosses, uses to pink it in this way at tet-at-tet.",
+      "kind": "wordplay",
+      "text": "burghers 身旁的 great、gross 可听身份和肥硕，pink 又可指刺穿，tet-at-tet 借法语 tête-à-tête 的私下面谈，译「头挨头」和「扎粉」留怪动作。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n121",
+      "lemma": "effigy of standard royal when broken on roofstaff",
+      "kind": "wordplay",
+      "text": "effigy 是代形，standard royal 是王旗，broken on roofstaff 也可听旗卷裂或升到竿头而展开。正文留裂声，不给旗形落细节。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n122",
+      "lemma": "to the gunnings shall cast welcome from Courtmilits' Fortress, umptydum dumptydum.",
+      "kind": "sound",
+      "text": "堡内抛欢迎，炮响或礼炮相迎，句法没指明哪方先开。Courtmilits 拼宫廷与军队，末尾是双拍重响。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n123",
+      "lemma": "Bemark you these hangovers, those streamer fields, his influx.",
+      "kind": "syntax",
+      "text": "三项依次指示。这些 hangovers 既宿醉也悬垂物，streamer 有飘带，influx 有水流／入境。底本连属，2010 栏最后另起 His。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n124",
+      "lemma": "the queen lying abroad from fury of the gales,",
+      "kind": "allusion",
+      "text": "gales 兼烈风和 Gaels 近声。Gordon 联《皮纳弗号》船长的抗风唱词及王访前遇逆风。王后滞外是小说句；1821 年访爱前王后卡罗琳已去世，历史只作对读。",
+      "source_ids": [
+        "gutenberg-pinafore-567",
+        "gpp-george-caroline-567",
+        "fingal-howth-1821-567",
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n125",
+      "lemma": "meekname mocktitles her Nan Nan Nanetta",
+      "kind": "sound",
+      "text": "meekname 近 nickname，mocktitles 是戏封。Nan 连续两声再落 Nanetta。没为她增加未确知的姓名或身份。",
+      "source_ids": [
+        "jjda-iii4-555-compare",
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n126",
+      "lemma": "her liege of lateenth dignisties shall come on their bay tomorrow, Michalsmas",
+      "kind": "wordplay",
+      "text": "liege 是君主。bay 可是湾或枣红马，国王来临与猎骑重叠。Michalsmas 拼偏 Michaelmas，2010 栏改正并删 their bay。豪斯史料核 1821 年 8 月 12 日入港，书中节日与钟点照底本。",
+      "source_ids": [
+        "fingal-howth-1821-567",
+        "gpp-george-caroline-567",
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n127",
+      "lemma": "mellems the third and fourth of the clock, there to all the king's aussies and all their king's men,",
+      "kind": "allusion",
+      "text": "mellems 近丹麦语 mellem（之间），三与四照留。aussies 混澳洲人称名及 horses 近声，Gordon 提示帝国一层。两次 all 又仿 Humpty Dumpty 的国王马队与人马。",
+      "source_ids": [
+        "christiani-scandinavian-567",
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n128",
+      "lemma": "knechts tramplers and cavalcaders, led of herald graycloak, Ulaf Goldarskield?",
+      "kind": "wordplay",
+      "text": "knecht 是侍从，拼形也近 knight，cavalcaders 是骑队。北欧拼名及灰氅保称名，盾为拟号。原来问句到此才收，不固定为历史领队。",
+      "source_ids": [
+        "christiani-scandinavian-567",
+        "gordon-iii4-555-opening",
+        "sandulescu-linearized-567",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n129",
+      "lemma": "Dog! Dog! Her lofts will be loosed for her and their tumblers broodcast.",
+      "kind": "sound",
+      "text": "Dog 两声紧接问句，Christiani 又读 God 倒拼。lofts／loosed 有双声，tumblers 可作杯或翻滚者。Gordon 旁联播撒面包的经句。中文保翻杯和撒播，不指定向何处抛。",
+      "source_ids": [
+        "christiani-scandinavian-567",
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n130",
+      "lemma": "A progress shall be made in walk, ney? I trow it well, and uge by uge.",
+      "kind": "wordplay",
+      "text": "progress 是王驾巡行，walk 仍慢步；ney 有反问和嘶声，Gordon 又听内伊。Christiani 读 uge 为丹麦语周，两个 uge 作周周，不译成年代。",
+      "source_ids": [
+        "christiani-scandinavian-567",
+        "gordon-iii4-555-opening",
+        "sandulescu-linearized-567",
         "joyce-fp"
       ],
       "certainty": "proposal"
