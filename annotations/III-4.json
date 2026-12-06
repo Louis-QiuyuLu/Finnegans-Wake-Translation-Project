@@ -4468,6 +4468,193 @@
         "joyce-fp"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n100",
+      "lemma": "Gauze off heaven! Vision.",
+      "kind": "structure",
+      "text": "gauze 可作舞台纱幕，heaven 兼天与幕后空间。Gordon 对读换景术，归档先命令揭纱，再单落 Vision。译文保三字场记「揭天纱」。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n101",
+      "lemma": "Then, O, pluxty suddly, the sight entrancing!",
+      "kind": "allusion",
+      "text": "Thomas Moore 曲辞以醉人景与晨光开头，接持盔执刃队列。Gordon 引这个联想，乔伊斯另加骤转的故意歪音。译用「扑倏」接揭幕，不补歌词余句。",
+      "source_ids": [
+        "moore-entrancing-566",
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n102",
+      "lemma": "Hummels! That crag! Those hullocks! O Sire!",
+      "kind": "sound",
+      "text": "呼出隆包、岩、丘，交替用惊叹。Gordon 与 McMorran 均叠读人体和地形，但身体部位对应各异。O Sire 又近 Osiris 与呼父，译取赛尔音。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "mcmorran-map-567",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n103",
+      "lemma": "So be accident occur is not going to commence!",
+      "kind": "syntax",
+      "text": "条件、已发生与尚未开场在一句里互拧，come 与 commence 兼有动作和开演的耳感。译保语法矛盾，不加「在此」。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n104",
+      "lemma": "What have you therefore? Fear you the donkers? Of roovers?",
+      "kind": "wordplay",
+      "text": "先询所见或所得，再两次惊问。donkers 听 dark、donker 等暗声；roovers 有游荡与掠劫声。末问语法借上一问生出，不明确见到人还是怕暗。",
+      "source_ids": [
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n105",
+      "lemma": "we have lost ours (non grant it!) respecting these wildy parts.",
+      "kind": "wordplay",
+      "text": "ours 未补所指，仍说咱的也迷失。括号兼否定与祝求套语。wildy 有荒野与 Wilde 姓，parts 可指地界或身体部位。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n106",
+      "lemma": "How is hit finister! How shagsome all and beastful!",
+      "kind": "wordplay",
+      "text": "finister 叠终端、地名 Finisterre 与 sinister；beastful 近 beautiful。shagsome 既杂乱多毛也带俗声。确保三声相冲，不直接判作地理边界。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n107",
+      "lemma": "What do you show on? I show because I must see before my misfortune so a stark pointing pole.",
+      "kind": "syntax",
+      "text": "show 与 see 相接，立杆指方向，stark 令物直挺、醒目。杆同时像标志和身形，译保奇倒的指与看，不把厄运写成事实。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "mcmorran-map-567",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n108",
+      "lemma": "Lord of ladders, what for lungitube!",
+      "kind": "wordplay",
+      "text": "阶梯老爷转到长管，lungitube 牵管和肺。Gordon 与 McMorran 分别从身体突出物和肺扩张读。正文用「长气管」同时留长和气。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "mcmorran-map-567",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n109",
+      "lemma": "Can you read the verst legend hereon? I am hather of the missed. Areed!",
+      "kind": "allusion",
+      "text": "legend 可为碑铭亦可为故事。verst 可听 first，并牵距离词。hather 可听 Hathor 和 father；大都会馆藏可证哈索尔柱头与柱身铭字，不决定此碑身份。Areed 有读和芦管、解语声。",
+      "source_ids": [
+        "met-hathor-column-566",
+        "gordon-iii4-555-opening",
+        "mcmorran-map-567",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n110",
+      "lemma": "To the dunleary obelisk via the rock vhat myles knox furlongs",
+      "kind": "culture",
+      "text": "邓利里、岩、迈尔斯、诺克斯和弗隆挤成一段里程，miles 与 myles 亦叠人名。地方名册确有基利尼山上的 Mount Mapas 方尖碑，可作背景，不能给这行诗量定距离。跨页仍是一项。",
+      "source_ids": [
+        "dlr-killiney-obelisk-567",
+        "mcmorran-map-567",
+        "sandulescu-linearized-567",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n111",
+      "lemma": "to the general's postoffice howsands of patience",
+      "kind": "wordplay",
+      "text": "都柏林总邮局实有其地。general’s 属格另像将军邮局，howsands 似 how many 与 thousands 挤合，把耐性当长度。译留疑数和量法失衡。",
+      "source_ids": [
+        "anpost-gpo-567",
+        "mcmorran-map-567",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n112",
+      "lemma": "to the Wellington memorial half a league wrongwards",
+      "kind": "culture",
+      "text": "可核凤凰公园威灵顿方尖碑。半 league 是旅程度量，wrongwards 意为偏往错向，中文音译利格，未折成英里。",
+      "source_ids": [
+        "niah-wellington-567",
+        "mcmorran-map-567",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n113",
+      "lemma": "to Sara's bridge good hunter and nine to meet her",
+      "kind": "culture",
+      "text": "都柏林旧指南列 Sarah Bridge 通向凤凰公园一带。原文 Sara 少 h，译萨拉。猎手、九个去迎她都留，未添明数字所数何人何物。",
+      "source_ids": [
+        "dublin-sarah-bridge-567",
+        "mcmorran-map-567",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-564-01-n114",
+      "lemma": "to the point, one yeoman's yard.",
+      "kind": "wordplay",
+      "text": "point 可为指尖、标尖、地点，yard 是码又可带庭地或身体俗义，yeoman 可读自耕人或后备民兵。译保一道长度和尖点，句尾不化成「方寸」。",
+      "source_ids": [
+        "mcmorran-map-567",
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iii4-568-01": [
