@@ -2204,6 +2204,332 @@
         "joyce-fp"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-560-01-n58",
+      "lemma": "Biryina Saindua! Loreas with lillias flocaflake arrosas!",
+      "kind": "wordplay",
+      "text": "巴斯克语 birjina 是童贞女，saindu 是圣。礼赞混入百合与玫瑰近音，flocaflake 叠成絮和雪片，中文以花声接飞瓣。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "elhuyar-santo-561",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-560-01-n59",
+      "lemma": "newyearspray, the posquiflor, a windaborne and heliotrope",
+      "kind": "wordplay",
+      "text": "七项花冠清单此前半有新岁枝、复活花近声、风生物和 heliotrope。RHS 可核 pasqueflower 的植物名，不能据此断言 posquiflor 唯指白头翁。heliotrope 从香水草义，和向日葵区分。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "rhs-pasqueflower-561",
+        "kew-heliotrope-533",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-560-01-n60",
+      "lemma": "there miriamsweet and amaranth and marygold to crown",
+      "kind": "allusion",
+      "text": "后半保米丽娅姆甜香、苋及玛丽金盏，不漏七项。Gordon 对读《冬天的故事》4.4 珀迪塔献花和《哈姆雷特》4.5 奥菲莉娅分花。原剧各有花表，只有部分词义交合，不强配彩虹七色。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "folger-winters-tale-4-4-561",
+        "folger-hamlet-pansies-403",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-560-01-n61",
+      "lemma": "Add lightest knot unto tiptition. O Charis! O Charissima!",
+      "kind": "sound",
+      "text": "lightest 兼轻与亮，knot 为结，tiptition 有尖与祈愿声。Charis 留希腊恩惠、美姿之音，Charissima 又近意大利语最高级亲爱。中文变作双重呼声，不把人固定成美惠三女神。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-560-01-n62",
+      "lemma": "A more intriguant bambolina could one not colour up out of Boccuccia's Enameron.",
+      "kind": "allusion",
+      "text": "bambolina 是小娃娃近形，colour up 留描色。人名和书名可联薄伽丘《十日谈》，Enameron 又有迷恋声。底本句在这里，JJDA 2010 曾前移至 561.17 一带。中文保改名，未指认某一则故事。",
+      "source_ids": [
+        "boccaccio-decameron-title-561",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-560-01-n63",
+      "lemma": "to do apart a lilybit her virginelles",
+      "kind": "wordplay",
+      "text": "lilybit 带 little bit 与百合，virginelles 同听童贞和旧键盘 virginal。大都会馆藏可核后者是实际琴种。句中未指明分开的部位，译保两端与留白。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "met-virginals-561",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-560-01-n64",
+      "lemma": "and, so, to breath, so, therebetween, behold, she had instantt with her handmade as to graps the myth inmid the air.",
+      "kind": "syntax",
+      "text": "so 先后两次，therebetween 无明确所指。handmade 兼以手做与 handmaid 近形，graps 近 grasp。英语动作留作比拟，译保手伸向空中神话，不添实体。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-560-01-n65",
+      "lemma": "Mother of moth! I will to show herword in flesh.",
+      "kind": "allusion",
+      "text": "蛾之母近圣母称式。《约翰福音》1.14 有道成肉身，Joyce 将主语变为她的话。译保异常主语与使其显形的说话者。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "usccb-john1-378",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-560-01-n66",
+      "lemma": "Approach not for ghost sake! It is dormition!",
+      "kind": "allusion",
+      "text": "鬼、幽灵、圣灵挤进求神套语。dormition 可指睡着，也指圣母安眠礼，东正教会资料可核称式。正文留呵止与安眠，未宣布人物已死。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "oca-dormition-561",
+        "jjda-iii4-555-compare"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-560-01-n67",
+      "lemma": "as morning fresheth, it hath happened her, you know what, as they too what two dare not utter",
+      "kind": "syntax",
+      "text": "将拂晓、不知情、已经发生与两人不发话连成自绕句，故意只说 what。JJDA 另作 I，底本 two 留双人。一切落在未说之事，不替说话人揭谜。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-560-01-n68",
+      "lemma": "Silvoo plush, if scolded she draws a face. Petticoat's asleep",
+      "kind": "sound",
+      "text": "Silvoo plush 近法语 s’il vous plaît 又有绒物声。draws 兼做苦脸与画脸。Petticoat 有衬裙，Gordon 旁听 petit chat，将其作小猫昵称，译用小裙猫。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-560-01-n69",
+      "lemma": "in the gentlenest of her thoughts apoo is a nursepin",
+      "kind": "wordplay",
+      "text": "gentlenest 合最柔与窝，apoo 词形未明，可想幼儿用的小围兜一类，nursepin 至少可听护婴别针。这里围兜只是暂拟，不落实为场景中的另一动作。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-560-01-n70",
+      "lemma": "To be presented, Babs for Bimbushi? Of courts and with enticers.",
+      "kind": "allusion",
+      "text": "Bimbushi 近旧军衔 bimbashi，英国军团档案可核埃及军衔与少校相当。presented 另像宫廷引见，双场景叠着，不补具体国籍或礼仪。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "korm-bimbashi-561",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-560-01-n71",
+      "lemma": "our strifestirrer, does she do fleurty winkies with herself",
+      "kind": "wordplay",
+      "text": "strifestirrer 是惹纷争者，fleurty 合花与 flirty，winkies 可读眨眼。Gordon 转述 forty winks 的小睡近声；此处对自己眨眼，也接后文镜影。2010 栏移 strifestirrer 至 562 页。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-560-01-n72",
+      "lemma": "Pussy is never alone, as records her chambrette, for she can always look at Biddles",
+      "kind": "wordplay",
+      "text": "chambrette 可取小房，也近女侍称谓。Biddles 近猫名 Tiddles，前段已有小匣镜，Gordon 又联乔伊斯所记镜前不孤。译保拟名，未确认比德尔丝就是镜中自己。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-560-01-n73",
+      "lemma": "playfilly when she is sitting downy on the ploshmat",
+      "kind": "sound",
+      "text": "playfilly 同时带戏耍、小雌驹，ploshmat 像绒垫和轻微扑声。句子从 561.36 末跨页，语法仍接说宠名，未增“木制”。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-560-01-n74",
+      "lemma": "Rosepetalletted sounds. Ah Biddles es ma plikplak. Ah plikplak wed ma Biddles.",
+      "kind": "sound",
+      "text": "声如玫瑰片，后两句将 Biddles 和 plikplak 互调次序，wed 又是结亲。译保两次拟响和谜样人名，不将两者固定解释成镜子和敲击。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-560-01-n75",
+      "lemma": "A nice jezebel barytinette she will gift",
+      "kind": "wordplay",
+      "text": "Jezebel 带毁誉称名，barytinette 可听 baronet 与女性小称。丹麦语 gift 有已婚义，旁留英语赠礼义。原句游离，译「嫁赠」不指定婚配对象。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "ddo-gift-562",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-560-01-n76",
+      "lemma": "her missnomer in maidenly golden lasslike gladsome wenchful flowery girlish beautycapes",
+      "kind": "allusion",
+      "text": "missnomer 并闺名与误名，beautycapes 回响 Buttercup。Gordon 联系 Jespersen 对形容词尾的举例，查 1948 年版第 123 页可核 flowery、girlish、-like、-some、-ful。同段金色少女也可近《辛白林》4.2 唱词。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jespersen-adjective-suffixes-562",
+        "folger-cymbeline-dust-468",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-560-01-n77",
+      "lemma": "Dulce delicatissima! Doth Dolly weeps she is hastings. Will Dally bumpsetty it is tubtime.",
+      "kind": "sound",
+      "text": "甜语接娃娃哭与磕碰，两次条件带童话式坏语法。hastings 近赶急，tubtime 是盆浴时间。JJDA 2010 将这两句移前，改若干词形；本译照归档顺序。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-560-01-n78",
+      "lemma": "Allaliefest, she who pities very pebbles, dare we not wish on her our thrice onsk?",
+      "kind": "wordplay",
+      "text": "Allaliefest 近最亲与 Anna Livia 声轮，怜惜的对象就是小石子。onsk 邻丹麦语 ønske，后面三次 that 正对应三愿。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "ods-oenske-562",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-560-01-n79",
+      "lemma": "seventip toe her chrysming",
+      "kind": "wordplay",
+      "text": "脚尖、踮步和 seven 合成一拍，chrysming 叠 chrism 膏油与金色近声。天主教教理 1241 可核洗礼受膏，但该句没指明是哪次受膏。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "vatican-chrism-562",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-560-01-n80",
+      "lemma": "spin blue to scarlad till her temple's veil",
+      "kind": "allusion",
+      "text": "祈愿动作由蓝纺至绯，直到殿帷。《历代志下》3.14 挂帷含蓝紫与绯红，再看 2010 栏另作 blaa、scarlach、templar。正文保纺、变色、殿帷。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "usccb-2chronicles-3-562",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-560-01-n81",
+      "lemma": "that the Mount of Whoam it open it her to shelterer!",
+      "kind": "wordplay",
+      "text": "Whoam 可听 who 与 home，山名悬问。原文 it 复说，庇护愿到最后一重才落定。译将两问声留在家乡之山。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-560-01-n82",
+      "lemma": "She will blow ever so much more promisefuller, blee me, than all the other common marygales",
+      "kind": "wordplay",
+      "text": "blow 即开花，也可作风。marygales 混合玛丽、金盏、喜风与姑娘，回声在 561 页花冠。blee me 暂按口头加强语气，未指定单一词源。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-560-01-n83",
+      "lemma": "charming Carry Whambers or saucy Susy Maucepan of Merry Anna Patchbox or silly Polly Flinders",
+      "kind": "allusion",
+      "text": "原句拟姓可闻房、锅盘及贴片盒，Polly Flinders 又是童谣炉灰边的小女孩，旧选本可核名字。底本 of 所连关系难定，JJDA 2010 改 or，正文保一处所属口风。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "saintsbury-polly-562"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-560-01-n84",
+      "lemma": "Platsch! A plikaplak.",
+      "kind": "sound",
+      "text": "大一声与细碎双响并列，重接前面猫话的 plikplak。Gordon 并听水滴，句中未明说声音来自雨还是口。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
     }
   ],
   "fw-iii4-564-01": [
