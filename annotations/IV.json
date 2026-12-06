@@ -11700,6 +11700,195 @@
         "sandulescu-total-lexicon-608"
       ],
       "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-625-01-n14",
+      "lemma": "And show\nyou to every simple storyplace we pass.",
+      "kind": "structure",
+      "text": "show you to 是领人到处。storyplace 把叙事落回地名，接前头 makeup。Brivic 由编故事再听和好，本注据其论文在线段摘。",
+      "source_ids": [
+        "brivic-soliloquy-625",
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-625-01-n15",
+      "lemma": "Cadmillersfolly, Bellevenue,\nWellcrom, Quid Superabit",
+      "kind": "wordplay",
+      "text": "四个斜体名。folly 可作园中装饰建筑或蠢事；Bellevenue 可叠美景与迎候；Wellcrom 近 welcome，又倒映 Cromwell；拉丁 Quid Superabit 可问何者将存或胜。厂牌和宅名所指待证。",
+      "source_ids": [
+        "brivic-soliloquy-625",
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-mink-618"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-625-01-n16",
+      "lemma": "villities valleties.",
+      "kind": "wordplay",
+      "text": "villa、valley 可听村谷，Gordon 另听 velleity，有意而未行。译用村谷对愿愿罢罢，保末尾双拍。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-625-01-n17",
+      "lemma": "Change the plates\nfor the next course of murphies!",
+      "kind": "wordplay",
+      "text": "plates、course 把沿途换场说成换盘上菜，murphies 可指土豆，又是墨菲姓。JJDA 1939 栏句号，归档与 2010 栏为惊叹号。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-mink-618"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-625-01-n18",
+      "lemma": "Spendlove's still there",
+      "kind": "wordplay",
+      "text": "拟名可听挥霍或耗尽爱情，Gordon 另听 spend 的性暗语。still there 只说还在，未明是人、店还是宅。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-625-01-n19",
+      "lemma": "canon going strong",
+      "kind": "wordplay",
+      "text": "canon 是教规，也可指教职者；另与 cannon 同声。JJDA 2010 栏大写 Canon 更显称呼的可能。译以教规与炮叠声。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-625-01-n20",
+      "lemma": "Claffey's habits endurtaking",
+      "kind": "allusion",
+      "text": "Gordon 由 habit 与 undertaker 对读《尤利西斯》〈喀耳刻〉。狄格纳姆从狗形显身，毛皮变成棕色殓衣。endurtaking 还像 endure；译保衣与操办，不坐实克拉菲职业。",
+      "source_ids": [
+        "ulysses-gutenberg-4300",
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-625-01-n21",
+      "lemma": "our parish pomp's a great warrent.",
+      "kind": "wordplay",
+      "text": "pomp 有排场，近 pump。Gordon 对读教区公用水泵及闲谈聚处；warrent 又近 warrant，有凭据、担保声。译「排场泵」保物与声势。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-625-01-n22",
+      "lemma": "same four that named them is always snugging in your barsalooner,",
+      "kind": "wordplay",
+      "text": "四人取名，老在你的酒馆窝着。Mink 把 barsalooner 对读 Barcelona，里头仍有 bar、saloon；译「吧萨罗纳」。them 所指由前面一串名称承接。",
+      "source_ids": [
+        "sandulescu-mink-618",
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-625-01-n23",
+      "lemma": "saying they're the best relicts of Conal O'Daniel",
+      "kind": "allusion",
+      "text": "relicts 可作遗物或遗存，也带孀偶旧义。Gordon 联想到乔伊斯父亲声称与丹尼尔·奥康奈尔有亲；这里只保拟名和四人口气，实际亲缘待证。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-625-01-n24",
+      "lemma": "Finglas since the Flood.",
+      "kind": "culture",
+      "text": "Faded Page 与 JJDA 都给斜体拟书名。爱尔兰地名库可核都柏林 Finglas／Fionnghlas；Flood 兼洪水和《创世记》大洪水，四人自称编写地方掌故。",
+      "source_ids": [
+        "logainm-finglas-625",
+        "usccb-genesis-7-619",
+        "sandulescu-mink-618",
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-625-01-n25",
+      "lemma": "That'll be some kingly work in pro-\ngress. But it's by this route he'll come some morrow.",
+      "kind": "wordplay",
+      "text": "work in progress 兼尚在写作和旧题 Work in Progress；progress 还可指君王巡行，route 接这层。Gordon 候芬恩返来，正文 he 仍留他。",
+      "source_ids": [
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619",
+        "sandulescu-mink-618"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-625-01-n26",
+      "lemma": "And I\ncan signal you all flint and fern are rasstling as we go by.",
+      "kind": "sound",
+      "text": "signal 由我给你，flint、fern 两个 f 并列；rasstling 在窸窣和扭打声间摆动。正文两样都写。",
+      "source_ids": [
+        "jjda-iv5-compare-619",
+        "sandulescu-mink-618"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-625-01-n27",
+      "lemma": "you'll sing thumb a bit and then wise your selmon on it.",
+      "kind": "allusion",
+      "text": "Meyer 英译《芬恩少年事迹》记他烫拇指、入口，后来含拇指吟唱能知未明之事。selmon 兼 self、salmon 及 Gordon 所听 Solomon。译叠拇、鲑、聪明。",
+      "source_ids": [
+        "celt-finn-boyish-exploits",
+        "gordon-iv-opening-593",
+        "jjda-iv5-compare-619"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-625-01-n28",
+      "lemma": "It is all\nso often and still the same to me. Snf? Only turf, wick dear! Clane\nturf.",
+      "kind": "wordplay",
+      "text": "still 保重来如故，Snf 是嗅声。wick 可指灯芯，也可引 Earwicker。Clane 近 clean，亦为基尔代尔地名。译「克莱恩清炭」并存两义。",
+      "source_ids": [
+        "logainm-clane-625",
+        "jjda-iv5-compare-619",
+        "sandulescu-mink-618"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iv-625-01-n29",
+      "lemma": "You've never forgodden batt on tarf, have you, at broin\nburroow, what?",
+      "kind": "wordplay",
+      "text": "forgodden 是忘字走音，batt on tarf 似草地或泥炭上的一仗。broin burroow 有穴声，或回响博因地名。此处未定古迹或战役，正文保拟地问句。",
+      "source_ids": [
+        "celt-finn-boyish-exploits",
+        "jjda-iv5-compare-619",
+        "sandulescu-mink-618"
+      ],
+      "certainty": "uncertain"
     }
   ],
   "fw-iv-628-15": [
