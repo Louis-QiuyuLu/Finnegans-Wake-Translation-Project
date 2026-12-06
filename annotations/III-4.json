@@ -10609,8 +10609,10 @@
       "id": "fw-iii4-586-01-n01",
       "lemma": "urbanorb",
       "kind": "wordplay",
-      "text": "urbanorb（都会日轮／城邦天球）：融合 urban（城市的）与 orb（天体、日轮、宝球），比喻在商业发迹史中如烈日升腾的城市巨头HCE。",
+      "text": "urbanorb 合 urban（城市）与 orb（圆球、天体）。火团般的城日随人往前冲，与三金球、交易所同入财富铺陈；不另定名字。",
       "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
         "joyce-fp"
       ],
       "certainty": "proposal"
@@ -11657,6 +11659,139 @@
       "lemma": "they trembold, humbild, when they heard the stoppress from domday's erewold.",
       "kind": "wordplay",
       "text": "trembold 同颤栗与壮胆，humbild 同低伏。stoppress 是报纸临截稿添发的急讯；domday、erewold 叠末日与古世界，译将两层并置。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-586-01-n89",
+      "lemma": "Tiss! Two pretty mistletots, ribboned to a tree, up rose liberator",
+      "kind": "allusion",
+      "text": "mistletots 合槲寄生与小孩；彩带牵到后文五月竿。Gordon 引 McHugh 联奥康奈尔，爱尔兰人传辞典核其「解放者」称号，正文仍用原称。",
+      "source_ids": [
+        "dib-oconnell-liberator-588",
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-586-01-n90",
+      "lemma": "and, fancy, they were free! Four witty missywives, winking under hoods",
+      "kind": "wordplay",
+      "text": "fancy 可作「你瞧」，也与 free 合成无牵挂。跨页四个小娘子保俏语和兜帽下递眼色，接两娃之后。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-586-01-n91",
+      "lemma": "made lasses like lads love maypoleriding",
+      "kind": "syntax",
+      "text": "like 可解姑娘喜欢小郎，也可作姑娘像小郎一般爱骑竿；love 与 like 在同拍。用复沓留两读。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-586-01-n92",
+      "lemma": "tricksome couples, fiftyfifty, their chiltren's hundred.",
+      "kind": "wordplay",
+      "text": "tricksome 兼逗趣、狡黠；fiftyfifty 念作两次五十，亦有一半一半。随后一百在儿女上现身，未必精确等同每对孩子数。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-586-01-n93",
+      "lemma": "childish pence took care of parents' pounds",
+      "kind": "allusion",
+      "text": "照看便士，英镑自己会照看自己，是储蓄谚语的常见句式。Joyce 让儿辈便士照应父辈英镑，子孙与资本共长。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-586-01-n94",
+      "lemma": "where rushroads to riches crossed slums of lice",
+      "kind": "sound",
+      "text": "rushroads 把道路和急奔压作一词，riches／lice 押变声。译保发财路穿过虱子居所，阶层距离从交叉而出。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-586-01-n95",
+      "lemma": "he forged himself ahead like a blazing urbanorb, brewing treble to drown grief",
+      "kind": "wordplay",
+      "text": "forge 是闯向前，也是锻打或假造。treble 带三重与 trouble（麻烦）；Gordon 记 treble stout 读法。正文借「愁酒」保困难在酿。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-586-01-n96",
+      "lemma": "giving and taking mayom and tuam, playing milliards with his three golden balls",
+      "kind": "wordplay",
+      "text": "给取两向，Mayo、Tuam 可辨地名，也可听我、你。milliards 让十亿与台球并响，三金球可兼台球与当铺标志。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-586-01-n97",
+      "lemma": "making party capital out of landed selfinterest",
+      "kind": "wordplay",
+      "text": "capital 同钱财及政治资本。landed selfinterest 使地主利益转成私心，跟商埠生意与政党语汇相接。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-586-01-n98",
+      "lemma": "light on a slavey but weighty on the bourse, our hugest commercial emporialist",
+      "kind": "wordplay",
+      "text": "堂倌或小女佣一侧轻，证券交易所一侧重。emporialist 叠 emporium（商埠）与 imperialist（帝国主义者），旧译将轻径判为小恩惠，现留分量对举。",
+      "source_ids": [
+        "gordon-iii4-555-opening",
+        "jjda-iii4-555-compare",
+        "joyce-fp"
+      ],
+      "certainty": "proposal"
+    },
+    {
+      "id": "fw-iii4-586-01-n99",
+      "lemma": "his sons booing home from afar and his daughters bridling up at his side. Finner!",
+      "kind": "sound",
+      "text": "booing 是嘘声，也像牛叫。bridling 兼昂头、勒缰及不悦。Finner 一声独立，译保芬纳音，不指定受呼者。",
       "source_ids": [
         "gordon-iii4-555-opening",
         "jjda-iii4-555-compare",
