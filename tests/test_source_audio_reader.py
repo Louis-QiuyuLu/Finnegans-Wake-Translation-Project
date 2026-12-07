@@ -18,11 +18,10 @@ class SourceAudioReaderTests(unittest.TestCase):
   c,data=self.fixture()
   c['coverage']='complete'
   html=project.render_source_text(c,data)
-  audio_entry=html.index('<details class="source-recordings">')
-  source_entry=html.index('<details class="full-source-details">')
-  self.assertLess(audio_entry,source_entry)
-  self.assertIn('</details>',html[audio_entry:source_entry])
-  self.assertIn('href="#source-page-593"',html[audio_entry:source_entry])
+  panel=html[html.index('<section class="source-recordings"'):html.index('<section class="full-source"')]
+  self.assertIn('<audio controls',panel)
+  self.assertNotIn('<details',panel)
+  self.assertIn('href="#source-page-593"',panel)
  def test_source_change_and_duplicate_are_rejected(self):
   from scripts.source_audio_reader import validate_tracks
   c,data=self.fixture();self.assertEqual(validate_tracks(data),[])
@@ -47,3 +46,9 @@ class SourceAudioReaderTests(unittest.TestCase):
   pos3 = html.find('右旁注')
   pos4 = html.find('原作脚注')
   self.assertTrue(0 < pos1 < pos2 < pos3 < pos4)
+  first, rest = html.split('<details class="source-recordings-more">')
+  self.assertIn('t1.mp3', first)
+  self.assertNotIn('t2.mp3', first)
+  self.assertIn('展开其余 3 轨', rest)
+  for track in ('t1', 't2', 't3', 't4'):
+   self.assertEqual(html.count(track + '.mp3'), 1)

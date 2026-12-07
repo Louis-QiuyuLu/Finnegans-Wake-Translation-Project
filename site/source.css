@@ -35,20 +35,32 @@
 
 .source-recordings {
   margin-block: 1.5rem;
-  padding-inline: 1rem;
+  padding: 1rem;
   border: 1px solid var(--line);
-  border-radius: 8px;
+  border-radius: 12px;
   background: var(--panel);
 }
-.source-recordings > summary {
+.source-recordings h2 {
+  margin-bottom: .25rem;
+  font-size: 1.25rem;
+}
+.source-recordings .audio-label { margin-bottom: .65rem; }
+.source-recordings-first { margin: 0; padding: 0; list-style: none; }
+.source-recordings-more { margin-top: .65rem; border-top: 1px solid var(--line); }
+.source-recordings-more > summary {
   min-height: 44px;
-  padding-block: .65rem;
+  padding-block: .55rem;
   color: var(--accent);
   font-weight: 600;
 }
-.source-recordings ol { padding-inline-start: 1.5rem; }
-.source-recordings li { margin-block: .8rem; }
-.source-recordings audio { display: block; max-width: 100%; width: 28rem; margin-top: .4rem; }
+.source-recordings-more ol { padding-inline-start: 1.5rem; }
+.source-recordings-more li { margin-block: .8rem; }
+.source-recordings audio {
+  display: block;
+  width: min(100%, 28rem);
+  height: 44px;
+  margin-top: .4rem;
+}
 
 /* Nightlessons: follow the manuscript's reading order at every width. */
 .nightlessons-original { border: 1px solid var(--line); border-radius: 8px; padding: 0 1rem; }
